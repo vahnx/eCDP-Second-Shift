@@ -79,6 +79,15 @@ W={
  'led_sau':(None,'Saucisse','ソーセージ'),
  '82':('82 s','82 s','82秒'),
  'est':(None,'(environ)','（目安）'),
+ 'ten_card':(None,'Galette 10:1','10:1パティ'),
+ 'four_card':(None,'Galette 4:1','4:1パティ'),
+ 'teri_card':(None,'Galette\nteriyaki','テリヤキ\nパティ'),
+ 'led_ten':(None,'REG/MAC','REG/MAC'),
+ 'led_four':(None,'Galette 4:1','4:1パティ'),
+ 'led_teri':(None,'Teriyaki','テリヤキ'),
+ '38':('38 s','38 s','38秒'),
+ '80':('80 s','80 s','80秒'),
+ 'ask':(None,'Demandez à votre\nresponsable','マネージャーに\n確認しましょう'),
 }
 # Live text, keyed by the English in main.gd and hash.gd. Order: French, Japanese.
 S={
@@ -275,4 +284,12 @@ S={
  'Wipe the turner up and down on the towel':('Frottez la pelle de haut en bas sur le torchon','ターナーをタオルの上で上下にふこう'),
  'Slide the tray into the empty SAUS shelf':('Glissez le plateau à la place SAUS vide','空いているSAUSの棚にトレーを入れよう'),
  'Tap the SAUS timer':('Touchez la minuterie SAUS','SAUSのタイマーをタッチ'),
+ 'Pick up the seasoning shaker':('Prenez la salière d’assaisonnement','シーズニングのシェーカーを持とう'),
+ 'Shake once over each patty, along the arrow':('Secouez sur chaque galette, en suivant la flèche','矢印の順に、パティに1回ずつふりかけよう'),
+ 'Slide the tray into the empty 10:1 shelf':('Glissez le plateau à la place 10:1 vide','空いている10:1の棚にトレーを入れよう'),
+ 'Tap the 10:1 timer':('Touchez la minuterie 10:1','10:1のタイマーをタッチ'),
+ 'Slide the tray into the empty 4:1 shelf':('Glissez le plateau à la place 4:1 vide','空いている4:1の棚にトレーを入れよう'),
+ 'Tap the 4:1 timer':('Touchez la minuterie 4:1','4:1のタイマーをタッチ'),
+ 'Slide the tray into the empty TERI shelf':('Glissez le plateau à la place TERI vide','空いているTERIの棚にトレーを入れよう'),
+ 'Tap the TERI timer':('Touchez la minuterie TERI','TERIのタイマーをタッチ'),
 }

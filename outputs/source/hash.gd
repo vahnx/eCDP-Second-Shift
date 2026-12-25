@@ -15,6 +15,8 @@ var step = 0
 var time = 0.0
 var quiet = 0.0
 var hinted = false
+var begun = false # the basket was lifted to drain, so its first hint is settled
+var slip = 0 # letting go while draining costs 4 once
 var held = false
 var origin = Vector2.ZERO
 var pos = Vector2.ZERO
@@ -66,6 +68,8 @@ func begin():
 	active = false
 	drained = 0.0
 	gripped = false
+	begun = false
+	slip = 0
 
 func now():
 	return steps[step]
@@ -77,6 +81,7 @@ func advance():
 		if hinted:
 			g.fault(s.get("cost",0))
 		hinted = false
+	g.fault(slip)
 	previous = s.img
 	step += 1
 	if step==steps.size():
@@ -92,7 +97,7 @@ func process(dt):
 	time += dt
 	if not (now().kind=="drain" and lifted()):
 		quiet += dt
-		if quiet>g.HINT_AFTER:
+		if quiet>g.HINT_AFTER and not begun:
 			hinted = true
 	var s = now()
 	if s.kind=="wait" and time>=s.time or s.kind=="clock" and time>=165/60.0+0.25:
@@ -111,6 +116,8 @@ func press(p):
 	gripped = false
 	active = true
 	held = now().has("hit") and now().hit.has_point(p)
+	if held and now().kind=="drain":
+		begun = true
 
 func move(p):
 	pos = p
@@ -144,6 +151,8 @@ func release(p):
 			else:
 				g.message(s.hint)
 		"drain":
+			if had:
+				slip = 4
 			drained = 0.0
 			g.message(s.hint)
 		"edge":

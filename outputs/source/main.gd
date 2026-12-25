@@ -1,10 +1,10 @@
 extends Node2D
 
 const hooks = [Vector2(418,498),Vector2(418,416),Vector2(322,498),Vector2(322,416)]
-const reviews = {"fries":["fries","p1","p2","p3","p4","p5"],"hash":["hc0","hc1","hc2","hc3","hc4"],"egg":["ec0","ec1","ec2","ec3","ec4"],"lot":["lc0","lc1","lc2"],"muf":["mc0","mc1","mc2","mc3","mc4"],"sau":["sc0","sc1","sc2","sc3","sc4","sc5"]}
+const reviews = {"fries":["fries","p1","p2","p3","p4","p5"],"hash":["hc0","hc1","hc2","hc3","hc4"],"egg":["ec0","ec1","ec2","ec3","ec4"],"lot":["lc0","lc1","lc2"],"muf":["mc0","mc1","mc2","mc3","mc4"],"sau":["sc0","sc1","sc2","sc3","sc4","sc5"],"ten":["t_card0","t_card1","t_card2","t_card3","t_card4","t_card5"],"four":["f_card0","f_card1","f_card2","f_card3","f_card4","f_card5"],"teri":["k_card0","k_card1","k_card2","k_card3","k_card4","k_card5"]}
 # The Self Study list, in the order of the supplied game. Entries without a key are not playable yet.
-const study_list = [["fries","French Fries"],["hash","Hashbrowns"],["lot","Lot & Lobby"],["egg","Eggs"],["muf","English Muffins"],["sau","Sausage Patty"],["","Canadian Bacon"],["","10:1 Patty"],["","4:1 Patty"],["","Teriyaki Patty"],["","Egg McMuffin"],["","Cheeseburger"],["","Big Mac"],["","Quarter Pounder"],["","Double Quarter Pounder"],["","Teriyaki McBurger"],["","Filet-O-Fish"],["","Fish Portions"],["","Front Counter"],["","Drive-Thru"]]
-const choices = {"fries":"choice","hash":"choice_hash","egg":"choice_egg","lot":"choice_lot","muf":"choice_muf","sau":"choice_sau"}
+const study_list = [["fries","French Fries"],["hash","Hashbrowns"],["lot","Lot & Lobby"],["egg","Eggs"],["muf","English Muffins"],["sau","Sausage Patty"],["","Canadian Bacon"],["ten","10:1 Patty"],["four","4:1 Patty"],["teri","Teriyaki Patty"],["","Egg McMuffin"],["","Cheeseburger"],["","Big Mac"],["","Quarter Pounder"],["","Double Quarter Pounder"],["","Teriyaki McBurger"],["","Filet-O-Fish"],["","Fish Portions"],["","Front Counter"],["","Drive-Thru"]]
+const choices = {"fries":"choice","hash":"choice_hash","egg":"choice_egg","lot":"choice_lot","muf":"choice_muf","sau":"choice_sau","ten":"t_choice","four":"f_choice","teri":"k_choice"}
 const KNOB = 13.25 # the scroll knob moves this far for one row
 const PASS = 90 # 89 shows Try Again, 90 shows GoodJob in the supplied game
 const targets = {"slide":Vector2(488,496),"vat":Vector2(402,644),"lower":Vector2(438,730),"fast":Vector2(470,426),"shake":Vector2(402,554),"lift":Vector2(401,625),"resume":Vector2(470,426),
@@ -42,8 +42,8 @@ const stations = {
  "Frier-1\n(Potatoes)":"vat dip lower fast clock shake lift resume alarm drain transfer hang right h_vat h_oil h_timer h_ff h_alarm h_hung",
  "Bagging Table":"tray tip dump returning arches salt scoop mix loaded fries_end h_table0 h_table h_pile h_s1 h_s2 h_s3 h_end",
  "Egg Cooker\n(Egg Table)":"e_closed e_open e_1 e_2 e_3 e_4 e_5 e_6 e_shut e_timer e_tray e_stop e_cooked e_rings e_p1 e_p2 e_p3 e_p4 e_p5 e_p6",
- "UHC (UHC Table)":"e_cab e_end m_uhc m_uhc2 m_end s_uhc s_uhc2 s_end",
- "Clamshell Grill":"s_shut s_open s_grill s_raw s_shut2 s_c0 s_c1 s_c2 s_c3 s_c4 s_d0 s_d1 s_d2 s_d3 s_d4 s_e0",
+ "UHC (UHC Table)":"e_cab e_end m_uhc m_uhc2 m_end s_uhc s_uhc2 s_end t_uhc t_uhc2 t_end f_uhc f_uhc2 f_end k_uhc k_uhc2 k_end",
+ "Clamshell Grill":"s_shut s_open s_grill s_raw s_shut2 s_c0 s_c1 s_c2 s_c3 s_c4 s_d0 s_d1 s_d2 s_d3 s_d4 s_e0 t_raw t_e0 t_c0 t_c1 t_c2 t_c3 t_c4 t_d0 t_d1 t_d2 t_d3 t_d4 t_n0 f_raw f_e0 f_c0 f_c1 f_c2 f_c3 f_d0 f_d1 f_d2 f_d3 f_n0 k_raw k_e0 k_c0 k_c1 k_c2 k_c3 k_c4 k_d0 k_d1 k_d2 k_d3 k_d4",
  "Grillside Freezer":"s_frz",
  "Muffin Toaster":"m_0 m_1 m_2 m_3 m_shut m_knob m_low m_tray m_tray2 m_mid m_toast m_oiled m_crown m_heel m_in m_in2 m_a0 m_a1 m_a2 m_a3 m_a4 m_a5 m_a6 m_b1 m_b2 m_b3 m_b4 m_b5 m_b6 m_c1 m_c2 m_c3 m_c4 m_c5 m_c6 m_d0 m_d1 m_d2 m_d3 m_d4 m_d5 m_d6 m_d7 m_f1 m_f2 m_f3 m_f4 m_f5 m_f6 m_f7"
 }
@@ -63,13 +63,18 @@ const HINT_AFTER = 5.0
 const hint_cost = {"fill":1,"rack":1,"slide":1,"vat":1,"lower":1,"alarm":1,"drain":1,"tray":2,"tip":2,"hang":2,"salt":3,"mix":5}
 var quiet = 0.0
 var hinted = false
+var begun = false # the basket, shaker or scoop of this step was picked up, so its first hint is settled
+var slips = {} # what letting go halfway costs, each charged once when the step is finished
 var carton_cost = {} # each charged once, when the third carton is racked
 var browns = preload("res://hash.gd").new(self)
 var eggs = preload("res://egg.gd").new(self)
 var lots = preload("res://lot.gd").new(self)
 var muffins = preload("res://muf.gd").new(self)
 var sausages = preload("res://sau.gd").new(self)
-var kitchens = {"hash":browns,"egg":eggs,"lot":lots,"muf":muffins,"sau":sausages} # activities that run from their own step table
+var tens = preload("res://sau.gd").new(self,"ten")
+var fours = preload("res://sau.gd").new(self,"four")
+var teriyakis = preload("res://sau.gd").new(self,"teri")
+var kitchens = {"hash":browns,"egg":eggs,"lot":lots,"muf":muffins,"sau":sausages,"ten":tens,"four":fours,"teri":teriyakis} # activities that run from their own step table
 var selected = false
 var study_top = 0 # first visible row of the Self Study list
 var page = 0
@@ -157,6 +162,8 @@ func go(next):
 	# A hint shown before the first pour, or before sliding the empty basket back, still counts.
 	if not (state=="freezer" and next=="fill" or state=="returning" and next=="hang"):
 		hinted = false
+	begun = false
+	slips.clear()
 	state = next
 	if next in ["packed","result","done"]:
 		var key = {"packed":"pickup","result":"quiz","done":activity}[next]
@@ -193,8 +200,14 @@ func go(next):
 
 func earn(n):
 	if hinted:
-		fault(hint_cost.get(state,0))
+		if not begun:
+			fault(hint_cost.get(state,0))
+		elif state=="mix":
+			slips["work"] = 5
 	hinted = false
+	for cost in slips.values():
+		fault(cost)
+	slips.clear()
 	points += n
 
 func fault(n):
@@ -325,6 +338,12 @@ func press(p):
 		grab = 5
 	elif state in ["shake","lift","drain","transfer"] and p.x>325 and p.y>509 and p.y<681:
 		grab = 5
+	if state in ["drain","salt","mix"] and grab>=5 and not begun:
+		if hinted:
+			slips["first"] = hint_cost[state]
+		hinted = false
+		quiet = 0.0
+		begun = true
 	queue_redraw()
 
 func move_pointer(p):
@@ -379,7 +398,7 @@ func release(p):
 		back()
 		return
 	match state:
-		"hash","egg","lot","muf","sau":
+		"hash","egg","lot","muf","sau","ten","four","teri":
 			kitchens[state].release(p)
 		"guide":
 			lots.guide_release(p)
@@ -492,6 +511,8 @@ func release(p):
 				earn(3)
 				go("drain")
 		"drain":
+			if drag==5:
+				slips["work"] = 4
 			drain_time = 0
 			message(hints[state])
 		"transfer":
@@ -527,6 +548,13 @@ func release(p):
 				"filled":
 					if origin.distance_to(Vector2(143,629))<94 and on_rack(p):
 						next = rack_carton()
+			if next=="":
+				if state=="salt" and drag==6 and not (p.x<248 and p.y>558):
+					slips["work"] = 6 # let go on the way to the fries
+				if state=="mix" and drag==7 and p.x<220 and p.y>545:
+					slips["work"] = 5
+				if state=="bag" and drag==8 and last_x!=0:
+					carton_cost["slow"] = 5 # a half filled carton costs the same as a slow one
 			if next!="":
 				earn({"tray":3,"tip":3,"hang":4,"salt":13,"mix":12}.get(state,0))
 				if next=="finish":
@@ -786,7 +814,7 @@ func _draw():
 			draw_texture(picture(reviews[activity][page]),Vector2.ZERO)
 			if page<reviews[activity].size()-1 and age>3:
 				pulse(Vector2(422,667))
-		"hash","egg","lot","muf","sau":
+		"hash","egg","lot","muf","sau","ten","four","teri":
 			kitchens[state].draw()
 		"guide":
 			lots.guide_draw()
@@ -794,7 +822,7 @@ func _draw():
 			if activity=="lot":
 				lots.draw()
 			else:
-				scene({"fries":"fries_end","hash":"h_end","egg":"e_end","muf":"m_end","sau":"s_end"}[activity])
+				scene({"fries":"fries_end","hash":"h_end","egg":"e_end","muf":"m_end","sau":"s_end","ten":"t_end","four":"f_end","teri":"k_end"}[activity])
 			finish_word(age)
 		"done":
 			draw_score()
@@ -862,17 +890,17 @@ func _draw():
 		"history":
 			text_line("MY HISTORY",92,31,gold)
 			text_line("Local practice",145,23)
-			for i in 8:
-				var k = ["fries","hash","lot","egg","muf","sau","quiz","pickup"][i]
-				var y = 158+66*i
-				box(28,y,456,60,Color("273f60"))
-				text_line(["French Fries","Hashbrowns","Lot & Lobby","Eggs","English Muffins","Sausage Patty","Self Check","Modern pickup"][i],y+26,23,gold)
+			for i in 11:
+				var k = ["fries","hash","lot","egg","muf","sau","ten","four","teri","quiz","pickup"][i]
+				var y = 154+48*i
+				box(28,y,456,44,Color("273f60"))
+				text_line(["French Fries","Hashbrowns","Lot & Lobby","Eggs","English Muffins","Sausage Patty","10:1 Patty","4:1 Patty","Teriyaki Patty","Self Check","Modern pickup"][i],y+20,19,gold)
 				var detail = "%d %s" % [records.get_value(k,"runs",0),translated("completed")]
 				if records.has_section_key(k,"best"):
-					detail += "    ·    %s %d / %d" % [translated("Best"),records.get_value(k,"best",0),[100,100,100,100,100,100,10,5][i]]
+					detail += "    ·    %s %d / %d" % [translated("Best"),records.get_value(k,"best",0),[100,100,100,100,100,100,100,100,100,10,5][i]]
 				if testing:
 					filled_in[detail] = true
-				text_line(detail,y+50,19)
+				text_line(detail,y+38,15)
 		"result","packed":
 			part("fries",351,136,90,90,Vector2(211,124))
 			text_line({"packed":"Pickup complete","result":"French Fries"}[state],312,32,gold)
@@ -1002,7 +1030,7 @@ func test_languages():
 	for entry in study_list:
 		words.append(entry[1])
 	words.append("This training is not ready yet")
-	for s in browns.steps+eggs.steps+muffins.steps+sausages.steps:
+	for s in browns.steps+eggs.steps+muffins.steps+sausages.steps+tens.steps+fours.steps+teriyakis.steps:
 		if s.has("hint"):
 			words.append(s.hint)
 	var blocks = [lots.FIRST,lots.ANOTHER,lots.AREA_DONE,lots.ALL_DONE,lots.CHAPTER,lots.READ,"SOC Guide"]
@@ -1029,7 +1057,7 @@ func test_languages():
 		for q in questions:
 			assert(q.size()==5)
 			assert(font.get_multiline_string_size(q[0],HORIZONTAL_ALIGNMENT_CENTER,448,25).y<=175,q[0])
-		for key in ["main","pink","exercise","self","study","choice","choice_hash","choice_egg","choice_lot","choice_muf","choice_sau","sc0","sc1","sc2","sc3","sc4","sc5","mc0","mc1","mc2","mc3","mc4","lc0","lc1","lc2","fries","p1","p2","p3","p4","p5","hc0","hc1","hc2","hc3","hc4","ec0","ec1","ec2","ec3","ec4","finish_word","result","pass","fail"]:
+		for key in ["main","pink","exercise","self","study","choice","choice_hash","choice_egg","choice_lot","choice_muf","t_choice","t_card0","t_card1","t_card2","t_card3","t_card4","t_card5","f_choice","f_card0","f_card1","f_card2","f_card3","f_card4","f_card5","k_choice","k_card0","k_card1","k_card2","k_card3","k_card4","k_card5","choice_sau","sc0","sc1","sc2","sc3","sc4","sc5","mc0","mc1","mc2","mc3","mc4","lc0","lc1","lc2","fries","p1","p2","p3","p4","p5","hc0","hc1","hc2","hc3","hc4","ec0","ec1","ec2","ec3","ec4","finish_word","result","pass","fail"]:
 			assert(ResourceLoader.exists("res://"+code+"/"+key+".png"),key)
 			assert(picture(key).get_size()==load("res://en/"+key+".png").get_size(),key)
 		# Pictures without words are shared, so they come from the English folder.
@@ -1067,9 +1095,56 @@ func test_faults():
 	_process(5.1)
 	release(Vector2(404,546))
 	assert(state=="transfer" and faults==2)
-	go("salt")
-	drag_test(Vector2(415,725),Vector2(120,560))
-	assert(state=="salt" and faults==2)
+	# Letting go while draining costs 4 once, on top of a hint before the basket was lifted.
+	for early in 2:
+		go("drain")
+		faults = 0
+		if early:
+			_process(5.1)
+		for i in 2:
+			press(Vector2(405,640))
+			move_pointer(Vector2(404,546))
+			_process(1.0)
+			release(Vector2(404,546))
+		_process(6.0)
+		press(Vector2(405,640))
+		move_pointer(Vector2(404,546))
+		_process(5.1)
+		assert(state=="transfer" and faults==4+early)
+	# The shaker: 6 when dropped on the way, free over the fries.
+	for drop in [Vector2(300,640),Vector2(120,640)]:
+		go("salt")
+		faults = 0
+		drag_test(Vector2(415,725),drop)
+		assert(state=="salt" and faults==0)
+		press(Vector2(415,728))
+		for i in 3:
+			move_pointer(Vector2(84+i*52,618))
+			move_pointer(Vector2(106+i*52,673))
+		release(Vector2(219,676))
+		assert(state=="mix" and faults==(6 if drop.x==300 else 0))
+	# The scoop: 5 when let go in the fries, free before them.
+	for drop in [Vector2(150,640),Vector2(260,700)]:
+		go("mix")
+		faults = 0
+		drag_test(Vector2(227,722),drop)
+		assert(state=="mix")
+		press(Vector2(227,722))
+		for i in 4:
+			move_pointer(Vector2(150,606))
+			move_pointer(Vector2(150,680))
+		release(Vector2(150,610))
+		assert(state=="bag" and faults==(5 if drop.x==150 else 0))
+	# A half filled carton costs 5 once, however often it is let go.
+	go("freezer")
+	go("bag")
+	for i in 3:
+		for n in 2:
+			shake_carton(4)
+			release(Vector2(160,630))
+		shake_carton(10)
+		release(Vector2(388,632))
+	assert(state=="finish" and faults==5)
 	# The reference run predicted at 19: fast cartons 0, idle 10, slow filling 5, letting go 2.
 	for want in [0,10,5,2,17]:
 		go("freezer")
@@ -1134,12 +1209,13 @@ func test_hash():
 	move_pointer(Vector2(403,545))
 	_process(4.9)
 	release(Vector2(403,545))
-	assert(points==25 and browns.now().kind=="drain")
+	assert(points==25 and faults==0 and browns.now().kind=="drain")
 	press(Vector2(405,642))
 	move_pointer(Vector2(403,545))
 	_process(5.1)
 	release(Vector2(403,545))
-	assert(points==35 and browns.now().kind=="slide")
+	assert(points==35 and faults==4 and browns.now().kind=="slide")
+	faults = 0 # the rest of this run is played without mistakes
 	drag_test(Vector2(403,542),Vector2(507,505))
 	tap(256,416)
 	drag_test(Vector2(84,500),Vector2(182,621))
@@ -1721,6 +1797,144 @@ func test_sau():
 	activity = "fries"
 	return true
 
+func trace(points_ds):
+	# A stroke in the pixels of the original lower screen, as in the sample gestures of ecdp-rust.
+	var at = []
+	for i in range(0,points_ds.size(),2):
+		at.append(Vector2(points_ds[i]*2,points_ds[i+1]*2+384))
+	press(at[0])
+	for i in range(1,at.size()):
+		for j in range(1,5):
+			move_pointer(at[i-1].lerp(at[i],j/4.0))
+		_process(0.05)
+	release(at[-1])
+
+func patty_run(kind,clean):
+	# clean=false waits for a hint, or lets go, once in every step that can cost points.
+	go(kind)
+	var m = kitchens[kind]
+	var wait = 0.0 if clean else 5.1
+	var four = kind=="four"
+	var teri = kind=="teri"
+	var seen = [] # points after each stage, as read from the supplied game
+	_process(wait)
+	tap(222,748)
+	_process(2.0)
+	seen.append(points)
+	tap(484,576)
+	_process(wait)
+	tap(256,624)
+	seen.append(points)
+	trace([128,120,60,120,8,120])
+	_process(wait)
+	trace([216,120,160,100,102,80])
+	_process(1.8)
+	seen.append(points)
+	_process(wait)
+	tap(222,748)
+	_process(2.0)
+	seen.append(points)
+	if not teri:
+		_process(wait)
+		tap(464,544)
+		_process(2.1)
+		seen.append(points)
+	_process(wait)
+	trace([184,16,150,60])
+	assert(m.hinted)
+	if clean:
+		m.hinted = false
+	press(Vector2(300,504))
+	move_pointer(Vector2(40,688))
+	release(Vector2(40,688))
+	_process(3.1)
+	seen.append(points)
+	if not teri:
+		_process(wait)
+		assert(m.goal()==Vector2(262,664))
+		press(Vector2(262,664))
+		assert(points==seen[-1]+(4 if four else 2))
+		if not clean:
+			release(Vector2(262,640))
+			press(Vector2(262,640))
+		for at in ([[123,90],[83,90],[81,68],[120,68],[117,46],[79,46]] if four else [[124,96],[86,96],[84,77],[121,77],[118,58],[82,58],[80,39],[115,39]]):
+			var p = Vector2(at[0]*2,at[1]*2+384)
+			if not clean: # the picked up shaker hangs a little off the finger
+				p += Vector2(0,-6)
+			var before = m.spot
+			move_pointer(p)
+			_process(0.1)
+			assert(m.spot==before) # arriving is not enough, it has to be shaken
+			move_pointer(p+Vector2(0,10))
+			_process(0.3)
+		release(pos)
+		seen.append(points)
+	for c in 2:
+		_process(wait)
+		var strokes_ds = []
+		if four:
+			strokes_ds = [[[160,110,130,144,130,136,130,122],[127,130,127,93],[124,108,124,71,82,117,40,148]],[[22,173,90,144,90,136,90,122],[88,130,88,93],[86,108,86,71,63,117,40,148]]][c]
+		else:
+			strokes_ds = [[[160,110,131,150,131,142,131,128],[128,139,128,102],[125,120,125,83],[122,101,122,64,81,113,40,147]],[[22,173,93,150,93,142,93,128],[91,139,91,102],[89,120,89,83],[87,101,87,64,63,113,40,147]]][c]
+		for i in strokes_ds.size():
+			if i>0:
+				_process(wait)
+			trace(strokes_ds[i])
+			_process(1.0)
+		seen.append(points)
+	_process(wait)
+	trace([55,173,198,132,198,124,198,138,198,124,198,138,198,124])
+	_process(0.5)
+	seen.append(points)
+	assert(m.now().kind=="carry")
+	_process(wait)
+	var x = {"ten":160,"four":80,"teri":240}[kind]
+	press(Vector2(128,640))
+	move_pointer(Vector2(420,650))
+	move_pointer(Vector2(x,536))
+	release(Vector2(x,536))
+	seen.append(points)
+	_process(wait)
+	tap(400,452)
+	assert(state==kind) # not the timer
+	if clean:
+		m.hinted = false
+	tap({"ten":138,"four":62,"teri":280}[kind],452)
+	assert(state=="finish")
+	seen.append(points)
+	assert(seen=={"ten":[2,6,8,11,15,23,27,59,91,94,97,100],"four":[4,8,12,16,20,28,36,60,84,88,92,100],"teri":[4,8,12,16,24,56,88,92,96,100]}[kind])
+	return faults
+
+func test_patties():
+	for kind in ["ten","four","teri"]:
+		go("exercise")
+		go("study")
+		var row = {"ten":7,"four":8,"teri":9}[kind]
+		selected = false
+		for i in row-3:
+			tap(482,722)
+		tap(260,710)
+		assert(selected and activity==kind)
+		tap(260,710)
+		assert(state=="review")
+		for i in 5:
+			tap(420,666)
+		tap(256,575)
+		assert(state==kind)
+		assert(patty_run(kind,true)==0)
+		_process(3.1)
+		assert(state=="done" and final_score()==100 and records.get_value(kind,"best")==100)
+		var total = 0
+		for step in kitchens[kind].steps:
+			total += step.pts
+		assert(total==100)
+		# A hint in every step. The lifted stacks were carried straight on, so their 4 is not charged.
+		var cost = {"ten":[1,1,1,1,4,1,1,1,1,16,16,1,1,1],"four":[2,1,3,2,4,1,1,2,2,12,12,2,2,6],"teri":[2,1,3,2,1,1,16,16,2,2,2]}[kind]
+		assert(patty_run(kind,false)==cost.reduce(func(a,b): return a+b))
+	back()
+	activity = "fries"
+	return true
+
 func run_tests():
 	await get_tree().process_frame
 	tap(242,450)
@@ -1763,7 +1977,8 @@ func run_tests():
 	assert(state=="alarm")
 	tap(438,733)
 	drag_test(Vector2(400,640),Vector2(401,555))
-	assert(state=="drain" and drain_time==0)
+	assert(state=="drain" and drain_time==0 and slips=={"work":4})
+	slips.clear() # the rest of this run is played without mistakes
 	press(Vector2(405,640))
 	move_pointer(Vector2(404,546))
 	_process(4.9)
@@ -1812,6 +2027,7 @@ func run_tests():
 	assert(test_list())
 	assert(test_muf())
 	assert(test_sau())
+	assert(test_patties())
 	go("home")
 	tap(230,540)
 	for i in 5:
@@ -1846,7 +2062,7 @@ func run_tests():
 	for problem in problems:
 		push_error(problem)
 	assert(problems.is_empty())
-	print("PASS fries, hashbrowns, lot & lobby, eggs, muffins and sausage patties to 100, scrolling list, SOC guide, penalties, score screen, modern, sound, quiz, languages, history round trip")
+	print("PASS fries, hashbrowns, lot & lobby, eggs, muffins and all four grill patties to 100, scrolling list, SOC guide, penalties, score screen, modern, sound, quiz, languages, history round trip")
 	get_tree().quit()
 
 

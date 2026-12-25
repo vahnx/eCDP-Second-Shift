@@ -49,19 +49,28 @@ Code is in `ecdp-rust/src/scenes/selfstudy/`. Sample gestures for a perfect run 
 
 ## Known exception: the holding cabinet
 
-Build 09 found that grill.rs has the wrong cabinet positions for Sausage Patty (it uses a default layout). It says the SAUS slot is at x 352, y 532 and its timer at x 316, y 448. The original took the tray near x 146-180, y 560, with the timer near x 138, y 458. Check cabinet positions on the original for each activity.
+The original has two cabinet layouts, chosen by a byte in the save (0x7f0). grill.rs handles only the default one, and the supplied game uses the other. So take cabinet positions from the original for each activity. Everything else in grill.rs matched.
+
+In the supplied game's layout, in our pixels:
+
+| Activity | Shelf, tray dropped at | Timer |
+|---|---|---|
+| Sausage Patty | 146-180, 560 | 138, 458 |
+| 10:1 Patty | 160, 536 | 138, 452 |
+| 4:1 Patty | 80, 536 | 62, 452 |
+| Teriyaki Patty | 240, 536 | 280, 452 |
 
 ## Batches for the remaining activities
 
-1. 10:1, 4:1 and Teriyaki Patty (same code as Sausage Patty)
+1. 10:1, 4:1 and Teriyaki Patty (done in Build 10)
 2. Canadian Bacon and Fish Portions
 3. Cheeseburger, Big Mac, Teriyaki McBurger and Filet-O-Fish
 4. Quarter Pounder, Double Quarter Pounder and Egg McMuffin
 5. Front Counter and Drive-Thru
 
-## Corrections waiting for Build 10
+## Corrections applied in Build 10
 
-Rust charges for these and ours does not. Apply them without measuring again.
+These came from Rust and were not measured on the original.
 
 | Letting go | Cost |
 |---|---|
