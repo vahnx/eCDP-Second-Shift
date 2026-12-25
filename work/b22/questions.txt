@@ -1,0 +1,125 @@
+0 0 "What kind of cheese does\nMcDonald's use?" ["McDonald's Orignal Cheese", 'Store-Bought Cheese', 'Ranch-Made Cheese'] 
+0 1 "How does the McDonald's\nfactory check egg quality?" ['Shine Light On It', 'Float Egg On Water', 'Pour Hot Water On It'] 
+0 2 'How often are grill settings\nchecked to ensure proper pattycooking temperature?' ['Every Day', 'Every Three Days', 'Once A Week'] 
+0 3 'Which sandwich has lettuce in it?' ['Big Mac', 'Double Cheeseburger', 'Filet-O-Fish'] 
+0 4 'What percentage beef is used\nin the patties?' ['100%', '80%', 'It Varies'] 
+0 5 'Where are Japanese french fry potatoes mainly grown?' ['Washington/Oregon', 'Idaho/Minnesota', 'Hokkaido/Miyazaki'] 
+0 6 "Where does the lettuce used inJapanese McDonald's come from?" ['Domestic (Japan)', 'USA', 'China'] 
+0 7 "Where do McDonald's beef\npatties come from?" ['Australia/NZ', 'USA/Canada', 'Matsuzaka/Iwate'] 
+0 8 'How are the small bones in thewhitefish used in Filet-O-Fish removed?' ['With Tweezers', 'Removed Manually', "They're Dissolved"] 
+0 9 'What other\neffect doesthe hand\nsoap have?' ['Makes Hands Smooth', 'Improves Circulation', 'Makes Skin Brighter'] 27handsoap
+0 10 'How do you\nreplace thenail brush\nused to\nwash hands?' ['Use Odd/Even Days', 'Morning & Afternoon', 'As You Feel Like It'] 29nailbrush
+0 11 "What is thehygenic wayto use the\nMcDonald's\nmop?" ['Use Different Areas', 'Use Odd/Even Days', 'Use Different Colours'] 30mop
+0 12 "McDonald's holds a\ncontest.\nWhat is it about?" ['Skills', 'Academics', 'Athletics'] 33ajcc
+0 13 "McDonald's\nhas a\ntraining\nschool.\nWhat is itsname?" ['Hamburger University', 'Big Mac University', 'Donald University'] 35HUdiploma
+0 14 'What is the manufacturing\nsystem for providing freshly-\nmade burgers called?' ['Made For You', 'Present For You', 'Make A Chance'] 
+0 15 'How do you cook Filet-O-Fish\nbuns?' ['Steam Them', 'Bake Them', 'Fry Them'] 
+0 16 "How many\nburgers\ntall are\nRonald\nMcDonald's\nlegs?" ['Four Burgers', 'Two Burgers', 'Six Burgers'] donald_01
+0 17 "I'm Ronald McDonald.\nWhat do\npeople in\nJapan call\nme?" ['Donald', 'Mac', "McDonald's"] pose5
+0 18 "Where in Japan was the first\nMcDonald's?" ['Tokyo', 'Osaka', 'Fukuoka'] 
+0 19 "How long did it take to build the first McDonald's in Japan?" ['39 Hours', 'Three Days', 'One Week'] 
+0 20 "Where in Japan was the 5,000thMcDonald's store built?" ['Enoshima, Kanagawa', 'Shinjuku, Tokyo', 'Nagoya, Aichi'] 
+0 21 'Which sandwich has sesame on\nthe bun?' ['Teriyaki Burger', 'Double Cheeseburger', 'Egg McMuffin'] 
+0 22 "Is it true that the world\nstandard for McDonald's\npickles are the Japanese ones?" ["Yes, That's True", 'American Pickles Are', 'None Are Standard'] 
+0 23 'Where on\nthe cow is\nthe tag\nwith the\nbreeding\nhistory\nattached?' ['Ears', 'Nose', 'Tail'] 10eartag
+0 24 "What does\nthis scale\nmeasure at McDonald's?" ['Potato Size', 'Shake Temperature', 'Bun Softness'] 13nogisu
+0 25 'What do the brushes\npictured\nclean?' ['Shake Machine', 'Bathroom', 'Uniforms'] 18shakebrush
+0 26 "How long does it take to bake McDonald's buns?" ['Under 15s', 'About 30s', 'About 1m'] 
+0 27 'How high can you stack beef\npatties in the freezer?' ['Nine Cases', 'Six Cases', 'Until They Fall'] 
+0 28 'Which ingredient do you bring\nin first when delivering the\ningredients?' ['Vegetables', 'Beef Patties', 'Potatoes'] 
+0 29 'How long do you steam the\nFilet-O-Fish buns for?' ['About 8s', 'About 30s', 'About 1m'] 
+0 30 "Why do the McDonald's crew\nwear short-sleeved shirts all year round?" ['For Cleaner Elbows', "It's Cheaper", 'Heat Sensitivity'] 
+0 31 'Why are\nthere two\ntypes of\nspatulas\nfor cookingeggs?' ['For Food Safety', 'To Not Waste Spatulas', "It's Cool To Have Two"] 22spatula
+0 32 "Where was the first McDonald'sDrive-Thru in Japan?" ['Suginami, Tokyo', 'Omiya City, Saitama', 'Yokohama, Kanagawa'] 
+0 33 'What is the first step in\ncustomer service?' ['Greet Them', 'Make The Order', 'Clean The Area'] 
+0 34 'Where are the beef patties\nstored?' ['Freezer', 'Refrigerator', 'Store at Room Temp.'] 
+0 35 'In a cheeseburger, does the\ncheese or the patty go on top?' ['Cheese', 'Patty', "Doesn't Matter"] 
+0 36 "Where was the first McDonald'sstore ever located?" ['America', 'Japan', 'England'] 
+0 37 'Where in Japan are the Filet-O-Fish fish caught?' ['Bering Sea', 'Sea of Okhotsk', 'Indian Ocean'] 
+0 38 "What is the mysterious\ninvestigator of McDonald's\nstores called?" ['Mystery Shopper', 'Mystery Circle', 'Mystery Tour'] 
+0 39 'How many beef patties are in aBig Mac?' ['Two', 'Three', 'Four'] 
+0 40 'How many pickles are in a\ndouble cheeseburger?' ['Two', 'One', 'Three'] 
+0 41 'Which of these has the same\nnumber of calories as a 150g\nbowl of rice?' ['Hamburger (250 cal)', 'Hot Cake (300 cal)', 'Soft-Serve (150 cal)'] 
+0 42 'Which of the following is mostabundant in milk?' ['Calcium', 'Iron', 'Vitamin A'] 
+0 43 'Which of the following is mostabundant in tomatoes?' ['Vitamin A', 'Vitamin C', 'Lipids'] 
+0 44 'Which are bigger, Japanese or American hamburgers?' ['Same Size', 'America', 'Japan'] 
+0 45 "When was the first Japanese\nMcDonald's opened?" ['In 1971', 'In 1965', 'in 1976'] 
+0 46 'Which of these is true about adouble cheeseburger?' ['2 Patties, 2 Cheese', '2 Patty 0 Cheese', '0 Patty, 2 Cheese'] 
+0 47 "What are part-time McDonald's\nworkers called?" ['Crew', 'Guests', 'Staff'] 
+0 48 'What are the special meals for children called?' ['Happy Meal', 'Lucky Meal', 'Kids Meal'] 
+0 49 "Where at McDonald's do you buyfood from your car?" ['Drive-Thru', 'Drive-In', 'Takeaway'] 
+1 0 'What are precautions taken\nwhen handling food called?' ['Hygiene', 'Safety', 'Food Poisoning'] 
+1 1 'Which of these is what\nrequires appointing a food\nsanitation office?' ['Local Bylaws', 'Government Orders', 'The Constitution'] 
+1 2 'What does the Food Safety\nOfficer do?' ['Hygiene Training', 'Recruitment', 'Management Policy'] 
+1 3 'What does the Food Sanitation Inspector do?' ['Looks At The Food', 'Business Survey', 'Performance Survey'] 
+1 4 'What is the PL Method?' ['Liability Law', 'Cooking Method', 'Food Safety Basic Law'] 
+1 5 'What is the most important\naspect of effective hand-\nwashing?' ['Method', 'Time', 'Water Temperature'] 
+1 6 'Which part are you most likelyto forget when washing hands?' ['Thumb', 'Fingers & Wrists', 'Middle/Little Finger'] 
+1 7 'Which of these is a pest whichcarries diseases?' ['House Flies', 'Horseflies', 'Stink Bugs'] 
+1 8 'Which of these is a health\ncheckpoint when entering the\nstore?' ['Illnesses', 'Communication', 'Moderate Exercise'] 
+1 9 'Which of these is false\nregarding food poisoning\noutbreaks?' ['None In Winter', 'More in Summer', 'Norovirus in Winter'] 
+1 10 'Which food is most likely to\ncontain salmonella?' ['Meat & Eggs', 'Fresh Fish', 'Vegetables/Fruits'] 
+1 11 'Which of these causes\nCampylobacter poisoning?' ['Undercooked Chicken', 'Short Incubation', 'Paralysed Nerves'] 
+1 12 'Which of these causes\nStaphylococcus Aureus\nfood poisoning?' ['Unwashed Hands', 'Unheated Food', "Staph Isn't Harmful"] 
+1 13 'How often is the digital\nthermometer calibrated to\n0°C/32°F?' ['Once A Week', 'Every Day', 'Once A Month'] 
+1 14 'Which of these is most likely to cause food poisoning?' ['Bacteria/Viruses', 'Mosquitos & Flies', 'Mites & Parasites'] 
+1 15 'Which of these is the most\nimportant in preventing\nfoodborne illness?' ['Clean Hands & Tools', 'Keep Facility Clean', 'Good Grooming'] 
+1 16 'Which of these is not one of\nthe three prevention\nprinciples?' ['Remove Moisture', 'Keep Food Cool', 'Kill Bacteria'] 
+1 17 "How long do you keep the\n'Health & Handwashing Record' sheet?" ['3 Months', '6 months', '12 Months'] 
+1 18 'What does it take to kill\ngerms?' ['High Temperatures', 'Hydration', 'Humidity'] 
+1 19 'Which of these is the correct way to store things in the\nfridge?' ['Keep it 70% Full', 'Cram The Materials', 'Turn Off At Night'] 
+1 20 'How do you sterilise milk?' ['High Temperature', 'UV Sterilisation', 'Radiation'] 
+1 21 'Do frozen foods carry harmful bacteria?' ['It Can Grow There', "It Can't Grow There", "It Isn't There"] 
+1 22 'How often should I check the\nice cubes in the freezer?' ['Once Every 30m', 'Once Every Hour', 'Once Every 2 Hours'] 
+1 23 'At what temperature does\nbacteria start to stop\ngrowing?' ['8°C/46°F', '10°C/50°F', '15°C/59°F'] 
+1 24 'Which of these must you have\nin hand-washing areas?' ["McDonald's Hand Soap", 'Grill Cleaner', 'Calander'] 
+1 25 'How much bacteria does it taketo spoil food?' ['At least 1,000', 'At Least 1,000,000', 'At Least 10'] 
+1 26 'Which of these is false about\nfood spoilage?' ['Bacteria Irrelevant', 'Caused By Bacteria', 'Depends On Bacteria'] 
+1 27 'What is the correct way to usethe broom & dustpan?' ['Wash Hands Afterward', "Don't Wash Hands", 'Do Whatever You Want'] 
+1 28 "How many microbes-per-gramme\nis safe for meat-based\nMcDonald's sandwiches?" ['300', '3,000', '30,000'] 
+1 29 "How many times is the\nMcDonald's hand soap diluted?" ['Undiluted', 'Twice', 'Five Times'] 
+1 30 'What is most important for theeffectiveness of cleaning?' ['Avoiding Human Error', 'Sterilisation', 'Effective Tools'] 
+1 31 'Which of these is\nsterilisation?' ['Killing Bad Microbes', 'Killing All Microbes', 'Reducing Microbes'] 
+1 32 'Which of these is the alcohol\ndisinfection method?' ['Wash→Dry→Sterilise', 'Dry→Wash→Sterilise', 'Wash→Sterilise→Dry'] 
+1 33 'Which of these is the correct\ntemperature for beef patties?' ['69-74°C/156-165°F', '69-72°C/156-162°F', '68-74°C/154-165°F'] 
+1 34 'Which of these is true about\ngrease trap cleaning?' ['Clean Once A Week', 'Clean 1-a-month', "Don't Clean In Store"] 
+1 35 'How often should you perform\nresidual chlorine testing on\nthe tap water?' ['Every Day', 'Every Month', 'Every Six Months'] 
+1 36 'When washing your hands, we\nfill the cup to 80% full. Whatsize cup are we using?' ['18 oz Cup', '14 oz Cup', '10 Oz Cup'] 
+1 37 'How many soda nozzle brushes\ndo you use?' ['Three Types', 'Four Types', 'Five Types'] 
+1 38 'Which of these is the right\nterm for when food goes bad?' ['Expiration Date', 'Shelf Life', 'Quality Deadline'] 
+1 39 'Which of these should a hand\nwashing area not have or be?' ['A Shared Sink', 'An Automatic Faucet', 'Only In Kitchen'] 
+1 40 'What is the scientific basis\nfor predicting hazard analysis(HA)?' ['Microbial', 'Hygenic', 'Mental'] 
+1 41 'Which of these is the CriticalControl Point (CCP) for makinghamburgers?' ['Beef Patty Temp.', 'Wash & Disinfect', 'Storing Raw Food'] 
+1 42 'Which of these is not a\ncondition for growing\nbacteria?' ['Oxygen', 'Temperature', 'Nutrients'] 
+1 43 'What is the law regarding\nproper labeling of agricultureand fishing products?' ['JAS Method', 'PL Method', 'Cooking Method'] 
+1 44 'What is the term for how long\nfood stays in the best qualitywhen stored properly?' ['Best-By Date', 'Expiration Date', 'Sell-By Date'] 
+1 45 'What do you call symptoms suchas hives caused by protein\ncontent?' ['Food Allergy', 'House Dust', 'Metal Allergy'] 
+1 46 'Which of these is not one of\nthe seven allergens?' ['Soy', 'Soba', 'Dairy'] 
+1 47 'What type of food poisoning\ncomes from seafood?' ['V. Parahaemolyticus', 'Salmonella', 'Bacillus Cereus'] 
+1 48 "Which of these is not a valid\nsetting for a McDonald's\ndisinfection bin?" ['80m at 80°C/176°F', '90m at 90°C/194°F', '120m at 80°C/176°F'] 
+1 49 "What is the standard\ntemperature of the fridge at\nMcDonald's?" ['1-4°C/34-39°F', '0-4°C/32-39°F', '1-5°C/34-41°F'] 
+comment 0 "Hmmm, sorry. Let's drink"
+comment 1 'a McShake and try again.'
+comment 2 ''
+comment 3 "Tsk-tsk... Let's eat some"
+comment 4 'french fries and try again.'
+comment 5 ''
+comment 6 'So close!'
+comment 7 'Eat a double cheeseburger'
+comment 8 'and power up!'
+comment 9 'You did it!'
+comment 10 "Let's celebrate your 100pts"
+comment 11 'with a Big Mac!'
+comment 12 "Holy cow! Let's refresh"
+comment 13 'ourselves with a cold soda.'
+comment 14 ''
+comment 15 "Not there yet... Let's eat"
+comment 16 'an apple pie and try again!'
+comment 17 ''
+comment 18 'So close!'
+comment 19 'Eat some chicken McNuggets'
+comment 20 'and get revenge next time!'
+comment 21 'Perfect!'
+comment 22 "Today let's celebrate with"
+comment 23 'a quarter-pounder & cheese!'
+/10UpBg10|||data/minidata/Bg/20UpBg00|||data/minidata/font/LC12.NFTR|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||s|||ﾃ|||ﾟ|||･|||I|||u|||2|||3||||||||||||[|||m|||ｭ|||ﾇ|||ﾇ|||�|||	||||||D|||�|||%|||g|||-|||�|||i|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||ｴｲ%p:&|%l&�&�&�%&�%&data/minidata/Cell/00UpSp00|data/minidata/Cell/00UpSp00|data/minidata/Cell/00UpSp00|data/minidata/Cell/00UpSp00|data/minidata/Cell/00UpSp00|data/minidata/Cell/10UpSp00|data/minidata/Cell/10UpSp00|data/minidata/Cell/10UpSp00|data/minidata/Cell/10UpSp00|data/minidata/Cell/10UpSp10|data/minidata/Cell/10UpSp10|data/minidata/Cell/10UpSp10|data/minidata/Cell/10UpSp10|data/minidata/quest/||||.nbd||||data/minidata/Cell/10UpSp10|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||27handsoap||||29nailbrush|||30mop|||||||||33ajcc||||||||35HUdiploma|||||||||||||||||||||||||||||||donald_01|||||pose5|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||10eartag||||||13nogisu||||||18shakebrush||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||22spatula|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||

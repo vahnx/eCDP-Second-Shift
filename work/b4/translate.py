@@ -1,4 +1,4 @@
-# Build 04: writes en, fr and ja pictures, strings.dat and quiz.dat into outputs/source. Safe to rerun:
+# Build 04: writes en, fr and ja pictures, strings.dat into outputs/source. Safe to rerun:
 #   python work/b4/translate.py
 # Edit words.py to change wording. Text shrinks to fit its box; the run stops if it would get too small.
 import sys,json,math
@@ -229,7 +229,7 @@ def texts():
  q=json.load(open(SRC+'quiz.dat',encoding='utf8'));u={k.lower():v for k,v in json.load(open(LOC,encoding='utf8'))['ui'].items()}
  for i,lang in enumerate(('fr','ja')):
   json.dump({k:v[i] for k,v in S.items()},open(OUT/lang/'strings.dat','w',encoding='utf8'),ensure_ascii=False,indent=1)
-  json.dump([[u[' '.join(s.split()).lower()][i] for s in r] for r in q],open(OUT/lang/'quiz.dat','w',encoding='utf8'),ensure_ascii=False,indent=1)
+  # Self Check (check.dat) is written by work/b18/build_check.py since Build 18.
 if __name__=='__main__':
  for lang in L:pictures(lang)
  stations();texts();print(len(made),'pictures')

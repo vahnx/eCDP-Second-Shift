@@ -115,6 +115,15 @@ func hand():
 
 func arrive():
 	# The step is done. Play its animation first if it has one.
+	var grill = g.noises.GRILL[g.state]
+	g.noise(now())
+	if now().get("film",[""])[0].ends_with("lay"):
+		for i in 3:
+			g.bell(grill[0],10+30*i)
+	elif now().kind=="scoop":
+		g.bell(grill[1])
+	elif now().get("spr","").ends_with("load"):
+		g.bell(grill[2])
 	if not now().get("keep",false):
 		held = false
 		active = false
@@ -210,6 +219,7 @@ func move(p):
 				if h.y-low>=5:
 					low = -1.0
 					spot += 1
+					g.bell(0x33)
 					if spot==s.spots.size():
 						arrive()
 					else:

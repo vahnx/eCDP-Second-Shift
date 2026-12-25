@@ -1,72 +1,706 @@
 [
- [
-  "Où ranger les frites crues ?",
-  "Congélateur à frites",
-  "Réfrigérateur",
-  "Entrepôt",
-  "Congélateur à viande"
- ],
- [
-  "En période de pointe, en combien de parts diviser un sac de frites ?",
-  "En 4",
-  "En 3",
-  "En 6",
-  "En 8"
- ],
- [
-  "À quelle température frire les frites ?",
-  "168°C/334°F",
-  "166°C/331°F",
-  "178°C/352°F",
-  "182°C/360°F"
- ],
- [
-  "Combien de temps cuire les frites dans une grande cuve ?",
-  "2 min 55 s ± 5 s",
-  "2 min 45 s ± 5 s",
-  "3 min ± 5 s",
-  "3 min 15 s ± 5 s"
- ],
- [
-  "Combien attendre entre deux paniers dans la même cuve ?",
-  "Plus de 30 s",
-  "Plus de 10 s",
-  "Plus de 20 s",
-  "Aucune attente"
- ],
- [
-  "Avec quoi ramasser une frite tombée ?",
-  "Grande pince",
-  "Pelle à frites",
-  "Les mains",
-  "Sac à frites"
- ],
- [
-  "Quel mouvement faire pour saler ?",
-  "Trois arcs",
-  "M de McDonald’s",
-  "Un arc",
-  "Cercle"
- ],
- [
-  "Que ne veulent PAS les clients pour leurs frites ?",
-  "Froides",
-  "Fraîches et chaudes",
-  "Juste assez salé",
-  "Sac bien rempli"
- ],
- [
-  "Pour filtrer l’huile, que porter en plus des gants et du tablier ?",
-  "Écran facial",
-  "Chronomètre",
-  "Casquette",
-  "Chandail"
- ],
- [
-  "Quel élément ne fait PAS partie des six ennemis de l’huile ?",
-  "Nutriments",
-  "Dépôts carbonisés",
-  "Chaleur",
-  "Sel"
- ]
+[
+[
+"Quel type de fromage McDonald's utilise-t-il ?",
+-1,
+"Fromage maison McDonald's",
+"Fromage du commerce",
+"Fromage fermier"
+],
+[
+"Comment l'usine McDonald's contrôle-t-elle la qualité des œufs ?",
+-1,
+"En les éclairant",
+"En les faisant flotter",
+"En les arrosant d'eau chaude"
+],
+[
+"Tous les combien vérifie-t-on les réglages du gril pour bien cuire les steaks ?",
+-1,
+"Chaque jour",
+"Tous les trois jours",
+"Une fois par semaine"
+],
+[
+"Quel sandwich contient de la salade ?",
+-1,
+"Big Mac",
+"Double Cheeseburger",
+"Filet-O-Fish"
+],
+[
+"Quel est le pourcentage de bœuf dans les steaks ?",
+-1,
+"100 %",
+"80 %",
+"Cela varie"
+],
+[
+"Où poussent surtout les pommes de terre des frites servies au Japon ?",
+-1,
+"Washington/Oregon",
+"Idaho/Minnesota",
+"Hokkaido/Miyazaki"
+],
+[
+"D'où vient la salade des McDonald's japonais ?",
+-1,
+"Du Japon",
+"Des États-Unis",
+"De Chine"
+],
+[
+"D'où viennent les steaks de bœuf McDonald's ?",
+-1,
+"Australie/N.-Zélande",
+"États-Unis/Canada",
+"Matsuzaka/Iwate"
+],
+[
+"Comment retire-t-on les petites arêtes du poisson blanc du Filet-O-Fish ?",
+-1,
+"À la pince",
+"À la main",
+"On les dissout"
+],
+[
+"Quel autre effet a ce savon ?",
+0,
+"Il adoucit les mains",
+"Il active la circulation",
+"Il éclaircit la peau"
+],
+[
+"Comment alterne-t-on ces brosses à ongles ?",
+1,
+"Jours pairs/impairs",
+"Matin et après-midi",
+"Au hasard"
+],
+[
+"Comment utiliser ces balais avec hygiène ?",
+2,
+"Un par zone",
+"Jours pairs/impairs",
+"Selon la couleur"
+],
+[
+"McDonald's organise un concours. Sur quoi ?",
+3,
+"Les compétences",
+"Les études",
+"Le sport"
+],
+[
+"McDonald's a une école. Quel est son nom ?",
+4,
+"Hamburger University",
+"Big Mac University",
+"Donald University"
+],
+[
+"Comment s'appelle le système qui sert des burgers tout juste préparés ?",
+-1,
+"Made For You",
+"Present For You",
+"Make A Chance"
+],
+[
+"Comment prépare-t-on les pains du Filet-O-Fish ?",
+-1,
+"À la vapeur",
+"Au four",
+"En friture"
+],
+[
+"Combien de burgers de haut font les jambes de Ronald ?",
+5,
+"Quatre",
+"Deux",
+"Six"
+],
+[
+"Je suis Ronald McDonald. Quel est mon nom au Japon ?",
+6,
+"Donald",
+"Mac",
+"McDonald's"
+],
+[
+"Où a ouvert le premier McDonald's du Japon ?",
+-1,
+"Tokyo",
+"Osaka",
+"Fukuoka"
+],
+[
+"En combien de temps a-t-on construit le premier McDonald's du Japon ?",
+-1,
+"39 heures",
+"Trois jours",
+"Une semaine"
+],
+[
+"Où a ouvert le 5 000e McDonald's du Japon ?",
+-1,
+"Enoshima, Kanagawa",
+"Shinjuku, Tokyo",
+"Nagoya, Aichi"
+],
+[
+"Quel sandwich a du sésame sur le pain ?",
+-1,
+"Teriyaki Burger",
+"Double Cheeseburger",
+"Egg McMuffin"
+],
+[
+"Les cornichons japonais sont-ils la référence mondiale de McDonald's ?",
+-1,
+"Oui, c'est vrai",
+"Non, les américains",
+"Il n'y en a pas"
+],
+[
+"Où fixe-t-on l'étiquette qui suit l'élevage de la vache ?",
+7,
+"À l'oreille",
+"Au museau",
+"À la queue"
+],
+[
+"Que mesure cet outil chez McDonald's ?",
+8,
+"La taille des frites",
+"La température des shakes",
+"Le moelleux du pain"
+],
+[
+"Que nettoient ces brosses ?",
+9,
+"La machine à shakes",
+"Les toilettes",
+"Les uniformes"
+],
+[
+"Combien de temps faut-il pour toaster les pains McDonald's ?",
+-1,
+"Moins de 15 s",
+"Environ 30 s",
+"Environ 1 min"
+],
+[
+"Jusqu'où peut-on empiler les steaks au congélateur ?",
+-1,
+"Neuf cartons",
+"Six cartons",
+"Jusqu'à la chute"
+],
+[
+"Lors d'une livraison, quel ingrédient rentre-t-on en premier ?",
+-1,
+"Les légumes",
+"Les steaks",
+"Les pommes de terre"
+],
+[
+"Combien de temps passe-t-on les pains du Filet-O-Fish à la vapeur ?",
+-1,
+"Environ 8 s",
+"Environ 30 s",
+"Environ 1 min"
+],
+[
+"Pourquoi les équipiers portent-ils des manches courtes toute l'année ?",
+-1,
+"Pour des coudes propres",
+"C'est moins cher",
+"À cause de la chaleur"
+],
+[
+"Pourquoi deux sortes de spatules pour les œufs ?",
+10,
+"Pour l'hygiène",
+"Pour les économiser",
+"Parce que c'est chic"
+],
+[
+"Où a ouvert le premier McDrive du Japon ?",
+-1,
+"Suginami, Tokyo",
+"Omiya, Saitama",
+"Yokohama, Kanagawa"
+],
+[
+"Quelle est la première étape du service au client ?",
+-1,
+"Le saluer",
+"Préparer la commande",
+"Nettoyer"
+],
+[
+"Où conserve-t-on les steaks de bœuf ?",
+-1,
+"Au congélateur",
+"Au réfrigérateur",
+"À température ambiante"
+],
+[
+"Dans un cheeseburger, que met-on au-dessus : le fromage ou le steak ?",
+-1,
+"Le fromage",
+"Le steak",
+"Peu importe"
+],
+[
+"Où se trouvait le tout premier McDonald's ?",
+-1,
+"Aux États-Unis",
+"Au Japon",
+"En Angleterre"
+],
+[
+"Où pêche-t-on le poisson des Filet-O-Fish japonais ?",
+-1,
+"Mer de Béring",
+"Mer d'Okhotsk",
+"Océan Indien"
+],
+[
+"Comment appelle-t-on l'enquêteur secret des restaurants McDonald's ?",
+-1,
+"Mystery Shopper",
+"Mystery Circle",
+"Mystery Tour"
+],
+[
+"Combien de steaks y a-t-il dans un Big Mac ?",
+-1,
+"Deux",
+"Trois",
+"Quatre"
+],
+[
+"Combien de cornichons y a-t-il dans un double cheeseburger ?",
+-1,
+"Deux",
+"Un",
+"Trois"
+],
+[
+"Lequel a autant de calories qu'un bol de riz de 150 g ?",
+-1,
+"Hamburger (250 cal)",
+"Hot Cake (300 cal)",
+"Glace (150 cal)"
+],
+[
+"Que trouve-t-on surtout dans le lait ?",
+-1,
+"Du calcium",
+"Du fer",
+"De la vitamine A"
+],
+[
+"Que trouve-t-on surtout dans les tomates ?",
+-1,
+"De la vitamine A",
+"De la vitamine C",
+"Des lipides"
+],
+[
+"Lesquels sont les plus grands, les hamburgers japonais ou américains ?",
+-1,
+"Même taille",
+"Américains",
+"Japonais"
+],
+[
+"Quand a ouvert le premier McDonald's du Japon ?",
+-1,
+"En 1971",
+"En 1965",
+"En 1976"
+],
+[
+"Que contient un double cheeseburger ?",
+-1,
+"2 steaks, 2 fromages",
+"2 steaks, 0 fromage",
+"0 steak, 2 fromages"
+],
+[
+"Comment appelle-t-on les employés à temps partiel de McDonald's ?",
+-1,
+"Équipiers (crew)",
+"Invités",
+"Personnel"
+],
+[
+"Comment s'appelle le menu spécial pour enfants ?",
+-1,
+"Happy Meal",
+"Lucky Meal",
+"Kids Meal"
+],
+[
+"Où commande-t-on chez McDonald's depuis sa voiture ?",
+-1,
+"Drive-Thru",
+"Drive-In",
+"À emporter"
+]
+],
+[
+[
+"Comment appelle-t-on les précautions prises avec les aliments ?",
+-1,
+"L'hygiène",
+"La sécurité",
+"L'intoxication"
+],
+[
+"Qu'est-ce qui impose de nommer un responsable de l'hygiène alimentaire ?",
+-1,
+"Les arrêtés locaux",
+"Les décrets de l'État",
+"La Constitution"
+],
+[
+"Que fait le responsable de l'hygiène alimentaire ?",
+-1,
+"Il forme à l'hygiène",
+"Il recrute",
+"Il gère l'entreprise"
+],
+[
+"Que fait l'inspecteur de l'hygiène alimentaire ?",
+-1,
+"Il contrôle les aliments",
+"Il étudie le marché",
+"Il évalue les résultats"
+],
+[
+"Qu'est-ce que la loi PL ?",
+-1,
+"Responsabilité produits",
+"Méthode de cuisson",
+"Sécurité alimentaire"
+],
+[
+"Qu'est-ce qui compte le plus pour bien se laver les mains ?",
+-1,
+"La méthode",
+"La durée",
+"La température de l'eau"
+],
+[
+"Quelle partie oublie-t-on le plus souvent en se lavant les mains ?",
+-1,
+"Le pouce",
+"Doigts et poignets",
+"Majeur et auriculaire"
+],
+[
+"Quel nuisible transmet des maladies ?",
+-1,
+"La mouche domestique",
+"Le taon",
+"La punaise"
+],
+[
+"Que vérifie-t-on côté santé en arrivant au restaurant ?",
+-1,
+"Les maladies",
+"La communication",
+"L'exercice modéré"
+],
+[
+"Laquelle est fausse sur les intoxications alimentaires ?",
+-1,
+"Aucune en hiver",
+"Plus nombreuses en été",
+"Norovirus en hiver"
+],
+[
+"Quels aliments risquent le plus de contenir des salmonelles ?",
+-1,
+"Viande et œufs",
+"Poisson frais",
+"Fruits et légumes"
+],
+[
+"Qu'est-ce qui cause une intoxication à Campylobacter ?",
+-1,
+"Poulet pas assez cuit",
+"Incubation courte",
+"Nerfs paralysés"
+],
+[
+"Qu'est-ce qui cause une intoxication au staphylocoque doré ?",
+-1,
+"Des mains sales",
+"Un plat non chauffé",
+"Il est inoffensif"
+],
+[
+"Tous les combien étalonne-t-on le thermomètre numérique à 0°C/32°F ?",
+-1,
+"Une fois par semaine",
+"Chaque jour",
+"Une fois par mois"
+],
+[
+"Qu'est-ce qui cause le plus souvent une intoxication alimentaire ?",
+-1,
+"Bactéries et virus",
+"Moustiques et mouches",
+"Acariens et parasites"
+],
+[
+"Qu'est-ce qui compte le plus pour éviter les maladies alimentaires ?",
+-1,
+"Mains et outils propres",
+"Des locaux propres",
+"Une bonne tenue"
+],
+[
+"Laquelle n'est pas une des trois règles de prévention ?",
+-1,
+"Ôter l'humidité",
+"Garder au froid",
+"Tuer les bactéries"
+],
+[
+"Combien de temps garde-t-on la fiche « Santé et lavage des mains » ?",
+-1,
+"3 mois",
+"6 mois",
+"12 mois"
+],
+[
+"Que faut-il pour tuer les germes ?",
+-1,
+"De la chaleur",
+"De l'eau",
+"De l'humidité"
+],
+[
+"Quelle est la bonne façon de ranger le réfrigérateur ?",
+-1,
+"Le remplir à 70 %",
+"Le bourrer",
+"L'éteindre la nuit"
+],
+[
+"Comment stérilise-t-on le lait ?",
+-1,
+"Haute température",
+"Rayons UV",
+"Radiation"
+],
+[
+"Les surgelés portent-ils des bactéries nuisibles ?",
+-1,
+"Oui, elles peuvent s'y trouver",
+"Non, elles n'y survivent pas",
+"Il n'y en a jamais"
+],
+[
+"Tous les combien vérifie-t-on les glaçons du bac ?",
+-1,
+"Toutes les 30 min",
+"Toutes les heures",
+"Toutes les 2 heures"
+],
+[
+"À quelle température les bactéries cessent-elles presque de croître ?",
+-1,
+"8°C/46°F",
+"10°C/50°F",
+"15°C/59°F"
+],
+[
+"Que doit-on trouver au point de lavage des mains ?",
+-1,
+"Savon McDonald's",
+"Nettoyant à gril",
+"Calendrier"
+],
+[
+"Combien de bactéries faut-il pour gâter un aliment ?",
+-1,
+"Au moins 1 000",
+"Au moins 1 000 000",
+"Au moins 10"
+],
+[
+"Laquelle est fausse sur les aliments gâtés ?",
+-1,
+"Sans lien aux bactéries",
+"Dû aux bactéries",
+"Dépend des bactéries"
+],
+[
+"Que faire après avoir utilisé le balai et la pelle ?",
+-1,
+"Se laver les mains",
+"Ne pas se les laver",
+"Comme on veut"
+],
+[
+"Combien de microbes par gramme sont admis dans un sandwich à la viande ?",
+-1,
+"300",
+"3 000",
+"30 000"
+],
+[
+"Combien de fois dilue-t-on le savon McDonald's ?",
+-1,
+"Non dilué",
+"Deux fois",
+"Cinq fois"
+],
+[
+"Qu'est-ce qui compte le plus pour un nettoyage efficace ?",
+-1,
+"Éviter l'erreur humaine",
+"La stérilisation",
+"De bons outils"
+],
+[
+"Qu'est-ce que la désinfection ?",
+-1,
+"Tuer les mauvais microbes",
+"Tuer tous les microbes",
+"Réduire les microbes"
+],
+[
+"Comment désinfecte-t-on à l'alcool ?",
+-1,
+"Laver→Sécher→Désinfecter",
+"Sécher→Laver→Désinfecter",
+"Laver→Désinfecter→Sécher"
+],
+[
+"Quelle est la bonne température des steaks de bœuf ?",
+-1,
+"69-74°C/156-165°F",
+"69-72°C/156-162°F",
+"68-74°C/154-165°F"
+],
+[
+"Que dire du nettoyage du bac à graisse ?",
+-1,
+"Une fois par semaine",
+"Une fois par mois",
+"Pas au restaurant"
+],
+[
+"Tous les combien mesure-t-on le chlore de l'eau du robinet ?",
+-1,
+"Chaque jour",
+"Chaque mois",
+"Tous les six mois"
+],
+[
+"Pour se laver les mains, on remplit un gobelet à 80 %. Lequel ?",
+-1,
+"Gobelet de 18 oz",
+"Gobelet de 14 oz",
+"Gobelet de 10 oz"
+],
+[
+"Combien de brosses différentes utilise-t-on pour les buses à sodas ?",
+-1,
+"Trois",
+"Quatre",
+"Cinq"
+],
+[
+"Quel terme indique le moment où l'aliment n'est plus bon ?",
+-1,
+"Date d'expiration",
+"Durée de conservation",
+"Limite de qualité"
+],
+[
+"Que ne doit pas être un point de lavage des mains ?",
+-1,
+"Un évier partagé",
+"À robinet automatique",
+"Seulement en cuisine"
+],
+[
+"Sur quelle base prévoit-on les dangers (HA) ?",
+-1,
+"Microbienne",
+"Hygiénique",
+"Mentale"
+],
+[
+"Quel est le point critique (CCP) des hamburgers ?",
+-1,
+"Température du steak",
+"Laver et désinfecter",
+"Stockage du cru"
+],
+[
+"Laquelle n'est pas une condition de croissance des bactéries ?",
+-1,
+"Oxygène",
+"Température",
+"Nutriments"
+],
+[
+"Quelle loi régit l'étiquetage des produits agricoles et de la pêche ?",
+-1,
+"Loi JAS",
+"Loi PL",
+"Loi sur la cuisine"
+],
+[
+"Comment appelle-t-on la durée où un aliment bien rangé reste au mieux ?",
+-1,
+"À consommer de préférence",
+"Date d'expiration",
+"Date limite de vente"
+],
+[
+"Comment appelle-t-on l'urticaire ou d'autres signes causés par des protéines ?",
+-1,
+"Allergie alimentaire",
+"Poussière",
+"Allergie au métal"
+],
+[
+"Lequel n'est pas un des sept allergènes ?",
+-1,
+"Soja",
+"Sarrasin (soba)",
+"Lait"
+],
+[
+"Quelle intoxication vient des fruits de mer ?",
+-1,
+"V. parahaemolyticus",
+"Salmonelle",
+"Bacillus cereus"
+],
+[
+"Lequel n'est pas un réglage valable du bac de désinfection ?",
+-1,
+"80 min à 80°C/176°F",
+"90 min à 90°C/194°F",
+"120 min à 80°C/176°F"
+],
+[
+"Quelle est la température normale du réfrigérateur chez McDonald's ?",
+-1,
+"1-4°C/34-39°F",
+"0-4°C/32-39°F",
+"1-5°C/34-41°F"
+]
+]
 ]

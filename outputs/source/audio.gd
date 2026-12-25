@@ -15,6 +15,8 @@ var gain = 0.52
 var duration = 0.0
 var span = 0.0 # length of the score itself, without the last notes ringing on
 var song = -1 # the music playing now
+var fall = 0.0 # seconds the fade to silence takes, or 0
+var level = 1.0
 
 func sample(key):
 	var id = str(archive)+":"+key
@@ -42,13 +44,18 @@ func halt():
 
 # Music as in the original: the same song carries on, another one starts from the top, -1 is silence.
 func music(n):
-	if n==song:
+	if n==song and fall<=0:
 		return
+	fall = 0.0
+	level = 1.0
 	if n<0:
 		halt()
 	else:
 		play(0,0,n)
 	song = n
+
+func fade(seconds):
+	fall = seconds
 
 func play(bank,kind,n):
 	halt()
@@ -64,6 +71,13 @@ func play(bank,kind,n):
 	_process(0)
 
 func _process(dt):
+	if fall>0:
+		level -= dt/fall
+		if level<=0:
+			fall = 0.0
+			level = 1.0
+			halt()
+			return
 	elapsed += dt
 	if song>=0 and elapsed>=span:
 		# Every song of the original loops from its end to its first note.
@@ -96,5 +110,5 @@ func _process(dt):
 			a[0].queue_free()
 			voices.remove_at(j)
 		else:
-			a[0].volume_db = linear_to_db(maxf(0.00001,gain*a[2]*clampf(1+left*25,0,1)))
+			a[0].volume_db = linear_to_db(maxf(0.00001,gain*level*a[2]*clampf(1+left*25,0,1)))
 

@@ -1,0 +1,18 @@
+exit 0
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+PASS fries, hashbrowns, lot & lobby, eggs, muffins, all four grill patties, canadian bacon, fish portions, six burgers, egg mcmuffin, front counter and drive-thru to 100, scrolling list, SOC guide, penalties, score screen, modern, sound, self check in 12 categories to 100, languages, history round trip
+Android exit 0
+Web exit 0
+Windows exit 0
+
+real	7m27.849s
+user	0m0.181s
+sys	0m0.181s
+exit 0
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+PASS fries, hashbrowns, lot & lobby, eggs, muffins, all four grill patties, canadian bacon, fish portions, six burgers, egg mcmuffin, front counter and drive-thru to 100, scrolling list, SOC guide, penalties, score screen, modern, sound, self check in 12 categories to 100, languages, history round trip
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+   at: cleanup (core/object/object.cpp:2378)
+-rw-r--r-- 1 fishf 197611 143334284 Dec 25 08:55 eCDP-Remastered.apk
+-rwxr-xr-x 1 fishf 197611 164434320 Dec 25 08:57 eCDP-Remastered.exe
+-rw-r--r-- 1 fishf 197611 66914176 Dec 25 08:57 index.pck

@@ -1,0 +1,866 @@
+[
+ [
+  [
+   "Où ranger les frites crues ?",
+   "Congélateur à frites",
+   "Réfrigérateur",
+   "Entrepôt",
+   "Congélateur à viande"
+  ],
+  [
+   "En période de pointe, en combien de parts diviser un sac de frites ?",
+   "En 4",
+   "En 3",
+   "En 6",
+   "En 8"
+  ],
+  [
+   "À quelle température frire les frites ?",
+   "168°C/334°F",
+   "166°C/331°F",
+   "178°C/352°F",
+   "182°C/360°F"
+  ],
+  [
+   "Combien de temps cuire les frites dans une grande cuve ?",
+   "2 min 55 s ± 5 s",
+   "2 min 45 s ± 5 s",
+   "3 min ± 5 s",
+   "3 min 15 s ± 5 s"
+  ],
+  [
+   "Combien attendre entre deux paniers dans la même cuve ?",
+   "Plus de 30 s",
+   "Plus de 10 s",
+   "Plus de 20 s",
+   "Aucune attente"
+  ],
+  [
+   "Avec quoi ramasser une frite tombée ?",
+   "Grande pince",
+   "Pelle à frites",
+   "Les mains",
+   "Sac à frites"
+  ],
+  [
+   "Quel mouvement faire pour saler ?",
+   "Trois arcs",
+   "M de McDonald’s",
+   "Un arc",
+   "Cercle"
+  ],
+  [
+   "Que ne veulent PAS les clients pour leurs frites ?",
+   "Froides",
+   "Fraîches et chaudes",
+   "Juste assez salé",
+   "Sac bien rempli"
+  ],
+  [
+   "Pour filtrer l’huile, que porter en plus des gants et du tablier ?",
+   "Écran facial",
+   "Chronomètre",
+   "Casquette",
+   "Chandail"
+  ],
+  [
+   "Quel élément ne fait PAS partie des six ennemis de l’huile ?",
+   "Nutriments",
+   "Dépôts carbonisés",
+   "Chaleur",
+   "Sel"
+  ]
+ ],
+ [
+  [
+   "À quelle température frire les galettes de pommes de terre ?",
+   "182°C/360°F",
+   "166°C/331°F",
+   "168°C/334°F",
+   "178°C/352°F"
+  ],
+  [
+   "Quelle est la durée de cuisson des galettes ?",
+   "2 min 45 s ± 5 s",
+   "2 min 55 s ± 5 s",
+   "3 min ± 5 s",
+   "3 min 15 s ± 5 s"
+  ],
+  [
+   "Comment appelle-t-on le retrait des résidus de la cuve ?",
+   "Écumage",
+   "Étalonnage",
+   "Filtration",
+   "Matière grasse"
+  ],
+  [
+   "Combien de galettes au maximum par panier ?",
+   "8 galettes",
+   "6 galettes",
+   "9 galettes",
+   "12 galettes"
+  ],
+  [
+   "Combien de temps égoutter les galettes ?",
+   "5–10 s",
+   "Inutile",
+   "3–5 s",
+   "10–15 s"
+  ],
+  [
+   "Avec quoi emballer les galettes ?",
+   "Pince",
+   "Pelle à frites",
+   "Écumoire",
+   "Chiffon sec"
+  ],
+  [
+   "Comment les clients veulent-ils leurs galettes ?",
+   "Bien dorées",
+   "Froides",
+   "Grasses",
+   "Collantes"
+  ],
+  [
+   "Avec quoi nettoyer le poste des frites ?",
+   "Chiffon sec",
+   "Linge rose",
+   "Linge du gril",
+   "Sac M"
+  ],
+  [
+   "Combien de temps conserver les galettes ?",
+   "10 min",
+   "7 min",
+   "15 min",
+   "20 min"
+  ],
+  [
+   "Quel élément ne fait PAS partie des six ennemis de l’huile ?",
+   "Écumage",
+   "Air",
+   "Savon",
+   "Eau"
+  ]
+ ],
+ [
+  [
+   "Comment remplacer la boisson renversée par un client ?",
+   "Gratuitement",
+   "Au plein tarif",
+   "À moitié prix",
+   "À la prochaine visite"
+  ],
+  [
+   "Que crée-t-on avec courtoisie et attention ?",
+   "Prix des produits",
+   "Matériel cassé",
+   "Résidus d’huile",
+   "Taxes de vente"
+  ],
+  [
+   "Quand changer les bacs à plateaux en salle ?",
+   "Toutes les 30 min",
+   "Toutes les heures",
+   "Matin et après-midi",
+   "Au moins une fois par jour"
+  ],
+  [
+   "Que faut-il pour laver le sol ?",
+   "Panneau « Sol mouillé »",
+   "Lingettes antibactériennes",
+   "Écran facial",
+   "Fond de sac"
+  ],
+  [
+   "Quelle couleur de linge pour les chaises ?",
+   "Vert",
+   "Rose",
+   "Blanc",
+   "Peu importe"
+  ],
+  [
+   "À quelle fréquence vérifier les toilettes en période de pointe ?",
+   "Toutes les 15 min",
+   "Toutes les 30 min",
+   "Toutes les 60 min",
+   "Toutes les 90 min"
+  ],
+  [
+   "Comment sortir les poubelles ?",
+   "Sans les traîner",
+   "Avec un écran facial",
+   "Laisser les novices le faire",
+   "Sans ménagement"
+  ],
+  [
+   "Que ne vérifie-t-on PAS aux toilettes ?",
+   "Rebords",
+   "Lingettes McDonald’s",
+   "Papier hygiénique",
+   "Odeur"
+  ],
+  [
+   "Que faire pendant le nettoyage extérieur ?",
+   "Ramasser les déchets visibles",
+   "Nettoyer les toilettes",
+   "Remplir le savon",
+   "Régler la température"
+  ],
+  [
+   "Comment utiliser les vadrouilles ?",
+   "Séparer cuisine et salle",
+   "Séparer matin et après-midi",
+   "Les garder dans du désinfectant",
+   "Laver les vitres avec"
+  ]
+ ],
+ [
+  [
+   "Après le nettoyage et l’élimination des germes, comment prévenir les intoxications ?",
+   "Garder les aliments au frais",
+   "Tout cacher",
+   "Signaler le problème",
+   "Ne rien toucher"
+  ],
+  [
+   "À quelle température garder les produits congelés ?",
+   "Moins de -18°C/0°F",
+   "Moins de -15°C/5°F",
+   "Moins de -10°C/14°F",
+   "Moins de 0°C/32°F"
+  ],
+  [
+   "Quelle température doit atteindre le steak 10:1 ?",
+   "Au moins 69°C/156°F",
+   "Au moins 68°C/154°F",
+   "Au moins 60°C/140°F",
+   "Au moins 74°C/165°F"
+  ],
+  [
+   "Quelle température pour les produits réfrigérés ?",
+   "Moins de 4°C/39°F",
+   "Moins de 5°C/41°F",
+   "Moins de 10°C/50°F",
+   "Moins de 6°C/43°F"
+  ],
+  [
+   "Quel est l’autre nom de la contamination croisée ?",
+   "Contamination secondaire",
+   "Arrivée des ingrédients",
+   "Accusation de fraude",
+   "Réglage du matériel"
+  ],
+  [
+   "Quelle consigne ne concerne PAS l’hygiène de base ?",
+   "Prévenir en cas de retard",
+   "Signaler une maladie",
+   "Couper ses ongles",
+   "Attacher les cheveux longs"
+  ],
+  [
+   "À quelle hauteur minimale du sol ranger les aliments ?",
+   "Au moins 15 cm",
+   "Au moins 10 cm",
+   "Au moins 5 cm",
+   "Aucun minimum"
+  ],
+  [
+   "Qu’est-ce qui peut menacer la salubrité des aliments ?",
+   "Tous les éléments affichés",
+   "Virus",
+   "Mélange de métaux",
+   "Mauvais usage de produits chimiques"
+  ],
+  [
+   "Que peut-on omettre au lavage des mains ?",
+   "Frotter tout le bras",
+   "Frotter entre les doigts",
+   "Frotter jusqu’aux coudes",
+   "Nettoyer sous les ongles"
+  ],
+  [
+   "Quelle action ne prévient PAS la contamination croisée ?",
+   "Vérifier son horaire",
+   "Se laver les mains",
+   "Utiliser des lingettes antibactériennes",
+   "Couper ses ongles"
+  ]
+ ],
+ [
+  [
+   "Avec quoi se laver les mains au moins une fois par heure ?",
+   "Lingettes pour les mains McDonald’s",
+   "Coffre désinfecté",
+   "Détergent McDonald’s",
+   "Balai et pelle"
+  ],
+  [
+   "De combien tourner la spatule jaune Hutzler pour étaler les jaunes ?",
+   "180°",
+   "90°",
+   "270°",
+   "360°"
+  ],
+  [
+   "À quelle température cuire complètement les œufs ?",
+   "132°C-138°C/270°F-280°F",
+   "130°C-140°C/266°F-284°F",
+   "135°C-145°C/275°F-293°F",
+   "Au moins 140°C/284°F"
+  ],
+  [
+   "À quelle distance vaporiser les anneaux du cuiseur à œufs ?",
+   "10 cm/4 in",
+   "5 cm/2 in",
+   "15 cm/6 in",
+   "20 cm/8 in"
+  ],
+  [
+   "Que n’attendent PAS les clients d’un muffin anglais ?",
+   "Juste assez salé",
+   "Un peu irrégulier",
+   "Croustillant",
+   "Bien cuit"
+  ],
+  [
+   "Combien de muffins au maximum sur un plateau UHC ?",
+   "5",
+   "6",
+   "8",
+   "9"
+  ],
+  [
+   "Où vaporiser l’huile sur le muffin ?",
+   "Dessous",
+   "Dessus",
+   "Dessus ou dessous",
+   "N’importe où"
+  ],
+  [
+   "Combien de galettes McGriddles par plateau Q-ing ?",
+   "4",
+   "2",
+   "3",
+   "6"
+  ],
+  [
+   "Combien de temps laisser refroidir les galettes McGriddles ?",
+   "8 min",
+   "7 min",
+   "10 min",
+   "5 min"
+  ],
+  [
+   "Quelle partie du muffin aligner avec le manche de la spatule ?",
+   "Dessus",
+   "Dessous",
+   "L’un ou l’autre",
+   "Milieu"
+  ]
+ ],
+ [
+  [
+   "Après avoir actionné la plaque pour la saucisse, avec quoi s’essuyer les mains ?",
+   "Lingettes antibactériennes",
+   "Linge de comptoir",
+   "Linge du gril",
+   "Essuie-tout"
+  ],
+  [
+   "Combien de galettes de saucisse cuire à la fois ?",
+   "8",
+   "6",
+   "9",
+   "12"
+  ],
+  [
+   "Durée maximale de conservation de la saucisse ?",
+   "60 min",
+   "15 min",
+   "20 min",
+   "30 min"
+  ],
+  [
+   "Combien de galettes de saucisse placer dans l’UHC ?",
+   "4",
+   "3",
+   "6",
+   "8"
+  ],
+  [
+   "Temps de cuisson par face du bacon canadien sur le cuiseur à œufs ?",
+   "4 s",
+   "3 s",
+   "5 s",
+   "6 s"
+  ],
+  [
+   "Combien de tranches de bacon canadien cuire à la fois ?",
+   "6",
+   "4",
+   "8",
+   "9"
+  ],
+  [
+   "Durée maximale de conservation du bacon canadien ?",
+   "30 min",
+   "20 min",
+   "15 min",
+   "60 min"
+  ],
+  [
+   "Quelle règle appliquer au stock cru ?",
+   "24/2",
+   "2/24",
+   "À emporter",
+   "Propreté"
+  ],
+  [
+   "Quelle température pour le compartiment UHC des saucisses ?",
+   "79°C/174°F",
+   "85°C/200°F",
+   "93°C/216°F",
+   "60°C/150°F"
+  ],
+  [
+   "Combien de fois vérifier la spatule et le grattoir pendant le service ?",
+   "Cinq fois",
+   "Deux fois",
+   "Trois fois",
+   "Quatre fois"
+  ]
+ ],
+ [
+  [
+   "Que ne souhaitent PAS les clients pour le steak 10:1 ?",
+   "Couleur irrégulière",
+   "Brûlants",
+   "Juteux",
+   "Bien cuit"
+  ],
+  [
+   "Quelle température à cœur pour le steak 10:1 ?",
+   "Au moins 69°C/156°F",
+   "Au moins 60°C/140°F",
+   "-18°C/0°F à -23°C/-9°F",
+   "Au moins 79°C/174°F"
+  ],
+  [
+   "Comment suivre le stock d’ingrédients crus ?",
+   "Tableau des stocks UHC",
+   "Écran KVS",
+   "Calendrier PMC",
+   "Notes de l’équipe"
+  ],
+  [
+   "À quelle température garder le teriyaki avant cuisson ?",
+   "-18°C/0°F à -23°C/-9°F",
+   "1°C/34°F à 4°C/39°F",
+   "-10°C/14°F à -20°C/-4°F",
+   "69°C/156°F"
+  ],
+  [
+   "À quelle fréquence laver et désinfecter les plateaux UHC et les outils du gril ?",
+   "Toutes les 4 h",
+   "Toutes les 1 h",
+   "Toutes les 2 h",
+   "Toutes les 6 h"
+  ],
+  [
+   "Combien de steaks 10:1 cuire à la fois ?",
+   "8",
+   "9",
+   "6",
+   "12"
+  ],
+  [
+   "De combien de secondes dispose-t-on pour retirer les steaks 10:1 ?",
+   "18 s",
+   "22 s",
+   "25 s",
+   "28 s"
+  ],
+  [
+   "Avec quoi s’essuyer les mains après avoir actionné la plaque pour les steaks 4:1 ?",
+   "Lingettes antibactériennes",
+   "Essuie-tout",
+   "Chiffon sec",
+   "Tablier"
+  ],
+  [
+   "Quelle température dans l’UHC pour les galettes teriyaki ?",
+   "85°C/185°F",
+   "79°C/174°F",
+   "93°C/199°F",
+   "Au moins 69°C/156°F"
+  ],
+  [
+   "Combien de steaks 4:1 cuire à la fois ?",
+   "6",
+   "8",
+   "9",
+   "4"
+  ]
+ ],
+ [
+  [
+   "Qui répond aux commandes du KVS ?",
+   "Responsable du lancement",
+   "Montage",
+   "Responsable des stocks",
+   "Gestionnaire"
+  ],
+  [
+   "Que coller sur l’emballage d’une commande spéciale ?",
+   "Étiquette gril",
+   "Étiquette de mise à température",
+   "Étiquette du jour",
+   "Reçu"
+  ],
+  [
+   "Qui avertir au montage si le stock UHC baisse ?",
+   "Équipe des stocks",
+   "Équipe STAR",
+   "Plonge",
+   "Livraison"
+  ],
+  [
+   "Durée de conservation secondaire de la sauce tartare ?",
+   "2 jours d’ouverture",
+   "2 heures",
+   "Moins d’un jour",
+   "3 jours d’ouverture"
+  ],
+  [
+   "Quelle pratique est incorrecte pour tempérer une sauce ?",
+   "Réfrigérer",
+   "Garder à température ambiante",
+   "Étiqueter selon le jour",
+   "Bien aérer"
+  ],
+  [
+   "Combien de temps garder les saucisses dans l’UHC ?",
+   "60 min",
+   "15 min",
+   "20 min",
+   "30 min"
+  ],
+  [
+   "Combien de temps garder le poisson dans l’UHC ?",
+   "30 min",
+   "60 min",
+   "15 min",
+   "20 min"
+  ],
+  [
+   "Quelle spatule sert à battre les œufs ?",
+   "Hutzler jaune",
+   "Hutzler grise",
+   "Pince à œufs",
+   "Grattoir"
+  ],
+  [
+   "Que faire des ingrédients dont le délai de conservation est dépassé ?",
+   "Jeter immédiatement",
+   "Utiliser quand même",
+   "Réserver à la prochaine commande",
+   "Garder à température ambiante"
+  ],
+  [
+   "Quelle température régler pour les œufs dans l’UHC ?",
+   "79°C/174°F",
+   "85°C/185°F",
+   "93°C/199°F",
+   "Température ambiante"
+  ]
+ ],
+ [
+  [
+   "Combien de temps pour préparer une commande ?",
+   "35 s - 50 s",
+   "En 60 s maximum",
+   "Au moins 50 s",
+   "60 s - 90 s"
+  ],
+  [
+   "Combien de produits une personne peut-elle assembler ?",
+   "2 au maximum",
+   "3 au maximum",
+   "4 au maximum",
+   "Un seul"
+  ],
+  [
+   "Comment les clients ne veulent-ils PAS leurs sandwichs ?",
+   "Secs",
+   "Chauds",
+   "Sûrs",
+   "Frais"
+  ],
+  [
+   "Quelle qualité est inutile au montage ?",
+   "Force",
+   "Rapidité",
+   "Belle présentation",
+   "Courtoisie"
+  ],
+  [
+   "Après avoir mis les pains à griller, que fait la personne qui lance la commande ?",
+   "Préparer papiers et boîtes",
+   "Ajouter un pain",
+   "Nettoyer",
+   "Appuyer sur BUMP"
+  ],
+  [
+   "Comment doit toujours être la table de préparation ?",
+   "Propre",
+   "Solide",
+   "En bonne santé",
+   "Puissante"
+  ],
+  [
+   "Quelle règle vaut à tous les postes ?",
+   "Demander avant de partir",
+   "Partir à sa guise",
+   "Courtoisie facultative",
+   "Seule la rapidité compte"
+  ],
+  [
+   "Quel appareil sert à garder le stock ?",
+   "UHC",
+   "Responsable des stocks",
+   "KVS",
+   "POS"
+  ],
+  [
+   "Durée de conservation secondaire de la laitue sur la table de préparation ?",
+   "2 h",
+   "30 min",
+   "60 min",
+   "90 min"
+  ],
+  [
+   "Combien de temps garder les steaks 10:1 dans l’UHC ?",
+   "15 min",
+   "20 min",
+   "25 min",
+   "10 min"
+  ]
+ ],
+ [
+  [
+   "À quelle température frire le poulet ?",
+   "182°C/360°F",
+   "177°C/351°F",
+   "218°C/424°F",
+   "168°C/334°F"
+  ],
+  [
+   "Combien de temps cuire le poulet Premier ?",
+   "3 min 30 s ± 5 s",
+   "3 min 35 s ± 5 s",
+   "2 min 55 s ± 5 s",
+   "5 min 55 s ± 7 s"
+  ],
+  [
+   "Combien de galettes de poulet congelées par panier ?",
+   "6",
+   "8",
+   "9",
+   "12"
+  ],
+  [
+   "Combien de portions de McCroquettes au maximum par sac plein ?",
+   "Une portion",
+   "Une demi-portion",
+   "Deux portions",
+   "Pas de règle"
+  ],
+  [
+   "Combien de temps garder les McCroquettes dans l’UHC ?",
+   "20 min",
+   "15 min",
+   "30 min",
+   "60 min"
+  ],
+  [
+   "À quelle température garder les crevettes dans l’UHC ?",
+   "93°C/199°F",
+   "79°C/174°F",
+   "85°C/185°F",
+   "69°C/156°F"
+  ],
+  [
+   "Durée maximale de conservation du chausson aux pommes ?",
+   "90 min",
+   "60 min",
+   "30 min",
+   "120 min"
+  ],
+  [
+   "Combien de temps laisser refroidir le chausson aux pommes ?",
+   "20 min",
+   "30 min",
+   "90 min",
+   "8 min"
+  ],
+  [
+   "Après avoir placé le poisson dans le panier, que faire ?",
+   "Poser la grille",
+   "Secouer le panier",
+   "Réapprovisionner",
+   "Retirer le tablier"
+  ],
+  [
+   "Combien de portions de poisson dans un plateau de friture 1/3 ?",
+   "7",
+   "8",
+   "9",
+   "12"
+  ]
+ ],
+ [
+  [
+   "Quel délai entre l’accueil au comptoir et la remise du repas ?",
+   "En 90 s maximum",
+   "En 120 s maximum",
+   "En 3 min maximum",
+   "En 3 min 30 s maximum"
+  ],
+  [
+   "Quel délai entre l’annonce du prix et la remise de la commande ?",
+   "En 60 s maximum",
+   "En 90 s maximum",
+   "En 120 s maximum",
+   "En 3 min maximum"
+  ],
+  [
+   "Quelle est la première étape du service ?",
+   "Saluer",
+   "Prendre la commande",
+   "Préparer la commande",
+   "Encaisser"
+  ],
+  [
+   "Quel délai pour prendre la commande et annoncer le prix ?",
+   "20 s - 25 s",
+   "En 60 s maximum",
+   "En 30 s maximum",
+   "En 45 s maximum"
+  ],
+  [
+   "Jusqu’où remplir le gobelet de glaçons pour un soda ?",
+   "Premier trait",
+   "Deuxième trait",
+   "Troisième trait",
+   "Au choix"
+  ],
+  [
+   "À quelle étape du service en six étapes encaisse-t-on ?",
+   "Étape 3",
+   "Étape 4",
+   "Étape 2",
+   "Étape 5"
+  ],
+  [
+   "Que faut-il éviter pendant le service ?",
+   "Parler trop vite",
+   "Sourire en saluant",
+   "Être aimable",
+   "Regarder dans les yeux"
+  ],
+  [
+   "À quelle étape du service en six étapes prépare-t-on la commande ?",
+   "Étape 4",
+   "Étape 3",
+   "Étape 2",
+   "Étape 5"
+  ],
+  [
+   "Que ne veulent PAS les clients pour leurs desserts glacés ?",
+   "Brûlants",
+   "Sûrs",
+   "Crémeux et non fondus",
+   "Jolis"
+  ],
+  [
+   "Comment mettre les frites à emporter dans le sac ?",
+   "Debout",
+   "Sur le côté",
+   "Bien serrées",
+   "En forçant"
+  ]
+ ],
+ [
+  [
+   "Délai entre l’arrivée du véhicule et la remise du repas ?",
+   "En 3 min 30 s maximum",
+   "En 7 min maximum",
+   "En 5 min 30 s maximum",
+   "En 10 min maximum"
+  ],
+  [
+   "Quel délai pour saluer après l’arrivée du véhicule ?",
+   "En 10 s maximum",
+   "En 15 s maximum",
+   "En 20 s maximum",
+   "En 30 s maximum"
+  ],
+  [
+   "Que faire pendant la prise de commande ?",
+   "Ne pas interrompre",
+   "Ne pas écouter",
+   "Se répéter souvent",
+   "Parler sur un ton quelconque"
+  ],
+  [
+   "Délai entre la sortie du sandwich de la HLZ et le service en sac ou sur plateau ?",
+   "12 s - 16 s",
+   "25 s - 30 s",
+   "Moins de 60 s",
+   "Moins de 90 s"
+  ],
+  [
+   "Quel délai de conservation des frites respecter lors de la commande ?",
+   "En 7 min maximum",
+   "En 10 min maximum",
+   "En 15 min maximum",
+   "En 20 min maximum"
+  ],
+  [
+   "Que prévoir pour au moins trois boissons à emporter ?",
+   "Porte-gobelets en carton",
+   "Napperon de plateau",
+   "Lingettes antibactériennes",
+   "Fond de sac"
+  ],
+  [
+   "Combien de temps pour encaisser au guichet ?",
+   "10 s - 15 s",
+   "25 s - 30 s",
+   "15 s - 30 s",
+   "Au moins 45 s"
+  ],
+  [
+   "Avec quoi mettre les glaçons dans le gobelet ?",
+   "Pelle à glaçons",
+   "Les mains",
+   "Pince",
+   "Le gobelet"
+  ],
+  [
+   "Que faire si l’humidité ramollit un gobelet ?",
+   "Ne pas le servir",
+   "Vendre à emporter",
+   "Changer de gobelet",
+   "Changer les glaçons"
+  ],
+  [
+   "Que faire d’un produit retourné par un client ?",
+   "Recycler sans revendre",
+   "Réutiliser et revendre",
+   "Refuser le retour",
+   "Placer dans l’UHC"
+  ]
+ ]
+]

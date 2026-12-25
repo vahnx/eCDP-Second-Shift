@@ -1,0 +1,4336 @@
+[
+{
+"name": "Fries & Hashbrowns",
+"items": [
+{
+"title": "Getting Ready (French Fries)",
+"sub": "4 pages total",
+"pages": [
+{
+"t": "What Customers Want\n■Fresh & Piping Hot\n■Salted Just Right\n■A Full Bag",
+"p": 0
+},
+{
+"t": "Frier\n■Temperature: 168°C/334°F\n■Time: 2m 55s ± 5s\n  with a full vat",
+"a": [
+"Attention!\n■The frier oil is very hot!\n■Before filling the basket, set\n   the timer to \"French Fries\"\n   first!"
+]
+},
+{
+"t": "Fries Size & Weight\n(Including the bag)\n■Small: 75g/2.6oz\n■Medium: 143g/5oz\n■Large: 181g/6.3oz",
+"a": [
+"■Use the potato scale to check\nweights.\n■Be sure you have enough fry\nbags, boxes and salt.\n■Check if oil is up to line."
+],
+"p": 1
+},
+{
+"t": "Did you wash your hands?\n■Use McDonald's\nhand wipes. Wash\nhands correctly\nand dry with a\npaper towel.",
+"a": [
+"■At least once per hour, wash\nyour hands."
+],
+"p": 2
+}
+]
+},
+{
+"title": "①Basketing (Auto)",
+"sub": "5 pages total",
+"pages": [
+{
+"t": "Arch Fry Dispenser\n■Take out the\npotatoes. Open\nthe top of the\nbag.",
+"a": [
+"■Handle frozen potatoes with\ncare as they break easily.\n■Potatoes are kept in the\npotato freezer. Only take\nout the amount you need\nand only when you need it.",
+"■Do not re-freeze thawed\npotatoes.\n■If there are thawed potatoes\nleft at closing, discard them.\n■Potatoes with ice crystals\nare also waste."
+],
+"p": 3
+},
+{
+"t": "Arch Fry Dispenser\n■Put the potato\nbag in the hopper\nand pour it into\nthe dispenser\nslowly.",
+"a": [
+"■Potatoes are fragile. Handle\nwith care and don't shake the\nbag while pouring into dispenser.\n■To maintain sufficient potato\nquality, be sure to follow\nall the proper procedures."
+],
+"p": 4
+},
+{
+"t": "Arch Fry Dispenser\n■Put next potato\nbag in the other\ndirection. Now\ncover the hopper.",
+"a": [
+"■When putting potatoes into the\nhopper, put each bag in from\nopposite directions.\n■Fold up bags with leftover\npotatoes and put them back in\nthe freezer. Discard empty bags."
+],
+"p": 5
+},
+{
+"t": "Arch Fry Dispenser\n■Set the amount to put in\nthe basket.",
+"a": [
+"■Adjust the load select switch\nto the required potato amount."
+]
+},
+{
+"t": "Arch Fry Dispenser\n■Set the basket on the upper\nguide. The potatoes will be\nbasketed in preset intervals.",
+"a": [
+"■Remove extra cooked potatoes\nfrom the basket.\n■Do not use baskets which have\nloose or damaged wires."
+]
+}
+]
+},
+{
+"title": "②Basketing (Manual)",
+"sub": "4 pages total",
+"pages": [
+{
+"t": "Manual Basketing\n■Put the tray on the prep\ntable and line up four\nbaskets.",
+"a": [
+"■Remove extra cooked potatoes\nfrom the basket.\n■Do not use baskets which have\nloose or damaged wires."
+]
+},
+{
+"t": "Manual Basketing\n■Take out the\npotatoes. Open\nthe top of the\nbag.",
+"a": [
+"■Handle frozen potatoes with\ncare as they break easily.\n■Potatoes are kept in the\npotato freezer. Only take\nout the amount you need\nand only when you need it.",
+"■Do not re-freeze thawed\npotatoes.\n■If there are thawed potatoes\nleft at closing, discard them.\n■Potatoes with ice crystals\nare also waste."
+],
+"p": 3
+},
+{
+"t": "Manual Basketing\n■When basketing\nthe potatoes, do\nbatches of two.\nMove from left\nto right.",
+"a": [
+"■Divide the potatoes evenly into\nall the baskets.\n■Potatoes are fragile, so be\ncareful and don't shake the bag.\n■When pouring the potatoes, use\nyour hands to gently move them.",
+"■During low volume, use six\nbaskets per one bag.\n■During normal and peak times,\nuse four baskets per one bag.\n■Potatoes that fall into the\nspecial tray go into the basket."
+],
+"p": 6
+},
+{
+"t": "Manual Basketing\n■Hang up baskets\non the fry rack\nin the order \nshown here.",
+"a": [
+"■Follow the proper procedures\nwhen handling potatoes to keep\nthem in the best quality.\n■Fold up bags with leftover\npotatoes and put them back in\nthe freezer. Discard empty bags."
+],
+"p": 7
+}
+]
+},
+{
+"title": "③Cooking (French Fries)",
+"sub": "17 pages total",
+"pages": [
+{
+"t": "If using Arch Fry Dispenser...\n■From the near\nside of the fry\ndispenser, take\nout the basket.",
+"p": 8
+},
+{
+"t": "If using the fry rack...\n■Take out the\nbasket on the\nnear side of the\nfrier from the\nbottom.",
+"p": 9
+},
+{
+"t": "Cooking French Fries\n■If the bagging\nstation is on the\nright, put in the\nbaskets in the\norder shown.",
+"a": [
+"■Alternate baskets in the vat to\nkeep the oil temperature at the\ncorrect temperature for cooking.\n■Wait at least 30s between baskets\nwhen putting them into the vat."
+],
+"p": 10
+},
+{
+"t": "Cooking French Fries\n■Put the basket\nin the vat and\nset the timer.",
+"p": 11
+},
+{
+"t": "Cooking French Fries\n■When the timer\nrings (after\n30s), lift the\nbasket and\nshake 3-4 times.",
+"a": [
+"■By shaking the potatoes, you\nwill prevent them from sticking\ntogether and they will fry\nmore evenly.",
+"■Use the flat side of the scoop\nto move the fries in the bagging\ntray to the side of the fry\nribbon."
+],
+"f": "From setting fries down...\n～\n...To shaking the basket",
+"id": "000304",
+"p": 12
+},
+{
+"t": "Cooking French Fries\n■When timer rings\nturn it off. Take\nthe basket from\noil and turn off\noil for 5-10s.",
+"a": [
+"■Shake the basket gently over\nthe vat. Don't slam it.\n■Check the colour. They need to\nbe golden brown."
+],
+"p": 13
+},
+{
+"t": "Cooking French Fries\n■After the oil has drained\nfully, set the HT-Timer.",
+"a": [
+"■Check the appearance of the food\nand then press the holding timer."
+]
+},
+{
+"t": "Cooking French Fries\n■Now transfer the\npotatoes to the\nbagging tray.",
+"a": [
+"■Don't mix old and new potatoes."
+],
+"f": "From removing the basket...\n～\n...To transferring the fries",
+"id": "000307",
+"p": 14
+},
+{
+"t": "Cooking French Fries\n■Put baskets\nback on top of\nvat and let oil\ndrop down.",
+"a": [
+"■Put the empty basket on top of\nthe vat so that the leftover oil\nwill drop in it instead of on the\nfloor.\n■Return the drained basket to\nthe rack."
+],
+"p": 15
+},
+{
+"t": "Cooking French Fries\n■Sprinkle salt\nimmediately\nand mix it all\ntogether.",
+"a": [
+"■Sprinkle the salt in a triple\narch with the salt shaker. \n■If any gets into the vat, the\noil will deteriorate. So, keep\nit separate from the oil.",
+"■After sprinkling the salt,\nuse the bagging scoop to stir\nthe potatoes. Be careful not\nto break any!"
+],
+"p": 16
+},
+{
+"t": "Cooking French Fries\n■In one hand, hold the bagging\nscoop. In the other hand,\nhold the fry bag or box.",
+"a": [
+"■Bag only when necessary during\nlow volume times.\n■Don't store in fry ribbons, use\nbagging trays instead.",
+"■During normal and peak times,\nput L, M and S sizes on the \nfry ribbons.\n■Leave the front two rows of\nthe fry ribbon open."
+]
+},
+{
+"t": "Cooking French Fries\n■Put the narrow end of the\nscoop into the bag. Hold\nthe sides of the fry box\nand push the bottom to\nopen it."
+},
+{
+"t": "(For Fry Bags)\n■Hold the scoop\nand bag with one\nhand.",
+"a": [
+"■Grab the handle of the scoop with\nyour thumb and index finger. Hold\nthe back of the fry bag with your\nother fingers and support the\nscoop."
+],
+"p": 17
+},
+{
+"t": "(For Fry Bags)\n■Tilt the scoop\nfrom side to side\nto align the fries\nvertically and\nput them into\nthe bag.",
+"a": [
+"■Don't force the potatoes\ninto the bag."
+],
+"p": 18
+},
+{
+"t": "(For Fry Boxes)\n■Hold the scoop\nand box in\nseparate hands.\nBe careful not\nto crush the\nbox.",
+"p": 19
+},
+{
+"t": "Cooking French Fries\n■Put the bagged fries\nonto the fry rack.",
+"f": "French Fries (M-Size)\nBagging",
+"id": "000315",
+"p": 20
+},
+{
+"t": "Cooking French Fries\n■Serve within 7 minutes.",
+"a": [
+"■When potatoes have passed \ntheir holding time, throw\nthem out immediately."
+]
+}
+]
+},
+{
+"title": "④Sales Cooking",
+"sub": "6 pages total",
+"pages": [
+{
+"t": "Low Volume Sales\n■Put Basket 1 in\nthe cooking oil.",
+"a": [
+"■Here, we assume that the\nbagging station is on the right.\n■Use Low Volume Production when\nthe store is not busy."
+],
+"p": 21
+},
+{
+"t": "Low Volume Sales\n■When the timer\nrings, pull up\nthe basket to\nturn off the oil\nand press the HT\ntimer.",
+"a": [
+"■Cut the oil for 5s - 10s."
+],
+"p": 13
+},
+{
+"t": "Low Volume Sales\n■After putting in\nBasket 2, take\nBasket 1 to the\nbagging tray.",
+"a": [
+"■During low volume, bag only\nas needed.\n■Don't store in fry ribbons,\nuse bagging trays."
+],
+"p": 22
+},
+{
+"t": "Peak Time\n■Put in Basket 1.\nAfter 30s, lift\nit up and shake\nit. Then put in\nBasket 2.",
+"a": [
+"■Use High Volume Production\nwhen the store is busy."
+],
+"p": 23
+},
+{
+"t": "Peak Time\n■Put Basket 3 in\n30s after Basket\n2 and Basket 4\n30s after Basket\n3.",
+"p": 24
+},
+{
+"t": "Peak Time\n■When the timer\nrings, pull out\nthe baskets in\norder from 1.",
+"a": [
+"■After pulling out the basket,\nturn off the oil for 5s - 10s\nand press the HT timer.\n■Transfer food to a bagging\ntray, sprinkle the salt, mix,\nand then put in a bag or box.",
+"■Repeat this cycle until peak\ntime is over."
+],
+"p": 24
+}
+]
+},
+{
+"title": "Getting Ready (Hashbrowns)",
+"sub": "3 pages total",
+"pages": [
+{
+"t": "Customers Want...\n■Hot & Fresh\n■Crispy Outside\n■Golden Brown",
+"p": 25
+},
+{
+"t": "Frier\n■Temperature:\n182°C/360°F\n■Time: 2m 45s ± 5s",
+"a": [
+"Notes\n■Frying oil is very hot!\n■Be sure that you have enough\nbags.\n■Check that the cooking oil is\nup to the specified line."
+]
+},
+{
+"t": "Washed Your Hands?\n■Use McDonald's\nhand soap. Wash\nproperly. Dry with\na paper towel.",
+"a": [
+"■At least once per hour, wash\nyour hands."
+],
+"p": 2
+}
+]
+},
+{
+"title": "⑤Cooking (Hashbrowns)",
+"sub": "7 pages total",
+"pages": [
+{
+"t": "Making Hashbrowns\n■Put hashbrowns in\nbaskets as shown\n(assuming bagging\nstation is to the\nright).",
+"a": [
+"■Basket hashbrowns away from\nthe oil so that crumbs do not\nfall in.",
+"■Put wire guards on baskets.\n■Up to eight hashbrowns can\nbe put into the basket at a\ntime, one for each slot."
+],
+"p": 26
+},
+{
+"t": "Making Hashbrowns\n■Put the basket in the oil and\nstart the timer.",
+"a": [
+"■When putting a basket in the\nsame vat as another, wait at\nleast 30s before putting it in."
+]
+},
+{
+"t": "Making Hashbrowns\n■When timer rings,\nremove basket from\noil. Turn off oil\nand wait for\n5-10s.",
+"a": [
+"■Shake the basket carefully\nover the vat. Don't slam it."
+],
+"p": 27
+},
+{
+"t": "Making Hashbrowns\n■After draining the oil, push the\nHT timer.",
+"a": [
+"■Check the product's appearance,\nthen press the holding timer."
+]
+},
+{
+"t": "Making Hashbrowns\n■Transfer to the bagging tray.\nEmpty baskets go over the vat.",
+"a": [
+"■Tilt the basket sideways and \ntransfer to the bagging tray.\n■Don't mix old and new items.",
+"■Use tongs to remove it from\nthe basket if necessary.\n■Put empty baskets on top of\nthe vat so that the leftover\noil will drop into it and \nnot get on the floor."
+],
+"f": "Setting The Basket Down\n～\nAnd Removing It Again",
+"id": "000604"
+},
+{
+"t": "Making Hashbrowns\n■Package the hashbrowns however\nyou need to.",
+"a": [
+"■During low volume, package\nonly as needed.\n■Don't store in fry ribbons,\nuse bagging trays.",
+"■Use the tongs to open the\nbag and put in the hashbrown.\n■During peak time, place the\npackaged hashbrowns from\nfront to back, right to left."
+],
+"f": "Bagging Hashbrowns",
+"id": "000605"
+},
+{
+"t": "Making Hashbrowns\n■Serve within 10m.",
+"a": [
+"■Obey the first-in first-out\nrule.\n■If the hashbrowns pass their\nholding time, throw them out\nright away."
+]
+}
+]
+},
+{
+"title": "⑥Maintenance",
+"sub": "14 pages total",
+"pages": [
+{
+"t": "Safety\n■This station has\nhot oil. Use your\ngloves and be\nvery careful.",
+"a": [
+"To Prevent Burns\n■Wear the special gloves, apron,\nand face shield when handling\noil.\n■Don't touch hot oil or drop\nthings in it too forcefully.",
+"To Prevent Fires\n■Put the oil in the vat before\nstarting the frier.\n■Calibrate the fried and check\nthe high limit switch.",
+"To Prevent Fires\n■Make sure the exhaust fan is\non before using the frier.\n■Make sure to clean the grease\npan in the frier duct."
+],
+"p": 28
+},
+{
+"t": "The Six Enemies of Oil\n1. Carbon Build-Up   2. Air\n3. Salt   4. Heat   5. Cleaner\n6. Water",
+"a": [
+"■The six enemies of oil will\nshorten the lifespan of the\ncooking oil.\n■When the oil degrades, it\nlowers the quality."
+]
+},
+{
+"t": "Oil Care\n■Practice how to skim the oil\nand how to replenish it to\nthe levels needed.",
+"a": [
+"■If carbon build-up is left in\nthe vat, the oil will decay and\nwill need to be replaced more\noften, increasing store costs.",
+"■Cover the vat when not using it,\nsuch as during low volume.\n■Use a dry wipe to clean the\nvat area."
+]
+},
+{
+"t": "Oil Care\n■When oil levels drop below the\nreplenishment line, add more.\n■Always keep the oil level at\nthe replenishment line.",
+"a": [
+"■If there is too little oil,\nthe product will not be fully\ncovered and will not be fried\ncorrectly.\n■If there is too much oil, the\nproduct won't be fully cooked."
+]
+},
+{
+"t": "Caution!\n■When refilling the oil, slide it\nover the edge of the vat so it \ndoesn't splash and burn you."
+},
+{
+"t": "Cleanliness\n■Do you know why it's important\nto keep the frying station clean?",
+"a": [
+"■The fry station is the most\nvisible place in the store, so\nit's important to keep it clean."
+]
+},
+{
+"t": "Cleanliness\n■Use a dry wipe to clean mirrors,\nglass panels, and ribbons.",
+"a": [
+"■Don't use cleaning utensils in\nthe food prep area. If the\npackaging area is not clean, the\nfood quality will go down."
+]
+},
+{
+"t": "Cleanliness\n■Use a dry wipe to clean spilled\nsalt or oil from the bagging\ntrays and fry ribbons.",
+"a": [
+"■Spilling oil or salt will make\nthe potatoes too sticky or too\nsalty."
+]
+},
+{
+"t": "Floor Cleaning\n■If a potato falls on the floor,\npick it up with a pair of tongs.",
+"a": [
+"■Wash your hands after cleaning."
+]
+},
+{
+"t": "Floor Cleaning\n■Sweep the floor. Remove your\napron when cleaning and wash\nyour hands afterwards.",
+"a": [
+"■If oil spills, mop or wipe it\nup immediately. This way, you\ncan prevent slipping and fire\nhazards."
+]
+},
+{
+"t": "Material Checklist\n■Skimmer\n■Dry Wiper\n■Replenishment Oil\n■Hashbrown Tongs\n■Hashbrown Bags",
+"a": [
+"■Consult with your manager about\nhandling stock at your store."
+]
+},
+{
+"t": "Material Checklist\n■Bagging Scoop\n■Salt\n■Salt Tin\n■Fry Bags & Boxes",
+"a": [
+"■During peak time, do not leave\nyour post. Let production team\nmembers know if your stock needs\nto be replenished.\n■Running out of ingredients will\nhinder food production."
+]
+},
+{
+"t": "Material Checklist\n■What is the \nfirst-in, first-\nout rule?",
+"a": [
+"■Take out the product that you\nstocked first."
+],
+"p": 29
+},
+{
+"t": "Caution!\n■Be careful when handling the\noil cans!",
+"a": [
+"■Use both arms and bend your\nknees when lifting.\n■When lifting, don't raise\nyour back."
+]
+}
+]
+}
+]
+},
+{
+"name": "Lot & Lobby",
+"items": [
+{
+"title": "Getting Ready",
+"sub": "2 Pages",
+"pages": [
+{
+"t": "Checklist\n■A Neat Uniform\n■Clean Shoes",
+"a": [
+"■Wear your name tag\n■Wear your cap & visor\n■Tie back long hair\n■Wear a clean uniform"
+]
+},
+{
+"t": "Washed Your Hands?\n■Use McDonald's\nhand soap. Wash\nproperly. Dry with\na paper towel.",
+"a": [
+"■At least once per hour, wash\nyour hands."
+],
+"p": 2
+}
+]
+},
+{
+"title": "①Cleaning Store",
+"sub": "8 Pages",
+"pages": [
+{
+"t": "Courtesy to Customers\n■Try your best to find what\nthe customer needs.",
+"a": [
+"■If a customer forgets their\nnapkin, bring them one.\n■Hold the door open for the\ncustomers.",
+"■Spilled drinks are replaced for\nfree.\n■If a customer is unsatisfied,\nreplace the order and apologise.\n■If a customer has a lot of food,\nhelp them carry it."
+]
+},
+{
+"t": "Courtesy to Customers\n■The prices of the food are\ncreated with consideration\nfor the customer."
+},
+{
+"t": "Cleaning the Store\n■For details on the\ncleaning tools, \nrefer to the \"C&S\nGuide\".",
+"p": 30
+},
+{
+"t": "Cleaning the Store\n■Check the trash can in the\ntray bin and compress or\nempty it if needed.",
+"a": [
+"■The tray bin is checked every\n30m. Check it every 15m during\npeak time.\n■Wipe off any spilled food or\ndrink off of the top and the\ndoor of the tray bin.",
+"■Clean up food and drink spills\non the tray bin.\n■Compress the trash in the tray\nbin when necessary.\n■Replace the pack liner before\nit overflows.",
+"■Make sure the pack liner is\ninvisible from the tray bin.\n■Change the tray bins every\nday and wipe with clean,\nsterile washcloths."
+]
+},
+{
+"t": "Cleaning the Store\n■When you mop the floor, put\nthe wet floor sign out to let\ncustomers know to be careful.",
+"a": [
+"■Sweep before mopping. Don't\nleave any corners unchecked\nor anything unswept.\n■Clean partially during peak time\nand stay 1.5m/5ft away from the\ncustomers while doing so.",
+"■Fill a clean mop bucket with\nthe McDonald's floor cleaner\nand hot water.\n■Mop the floors 15m before\npeak time to allow the floors\nto dry first.",
+"■Mop each section. Clean each\n3m x 3m/10ft x 10ft section\nin a figure-eight pattern.\n■Place the \"wet-floor\" signs\naround mopped areas until\nthey are fully dry.",
+"■Use separate mops for the\nlobby and the kitchen. This\nprevents grease from the\ngrilling area from getting\ninto the lobby."
+]
+},
+{
+"t": "Cleaning the Store\n■Stock up the napkins and the\nashtrays.",
+"a": [
+"■Stock the ashtrays.\n■Refill the napkin dispenser.",
+"■Return newspapers left in the\nseating area to where they\nbelong. Make sure it is up-to-\ndate."
+]
+},
+{
+"t": "Cleaning the Store\n■Clean up the seats.",
+"a": [
+"■Clear all trays and remove any\ntrash from the tables.\n■Return used trays to the counter\nand wipe with the (pink) counter\ncloth. Wash, rinse and sanitise\nin the sink once a day.",
+"■Use a clean, pink counter cloth\nto wipe the tables and the trays\nof the high chairs.\n■Remove dust and grease from\nphotos, dividers and other\nupholstery.",
+"■Use a clean, green counter\ncloth to wipe the seats of\nthe upholstery and chairs.\n■Always use a clean counter\ncloth. Get a new one if you\nneed to.",
+"■If there is a smoking area,\nclean up any ashes around it.\nMake sure that there is water\ninside too."
+]
+},
+{
+"t": "Cleaning Windows & Doors\n■For details on\ncleaning the doors\nand windows, refer\nto the \"C&S Guide\".",
+"p": 30
+}
+]
+},
+{
+"title": "②Cleaning Bathroom",
+"sub": "6 Pages",
+"pages": [
+{
+"t": "Cleaning Procedures\n■Clean the bathrooms every 30m.",
+"a": [
+"■Clean and sterilise toilets,\nurinals and changing tables.\n■Use McDonald's restroom\ncleaner and disposable cloth\nto clean toilets.",
+"■Clean every 15m during peak\ntime."
+]
+},
+{
+"t": "Cleaning Procedures\n■Use disposable gloves when\ncleaning.",
+"a": [
+"■Use the special tools to\nclean the toilets.\n■Use disposable cloth, such\nas toilet paper."
+]
+},
+{
+"t": "Cleaning Procedures\n■Clean around the\nmirrors and sinks.",
+"p": 31
+},
+{
+"t": "Cleaning Procedures\n■Clean the walls, partitions,\ndoors and equipment."
+},
+{
+"t": "Cleaning Procedures\n■Clean the toilets\n(big, small and\nthe tanks).",
+"p": 32
+},
+{
+"t": "Cleaning Procedures\n■Clean the floors and doors\nto eliminate odours.",
+"a": [
+"■Remove odours with the\nMcDonald's restroom cleaner.\n■For more detailed cleaning\nprocedures, refer to the\n\"C&S Guide\"."
+]
+}
+]
+},
+{
+"title": "③Cleaning Outside",
+"sub": "6 Pages",
+"pages": [
+{
+"t": "Cleaning Point\n■Check the trash can in the\ntray bin and compress or\nempty it if needed.",
+"a": [
+"■Check the tray bin every 30m\nand compress if needed.\n■Replace pack liners before\nthey overflow.",
+"■Wipe off leftovers and spilled\nfood from the edges of the\ntray bin lid."
+]
+},
+{
+"t": "Cleaning Point\n■Pick up any rubbish that\nyou see on the ground. Sweep\ndust and small debris with\na broom and dustpan.",
+"a": [
+"■Clean small trash items, such\nas straws, cigarette butts or\npapers with the broom."
+]
+},
+{
+"t": "Cleaning Point\n■Clean up any food spills.",
+"a": [
+"■Use hot water to wash away\nany food spills."
+]
+},
+{
+"t": "Cleaning Point\n■Mop the ledges.",
+"a": [
+"■Mop the ledges regularly."
+]
+},
+{
+"t": "Cleaning Point\n■Put the garbage into the\ndumpster.",
+"a": [
+"■Don't drag the trash bags\nwhen taking it to the dumpster.\n■Don't leave the trash bags\nvisible in the car park area.",
+"■Keep the gate to the dumpster\narea closed and clean. Don't\nthrow bags through the gate.\n■Wash your hands after you\ncome back from the dumpster."
+]
+},
+{
+"t": "Cleaning Point\n■Shovel the snow if there\nis any.",
+"a": [
+"■Use salt and a shovel to\nremove ice and snow from\nthe sidewalks when needed."
+]
+}
+]
+},
+{
+"title": "④Cleaning PlayPlace",
+"sub": "3 Pages",
+"pages": [
+{
+"t": "Cleaning the PlayPlace\n■Inspect the play area.\n■Make sure that it is clean.",
+"a": [
+"■Inspect the PlayPlace often\nthroughout the day.\n■Check for food spills, trash\nand overall area cleanliness."
+]
+},
+{
+"t": "Cleaning the PlayPlace\n■Check the trash can in the\ntray bin and compress or\nempty it if needed.",
+"a": [
+"■Empty and clean the tray bins\nand insert new pack liners."
+]
+},
+{
+"t": "Cleaning the PlayPlace\n■Close the area while you\nare cleaning if needed.",
+"a": [
+"■In order to troubleshoot, you\ncan lock entrances if needed.\n■PlayPlace may be set up in\nthe store."
+]
+}
+]
+}
+]
+},
+{
+"name": "Food Safety",
+"items": [
+{
+"title": "Getting Ready",
+"sub": "2 Pages",
+"pages": [
+{
+"t": "Checklist\n■A Neat Uniform\n■Clean Shoes",
+"a": [
+"■Wear your name tag\n■Wear your cap & visor\n■Tie back long hair\n■Wear a clean uniform"
+]
+},
+{
+"t": "Washed Your Hands?\n■Use McDonald's\nhand soap. Wash\nproperly. Dry with\na paper towel.",
+"a": [
+"■At least once per hour, wash\nyour hands."
+],
+"p": 2
+}
+]
+},
+{
+"title": "①Micro-Organisms",
+"sub": "6 Pages",
+"pages": [
+{
+"t": "Food Safety\n■How you handle the\nfood affects the\nquality and the\nsafety.",
+"a": [
+"■Handling food improperly results\nin poor customer satisfaction and\ntherefore hurts sales."
+],
+"p": 33
+},
+{
+"t": "Food Safety\n■McDonald's uses procedures\nfrom the HACCP to ensure\nfood safety.\n■HACCP is Hazard Analysis\nand Critical Control Points.",
+"a": [
+"■Conducting effective food safety\nchecks ensures that we serve food\nthat is free from bacteria, viruses\nor other harmful substances."
+]
+},
+{
+"t": "Food Safety\n■What causes food safety to\nbe compromised?",
+"a": [
+"■Harmful bacteria & viruses\n■Chemicals (when cleaning\nsupplies are used improperly)\n■Foreign materials like glass\nor metal"
+]
+},
+{
+"t": "Bacteria\n■Bacteria are micro-organisms\nthat are everywhere in food,\nwater, in the air and even in\nyour own body.",
+"a": [
+"■Although not all bacteria are\nharmful, some can cause food\npoisoning."
+]
+},
+{
+"t": "Bacteria\n■What actions are taken to\nprevent and remove harmful\nbacteria from adhering to\nfood?",
+"a": [
+"■Wash hands correctly\n■Use disinfectants\n■Handle raw food properly"
+]
+},
+{
+"t": "Three Prevention Principles\n■Keep area clean\n■Keep food cool\n■Kill Bacteria",
+"p": 34
+}
+]
+},
+{
+"title": "②Food Storage Temperature",
+"sub": "5 Pages",
+"pages": [
+{
+"t": "Food Storage Temperature\n■Bacteria breed in raw foods that\nare not stored at the proper\ntemperature and in foods that\nhave been thrown out.",
+"a": [
+"■Make sure to follow the correct\nprocedures regarding food prep\nand storage.",
+"■Store cold products at low\ntemperatures and warm products\nat high temperatures to prevent\nthe growth of bacteria.",
+"■The hot holding temperature is\nthe internal temperature of raw\nfood stored in the UHC or the\nnugget holding cabinets."
+]
+},
+{
+"t": "Heat Kills Bacteria\n■Eggs: 74°C/165°F\n■1/10th Patty: 69°C/156°F",
+"a": [
+"■Properly cooking raw ingredients\nsuch as 1/10th patties and\nshelled eggs will kill harmful\nbacteria."
+]
+},
+{
+"t": "Heat Kills Bacteria\n■Storing raw ingredients, such\nas meat, eggs or vegetables,\nat temperatures in the danger\nzone (4-60°C/39-140°F) can\ncause rapid bacterial growth.",
+"a": [
+"■Holding cabinet temperature is\n60°C/140°F.\n■Abide by the secondary shelf\nlife of each product."
+]
+},
+{
+"t": "Refrigeration Slows Growth\n■Keep refrigerated items\nbelow 4°C/39°F."
+},
+{
+"t": "Bacteria Don't Grow If Frozen\n■Keep frozen items at or\nbelow -18°C/0°F."
+}
+]
+},
+{
+"title": "③Basic Hygiene",
+"sub": "5 Pages",
+"pages": [
+{
+"t": "Five Hygiene Tips: ①\n■Call in if you are sick and\ndo not come in. Sickness\nincludes cold, diarrhea,\nnausea and other symptoms of\ninfectious illness.",
+"a": [
+"■The risk of spreading germs to\nother people and food is high."
+]
+},
+{
+"t": "Five Hygiene Tips: ②\n■If you are already at work\nand you feel unwell, let\nyour manager know.",
+"a": [
+"■Inform your manager right away,\nas the risk of spreading germs\nto food or other people is high."
+]
+},
+{
+"t": "Five Hygiene Tips: ③\n■Do not touch food if your\nhands have cuts, scratches\nor open wounds.",
+"a": [
+"■Cuts and scratches can foster\nthe growth of bacteria, which\ncan transfer to food and cause\nfood poisoning."
+]
+},
+{
+"t": "Five Hygiene Tips: ④\n■Keep your nails trimmed.",
+"a": [
+"■If your nails are too long, it\nwill be difficult to clean them\nproperly when washing your hands.\n■Bacteria can get under your nails\nand between your fingers where it\ncan then transfer itself to food."
+]
+},
+{
+"t": "Five Hygiene Tips: ⑤\n■Tie back long hair and keep\nit under your hat/visor.",
+"a": [
+"■If you don't tie back long hair,\nit could end up in the food.\n■An unkempt appearance may lower\ncustomer satisfaction."
+]
+}
+]
+},
+{
+"title": "④Hand Washing",
+"sub": "14 Pages",
+"pages": [
+{
+"t": "Hand Washing\n■Wash your hands\nwith McDonald's\nsoap before you\nstart working.",
+"a": [
+"■Bacteria and viruses can be\nremoved effectively by using\nhand soap and using the proper\nhand washing procedure."
+],
+"p": 35
+},
+{
+"t": "Hand Washing\n■If harmful bacteria or viruses\nare attached to your hands, the\ncontamination will transfer to\nsurfaces such as tables that\nyou touch with your hands.",
+"a": [
+"■Secondary contamination\n(cross contamination)\n■Food safety starts with\nclean hands."
+]
+},
+{
+"t": "Hand Washing\n■Wash your hands at least once\nan hour.",
+"a": [
+"■Washing your hands frequently\nand correctly allows for\nproper food handling and safe\nfood service."
+]
+},
+{
+"t": "Correct Hand-Washing Method\n1. Wear a visor/cap & apron\n2. Use clean clothes\n3. Wash up to your elbows"
+},
+{
+"t": "Correct Hand-Washing Method\n4. Use a moderate amount of\nsoap\n5. Scrub your hands\n6. Rinse them\n7. Dry with a paper towel"
+},
+{
+"t": "Hand Washing Step ①\n■Rub your palms\ntogether.",
+"p": 36
+},
+{
+"t": "Hand Washing Step ②\n■Interlace your\nfingers and rub\nbetween the\nfingers of both\nhands.",
+"p": 37
+},
+{
+"t": "Hand Washing Step ③\n■Rub the back of\none hand with the\npalm of the other.",
+"p": 38
+},
+{
+"t": "Hand Washing Step ④\n■Rub the backs of\nyour fingers with\nyour palms.",
+"p": 39
+},
+{
+"t": "Hand Washing Step ⑤\n■Wash your thumb\nwith the other\nhand and rub from\nthe base.",
+"a": [
+"■The packing hand's thumb rubs\nagainst the other hand's\nthumb."
+],
+"p": 40
+},
+{
+"t": "Hand Washing Step ⑥\n■Be sure to scrub\nunder your finger-\nnails.",
+"a": [
+"■Using a nail brush here\nis effective."
+],
+"p": 41
+},
+{
+"t": "Hand Washing Step ⑦\n■Carefully wash\nfrom your wrist\nto your elbow.",
+"a": [
+"■Rinse well with running water\nand wipe with paper towels.\n■Use an 18oz cup that is at\nleast 80 percent full and\nwipe for five seconds."
+],
+"p": 42
+},
+{
+"t": "When Do I Wash My Hands?\n■At least once an hour\n■After using the restroom and\nafter cleaning\n■Before starting work\n■Before touching food"
+},
+{
+"t": "When Do I Wash My Hands?\n■After a break\n■After touching garbage\n■After picking something off\nof the floor\n■After touching your face"
+}
+]
+},
+{
+"title": "⑤Prevention of Contamination",
+"sub": "10 Pages",
+"pages": [
+{
+"t": "Secondary Contamination\n■This happens when harmful\nmicro-organisms move from raw\nto cooked food.",
+"a": [
+"■Uncooked 1/10th patties, shelled\neggs and sausage patties can\nhave bacteria that cause food\npoisoning."
+]
+},
+{
+"t": "Secondary Contamination\n■This also occurs when harmful\nmicro-organisms move to food\nthat doesn't need to be\ncooked.",
+"a": [
+"■Bacteria from raw food can be\ntransferred from your hands,\nutensils, and the surfaces of\nequipment to other food."
+]
+},
+{
+"t": "Secondary Contamination\n■This picture\nshows how it\nhappens.",
+"a": [
+"■This occurs when a crew member\ntouches raw food, then touches\nequipment, and then another\ncrew member touches that same\nequipment and in turn touches\nother food."
+],
+"p": 43
+},
+{
+"t": "Secondary Contamination\n■Wipe your hands with wet wipes\nor wash your hands with soap\nimmediately after handling\nraw food."
+},
+{
+"t": "Chemical Contamination\n■If food is contaminated\nby chemicals, it makes\nit unsafe.",
+"a": [
+"■Keep food at least 15cm/6in\naway from the floor.\n■Follow the directions on the\ndetergent containers."
+]
+},
+{
+"t": "Chemical Contamination\n■Improper usage and storage\nof chemicals can cause food\ncontamination.",
+"a": [
+"■Store chemicals away from the\nfood areas in dedicated storage.\n■Chemicals must be labeled to\nprevent accidental misuse.\n■Do not use detergents other than\nthe ones provided."
+]
+},
+{
+"t": "Chemical Contamination\n■Don't use sprays\nother than the\nMcDonald's\nalcohol around\nfood,",
+"p": 44
+},
+{
+"t": "Foreign-Matter Contamination\n■It is very dangerous if metal\nor plastic piece get mixed in\nwith food.",
+"a": [
+"■If you find broken equipment\n(loose screws, broken baskets,\ncracks in plastic utensils, etc.)\nthen report it to your manager\nright away."
+]
+},
+{
+"t": "Foreign-Matter Contamination\n■Don't create a scenario\nwhere foreign materials can\nenter the food.",
+"a": [
+"■Wrap food before storing it.\n■Food cases do not go directly\non the floor.",
+"■Don't cut the edges of the\ncardboard boxes.\n■Cover the patties in the\ngrill-side freezer with vinyl."
+]
+},
+{
+"t": "What is Secondary Shelf Life?\n■This is the amount of time from\nwhen an ingredient is taken out\nof the freezer or refrigerator\nto when it is actually used.",
+"a": [
+"■Once you open a container of\nraw ingredients, they can only\nbe kept fresh for a limited\ntime.",
+"■Ingredients that are past\ntheir secondary shelf life are\nnot up to McDonald's safety\nand quality standards and must\nbe discarded."
+]
+}
+]
+}
+]
+},
+{
+"name": "Breakfast Stock",
+"items": [
+{
+"title": "Getting Ready",
+"sub": "8 Pages",
+"pages": [
+{
+"t": "Washed Your Hands?\n■Use McDonald's\nhand soap. Wash\nproperly. Dry with\na paper towel.",
+"a": [
+"■At least once an hour,\nwash your hands."
+],
+"p": 2
+},
+{
+"t": "Prepare Wet Wipes\n■Raw egg material left on the\nshell may be contaminated and\ncause food poisoning. Pay\nattention to food safety\nprocedures to prevent this.",
+"a": [
+"■Put antibacterial wet wipes at\nthe station and replace them\nat least once an hour. If they\nbecome dry or dirty, replace\nthem."
+]
+},
+{
+"t": "Temperature Settings\n■Egg Cooker\n132°C-138°C/270°F-280°F",
+"a": [
+"■If the temperature settings on\nthe equipment are wrong, the\nfood may be over- or undercooked.\n■Therefore, the temperature\nsetting on each device is very\nimportant."
+]
+},
+{
+"t": "Cooking Time Settings\n■Egg Cooker\nStandard: 2m\nExtended: 2m 30s",
+"a": [
+"■To set the cooking time, refer\nto the food safety checklist and\nuse the previous day's time as\na guide.",
+"■Consult your manager before you\nchange any time settings. They\nshould be checking cooking\ntemperatures and adjusting the\nsettings accordingly."
+]
+},
+{
+"t": "Stock Checking\n■Determine how much\nstock you need by\nusing the UHC chart.",
+"a": [
+"■Check the UHC chart for stock\nlevels of raw ingredients. UHC\ncharts are directly proportional\nto store sales.",
+"■The UHC chart shows the raw\ningredients that need to be\nprepared for each time period\nof sales (low, normal, peak).",
+"■Failure to follow the UHC\nchart guidelines will result\nin excess or deficient food\nsupplies, affecting the profit\nof the store."
+],
+"p": 45
+},
+{
+"t": "Food Safety\n■Prevent cross-contamination.",
+"a": [
+"■After breaking an egg, throw\nthe shell away right away. Put\nit into the pan on the side of\nthe egg cooker and never back\ninto the tray it was in before.",
+"■Cross-contamination may happen\nif the raw egg on the shell\ngets stuck to an uncracked egg."
+]
+},
+{
+"t": "Using the Spatula\n■The yellow Hutzler\nspatula is only for\nraw eggs. It has\nits own square pot\nto keep it separate.",
+"a": [
+"■Use the yellow Hutzler spatula\nto beat the eggs.\n■Use the egg turner when cooking\nCanadian bacon and when removing\neggs from the pan.",
+"■Put the spatula in the special\nsquare pot when done and clean\nit every four hours.",
+"■To help prevent secondary\ncontamination, press the tip\nof the spatula against a hot\nplate to sterilise it."
+],
+"p": 46
+},
+{
+"t": "Hot Holding\n■Store the eggs so\nthat the internal\ntemperature is at\nleast 60°C/140°F.",
+"a": [
+"■Harmful bacteria cannot grow\nat temperatures above 60°C/\n140°F, which helps to make\nfood safer."
+],
+"p": 47
+}
+]
+},
+{
+"title": "①Eggs",
+"sub": "11 Pages",
+"pages": [
+{
+"t": "Customer's Expectations\n■Correctly Cooked\n■Holds its shape\n■Warm & Moist",
+"p": 48
+},
+{
+"t": "Egg Cooker Temp. & Time\n■132°C-138°C/\n270°F-280°F\n■Standard: 2m\n■Extended:\n2m 30s",
+"a": [
+"■Make sure the eggs are at\nroom temperature.\n■Put lukewarm water in the\negg pot."
+],
+"p": 49
+},
+{
+"t": "Cooking\n■Spray the cooking\noil onto the egg\ncooker.",
+"a": [
+"■Spray oil 2-3 times on each\negg ring at a height of \n10 cm/4 in."
+],
+"p": 50
+},
+{
+"t": "Cooking\n■Crack the eggs\none by one into\nthe centre of\neach ring.",
+"a": [
+"■Crack the egg on a flat surface\nand break it in the centre ring\nof the hot plate.\n■Discard egg shells in pan by\nside of egg cooker and don't let\nany pieces get into eggs.",
+"■If there are egg shell pieces,\nremove them with the sterilised\ntweezers.\n■If the shelled egg changes\ncolour or is otherwise abnormal,\nthrow it out."
+],
+"p": 51
+},
+{
+"t": "Cooking\n■Wipe your hands with\nantibacterial wet\nwipes to prevent\ncross-contamination.",
+"p": 52
+},
+{
+"t": "Cooking\n■Twist the egg\nyolk with the\nyellow Hutzler\nspatula as\nshown.",
+"a": [
+"■Handle eggs with the yellow\nHutzler spatula. Do not use\nother spatulas to prevent\ncross-contamination.",
+"■Put the tip of the spatula\nonto each egg yolk and twist\nit 180° to even it out."
+],
+"p": 53
+},
+{
+"t": "Cooking\n■Cover the egg rings\nand set the timer\nwhile pouring room\ntemperature water\ninto the funnel.",
+"a": [
+"■If the water you use is not\nhot enough, there won't be\nenough steam and the eggs\nwill be poorly cooked."
+],
+"f": "Breaking Eggs\n～\nAdd Hot Water",
+"id": "030106",
+"p": 54
+},
+{
+"t": "Cooking\n■Prepare a UHC tray\nwith a clean liner.",
+"a": [
+"■Always use clean trays and\nliners.\n■Using liners maintains warm\ntemperatures and prevents\nsecondary contamination."
+],
+"p": 55
+},
+{
+"t": "Cooking\n■Remove the eggs\nfrom the egg\ncooker.",
+"a": [
+"■Stop when the buzzer sounds\nfor the second time. Then,\nopen the cover and egg rings\nin order right away.",
+"■Remove using the egg turner\nand place on the UHC tray.\n■You can place up to 18 eggs\non the UHC tray (3 columns,\n6 rows).",
+"■Be sure to heat the egg until\nthe yolk is gel-like and does\nnot flow.\n■The eggs will be moist, but\nyou should heat them until\nthere are no soft parts left.",
+"■Prepare the eggs so that the\nedges don't break and it \ndoesn't move around."
+],
+"f": "Open Egg Cooker Lid\n～\nRemoving It",
+"id": "030108",
+"p": 56
+},
+{
+"t": "Cooking\n■Put the tray in the UHC\nand press the timer.",
+"a": [
+"■Store the tray in the UHC's\ndesignated slot and press the\ntimer.\n■The holding time is 20m.\n■UHC temperature is 79°C/174°F."
+]
+},
+{
+"t": "Cooking\n■Clean and put away the egg\ncooker.",
+"a": [
+"■Clean the egg equipment, UHC\ntray and utensils at least\nonce every four hours."
+]
+}
+]
+},
+{
+"title": "②English Muffins",
+"sub": "10 Pages",
+"pages": [
+{
+"t": "Customer's Expectations\n■Mildly Uneven\n■Crispy Texture\n■Correctly Baked",
+"p": 48
+},
+{
+"t": "Muffin Toaster Settings\n■Cooking Time for 5 Pieces\n(Check Them Visually)\n■HEMT-12: 50s-55s\n■MT12: 85s-90s"
+},
+{
+"t": "Cooking\n■Peel the halves\nof the muffin\napart.",
+"a": [
+"■Hold the muffin with both hands\nand carefully use your thumb to\npry the halves apart.\n■Don't twist the muffin halves\nas that will tear it."
+],
+"p": 57
+},
+{
+"t": "Cooking\n■Arrange on the big spatula.",
+"a": [
+"■Place muffins with the cut end\nfacing up and the crown facing\nthe handle and the heel facing\nfirst."
+]
+},
+{
+"t": "Cooking\n■Put the big\nspatula into the\ntoaster.",
+"a": [
+"■Put the spatula with muffin on\ntop in the toaster and pull the\nlever to remove the spatula.\n■Store spatulas under the toaster."
+],
+"f": "Splitting The Muffins\n～\nToasting The Muffins",
+"id": "030204",
+"p": 58
+},
+{
+"t": "Cooking\n■Prepare a UHC tray\nwith a clean liner.",
+"a": [
+"■Always use clean trays and\nliners.\n■Using liners maintains warm\ntemperatures and prevents\nsecondary contamination."
+],
+"p": 55
+},
+{
+"t": "Cooking\n■Remove the muffins from the\ntoaster.",
+"a": [
+"■When the toaster buzzer rings,\npull the lever to stop it.",
+"■Put the spatula inside the\ntoaster to take out muffins.\n■Make sure that all of the\nmuffins have been cut into\nhalves and are all there."
+]
+},
+{
+"t": "Cooking\n■Spray the cooking\noil onto the\nEnglish muffins.",
+"a": [
+"■Spray cooking oil three times\nonto the toasted side of the\ncrown to give it a buttery\nflavour."
+],
+"p": 59
+},
+{
+"t": "Cooking\n■Store the\nmuffins in the\nUHC trays.",
+"a": [
+"■From the spatula to the UHC\ntray, put it in with the\ntoasted side of the heel up.",
+"■Next, place the crown on the heel\nwith the toasted side facing down\n(aligning the cut ends).\n■The maximum amount of that can\nbe arranged in the UHC tray is 5\n(1 column, 5 rows)."
+],
+"f": "Out Of The Toaster\n～\nArranging On UHC Tray",
+"id": "030208",
+"p": 60
+},
+{
+"t": "Cooking\n■Put it in the UHC and press\nthe timer.",
+"a": [
+"■Store tray in UHC's designated\nslot and press the timer.\n■The maximum holding time\nis 20m.\n■The UHC temperature is\n79°C/174°F.",
+"■Discard any remaining muffins\nafter the holding time or at\nthe end of the breakfast\nservice."
+]
+}
+]
+},
+{
+"title": "③Grill Cakes",
+"sub": "13 Pages",
+"pages": [
+{
+"t": "Customer's Expectation\n■Mildly Uneven\n■The outside is\nelastic and the\ninside is soft.",
+"p": 48
+},
+{
+"t": "Cooking\n■Start pre-Q-ing the griddle\ncakes while they are frozen.",
+"a": [
+"■After Q-ing, wait 8m for it to\ncool before assembling it in the\nMcGriddle.\n■The McGriddle's pre-Q-ing can be\nused for up to 3 servings (6 pcs) \nin the large Q-ing container.",
+"■You can run additional\npre-Q-ing during the breakfast\nservice as needed.\n■To maintain quality, don't\nrun Q-ing any more than the\nfull run size."
+]
+},
+{
+"t": "Cooking\n■Take out the amount of cakes\nthat you need from the\nfreezer.",
+"a": [
+"■At the end of the breakfast\nservice, return the bags in the\nfreezer to the walk-in one. Use\nthem first the next day."
+]
+},
+{
+"t": "Cooking\n■Put a Q-ing bun liner on the\nlarge Q-ing container and line\nup the griddle cake.",
+"a": [
+"■Arrange the griddle cakes one\nby one with the golden arch\nlogo on the bottom, then cover.\n■You can use the same liner for\nthe whole breakfast service,\nbut replace it if it breaks."
+]
+},
+{
+"t": "Cooking\n■Put the large Q-ing container\ninto the Q-ing oven."
+},
+{
+"t": "Cooking\n■When the buzzer rings, open the\ndoor and remove the griddle cakes\nfrom the Q-ing container with the\ntongs.",
+"a": [
+"■When you remove the griddle\ncake from the large Q-ing\ncontainer, handle with care so\nthat the Q-ing bun liner does\nnot stick to the griddle cake.",
+"■Replace the Q-ing bun liner if\nit gets ripped."
+]
+},
+{
+"t": "Cooking\n■Transfer them to the de-\ncompression container/aluminium\ntray.\n■Use tongs to move the cakes\nand do not cover them.",
+"a": [
+"■The thawing contain/aluminium\ntray is only use for the\ngriddle and must be cleaned\nbefore every use.",
+"■For Thawing Container\n20 servings (40 pieces)\n2 columns 20 rows\n■For Aluminium Tray\n18 servings (36 pieces)\n2 columns 18 rows",
+"■The thawing containers and\naluminium trays can get hot."
+]
+},
+{
+"t": "Cooking\n■Fold the UHC liner in half and\nwrite the holding time on it.\nThen, put it on the container\nwith the griddle cakes.",
+"a": [
+"■Enter the holding time 8m after\nthe last griddle cake was moved\nto the upper row. After three\nhours, enter the time after\n8m in the lower row.",
+"■Don't use pencils in the area\nto prevent contamination. Use\nballpoint pens instead."
+]
+},
+{
+"t": "Cooking\n■After you write down the holding\ntime, store it on the top shelf\nof the bunker or the under-shelf\nof the UHC to cool."
+},
+{
+"t": "Cooking\n■After the cooling time is done,\nput the cakes into a square pot\nwith a grid-iron using the\ntongs and don't cover them.",
+"a": [
+"■Maximum servings: 1/2 Pot\n24 servings (48 pieces)\n6 columns 8 rows\n■Maximum servings: 1/3 Pot\n12 servings (24 pieces)\n6 columns 4 rows"
+]
+},
+{
+"t": "Important Point\n■Move the UHC liner with the\nholding time on it to the\nsquare pot with the cakes."
+},
+{
+"t": "Important Point\n■If the UHC liner breaks, make a\nnew holding time liner."
+},
+{
+"t": "Important Point\n■It's no good to work directly\nfrom the thawing container/\naluminium tray.\n■Keep track of the holding time\nwritten in the container/tray."
+}
+]
+}
+]
+},
+{
+"name": "Breakfast Meat",
+"items": [
+{
+"title": "Getting Ready",
+"sub": "7 Pages",
+"pages": [
+{
+"t": "Customer's Expectations\n■Piping Hot\n■Juicy\n■Correctly Baked",
+"p": 61
+},
+{
+"t": "Caution!\n■Frozen sausage patties could\nbe contaminated with bacteria\nbecause they are not completely\ncooked.",
+"a": [
+"■To prevent secondary\ncontamination, make sure to\nhave proper food safety.",
+"■Put antibacterial wet wipes at\nthe grill-side freezer and\nreplace them at least once an\nhour. If they become dry or\ndirty, replace them."
+]
+},
+{
+"t": "Grill Temperature\n■Platen: 218°C/424°F\n■Grill: 177°C/351°F",
+"a": [
+"■If temperature settings on the\nequipment are wrong, the patties\nmay be over- or undercooked.\n■Therefore, the temperature\nsetting on the grill is very\nimportant."
+]
+},
+{
+"t": "Cooking Time Settings\n■Sausage Patty: 82s",
+"a": [
+"■To set the cooking time, refer\nto the food safety checklist and\nuse the previous day's time as\na guide.",
+"■Consult your manager before you\nchange any time settings. They\nshould be checking cooking\ntemperatures and adjusting the\nsettings accordingly."
+]
+},
+{
+"t": "Changing Settings\n■You can adjust the settings\non the front grill panel.",
+"a": [
+"■The auto-gap clamshell grill\nautomatically sets the platen\ngap when a product is selected\non the control panel."
+]
+},
+{
+"t": "Washed Your Hands?\n■Use McDonald's\nhand soap. Wash\nproperly. Dry with\na paper towel.",
+"a": [
+"■At least once per hour, wash\nyour hands."
+],
+"p": 2
+},
+{
+"t": "Stock Checking\n■Determine how much\nstock you need by\nusing the UHC chart.",
+"a": [
+"■Check the UHC chart for stock\nlevels of raw ingredients. UHC\ncharts are directly proportional\nto store sales.",
+"■The UHC chart shows the raw\ningredients that need to be\nprepared for each time period\nof sales (low, normal, peak).",
+"■Failure to follow the UHC\nchart guidelines will result\nin excess or deficient food\nsupplies, affecting the profit\nof the store."
+],
+"p": 45
+}
+]
+},
+{
+"title": "①Sausage Patty (2-Platen)",
+"sub": "10 Pages",
+"pages": [
+{
+"t": "Grill Settings\n■Platen: 218°C/424°F\n■Grill: 177°C/351°F\n■Cooking Time:\nRoughly 82s\n(Sausage Patties)",
+"p": 61
+},
+{
+"t": "Getting Ready\n■Prepare wet\nwipes.\n■Ask a manager\nabout hygiene\nprocedures.",
+"p": 52
+},
+{
+"t": "Cooking\n■Open the platen\nand take out the\nsausage patties\nfrom the grill-\nside freezer.",
+"p": 62
+},
+{
+"t": "Cooking\n■Put the patties\non the grill from\nfront to back,\nleft to right.",
+"p": 63
+},
+{
+"t": "Cooking\n■Close the platen\nand wipe your\nhands with a wet\nwipe.",
+"p": 52
+},
+{
+"t": "Cooking\n■Prepare a UHC tray\nwith a clean liner.",
+"a": [
+"■Always use clean trays and\nliners.\n■Using liners maintains warm\ntemperatures and prevents\nsecondary contamination."
+],
+"p": 55
+},
+{
+"t": "Cooking\n■Remove 4 patties\nfrom front to back,\nleft to right, and\nput them onto the\nUHC tray.",
+"a": [
+"■The maximum time for removal\nis 18s.\n■The maximum number that can\nbe arranged on the UHC tray\nis 24 (4 columns and 6 rows).",
+"■Insert the spatula under the\npatty and hold it down with\nthe grey Hutzler spatula so\nthat it doesn't fall off.\n■Remove one layer at a time\nand stack four of them.",
+"■If the blade of the spatula\nis not sharp enough, the\npatties may break when you\nremove them. They will then\ndry out during holding.",
+"■Tilt the spatula to cut the\nmeat juices. Press the patties\nwith a grey Hutzler spatula,\nthen tranfser them to a UHC\ntray lined with a liner.",
+"■Do not put freshly baked\nsausage patties in the same\ntray as old sausage patties."
+],
+"p": 64
+},
+{
+"t": "Cooking\n■Put them in the\nUHC and push the\ntimer.",
+"a": [
+"■Store tray in UHC's designated\nslot and press the timer.\n■The maximum holding time is\n60m.\n■The temperature of the UHC\nis 79°C/174°F.",
+"■When the UHC timer rings and\n\"00\" is displayed, discard the\nsausage patties. Don't reset the\ntimer afterwards. This ensures\nthe highest quality product."
+],
+"p": 65
+},
+{
+"t": "Cooking\n■Store the patties\nso that the\ntemperature is at\nleast 60°C/140°F.",
+"a": [
+"■Harmful bacteria cannot grow\nat temperatures above 60°C/\n140°F, which helps to make\nfood safer."
+],
+"p": 47
+},
+{
+"t": "Cooking\n■After you clean\nthe grill and push\nthe standby switch,\nwipe your hands\nwith a wet wipe.",
+"a": [
+"■To prevent cross-contamination,\nwipe your hands with a wet wipe\nafter pushing the standby switch."
+],
+"p": 52
+}
+]
+},
+{
+"title": "②Sausage Patty (3-Platen)",
+"sub": "10 Pages",
+"pages": [
+{
+"t": "Grill Settings\n■Platen: 218°C/424°F\n■Grill: 177°C/351°F\n■Cooking Time:\nRoughly 82s\n(Sausage Patties)",
+"p": 61
+},
+{
+"t": "Getting Ready\n■Prepare wet\nwipes.\n■Ask a manager\nabout hygiene\nprocedures.",
+"p": 52
+},
+{
+"t": "Cooking\n■Open the platen\nand take out the\nsausage patties\nfrom the grill-\nside freezer.",
+"p": 66
+},
+{
+"t": "Cooking\n■Put the patties on\nthe grill from\nfront to back, left\nto right.",
+"p": 67
+},
+{
+"t": "Cooking\n■Close the platen\nand wipe your\nhands with a wet\nwipe.",
+"f": "Assembling Patties\n～\nArrange Patties On Grill",
+"id": "040204",
+"p": 52
+},
+{
+"t": "Cooking\n■Prepare a UHC tray\nwith a clean liner.",
+"a": [
+"■Always use clean trays and\nliners.\n■Using liners maintains warm\ntemperatures and prevents\nsecondary contamination."
+],
+"p": 55
+},
+{
+"t": "Cooking\n■Remove 4 patties\nfrom front to back,\nleft to right, and\nput them onto the\nUHC tray.",
+"a": [
+"■The maximum time for removal\nis 18s.\n■The maximum number that can\nbe arranged on the UHC tray\nis 24 (4 columns and 6 rows).",
+"■Insert the spatula under the\npatty and hold it down with\nthe grey Hutzler spatula so\nthat it doesn't fall off.\n■Remove one layer at a time\nand stack four of them.",
+"■If the blade of the spatula\nis not sharp enough, the\npatties may break when you\nremove them. They will then\ndry out during holding.",
+"■Tilt the spatula to cut the\nmeat juices. Press the patties\nwith a grey Hutzler spatula,\nthen tranfser them to a UHC\ntray lined with a liner.",
+"■Do not put freshly baked\nsausage patties in the same\ntray as old sausage patties."
+],
+"f": "Opening The Platen\n～\nRemoving The Patties",
+"id": "040206",
+"p": 68
+},
+{
+"t": "Cooking\n■Put them in the\nUHC and push the\ntimer.",
+"a": [
+"■Store tray in UHC's designated\nslot and press the timer.\n■The maximum holding time is\n60m.\n■The temperature of the UHC\nis 79°C/174°F.",
+"■When the UHC timer rings and\n\"00\" is displayed, discard the\nsausage patties. Don't reset the\ntimer afterwards. This ensures\nthe highest quality product."
+],
+"p": 65
+},
+{
+"t": "Cooking\n■Store the patties\nso that the\ntemperature is at\nleast 60°C/140°F.",
+"a": [
+"■Harmful bacteria cannot grow\nat temperatures above 60°C/\n140°F, which helps to make\nfood safer."
+],
+"p": 47
+},
+{
+"t": "Cooking\n■After you clean\nthe grill and push\nthe standby switch,\nwipe your hands\nwith a wet wipe.",
+"a": [
+"■To prevent cross-contamination,\nwipe your hands with a wet wipe\nafter pushing the standby switch."
+],
+"p": 52
+}
+]
+},
+{
+"title": "③Canadian Bacon",
+"sub": "7 Pages",
+"pages": [
+{
+"t": "Cooking\n■Egg Cooker \n135°C/275°F (4s)\n■Grill\n177°C/351°F (3s)",
+"p": 49
+},
+{
+"t": "Cooking\n■Prepare a UHC tray\nwith a clean liner.",
+"a": [
+"■Always use clean trays & liners."
+],
+"p": 55
+},
+{
+"t": "Cooking\n■Take the Canadian bacon out\nof the refrigerator.",
+"a": [
+"■Only remove as much Canadian\nbacon from the fridge as you\ncan use in 30 minutes."
+]
+},
+{
+"t": "Cooking\n■Arrange the bacon\non the cold area\nof the egg cooker\nor grill.",
+"a": [
+"■Arrange them within 5-10cm/\n2-4in of the front edge of the\negg cooker or grill.\n■You can arrange up to six."
+],
+"p": 69
+},
+{
+"t": "Cooking\n■Flip the Canadian\nbacon.",
+"a": [
+"■After arranging the six pieces\nof bacon, turn them over.\n■3-4s after arranging them, turn\nthe pieces in the same order\nas you put them down with an egg\nturner or meat spatula."
+],
+"p": 70
+},
+{
+"t": "Cooking\n■Remove the Canadian bacon\nthree pieces at a time.",
+"a": [
+"■Remove the bacon after flipping\nall six pieces.\n■Use the egg turner or meat\nspatula to remove the eggs in\nthe order in which they were\narranged.",
+"■Lift one piece of bacon and\nstack it on the adjacent bacon,\nstacking up to three pieces.\n■Transfer the Canadian bacon to\na UHC tray lined with a liner."
+],
+"f": "Canadian Bacon Operations",
+"id": "040305"
+},
+{
+"t": "Cooking\n■Put in the UHC\nand press the\ntimer.",
+"a": [
+"■Store tray in UHC's designated\nslot and press the timer.\n■The maximum holding time is\n30m.\n■The temperature of the UHC\nis 79°C/174°F.",
+"■When the UHC timer rings and\n\"00\" is displayed, discard the\nCanadian bacon. Don't reset the\ntimer afterwards. This ensures\nthe highest quality product."
+],
+"p": 71
+}
+]
+},
+{
+"title": "④Maintenance",
+"sub": "11 Pages",
+"pages": [
+{
+"t": "Grill Cleaning\n■The grill is hot. Be careful.\n■If you get burned, pour cold\nwater over it immediately.",
+"a": [
+"■Wear gloves to prevent burning\nyour hands or arms.",
+"■For the final grill cleaning,\nwear gloves to prevent burns\nand use the McDonald's High\nTemp Grill Cleaner."
+]
+},
+{
+"t": "Grill Cleaning\n■Clean the grill\nafter each run.",
+"a": [
+"1.Scrape the grill from front\nto back.\n2.Apply the grill wiper from\ntop to bottom of the release\nsheet.",
+"3.Place the grill wiper on the\nback of the lower grill to push\nthe oil into the grease trough.\n4.Wipe the edges of the release\nsheet and platen with a grill\ncloth at least once every 15m.",
+"5.Wipe the grill tools with a\ndamp dry wipe and place them\nback into the grill organiser.\n6.Press the standby switch to\nclose the platen."
+],
+"p": 72
+},
+{
+"t": "Material Stock\n■Stocked ingredients follow\nthe 24/2 rule.",
+"a": [
+"■Paper products are stocked for\n24h and frozen products are\nstocked for 2h in the grill-side\nfreezer.\n■Consult your manager about stock\nholding at the store.",
+"■Don't leave your post during peak\ntime. Let the production team know\nif stock needs to be replenished.\nThis keeps the grill station\nrunning smoothly.",
+"■If there is a shortage of any\ningredients, speedy service will\nnot be possible."
+]
+},
+{
+"t": "Cleaning Spare Blades\n■Clean replacement\nblades for the\nspatula and grill\nscraper.",
+"a": [
+"■If the spatula blade is not sharp\nenough, sausage patties can break\nwhen being removed from the grill.",
+"■Broken sausage patties leak their\njuice, which makes it dry out\nwhile in holding and reduces its\nquality."
+],
+"p": 73
+},
+{
+"t": "Cleaning Spare Blades\n■Clean the spatula\nand grill scraper\nfive times during\nbusiness hours.",
+"a": [
+"■Open\n■Before Lunch Time\n■After Lunch Time\n■Before Dinner Time\n■After Dinner Time"
+],
+"p": 73
+},
+{
+"t": "Cleaning Spare Blades\n■Clean & sterilise\nequipment and \ntools.",
+"a": [
+"■Clean and sanitise all UHC\ntrays, grill & prep table\nutensils and holders at least\nonce every four hours.",
+"■This can break the cycle of\nbacterial growth on the\nequipment."
+],
+"p": 47
+},
+{
+"t": "Clean The Grill Area\n■Mop the floor around the\ngrill area.",
+"a": [
+"■Mop the floors at least five\ntimes per day."
+]
+},
+{
+"t": "Clean The Grill Area\n■Change the grill release\nsheet on a daily basis.",
+"a": [
+"■When the food gets stuck to\nthe sheet.\n■When the cooking sheet gets\ntorn.\n■When the black-and-brown\ncoating is worn off.",
+"■If there is carbon build-up\non the release sheet, it will\ncause the heat to be reduced\nand will affect the taste and\nappearance of the patties."
+]
+},
+{
+"t": "Clean The Grill Area\n■Wipe the top and front of\nthe grill frequently.",
+"a": [
+"■Use a clean, sterile, cloth\nto clean up.\n■The surface must be free of\ngrease and fingerprints."
+]
+},
+{
+"t": "Clean The Grill Area\n■When the grease trough gets to\nabout 3/4 full, dump it into\nthe special bucket.",
+"a": [
+"■Ask your trainer to show you\nan example before trying it\nyourself."
+]
+},
+{
+"t": "Caution!\n■The grease trough\ngets heavy, so be\ncareful not to\nspill it or burn\nyourself.",
+"a": [
+"■Clean up grease spills immediately.\n■Prevent burns by wearing gloves."
+],
+"p": 74
+}
+]
+}
+]
+},
+{
+"name": "Grill Products",
+"items": [
+{
+"title": "Getting Ready",
+"sub": "7 Pages",
+"pages": [
+{
+"t": "Customer's Expectations\n■Piping Hot\n■Juicy\n■Correctly Baked",
+"p": 75
+},
+{
+"t": "Grill Temperature\n■Platen: 218°C/424°F\n■Grill: 177°C/351°F",
+"a": [
+"■If the equipment temperature\nis wrong, the patties will be\nover- or undercooked.",
+"■To ensure food safety, 1/10th\npatties should have an\ninternal temperature of 69°C/\n156°F. Correctly setting the\ntemperature for each product\non the grill is very important.",
+"■Adjust the cooking time as\nneeded to ensure that the cooked\n1/10th patty gets to the right\ninternal temperature.\n■Put dedicated antibacterial wet\nwipes by the grill-side freezer."
+]
+},
+{
+"t": "Cooking Time Settings\n■1/10th Patty: 38s\n■Teriyaki Patty: 80s\n■1/4th Patty:\nCheck with your manager",
+"a": [
+"■To set the cooking time, refer\nto the food safety checklist and\nuse the previous day's time as\na guide.",
+"■Consult your manager before you\nchange any time settings. They\nshould be checking cooking\ntemperatures and adjusting the\nsettings accordingly."
+]
+},
+{
+"t": "Changing Settings\n■You can adjust the settings\non the front grill panel.",
+"a": [
+"■The auto-gap clamshell grill\nautomatically sets the platen\ngap when a product is selected\non the control panel."
+]
+},
+{
+"t": "Washed Your Hands?\n■Use McDonald's\nhand soap. Wash\nproperly. Dry with\na paper towel.",
+"a": [
+"■At least once per hour, wash\nyour hands."
+],
+"p": 2
+},
+{
+"t": "Stock Checking\n■Determine how much\nstock you need by\nusing the UHC chart.",
+"a": [
+"■Check the UHC chart for stock\nlevels of raw ingredients. UHC\ncharts are directly proportional\nto store sales.",
+"■The UHC chart shows the raw\ningredients that need to be\nprepared for each time period\nof sales (low, normal, peak).",
+"■Failure to follow the UHC\nchart guidelines will result\nin excess or deficient food\nsupplies, affecting the profit\nof the store."
+],
+"p": 76
+},
+{
+"t": "1/10th Patty\n■The 1/10th patties are pink and\neasily separated into single\nunits.",
+"a": [
+"■The following things will\ndecrease the patty quality:\n ・When the ingredients are\nstored in the grill-side\nfreezer for too long.\n ・When you leave the door\nto the grill-side freezer\nopen.",
+"■The following things will\ndecrease the patty quality:\n ・When the temperature is\nnot between -23°C/-9°F and\n-18°C/0°F",
+"■Discard any raw patties\nthat have turned brown,\nbright red or white.\n■Discard patties that are\ndifficult to separate or\nthat have too many ice\ncrystals on them."
+]
+}
+]
+},
+{
+"title": "①10:1 Patty (2-Platen)",
+"sub": "12 Pages",
+"pages": [
+{
+"t": "Grill Settings\n■Platen: 218°C/424°F\n■Grill: 177°C/351°F\n■Cooking Time:\nRoughly 38s",
+"a": [
+"■Have your manager check\nthe product selection\nconfiguration."
+],
+"p": 75
+},
+{
+"t": "Getting Ready\n■Prepare wet\nwipes.\n■Ask a manager\nabout hygiene\nprocedures.",
+"p": 52
+},
+{
+"t": "Cooking\n■Open the platen\nand take out the\n1/10th patties\nfrom the grill-\nside freezer.",
+"p": 62
+},
+{
+"t": "Cooking\n■Put the patties\non the grill from\nfront to back,\nleft to right.",
+"a": [
+"■Arrange 1/10th patties from\nleft to right.\n■If the edges of the 1/10th\npatties are red after cooking,\ndon't use them."
+],
+"p": 63
+},
+{
+"t": "Cooking\n■Close the platen\nand wipe your\nhands with a wet\nwipe.",
+"p": 52
+},
+{
+"t": "Cooking\n■Prepare a UHC tray\nwith a clean liner.",
+"a": [
+"■Place UHC tray near the grill.\n■Always use clean trays & liners.\n■The liners keep the patties\nwarm and prevents secondary\ncontamination."
+],
+"p": 55
+},
+{
+"t": "Cooking\n■When the platen\nopens, sprinkle\nseasoning on the\npatties.",
+"a": [
+"■Make sure the seasoning is not\nbelow the refill line in the\ndispenser.\n■If the amount is below the\nrefill line, it may use double\nthe amount it should.",
+"■In the front two rows, tilt\nthe dispenser so that the 1/10th\npatties are level with the hole\nsurface. In the back, tilt the\ndispenser and sprinkle the\nseasoning.",
+"■If you move the patties in\nthe back (even a little), then\nthe seasoning will be uneven\nacross all of the patties."
+],
+"p": 77
+},
+{
+"t": "Cooking\n■Remove patties\nfrom front to\nback, and put\nthem onto the\nUHC tray.",
+"a": [
+"■1/10th patties are removed as\nsoon as the cooking cycle is\nfinished. Overcooking results\nin the patties drying out and\nlosing flavour.",
+"■Use the meat spatula and the\ngrey Hutzler spatula for 1/10th\npatties. Remove one at a time\nand stack four on top of one\nanother.",
+"■Do not cut meat juice.\n■Use a wet wipe to get rid of\nmeat juice on the spatula\nbefore using it again.",
+"■Be sure to remove 1/10th\npatties within the time slated\nfor their removal. The removal\ntime starts when the platen\nopens and ends when the last\npatty moves to the UHC tray.",
+"■The maximum removal time is\n18s.\n■The maximum number of patties\nthat can go on the UHC tray\nis 16 (4 columns, 4 rows)."
+],
+"p": 64
+},
+{
+"t": "Cooking\n■Do your part\nto prevent\nsecondary\ncontamination.",
+"a": [
+"■Use two spatulas at once to\navoid touching the food with\nyour bare hands."
+],
+"p": 47
+},
+{
+"t": "Cooking\n■Put them in the\nUHC and push the\ntimer.",
+"a": [
+"■Store tray in UHC's designated\nslot and press the timer.\n■The maximum holding time is\n15m.\n■The temperature of the UHC\nis 85°C/185°F.",
+"■When the UHC timer rings and\n\"00\" is displayed, discard the\n1/10th patties. Don't reset the\ntimer afterwards. This ensures\nthe highest quality product."
+],
+"p": 65
+},
+{
+"t": "Cooking\n■Store the patties\nso that the\ntemperature is at\nleast 60°C/140°F.",
+"a": [
+"■Harmful bacteria cannot grow\nat temperatures above 60°C/\n140°F, which helps to make\nfood safer."
+],
+"p": 47
+},
+{
+"t": "Cooking\n■After you clean\nthe grill and push\nthe standby switch,\nwipe your hands\nwith a wet wipe.",
+"a": [
+"■To prevent cross-contamination,\nwipe your hands with a wet wipe\nafter pushing the standby switch."
+],
+"p": 52
+}
+]
+},
+{
+"title": "②10:1 Patty (3-Platen)",
+"sub": "13 Pages",
+"pages": [
+{
+"t": "Grill Settings\n■Platen: 218°C/424°F\n■Grill: 177°C/351°F\n■Cooking Time:\nRoughly 38s",
+"p": 75
+},
+{
+"t": "Getting Ready\n■Prepare wet\nwipes.\n■Ask a manager\nabout hygiene\nprocedures.",
+"p": 52
+},
+{
+"t": "Cooking\n■Open the platen\nand take out the\n1/10th patties\nfrom the grill-\nside freezer.",
+"p": 66
+},
+{
+"t": "Cooking\n■Put the patties\non the grill from\nfront to back,\nleft to right.",
+"a": [
+"■If the edges of the 1/10th\npatties are red after cooking,\ndo not use them."
+],
+"p": 67
+},
+{
+"t": "Cooking\n■Close the platen\nand wipe your\nhands with a wet\nwipe.",
+"f": "Assembling Patties\n～\nArrange Patties On Grill",
+"id": "050204",
+"p": 52
+},
+{
+"t": "Cooking\n■Prepare a UHC tray\nwith a clean liner.",
+"a": [
+"■Place UHC tray near the grill.\n■Always use clean trays & liners.\n■The liners keep the patties\nwarm and prevents secondary\ncontamination."
+],
+"p": 55
+},
+{
+"t": "Cooking\n■When the platen\nopens, sprinkle\nseasoning on the\npatties.",
+"a": [
+"■Make sure the seasoning is not\nbelow the refill line in the\ndispenser.\n■If the amount is below the\nrefill line, it may use double\nthe amount it should."
+],
+"p": 78
+},
+{
+"t": "Cooking\n■Remove patties\nfrom front to\nback, and put\nthem onto the\nUHC tray.",
+"a": [
+"■1/10th patties are removed as\nsoon as the cooking cycle is\nfinished. Overcooking results\nin the patties drying out and\nlosing flavour.",
+"■Use the meat spatula and the\ngrey Hutzler spatula for 1/10th\npatties. Remove one at a time\nand stack four on top of one\nanother.",
+"■Do not cut meat juice.\n■Use a wet wipe to get rid of\nmeat juice on the spatula\nbefore using it again.",
+"■Be sure to remove 1/10th\npatties within the time slated\nfor their removal. The removal\ntime starts when the platen\nopens and ends when the last\npatty moves to the UHC tray.",
+"■The maximum removal time is\n18s.\n■The maximum number of patties\nthat can go on the UHC tray\nis 16 (4 columns, 4 rows)."
+],
+"f": "Opening The Platen\n～\nRemoving The Patties",
+"id": "050207",
+"p": 68
+},
+{
+"t": "Cooking\n■Do your part\nto prevent\nsecondary\ncontamination.",
+"a": [
+"■Use two spatulas at once to\navoid touching the food with\nyour bare hands."
+],
+"p": 47
+},
+{
+"t": "Cooking\n■Put them in the\nUHC and push the\ntimer.",
+"a": [
+"■Store tray in UHC's designated\nslot and press the timer.\n■The maximum holding time is\n15m.\n■The temperature of the UHC\nis 85°C/185°F.",
+"■When the UHC timer rings and\n\"00\" is displayed, discard the\n1/10th patties. Don't reset the\ntimer afterwards. This ensures\nthe highest quality product."
+],
+"p": 65
+},
+{
+"t": "Cooking\n■Store the patties\nso that the\ntemperature is at\nleast 60°C/140°F.",
+"a": [
+"■Harmful bacteria cannot grow\nat temperatures above 60°C/\n140°F, which helps to make\nfood safer."
+],
+"p": 47
+},
+{
+"t": "Cooking\n■After you clean\nthe grill and push\nthe standby switch,\nwipe your hands\nwith a wet wipe.",
+"a": [
+"■To prevent cross-contamination,\nwipe your hands with a wet wipe\nafter pushing the standby switch."
+],
+"p": 52
+}
+]
+},
+{
+"title": "③4:1 Patty (2-Platen)",
+"sub": "13 Pages",
+"pages": [
+{
+"t": "Grill Settings\n■Platen: 218°C/424°F\n■Grill: 177°C/351°F\n■Cooking Time:\nAsk the manager",
+"p": 75
+},
+{
+"t": "Getting Ready\n■Prepare wet\nwipes.\n■Ask manager\nabout hygiene\nprocedures.",
+"p": 52
+},
+{
+"t": "Cooking\n■Open the platen\nand take out the\n1/4th patties from\nthe grill-side\nfreezer.",
+"p": 62
+},
+{
+"t": "Cooking\n■Put the 1/4th\npatty in the\ngrill from front\nto back.",
+"a": [
+"■Arrange according to the patty\nplacement.\n■The maximum number you can\ncook at once is six."
+],
+"p": 79
+},
+{
+"t": "Cooking\n■Close the platen\nand wipe off your\nhands with wet\nwipes.",
+"p": 52
+},
+{
+"t": "Cooking\n■Place the UHC liner\non the 1/3 tray in\nthe UHC and hang it\non the grill clip.",
+"a": [
+"■Place the UHC tray nearby\nthe grill.\n■Always use clean trays and\nliners.\n■Using liners maintains warm\ntemperatures and prevents\nsecondary contamination."
+],
+"p": 55
+},
+{
+"t": "Cooking\n■When the platen\nopens, sprinkle\nseasoning on the\n1/4th patties as\nshown.",
+"a": [
+"■Do not touch the platen.\n■Apply the grill seasoning from\nfront to back, clockwise.",
+"■Make sure the seasoning is not\nbelow the refill line in the\ndispenser.\n■If the amount is below the\nrefill line, it may use double\nthe amount it should."
+],
+"p": 80
+},
+{
+"t": "Cooking\n■Remove the 1/4th patties from\nfront to back and put them on\nthe UHC tray.",
+"a": [
+"■Remove patties three at a \ntime from front to back.\n■Don't cut the meat juices\nwhen removing.\n■Handle the 1/14th patties\ncarefully so they don't break.",
+"■Wipe the spatula with a dry\nwipe after each use and put\nit back into the special\nholder.\n■Protect the rotation and put\nit back in the designated\nplace.",
+"■Removal time is 15s (when\ncooking six layers).\n■The maximum number of patties\nthat can be in the UHC is 12\n(3 columns, 4 rows)."
+]
+},
+{
+"t": "Cooking\n■Do your part\nto prevent\nsecondary\ncontamination.",
+"a": [
+"■Use two spatulas at once to\navoid touching the food with\nyour bare hands."
+],
+"p": 47
+},
+{
+"t": "Cooking\n■Put the patties in the UHC\nand press the timer.",
+"a": [
+"■Store tray in UHC's designated\nslot and press the timer.\n■The maximum holding time is\n15m.\n■The temperature of the UHC\nis 85°C/185°F.",
+"■When the UHC timer rings and\n\"00\" is displayed, discard the\n1/4th patties. Don't reset the\ntimer afterwards. This ensures\nthe highest quality product."
+]
+},
+{
+"t": "Cooking\n■Store the 1/4th\npatties so the\ntemperature is\nat least 60°C/\n140°F.",
+"a": [
+"■Harmful bacteria cannot grow\nat temperatures above 60°C/\n140°F, which helps to make\nfood safer."
+],
+"p": 47
+},
+{
+"t": "Cooking\n■After cleaning the\ngrill and pressing\nthe standby switch,\nwipe your hands\nwith a wet wipe.",
+"a": [
+"■Use the scraper and the grill\nwiper to clean up the grill.\n■Use a grill cloth to clean up\nthe carbon build-up stuck on\nthe grill's surface.",
+"■To prevent secondary\ncontamination, wipe your hands\nwith an antibacterial wet wipe\nafter pressing the standby\nswitch."
+],
+"p": 52
+},
+{
+"t": "Caution!\n■Cut the edge of the patty. Since\nthe 1/4th patties are thick,\nthey may still be red after\ncooking. Check the inside to be\nsure they are not raw.",
+"a": [
+"■If you are running out of patties\nduring times of high demands, you\ncan make the next batch of \npatties before using all the ones\nin the UHC first."
+]
+}
+]
+},
+{
+"title": "④4:1 Patty (3-Platen)",
+"sub": "12 Pages",
+"pages": [
+{
+"t": "Grill Settings\n■Platen: 218°C/424°F\n■Grill: 177°C/351°F\n■Cooking Time:\nAsk the manager",
+"p": 75
+},
+{
+"t": "Getting Ready\n■Prepare wet\nwipes.\n■Ask manager\nabout hygiene\nprocedures.",
+"p": 52
+},
+{
+"t": "Cooking\n■Open the platen\nand take out the\n1/4th patties from\nthe grill-side\nfreezer.",
+"p": 66
+},
+{
+"t": "Cooking\n■Put the 1/4th\npatty in the\ngrill from front\nto back.",
+"a": [
+"■Arrange according to the patty\nplacement.\n■The maximum number you can\ncook at once is six."
+],
+"p": 81
+},
+{
+"t": "Cooking\n■Close the platen\nand wipe off your\nhands with wet\nwipes.",
+"p": 52
+},
+{
+"t": "Cooking\n■Place the UHC liner\non the 1/3 tray in\nthe UHC and hang it\non the grill clip.",
+"a": [
+"■Place UHC tray near the grill.\n■Always use clean trays & liners.\n■The liners keep the patties\nwarm and prevents secondary\ncontamination."
+],
+"p": 55
+},
+{
+"t": "Cooking\n■When the platen\nopens, sprinkle\nseasoning on the\n1/4th patties as\nshown.",
+"a": [
+"■Do not touch the platen.\n■Apply seasoning in a reverse\nS shape (zigzag) from front\nto back.",
+"■Make sure the seasoning is not\nbelow the refill line in the\ndispenser.\n■If the amount is below the\nrefill line, it may use double\nthe amount it should."
+],
+"p": 82
+},
+{
+"t": "Cooking\n■Remove the 1/4th patties from\nfront to back and put them on\nthe UHC tray.",
+"a": [
+"■Remove patties three at a \ntime from front to back.\n■Don't cut the meat juices\nwhen removing.\n■Handle the 1/14th patties\ncarefully so they don't break.",
+"■Wipe the spatula with a dry wipe\nafter each use and put it back\ninto the special holder.\n■Protect the rotation and put it\nback in the designated place.",
+"■Removal time is 15s (when\ncooking six layers).\n■The maximum number of patties\nthat can be in the UHC is 12\n(3 columns, 4 rows)."
+]
+},
+{
+"t": "Cooking\n■Do your part\nto prevent\nsecondary\ncontamination.",
+"a": [
+"■Use two spatulas at once to\navoid touching the food with\nyour bare hands."
+],
+"p": 47
+},
+{
+"t": "Cooking\n■Put the patties in the UHC\nand press the timer.",
+"a": [
+"■Store tray in UHC's designated\nslot and press the timer.\n■The maximum holding time is\n15m.\n■The temperature of the UHC\nis 85°C/185°F.",
+"■When the UHC timer rings and\n\"00\" is displayed, discard the\n1/4th patties. Don't reset the\ntimer afterwards. This ensures\nthe highest quality product."
+]
+},
+{
+"t": "Cooking\n■Store the 1/4th\npatties so the\ntemperature is\nat least 60°C/\n140°F.",
+"a": [
+"■Harmful bacteria cannot grow\nat temperatures above 60°C/\n140°F, which helps to make\nfood safer."
+],
+"p": 47
+},
+{
+"t": "Cooking\n■After cleaning the\ngrill and pressing\nthe standby switch,\nwipe your hands\nwith a wet wipe.",
+"a": [
+"■Use the scraper and the grill\nwiper to clean up the grill.\n■Use a grill cloth to clean up\nthe carbon build-up stuck on\nthe grill's surface.",
+"■To prevent secondary\ncontamination, wipe your hands\nwith an antibacterial wet wipe\nafter pressing the standby\nswitch."
+],
+"p": 52
+},
+{
+"t": "Caution!\n■Cut the edge of the patty. Since\nthe 1/4th patties are thick,\nthey may still be red after\ncooking. Check the inside to be\nsure they are not raw.",
+"a": [
+"■If you are running out of patties\nduring times of high demands, you\ncan make the next batch of \npatties before using all the ones\nin the UHC first."
+]
+}
+]
+},
+{
+"title": "⑤Batch Cooking",
+"sub": "10 Pages",
+"pages": [
+{
+"t": "Batch Cooking\n■Batch cooking is when you cook\ncontinuously multiple runs of\n1/10th patties.",
+"a": [
+"■Batch cooking might be needed\nto maintain enough supply in\nthe UHC.\n■Consult your manager on when\nbatch cooking is appropriate."
+]
+},
+{
+"t": "Cooking in Two Runs\n■Check the stock\nlevels.",
+"p": 76
+},
+{
+"t": "Cooking in Two Runs\n■Open the platen.",
+"p": 62
+},
+{
+"t": "Cooking in Two Runs\n■Arrange Batch A\nand close the\nplaten.",
+"a": [
+"■You have 10s to line up the\n1/10th patties."
+],
+"p": 63
+},
+{
+"t": "Cooking in Two Runs\n■Arrange Batch B\nand close the\nplaten.",
+"a": [
+"■You have 10s to line up the\n1/10th patties."
+],
+"p": 63
+},
+{
+"t": "Cooking in Two Runs\n■Prepare a UHC\ntray with a\nclean liner.",
+"a": [
+"■Always use clean trays and\nliners.\n■Using liners maintains warm\ntemperatures and prevents\nsecondary contamination."
+],
+"p": 55
+},
+{
+"t": "Cooking in Two Runs\n■Remove and\nseason Batch A.",
+"a": [
+"■Season the patties, remove\nthem and stack them on the\nUHC tray."
+],
+"p": 83
+},
+{
+"t": "Cooking in Two Runs\n■Remove and\nseason Batch B.",
+"a": [
+"■Season the patties, remove\nthem and stack them on the\nUHC tray."
+],
+"p": 83
+},
+{
+"t": "Cooking in Two Runs\n■Put the tray\ninto the UHC.",
+"p": 65
+},
+{
+"t": "Cooking in Two Runs\n■Press the UHC\ntimer.",
+"p": 71
+}
+]
+},
+{
+"title": "⑥Teriyaki Patty (2-Platen)",
+"sub": "8 Pages",
+"pages": [
+{
+"t": "Grill Settings\n■Platen: 218°C/424°F\n■Grill: 177°C/351°F\n■Cooking Time:\nRoughly 80s",
+"a": [
+"■Product Selection Settings\n  TERIYAKI\n  (for auto-gap grills)"
+],
+"p": 75
+},
+{
+"t": "Cooking\n■Open the platen\nand take out the\nteriyaki patties\nfrom the grill-\nside freezer.",
+"p": 62
+},
+{
+"t": "Cooking\n■Put the patties\non the grill from\nfront to back,\nleft to right.",
+"a": [
+"■The maximum number of patties you\ncan cook at once is 9. They are\narranged the same way as the\n1/10th patties are.\n■Wet wipes are not needed as the\nteriyaki sauce kills bacteria."
+],
+"p": 63
+},
+{
+"t": "Cooking\n■Close the platen\nand prepare a\nUHC tray with a\nclean liner.",
+"a": [
+"■Always use clean trays and\nliners.\n■Using liners maintains warm\ntemperatures and prevents\nsecondary contamination."
+],
+"p": 55
+},
+{
+"t": "Cooking\n■When the platen\nopens, remove the\npatties from\nfront to back and\nput them on tray.",
+"a": [
+"■Use a meat spatula and the\ngrey Hutzler spatula for\nthe teriyaki patties.\n■Remove one at a time and\nstack four on top of one\nanother.",
+"■Use a wet wipe to get rid of\nmeat juice on the spatula\nbefore using it again.\n■The maximum number of patties\nthat can go on the UHC tray\nis 16 (4 columns, 4 rows)."
+],
+"p": 64
+},
+{
+"t": "Cooking\n■Put them in the\nUHC and press\nthe timer.",
+"a": [
+"■Store tray in UHC's designated\nslot and press the timer.\n■The maximum holding time is\n60m.\n■The temperature of the UHC\nis 85°C/185°F.",
+"■When the UHC timer rings and\n\"00\" is displayed, discard the\nteriyaki patties. Don't reset\ntimer afterwards. This ensures\nthe highest quality product."
+],
+"p": 65
+},
+{
+"t": "Cooking\n■Store the patties\nso that the\ntemperature is at\nleast 60°C/140°F.",
+"a": [
+"■Harmful bacteria cannot grow\nat temperatures above 60°C/\n140°F, which helps to make\nfood safer."
+],
+"p": 47
+},
+{
+"t": "Cooking\n■Clean the grill\nand press the\nstandby switch to\nclose the platen.",
+"p": 84
+}
+]
+},
+{
+"title": "⑦Teriyaki Patty (3-Platen)",
+"sub": "8 Pages",
+"pages": [
+{
+"t": "Grill Settings\n■Platen: 218°C/424°F\n■Grill: 177°C/351°F\n■Cooking Time:\nRoughly 80s",
+"p": 75
+},
+{
+"t": "Cooking\n■Open the platen\nand take out the\nteriyaki patties\nfrom the grill-\nside freezer.",
+"p": 66
+},
+{
+"t": "Cooking\n■Put the patties\non the grill from\nfront to back,\nleft to right.",
+"a": [
+"■The maximum number of patties you\ncan cook at once is 8. They are\narranged the same way as the\n1/10th patties are.\n■Wet wipes are not needed as the\nteriyaki sauce kills bacteria."
+],
+"f": "Assembling Patties\n～\nArrange Patties On Grill",
+"id": "050702",
+"p": 67
+},
+{
+"t": "Cooking\n■Close the platen\nand prepare a\nUHC tray with a\nclean liner.",
+"a": [
+"■Always use clean trays and\nliners.\n■Using liners maintains warm\ntemperatures and prevents\nsecondary contamination."
+],
+"p": 55
+},
+{
+"t": "Cooking\n■When the platen\nopens, remove the\npatties from\nfront to back and\nput them on tray.",
+"a": [
+"■Use a meat spatula and the\ngrey Hutzler spatula for\nthe teriyaki patties.\n■Remove one at a time and\nstack four on top of one\nanother.",
+"■Use a wet wipe to get rid of\nmeat juice on the spatula\nbefore using it again.\n■The maximum number of patties\nthat can go on the UHC tray\nis 16 (4 columns, 4 rows)."
+],
+"f": "Opening The Platen\n～\nRemoving The Patties",
+"id": "050704",
+"p": 68
+},
+{
+"t": "Cooking\n■Put them in the\nUHC and press\nthe timer.",
+"a": [
+"■Store tray in UHC's designated\nslot and press the timer.\n■The maximum holding time is\n60m.\n■The temperature of the UHC\nis 85°C/185°F.",
+"■When the UHC timer rings and\n\"00\" is displayed, discard the\nteriyaki patties. Don't reset\ntimer afterwards. This ensures\nthe highest quality product."
+],
+"p": 65
+},
+{
+"t": "Cooking\n■Store the patties\nso that the\ntemperature is at\nleast 60°C/140°F.",
+"a": [
+"■Harmful bacteria cannot grow\nat temperatures above 60°C/\n140°F, which helps to make\nfood safer."
+],
+"p": 47
+},
+{
+"t": "Cooking\n■Clean the grill\nand press the\nstandby switch to\nclose the platen.",
+"p": 84
+}
+]
+},
+{
+"title": "⑧Maintenance",
+"sub": "11 Pages",
+"pages": [
+{
+"t": "Grill Cleaning\n■The grill is hot. Be careful.\n■If you get burned, pour cold\nwater over it immediately.",
+"a": [
+"■Wear gloves to prevent burning\nyour hands or arms.",
+"■For the final grill cleaning,\nwear gloves to prevent burns\nand use the McDonald's High\nTemp Grill Cleaner."
+]
+},
+{
+"t": "Grill Cleaning\n■Clean the grill\nafter each run.",
+"a": [
+"1.Scrape the grill from front\nto back.\n2.Apply the grill wiper from\ntop to bottom of the release\nsheet.",
+"3.Place the grill wiper on the\nback of the lower grill to push\nthe oil into the grease trough.\n4.Wipe the edges of the release\nsheet and platen with a grill\ncloth at least once every 15m.",
+"5.Wipe the grill tools with a\ndamp dry wipe and place them\nback into the grill organiser.\n6.Press the standby switch to\nclose the platen."
+],
+"p": 72
+},
+{
+"t": "Material Stock\n■Stocked ingredients follow\nthe 24/2 rule.",
+"a": [
+"■Paper products are stocked for\n24h and frozen products are\nstocked for 2h in the grill-side\nfreezer.\n■Consult your manager about stock\nholding at the store.",
+"■Don't leave your post during peak\ntime. Let the production team know\nif stock needs to be replenished.\nThis keeps the grill station\nrunning smoothly.",
+"■If there is a shortage of any\ningredients, speedy service will\nnot be possible."
+]
+},
+{
+"t": "Cleaning Spare Blades\n■Clean replacement\nblades for the\nspatula and grill\nscraper.",
+"a": [
+"■If the spatula blade is not sharp\nenough, 1/10th patties can break\nwhen being removed from the grill.",
+"■Broken 1/10th patties leak their\njuice, which makes it dry out\nwhile in holding and reduces its\nquality."
+],
+"p": 73
+},
+{
+"t": "Cleaning Spare Blades\n■Clean the spatula\nand grill scraper\nfive times during\nbusiness hours.",
+"a": [
+"■Open\n■Before Lunch Time\n■After Lunch Time\n■Before Dinner Time\n■After Dinner Time"
+],
+"p": 73
+},
+{
+"t": "Cleaning Spare Blades\n■Clean & sterilise\nequipment and \ntools.",
+"a": [
+"■Clean and sanitise all UHC\ntrays, grill & prep table\nutensils and holders at least\nonce every four hours.",
+"■This can break the cycle of\nbacterial growth on the\nequipment."
+],
+"p": 47
+},
+{
+"t": "Clean The Grill Area\n■Mop the floor around the\ngrill area.",
+"a": [
+"■Mop the floors at least five\ntimes per day."
+]
+},
+{
+"t": "Clean The Grill Area\n■Change the grill release\nsheet on a daily basis.",
+"a": [
+"■When the food gets stuck to\nthe sheet.\n■When the cooking sheet gets\ntorn.\n■When the black-and-brown\ncoating is worn off.",
+"■If there is carbon build-up\non the release sheet, it will\ncause the heat to be reduced\nand will affect the taste and\nappearance of the patties."
+]
+},
+{
+"t": "Clean The Grill Area\n■Wipe the top and front of\nthe grill frequently.",
+"a": [
+"■Use a clean, sterile, cloth\nto clean up.\n■The surface must be free of\ngrease and fingerprints."
+]
+},
+{
+"t": "Clean The Grill Area\n■When the grease trough gets to\nabout 3/4 full, dump it into\nthe special bucket.",
+"a": [
+"■Ask your trainer to show you\nan example before trying it\nyourself."
+]
+},
+{
+"t": "Caution!\n■The grease trough\ngets heavy, so be\ncareful not to\nspill it or burn\nyourself.",
+"a": [
+"■Clean up grease spills immediately.\n■Prevent burns by wearing gloves."
+],
+"p": 74
+}
+]
+}
+]
+},
+{
+"name": "Assembly (BF)",
+"items": [
+{
+"title": "Getting Ready",
+"sub": "12 Pages",
+"pages": [
+{
+"t": "Everyone Works Together\n■Everyone's performance all has\na big impact on the customer's\nsatisfaction.",
+"a": [
+"■The goal of our service is to\ngive the customers fresh food\nmade with raw ingredients that\nwere stored at the correct\ntemperature.",
+"■Speed is important in making\nsandwiches, as slow service\nmeans the customer waits too\nlong. However, it's not only\nabout speed. The sandwiches\nmust also be made beautifully.",
+"■Everyone touches the food, so\neveryone plays a critical role\nin food safety."
+]
+},
+{
+"t": "The Customer's Expectations\n(Sandwich)\n■Warm\n■Fresh\n■Good-Looking\n■Safe"
+},
+{
+"t": "35-50s Prep Time\n■From the time the order is\ndisplayed on the KVS, it should\ntake 35-50s to complete the\nsandwich and put it into the\nHLZ.",
+"a": [
+"■From the moment that the order\nappears on the KVS, until the\nmoment the sandwich is finished,\nevery minute and second counts.",
+"■As sales volume increases,\nthe assembly must move faster\nto keep up with service goals."
+]
+},
+{
+"t": "Role of Each Position\n■Don't leave your\npost.\n■The initiator's\nrole is to\nsupport the KVS.",
+"a": [
+"■When the order appears on the\nKVS, put the buns in the toaster\nand steamer. Then prepare the\ncorrect wrapper and box.",
+"■Wrap the toasted buns, put\nthem in the box and hand it\nto the assembler. Then, bump\nthe KVS display to clear it.",
+"■If you are the initiator,\ncontinue assembling and don't\ntoast the next bun until the\nfirst one reaches the HLZ.",
+"■One person can assemble up\nto two items at once.\n■The initiator toasts while\nobserving the state of the\nassembly line."
+],
+"p": 85
+},
+{
+"t": "The Assembler's Job\n■The assembler puts the product\ntogether and makes hot, fresh\nsandwiches.",
+"a": [
+"■There are two assemblers. One\nof them puts on the condiments.\nThe other takes out the buns,\nputs on the patty and wraps\nthe sandwich."
+]
+},
+{
+"t": "Communication\n■Communication starts when\nthe order first appears on\nthe KVS.",
+"a": [
+"■The order displayed on the KVS\ntells the initiator which buns\nto toast and/or steam."
+]
+},
+{
+"t": "Communication\n■Special orders\n(grill orders)\nare also shown\non the KVS.",
+"a": [
+"■The initiator puts a grill\nsticker on the wrapper or box\nto inform the assembler.",
+"■Assemblers check the kind of\nsandwich by looking at the\nwrappers and buns on the prep\ntable.",
+"■The assembler informs the\ncrew on the frier/grill area\nif the UHC stock levels have\ndecreased."
+],
+"p": 86
+},
+{
+"t": "Washed Your Hands?\n■Use McDonald's\nhand soap. Wash\nproperly. Dry with\na paper towel.",
+"a": [
+"■At least once per hour, wash\nyour hands."
+],
+"p": 2
+},
+{
+"t": "Getting Ready\n■Prepare the\nantibacterial wet\nwipes.\n■Ask the manager\nfor the procedures\non food safety.",
+"p": 52
+},
+{
+"t": "Holding Time\n■Are you keeping\ntrack of the food\nproducts' holding\ntimes?",
+"a": [
+"■Fresh food is made from high-\nquality raw ingredients with a\nguaranteed holding time."
+],
+"p": 87
+},
+{
+"t": "Use Special Tongs or Spatulas\n■It is necessary to use tongs\nand spatulas properly to\nprevent cross-contamination\nfrom raw sausage patties and\neggs.",
+"a": [
+"■By following procedure reliably,\ncustomers with food allergies\ncan eat safely and with peace\nof mind."
+]
+},
+{
+"t": "Caution!\n■The yellow Hutzler spatula is\nonly used to twist egg yolks.\nIt is not to be used during\nassembly."
+}
+]
+},
+{
+"title": "①Hot Holding",
+"sub": "10 Pages",
+"pages": [
+{
+"t": "Rotation\n■Follow rotation\nprocedures when\nstoring raw\ningredients.",
+"a": [
+"■Food rotation follows the \n\"first-in, first-out\" rule.\n(New food is stored behind older\nfood).",
+"■When taking out raw food, check\nthe shelf life and use the ones\nwith the oldest non-expired date\nfirst.",
+"■Arranging raw food incorrectly\ncan cause older food to expire\nbefore it can be used, wasting\nit unnecessarily and affecting\nstore costs.",
+"■Check the quality of raw food\nitems and discard any that do\nnot meet quality standards.\n■Each store has rules for\nstoring raw food. Therefore,\nconsult with your manager first."
+],
+"p": 29
+},
+{
+"t": "The Prep Table\n■Make sure the prep table is\nturned on.",
+"a": [
+"■Make sure that the prep table\nis switched on when you change\nto the regular menu.",
+"■Don't leave raw food out on\nthe prep table for a long time.\nDiscard after their holding\ntime has passed."
+]
+},
+{
+"t": "Secondary Shelf Life\n■What is the secondary shelf\nlife of each ingredient?",
+"a": [
+"Two Hours\n  Sliced Lettuce\n  Sliced Cheese",
+"Three Hours\n  Sliced Bacon\n  Grill Cakes (3h 8m)",
+"Two Days\n  Tartar Sauce\nThree Days\n  Caesar Salad Sauce"
+]
+},
+{
+"t": "Tempering Sauces\n■This means to return hot sauce\nto room temperature. It is\nimportant to temper the sauce\ncorrectly to maintain a high\nquality sandwich.",
+"a": [
+"■If tempering is not done in\nthe right way, the sandwich\nwill get cold.\n■Put day-of-the-week stickers\non every bottle of sauce.",
+"■For proper airflow, leave\nspace between items.\n■Place in the dedicated\nstorage area under the prep\ntable."
+]
+},
+{
+"t": "Tempering Sauces\n■Put a day-of-\nthe-week\nsticker inside\nthe dotted line.",
+"a": [
+"■Use pieces from the unwrapped\nportion.\n■After tempering, it can be used\nfor 3+ hours. You should still\nobey the shelf life indicated on\nthe bottle."
+],
+"p": 88
+},
+{
+"t": "Shelf Life\n■Keep track of\nsecondary shelf\nlives of food\nitems.",
+"a": [
+"■When keeping refrigerated items\non the prep table, keep track\nof how long they are out with a\n8- or 10-run timer."
+],
+"p": 89
+},
+{
+"t": "Rotation\n■How are the prep\ntable ingredients\nrotated?",
+"a": [
+"■Only take out new raw materials\nafter using up the ones that\nwere put out earlier first.\n■Bring the new ingredients over\nto the prep table in clean,\nsterilised containers.",
+"■Don't mix new and older raw\ningredients on the prep table."
+],
+"p": 90
+},
+{
+"t": "UHC Holding Time\n■Why can I only use the raw\ningredients within their\nholding time?",
+"a": [
+"■Check the UHC chart for stock\nlevels of raw ingredients. \nNotify the grill attendant if\nthe stock of anything is low.",
+"■Fresh food products are made\nfrom high-quality raw material\nwhich ensures that they will\nkeep to their shelf life and\nholding time."
+]
+},
+{
+"t": "UHC Holding Time\n■What is the holding time in\nthe UHC for each ingredient?",
+"a": [
+"■Holding Time\n  Sausage Patty: 60m\n  Egg: 20m\n  Canadian Bacon: 30m\n  English Muffin: 20m",
+"■Holding Time\n  Nugget Portion: 20m\n  Fish Portion: 30m\n  Premier Chicken Patty: 30m"
+]
+},
+{
+"t": "UHC Holding Time\n■Store meat, fried food, and\neggs at temperatures of at\nleast 60°C/140°F.",
+"a": [
+"■Harmful bacteria cannot grow\nat temperatures above 60°C/\n140°F, which helps to make\nfood safer."
+]
+}
+]
+},
+{
+"title": "②Egg McMuffin",
+"sub": "8 Pages",
+"pages": [
+{
+"t": "Customer's Expectations\n(Assembly)\n■Fresh Ingredients\n■Correct Assembly",
+"p": 91
+},
+{
+"t": "Egg McMuffin\n■This shows a\ncorrectly made\nEgg McMuffin.",
+"p": 92
+},
+{
+"t": "Procedure\n■Prepare the wrapper first. Put\nthe heel of the English muffin\non it.",
+"a": [
+"■Place the heel in the centre of\nthe wrapper with the cut side\nup. Place the crown behind the\nheel with the cut side up."
+]
+},
+{
+"t": "Procedure\n■Put a slice\nof cheese on\ntop.",
+"a": [
+"■Place a slice of cheese on\nthe heel of the English\nmuffin."
+],
+"p": 93
+},
+{
+"t": "Procedure\n■Now put on\na round egg\nfrom the UHC.",
+"a": [
+"■Use special tongs to put a\nround egg on top of the sliced\ncheese.\n■Observe the first-in, first-out\nrule with the round eggs."
+],
+"p": 94
+},
+{
+"t": "Procedure\n■Next put on\na piece of\nCanadian bacon\nfrom the UHC.",
+"a": [
+"■Use special tongs to put a\npiece of Canadian bacon on top\nof the round egg.\n■Observe the first-in, first-out\nrule with the Canadian bacon."
+],
+"p": 95
+},
+{
+"t": "Procedure\n■Finally, put\non the crown.",
+"a": [
+"■Place the crown with the cut\nside down on the Canadian\nbacon."
+],
+"p": 92
+},
+{
+"t": "Procedure\n■Wrap the finished product in\nthe wrapper and slide it down\nthe HLZ.",
+"f": "Egg McMuffin Assembly",
+"id": "060207"
+}
+]
+},
+{
+"title": "③Hot Cakes",
+"sub": "3 Pages",
+"pages": [
+{
+"t": "Procedure\n■Put in three\npancakes.",
+"a": [
+"■Put three thawed frozen\npancakes in the pancake box.\n■Stack three pancakes in a\nstraight line and cover with\nthe lid."
+],
+"p": 96
+},
+{
+"t": "Procedure\n■Put the pancakes into the\nQ-ing oven.",
+"a": [
+"■For one order of hotcakes, place\nthem parallel to the oven door.\nTwo orders can go on top of one\nanother."
+]
+},
+{
+"t": "Procedure\n■Heat up the pancakes."
+}
+]
+},
+{
+"title": "④Assembly Drawings",
+"sub": "4 Pages",
+"pages": [
+{
+"t": "Egg McMuffin\n■This shows the\nfully assembled\nsandwich.",
+"p": 97
+},
+{
+"t": "McGriddle\n■This shows the\nfully assembled\nsandwich.",
+"p": 98
+},
+{
+"t": "McGriddle\n■This shows the\nfully assembled\nsandwich.",
+"p": 99
+},
+{
+"t": "McGriddle\n■This shows the\nfully assembled\nsandwich.",
+"p": 100
+}
+]
+},
+{
+"title": "⑤Maintenance",
+"sub": "2 Pages",
+"pages": [
+{
+"t": "Station Maintenance\n■Why is it especially important\nfor the prep table to be clean\nand sanitised?",
+"a": [
+"■Use antibacterial wet wipes to\nkeep the prep area clean and\nsanitary.\n■If you keep your area clean,\nsecondary contamination can be\nprevented."
+]
+},
+{
+"t": "Station Maintenance\n■Make sure you prepared enough\nraw ingredients and packaging.",
+"a": [
+"■Prepare enough raw ingredients\nand packages at their stations\nso that the assemblers don't\nhave to stop to get more."
+]
+}
+]
+}
+]
+},
+{
+"name": "Assembly (Day)",
+"items": [
+{
+"title": "Getting Ready",
+"sub": "13 Pages",
+"pages": [
+{
+"t": "Everyone Works Together\n■Everyone's performance all has\na big impact on the customer's\nsatisfaction.",
+"a": [
+"■The goal of our service is to\ngive the customers fresh food\nmade with raw ingredients that\nwere stored at the correct\ntemperature.",
+"■Speed is important in making\nsandwiches, as slow service\nmeans the customer waits too\nlong. However, it's not only\nabout speed. The sandwiches\nmust also be made beautifully.",
+"■Everyone touches the food, so\neveryone plays a critical role\nin food safety."
+]
+},
+{
+"t": "The Customer's Expectations\n(Sandwich)\n■Warm\n■Fresh\n■Good-Looking\n■Safe",
+"p": 91
+},
+{
+"t": "35-50s Prep Time\n■From the time the order is\ndisplayed on the KVS, it should\ntake 35-50s to complete the\nsandwich and put it into the\nHLZ.",
+"a": [
+"■From the moment that the order\nappears on the KVS, until the\nmoment the sandwich is finished,\nevery minute and second counts.",
+"■As sales volume increases,\nthe assembly must move faster\nto keep up with service goals."
+]
+},
+{
+"t": "Role of Each Position\n■Don't leave your\npost.\n■The initiator's\nrole is to\nsupport the KVS.",
+"a": [
+"■When the order appears on the\nKVS, put the buns in the toaster\nand steamer. Then prepare the\ncorrect wrapper and box.",
+"■Wrap the toasted buns, put\nthem in the box and hand it\nto the assembler. Then, bump\nthe KVS display to clear it.",
+"■If you are the initiator,\ncontinue assembling and don't\ntoast the next bun until the\nfirst one reaches the HLZ.",
+"■One person can assemble up\nto two items at once.\n■The initiator toasts while\nobserving the state of the\nassembly line."
+],
+"p": 85
+},
+{
+"t": "The Assembler's Job\n■The assembler puts the product\ntogether and makes hot, fresh\nsandwiches.",
+"a": [
+"■There are two assemblers. One\nof them puts on the condiments.\nThe other takes out the buns,\nputs on the patty and wraps\nthe sandwich."
+]
+},
+{
+"t": "Communication\n■Communication starts when\nthe order first appears on\nthe KVS.",
+"a": [
+"■The order displayed on the KVS\ntells the initiator which buns\nto toast and/or steam."
+]
+},
+{
+"t": "Communication\n■Special orders\n(grill orders)\nare also shown\non the KVS.",
+"a": [
+"■The initiator puts a grill\nsticker on the wrapper or box\nto inform the assembler.",
+"■Assemblers check the kind of\nsandwich by looking at the\nwrappers and buns on the prep\ntable.",
+"■The assembler informs the\ncrew on the frier/grill area\nif the UHC stock levels have\ndecreased."
+],
+"p": 86
+},
+{
+"t": "The Customer's Expectations\n(Regular Menu)\n■Fresh Ingredients\n■Correct Assembly",
+"p": 91
+},
+{
+"t": "Washed Your Hands?\n■Use McDonald's\nhand soap. Wash\nproperly. Dry with\na paper towel.",
+"a": [
+"■At least once per hour, wash\nyour hands."
+],
+"p": 2
+},
+{
+"t": "Getting Ready\n■Prepare the\nantibacterial wet\nwipes.\n■Ask the manager\nfor the procedures\non food safety.",
+"p": 52
+},
+{
+"t": "Holding Time\n■Are you keeping\ntrack of the food\nproducts' holding\ntimes?",
+"a": [
+"■Fresh food is made from high-\nquality raw ingredients with a\nguaranteed holding time."
+],
+"p": 87
+},
+{
+"t": "Use Special Tongs or Spatulas\n■It is necessary to use tongs\nand spatulas properly to\nprevent cross-contamination\nfrom raw 1/10th patties and\neggs.",
+"a": [
+"■By following procedure reliably,\ncustomers with food allergies\ncan eat safely and with peace\nof mind."
+]
+},
+{
+"t": "Caution!\n■The yellow Hutzler spatula is\nonly used to twist egg yolks.\nIt is not to be used during\nassembly."
+}
+]
+},
+{
+"title": "①Hot Holding",
+"sub": "10 Pages",
+"pages": [
+{
+"t": "Rotation\n■Follow rotation\nprocedures when\nstoring raw\ningredients.",
+"a": [
+"■Food rotation follows the \n\"first-in, first-out\" rule.\n(New food is stored behind older\nfood).",
+"■When taking out raw food, check\nthe shelf life and use the ones\nwith the oldest non-expired date\nfirst.",
+"■Arranging raw food incorrectly\ncan cause older food to expire\nbefore it can be used, wasting\nit unnecessarily and affecting\nstore costs.",
+"■Check the quality of raw food\nitems and discard any that do\nnot meet quality standards.\n■Each store has rules for\nstoring raw food. Therefore,\nconsult with your manager first."
+],
+"p": 29
+},
+{
+"t": "The Prep Table\n■Make sure the prep table is\nturned on.",
+"a": [
+"■Make sure that the prep table\nis switched on when you change\nto the regular menu.",
+"■Don't leave raw food out on\nthe prep table for a long time.\nDiscard after their holding\ntime has passed."
+]
+},
+{
+"t": "Secondary Shelf Life\n■What is the secondary shelf\nlife of each ingredient?",
+"a": [
+"Two Hours\n  Sliced Lettuce\n  Sliced Cheese\n  Dried Onions\n  Sliced Onions",
+"Three Hours\n  Sliced Bacon\n  Teriyaki Sauce",
+"Two Days\n  Tartar Sauce\n  Big Mac Sauce",
+"Three Days\n  Sweet Lemon Sauce\n  Caesar Salad Sauce\n  Southern Filling",
+"Seven Days\n  Mustard\n  Ketchup\n  Pickles"
+]
+},
+{
+"t": "Tempering Sauces\n■This means to return hot sauce\nto room temperature. It is\nimportant to temper the sauce\ncorrectly to maintain a high\nquality sandwich.",
+"a": [
+"■If tempering is not done in\nthe right way, the sandwich\nwill get cold.\n■Put day-of-the-week stickers\non every bottle of sauce.",
+"■For proper airflow, leave\nspace between items.\n■Place in the dedicated\nstorage area under the prep\ntable."
+]
+},
+{
+"t": "Tempering Sauces\n■Put a day-of-\nthe-week\nsticker inside\nthe dotted line.",
+"a": [
+"■Use pieces from the unwrapped\nportion.\n■After tempering, it can be used\nfor 3+ hours. You should still\nobey the shelf life indicated on\nthe bottle."
+],
+"p": 88
+},
+{
+"t": "Shelf Life\n■Keep track of\nsecondary shelf\nlives of food\nitems.",
+"a": [
+"■When keeping refrigerated items\non the prep table, keep track\nof how long they are out with a\n8- or 10-run timer."
+],
+"p": 89
+},
+{
+"t": "Rotation\n■How are the prep\ntable ingredients\nrotated?",
+"a": [
+"■Only take out new raw materials\nafter using up the ones that\nwere put out earlier first.\n■Bring the new ingredients over\nto the prep table in clean,\nsterilised containers.",
+"■Don't mix new and older raw\ningredients on the prep table."
+],
+"p": 90
+},
+{
+"t": "UHC Holding Time\n■Why can I only use the raw\ningredients within their\nholding time?",
+"a": [
+"■Check the UHC chart for stock\nlevels of raw ingredients. \nNotify the grill attendant if\nthe stock of anything is low.",
+"■Fresh food products are made\nfrom high-quality raw material\nwhich ensures that they will\nkeep to their shelf life and\nholding time."
+]
+},
+{
+"t": "UHC Holding Time\n■What is the holding time in\nthe UHC for each ingredient?",
+"a": [
+"■Holding Time\n  1/10th Patty: 15m\n  1/4th Patty: 15m\n  Teriyaki Patty: 60m\n  Nugget Portion: 20m",
+"■Holding Time\n  Fish Portion: 30m\n  Premier Chicken Patty: 30m\n  Shrimp Portion: 30m"
+]
+},
+{
+"t": "UHC Holding Time\n■Store meat, fried food, and\neggs at temperatures of at\nleast 60°C/140°F.",
+"a": [
+"■Harmful bacteria cannot grow\nat temperatures above 60°C/\n140°F, which helps to make\nfood safer."
+]
+}
+]
+},
+{
+"title": "②Toasted & Steamed Buns",
+"sub": "12 Pages",
+"pages": [
+{
+"t": "What Customers Want\n■Piping Hot\n■Evenly Toasted\n■Not Squished",
+"p": 91
+},
+{
+"t": "Prep\n■Check the device settings.\n■Prepare a Bun Trash Box.",
+"a": [
+"■Toaster (Crown 3 Heel B)\nMax. Toast Time: 15s\nMain Heater Temperature:\n293°C ± 3°C/559°F ± 5°F\nAuxiliary Heater Temperature:\n204°C ± 3°C/399°F ± 5°F",
+"■Max. Steam Time: 8s ± 1s\n■Steamer Temperature:\n130°C-150°C/266°F-302°F"
+]
+},
+{
+"t": "Washed Your Hands?\n■Use McDonald's\nhand soap. Wash\nproperly. Dry with\na paper towel.",
+"a": [
+"■At least once per hour, wash\nyour hands."
+],
+"p": 2
+},
+{
+"t": "Toasting Buns: ①\n■Choose correct\nbuns, put them in\ntoaster and take\nout wrapper and\nbox.",
+"a": [
+"■Types of Buns: regular,\nquarter-pounder, and Big Mac.\n■You can put in up to two buns\nat a time.",
+"■Regular, Quarter-Pounder Buns\nPut the heel in the front slot\nand the crown in the back slot.",
+"■Big Mac Buns\nPut the heel and club in the\nfront slot and the crown in\nthe back slot. Place the cut\nend against the central platen.\nToast only one end of the club."
+],
+"f": "Toasting Buns\nRegular Buns\nBig Mac Buns",
+"id": "070203",
+"p": 101
+},
+{
+"t": "Toasting Buns: ②\n■Grilled orders get\na grill sticker\ntoo.",
+"a": [
+"■Apply a grill seal to the top\nof the box or to the centre\nof the surface of the plastic\nwrapper."
+],
+"p": 102
+},
+{
+"t": "Toasting Buns: ③\n■When done, put\nthe buns on the\nplastic wrapper\nor in the box.",
+"a": [
+"■Regular Buns\nPut the crown in the centre of\nthe wrapper and the heel on the\nHLZ side.",
+"■Big Mac Buns\nWith the toasted side up, put\nthe heel on the bottom of the\nbox and the crown in the top.\nThen, place the club on top of\nthe crown."
+],
+"p": 103
+},
+{
+"t": "Toasting Buns: ④\n■If the assembler dressed the\nprevious order, the initiator\nstarts dressing the sandwich."
+},
+{
+"t": "Toasting Buns: ⑤\n■Bump the order when the\nassembler picks up the sandwich.",
+"a": [
+"■If there's only one crew member\nat the prep table, bump the\norder after all the sandwiches\nare put in the HLZ."
+]
+},
+{
+"t": "Steamed Buns: ①\n■Choose correct\nbuns and put 1-2\non the steamer\ntray.",
+"a": [
+"■Bun types: regular & quarter-\npounder\n■Put the heel on the front handle\nside and the crown on the other side.\n■The heel and crown face with\nthe cut side downwards."
+],
+"p": 104
+},
+{
+"t": "Steamed Buns: ②\n■Put the steamer tray into the\nsteamer and press start button.\n■Take out wrapper or box.\n■When the timer rings, pull out\nthe steamer tray and remove buns.",
+"f": "Steaming Regular Buns",
+"id": "070209"
+},
+{
+"t": "Steamed Buns: ③\n■If the assembler dressed the\nprevious order, the initiator\nstarts dressing the sandwich."
+},
+{
+"t": "Steamed Buns: ④\n■Bump the order when the\nassembler picks up the sandwich.",
+"a": [
+"■If there's only one crew member\nat the prep table, bump the\norder after all the sandwiches\nare put in the HLZ."
+]
+}
+]
+},
+{
+"title": "③Hamburgers/Cheeseburgers",
+"sub": "10 Pages",
+"pages": [
+{
+"t": "Hamburgers/Cheeseburgers\n■The drawing on\nthe right shows\nhow to assemble\nthe completed\nproduct.",
+"p": 105
+},
+{
+"t": "Procedure\n■Place the toasted buns on\nthe special wrapper.",
+"a": [
+"■With the cut end of the bun\nfacing up, put the crown in the\ncentre of the wrapper and the\nheel on the HLZ side."
+]
+},
+{
+"t": "Procedure\n■Put one shot of\nmustard on the\ncentre of the\ncrown.",
+"a": [
+"■From a point 2.5cm/1in away from\nthe centre of the crown, pull on\nthe lever to strike it forcibly."
+],
+"p": 106
+},
+{
+"t": "Procedure\n■Put one shot of\nketchup on the\ncentre of the\ncrown, on top\nof the mustard.",
+"a": [
+"■From a point 2.5cm/1in away from\nthe centre of the crown, pull on\nthe lever to strike it forcibly."
+],
+"p": 107
+},
+{
+"t": "Procedure\n■Put one reverted\nonion on top.",
+"a": [
+"■Using the onion tool, put 3.5g/\n0.1oz of reconstituted onions\non top of the ketchup."
+],
+"p": 108
+},
+{
+"t": "Procedure\n■Put one pickle\non top of the\nonion.",
+"a": [
+"■Put a pickle on top of the\nupside-down onion. If the \npickle is small, you can put\ntwo small pickles next to each\nother if they don't overlap."
+],
+"p": 109
+},
+{
+"t": "Procedure\n■If you have a\ncheeseburger,\nput a slice of\ncheese on top\nof the pickle.",
+"a": [
+"■Put a pickle on top of the\nslice of cheese."
+],
+"p": 110
+},
+{
+"t": "Procedure\n■Put on one\n1/10th patty\nfrom the UHC.",
+"a": [
+"■Use special tongs to put a\n1/10th patty on top of the\npickles or cheese.\n■Observe the first-in, first-out\nrule with the patties."
+],
+"p": 111
+},
+{
+"t": "Procedure\n■Put the heel on\ntop to complete\nthe sandwich.",
+"a": [
+"■When assembling food, be sure\nthat it looks delicious and\nhas good presentation."
+],
+"p": 105
+},
+{
+"t": "Procedure\n■Wrap the sandwich up and slide\nit down the HLZ.",
+"f": "Assembling Cheeseburgers",
+"id": "070309"
+}
+]
+},
+{
+"title": "④Teriyaki Burger",
+"sub": "7 Pages",
+"pages": [
+{
+"t": "Teriyaki Burger\n■This shows a\ncorrectly made\nteriyaki\nburger.",
+"p": 112
+},
+{
+"t": "Procedure\n■Put toasted quarter-pounder\nbuns in a bag-like wrapper.",
+"a": [
+"■Put the bun on the HLZ side of\nthe wrapper so that the cut end\nfaces up. The crown should be in\nfront and the heel should be in\nthe back."
+]
+},
+{
+"t": "Procedure\n■Hit the crown\nwith a shot of\nsweet lemon\nsauce.",
+"a": [
+"■Hold the sauce gun with the\nblack handle 2.5cm/1in away from\nthe centre of the crown and fire\none shot."
+],
+"p": 113
+},
+{
+"t": "Procedure\n■Put a slice\nof lettuce on\ntop.",
+"a": [
+"■Put 14g-16g/0.5oz-0.6oz of\nsliced lettuce on top of the\nsweet lemon sauce."
+],
+"p": 114
+},
+{
+"t": "Procedure\n■Now put the\nmarinated\nteriyaki \npatty on it.",
+"a": [
+"■Use special tongs to pick up a\nteriyaki patty, marinate it in\nteriyaki sauce and use a drip\nwire to remove less than half\nthe sauce on one side. Now put\nit on top of the sliced lettuce.",
+"■Observe the first-in, first-out\nrule with the patties."
+],
+"p": 115
+},
+{
+"t": "Procedure\n■Put the heel\non top of the\ncompleted\nburger.",
+"a": [
+"■When assembling food, be sure\nthat it looks delicious and\nhas good presentation."
+],
+"p": 112
+},
+{
+"t": "Procedure\n■Wrap the final product up\nand slide it down the HLZ."
+}
+]
+},
+{
+"title": "⑤Big Mac",
+"sub": "10 Pages",
+"pages": [
+{
+"t": "Big Mac\n■This shows the\ncorrectly made\nBig Mac.",
+"p": 116
+},
+{
+"t": "Procedure\n■Place the toasted Big Mac buns\nin the special box.",
+"a": [
+"■Place the crown cut-side-up\nand the club toasted-side-up\non the lid of the box.\n■Place the heel cut-side-up\nfacing the HLZ side."
+]
+},
+{
+"t": "Procedure\n■Hit both the\nclub and heel\nwith a shot of\nBig Mac sauce.",
+"a": [
+"■Hold the sauce gun with the\nred handle 2.5cm/1in away from\nthe centre of the club and fire\none shot. Fire one shot on at\nthe centre of the heel too."
+],
+"p": 117
+},
+{
+"t": "Procedure\n■Put the onions\non top of both\nheel and club.",
+"a": [
+"■Using the onion tool, put 3.5g/\n0.1oz of reconstituted onions on\ntop of the Big Mac sauce on the\nclub and heel. There should be\n7g/0.2oz total on the whole thing."
+],
+"p": 118
+},
+{
+"t": "Procedure\n■Top each bun\nwith a slice\nof lettuce.",
+"a": [
+"■Put 8g-10g/0.3oz-0.4oz of sliced\nlettuce on top of the club and\nput onions on the heel. There\nshould be 18g/0.6oz in total."
+],
+"p": 119
+},
+{
+"t": "Procedure\n■Put two\npickles on top\nof the heel.",
+"a": [
+"■Place the pickles on top of\nthe lettuce on the club so\nthat they do not overlap.\n■If the pickles are small,\nyou can use three instead of\ntwo."
+],
+"p": 120
+},
+{
+"t": "Procedure\n■Put a slice\nof cheese on\nthe club.",
+"a": [
+"■Put a slice of cheese on top of\nthe lettuce on the heel."
+],
+"p": 121
+},
+{
+"t": "Procedure\n■Put a 1/10th\npatty from\nthe UHC on\neach bun.",
+"a": [
+"■Use special tongs to put a\n1/10th patty on top of the heel\nand another on the club.\n■Observe the first-in, first-out\nrule with the patties."
+],
+"p": 122
+},
+{
+"t": "Procedure\n■Finally, put the assembled club\non top of the assembled heel. Put\nthe crown on top of it all.",
+"a": [
+"■When assembling food, be sure\nthat it looks delicious and\nhas good presentation."
+]
+},
+{
+"t": "Procedure\n■Close the lid of the box and\nslide it down the HLZ.",
+"f": "Big Mac Assembly",
+"id": "070509"
+}
+]
+},
+{
+"title": "⑥Filet-O-Fish",
+"sub": "7 Pages",
+"pages": [
+{
+"t": "Filet-O-Fish\n■This is a\ndrawing that\nshows the\ncompleted\nsandwich.",
+"p": 123
+},
+{
+"t": "Procedure\n■Place the steamed regular\nbuns on the special wrapper.",
+"a": [
+"■Place the crown cut-side-up in\nthe centre of the wrapper and\nput the heel cut-side-up on the\nHLZ side."
+]
+},
+{
+"t": "Procedure\n■Hit the crown\nwith a shot of\ntartar sauce.",
+"a": [
+"■Hold the sauce gun with the\nblack handle 2.5cm/1in away from\nthe centre of the crown and fire\none shot."
+],
+"p": 124
+},
+{
+"t": "Procedure\n■Put down a\nfish portion\nfrom the UHC.",
+"a": [
+"■Using the special tongs, put\nthe fish portion on top of the\ntartar sauce.\n■Observe the first-in, first-out\nrule with the fish portions."
+],
+"p": 125
+},
+{
+"t": "Procedure\n■Put one slice\nof cheese on\ntop.",
+"a": [
+"■Put a half-sized slice of cheese\nin the centre of the short side\nso that the long side is parallel\nto the long side of the portion."
+],
+"p": 126
+},
+{
+"t": "Procedure\n■Put the heel\non the fully\nassembled\ncrown.",
+"a": [
+"■When assembling food, be sure\nthat it looks delicious and\nhas good presentation."
+],
+"p": 123
+},
+{
+"t": "Procedure\n■Wrap the assembled sandwich\nand slide it down the HLZ.",
+"f": "Filet-O-Fish Assembly",
+"id": "070606"
+}
+]
+},
+{
+"title": "⑦Quarter-Pounder",
+"sub": "12 Pages",
+"pages": [
+{
+"t": "Quarter-Pounder Cheese\n■This shows the\nfully assembled\nsandwich.",
+"p": 127
+},
+{
+"t": "Procedure\n■Put toasted quarter-pounder\nbuns in the special box.",
+"a": [
+"■Put it in the special box with\nthe heel facing the HLZ side."
+]
+},
+{
+"t": "Procedure\n■Put the crown\non its toasted\nside and the\nheel next to\nit cut-side-up.",
+"p": 128
+},
+{
+"t": "Procedure\n■Hit the crown\nwith a shot of\nmustard.",
+"p": 129
+},
+{
+"t": "Procedure\n■Hit it with a\n15mL shot of\nketchup.",
+"a": [
+"■Slide the lever to the left\nand push it all the way."
+],
+"p": 130
+},
+{
+"t": "Procedure\n■Put 7g/0.2oz\nof onions on\nthe ketchup.",
+"p": 131
+},
+{
+"t": "Procedure\n■Put 2 pickles\non top of the\nonions.",
+"a": [
+"■Do not overlap when placing."
+],
+"p": 132
+},
+{
+"t": "Procedure\n■Put one slice of\ncheese on the\nheel and one on\nthe crown.",
+"p": 133
+},
+{
+"t": "Procedure\n■Put a 1/4th\npatty on top of\nthe cheese on\nthe crown side.",
+"p": 134
+},
+{
+"t": "Procedure\n■Put the heel\non top of the\nassembled\ncrown.",
+"a": [
+"■Arrange the cheese in a\nstaggered manner."
+],
+"p": 127
+},
+{
+"t": "Procedure\n■Close the heel side of the\nbox on the assembled burger."
+},
+{
+"t": "Procedure\n■Turn the box upside down and\nslide it down the HLZ gently."
+}
+]
+},
+{
+"title": "⑧Double Quarter-Pounder",
+"sub": "14 Pages",
+"pages": [
+{
+"t": "Quarter-Pounder Cheese\n■This shows the\nfully assembled\nsandwich.",
+"p": 135
+},
+{
+"t": "Procedure\n■Put toasted quarter-pounder\nbuns in the special box.",
+"a": [
+"■Put it in the special box with\nthe heel facing the HLZ side."
+]
+},
+{
+"t": "Procedure\n■Put the crown\non its toasted\nside and the\nheel next to\nit cut-side-up.",
+"p": 128
+},
+{
+"t": "Procedure\n■Hit the crown\nwith a shot of\nmustard.",
+"p": 129
+},
+{
+"t": "Procedure\n■Hit it with a\n15mL shot of\nketchup.",
+"a": [
+"■Slide the lever to the left\nand push it all the way."
+],
+"p": 130
+},
+{
+"t": "Procedure\n■Put 7g/0.2oz\nof onions on\nthe ketchup.",
+"p": 131
+},
+{
+"t": "Procedure\n■Put 2 pickles\non top of the\nonions so \nthey do not\noverlap.",
+"a": [
+"■Do not overlap when placing."
+],
+"p": 132
+},
+{
+"t": "Procedure\n■Put one slice of\ncheese on the\nheel and one on\nthe pickles.",
+"p": 133
+},
+{
+"t": "Procedure\n■Put 2 1/14th\npatties on top\nof the cheese\non the crown.",
+"p": 136
+},
+{
+"t": "Procedure\n■Lift up the\ntop 1/4th patty\nand put a slice\nof cheese there.",
+"a": [
+"■Arrange the cheese in a\nstaggered manner."
+],
+"p": 137
+},
+{
+"t": "Procedure\n■Put the 2nd\n1/4th patty on\nthe newly-\nplaced cheese.",
+"p": 138
+},
+{
+"t": "Procedure\n■Put the heel\nside on top\nof the crown\nside.",
+"p": 135
+},
+{
+"t": "Procedure\n■Close the box from the heel\nside."
+},
+{
+"t": "Procedure\n■Turn the box upside-down and\nslide it down the HLZ."
+}
+]
+},
+{
+"title": "⑨Assembly Drawings",
+"sub": "4 Pages",
+"pages": [
+{
+"t": "Double Cheeseburger\n■This shows the\nfully assembled\nsandwich.",
+"p": 139
+},
+{
+"t": "Bacon-Lettuce Burger\n■This shows the\nfully assembled\nsandwich.",
+"p": 140
+},
+{
+"t": "Chicken Filet\n■This shows the\nfully assembled\nsandwich.",
+"p": 141
+},
+{
+"t": "Filet-O-Shrimp\n■This shows the\nfully assembled\nsandwich.",
+"p": 142
+}
+]
+},
+{
+"title": "⑩Maintenance",
+"sub": "2 Pages",
+"pages": [
+{
+"t": "Station Maintenance\n■Why is it especially important\nto keep the prep table clean\nand sanitised?",
+"a": [
+"■Use antibacterial wet wipes to\nkeep the prep area clean and\nsanitary.\n■If you keep your area clean,\nsecondary contamination can be\nprevented."
+]
+},
+{
+"t": "Station Maintenance\n■Prepare enough raw ingredients\nand packaging.",
+"a": [
+"■Prepare enough raw ingredients\nand packages at their stations\nso that the assemblers don't\nhave to stop to get more."
+]
+}
+]
+}
+]
+},
+{
+"name": "Fried Products",
+"items": [
+{
+"title": "Getting Ready",
+"sub": "11 Pages",
+"pages": [
+{
+"t": "Customer's Expectations\n■Piping Hot\n■Fresh Flavour\n■Crispy Outside\n■Soft Inside\n■Make Correctly",
+"p": 143
+},
+{
+"t": "Frier Temperature\n■Chicken/Pies: 182°C/360°F\n■Fish: 166°C/331°F",
+"a": [
+"■Check the temperature settings\nonce per day.\n■Incorrect frier settings will\nmake the chicken or fish over-\nor undercooked.",
+"■Therefore, the frier time &\ntemperature settings are very\nimportant for food safety.",
+"■Adjust the cooking times as\nneeded to ensure that the food\nreaches the correct internal\ntemperature."
+]
+},
+{
+"t": "Cooking Times\n■Chicken: 3m 30s ± 5s\n■Fish/Shrimp: 3m 35s ± 5s",
+"a": [
+"■Check the cooking time settings\nonce per day.\n■Check with your manager before\nchanging any display settings."
+]
+},
+{
+"t": "Cooking Times\n■Apple Pie: 5m 55s ± 7s",
+"a": [
+"■If the settings changed since\nyou last looked at the display,\nthe manager may have changed it\nwhen they inspected it last."
+]
+},
+{
+"t": "Washed Your Hands?\n■Use McDonald's\nhand soap. Wash\nproperly. Dry with\na paper towel.",
+"a": [
+"■At least once per hour, wash\nyour hands."
+],
+"p": 2
+},
+{
+"t": "Stock Checking\n■Determine how much\nstock you need by\nusing the UHC chart.",
+"a": [
+"■Check the UHC chart for stock\nlevels of raw ingredients. UHC\ncharts are directly proportional\nto store sales.",
+"■The UHC chart shows the raw\ningredients that need to be\nprepared for each time period\nof sales (low, normal, peak).",
+"■Failure to follow the UHC\nchart guidelines will result\nin excess or deficient food\nsupplies, affecting the profit\nof the store."
+],
+"p": 144
+},
+{
+"t": "Safety\n■Be careful not to get burned\nwhile cooking with the frier.\n■Avoid hot oil splashing on\nyou or touching your skin."
+},
+{
+"t": "Quality\n■Cook similar products in the\nsame vat (fish with fish,\nchicken with chicken, etc.).",
+"a": [
+"■Don't cook any product other\nthan the ones specified. The\nsmell transfers to the oil\nduring cooking."
+]
+},
+{
+"t": "Quality\n■Check the oil levels often.",
+"a": [
+"■Throughout the day, check the\noil level in the frier and refill\nit to the specified level as you\nneed to.",
+"■Always keep the proper level of\noil in the frier. See \"Fry\nProduct ⑥ Maintenance\" for more."
+]
+},
+{
+"t": "Quality\n■Protect hot holding.",
+"a": [
+"■It is critical to press the\nUHC timer after preparing new\nfood and putting it into the\nUHC.",
+"■By following this procedure,\nwe can provide the customers\nwith fresh and piping hot food.",
+"■When the UHC timer rings and \"00\"\nis displayed, discard the product.\nDo not reset the timer afterwards."
+]
+},
+{
+"t": "Quality\n■Be careful with handling the\nbatter before cooking it.",
+"a": [
+"■Place the basket on a tray with\na mesh to catch anything that\nfalls out of it.\n■This keeps raw batter from \ntouching cooked batter and cross-\ncontaminating with bacteria.",
+"■By using a tray with a net, you\ncan prevent the oil from \ndegrading due to batter falling\ninto it."
+]
+}
+]
+},
+{
+"title": "①Fish Portions",
+"sub": "5 Pages",
+"pages": [
+{
+"t": "Cooking\n■Put a portion into the\nbasket.",
+"a": [
+"■Put the fillet basket on the\nmesh tray. Use both hands to put\nup to 8 pieces into it with the\nshort sides down.",
+"■Up to 8 portions can go into\nthe 1/2 tray and up to 6 into\nthe 1/3 UHC tray.",
+"■Use the wire guard attached to\nkeep portions from floating up\nwhile they are cooking."
+]
+},
+{
+"t": "Cooking\n■Don't splash the\noil! Put the\nbasket into the\noil and press\nthe timer.",
+"a": [
+"■Don't cook fish products in\nthe chicken vat.\n■Don't cook two baskets in one\nvat at the same time.",
+"■Wait at least 30s in between\nputting another basket in the\nsame vat as the first one.",
+"■Gently shake the basket or\nuse tongs to get all of the\nportions into the oil.\n■Throw out any portions which\ndid not completely enter the\nfrying oil."
+],
+"f": "Fish Portions Down\n～\nUntil Cooking in Frier",
+"id": "080101",
+"p": 145
+},
+{
+"t": "Cooking\n■When the timer rings, pull\nup the basket and cut the\noil.",
+"a": [
+"■Tilt the basket over the frier\nfor 5-10s to drain the oil.\nShake the basket 3-4 times\ngently.\n■Don't slam the basket into the\nfrier."
+]
+},
+{
+"t": "Cooking\n■Move portions\nfrom basket to\nUHC tray with\nwire rack.",
+"a": [
+"■Up to 14 portions can be lined\nup in the 1/2 UHC tray.\n■Up to 7 portions can be lined\nup in the 1/3 UHC tray.",
+"■To move the portions to the UHC\ntray with a wire rack, put the\nbasket sideways and use tongs to\nremove and place them.",
+"■Don't mix new and old portions.\n■Put the empty basket on top of\nthe vat to let the remaining\noil drop into it instead of\ngetting all over the floor."
+],
+"f": "Remove fish portions\n～\nUntil placed on UHC tray",
+"id": "080103",
+"p": 146
+},
+{
+"t": "Cooking\n■Put them in\nUHC and push\nthe timer.",
+"a": [
+"■Store the tray in the UHC's\ndesignated slot and press the\ntimer.\n■The holding time is 30m.\n■UHC temperature is 93°C/199°F."
+],
+"p": 147
+}
+]
+},
+{
+"title": "②Premier Chicken Patty",
+"sub": "5 Pages",
+"pages": [
+{
+"t": "Cooking\n■Put chicken patties into the\nbasket.",
+"a": [
+"■Put the chicken basket on the\nmesh tray. Use both hands to put\nup to 6 pieces into it."
+]
+},
+{
+"t": "Cooking\n■Don't splash the\noil! Put the\nbasket into the\noil and press\nthe timer.",
+"a": [
+"■Don't cook fish products in\nthe chicken vat.\n■Don't cook two baskets in one\nvat at the same time.",
+"■Gently shake the basket or use\ntongs to get all of the portions\ninto the oil.\n■Throw out any portions which did\nnot completely enter the frying\noil."
+]
+},
+{
+"t": "Cooking\n■When the timer rings, pull\nup the basket and cut the\noil.",
+"a": [
+"■Tilt the basket over the frier\nfor 5-10s to drain the oil.\nShake the basket 3-4 times\ngently.\n■Don't slam the basket into the\nfrier."
+]
+},
+{
+"t": "Cooking\n■Move portions\nfrom basket to\nUHC tray with\nwire rack.",
+"a": [
+"■Up to 12 patties can be lined\nup in the 1/2 UHC tray.\n■Up to 6 patties can be lined\nup in the 1/3 UHC tray.",
+"■To move the patties to the UHC\ntray with a wire rack, put the\nbasket sideways and use tongs to\nremove and place them.",
+"■Don't mix new and old patties.\n■Put the empty basket on top of\nthe vat to let the remaining\noil drop into it instead of\ngetting all over the floor."
+]
+},
+{
+"t": "Cooking\n■Put them in\nUHC and push\nthe timer.",
+"a": [
+"■Store the tray in the UHC's\ndesignated slot and press the\ntimer.\n■The holding time is 30m.\n■UHC temperature is 93°C/199°F."
+]
+}
+]
+},
+{
+"title": "③McNuggets",
+"sub": "6 Pages",
+"pages": [
+{
+"t": "Cooking\n■Put the nugget portions in\nthe basket.",
+"a": [
+"■Put the nuggets in the basket\non the mesh tray (one bag is a\nfull run).",
+"■You don't have to fill the\nbasket evenly with nuggets, but\nbe sure that every piece is in\nthe oil when the basket goes\ninto the frier.",
+"■When using the 1/2 UHC tray, a\nfull basket makes a full bag.\nWith the 1/3 UHC tray, use a\nhalf-basket to make half-bags.",
+"■Shake the basket to make sure\nthe nuggets are positioned\ncorrectly. You may need to do\nthis manually for some."
+]
+},
+{
+"t": "Cooking\n■Don't splash the\noil! Put the\nbasket into the\noil and press\nthe timer.",
+"a": [
+"■Don't cook fish products in\nthe chicken vat.\n■Don't cook two baskets in one\nvat at the same time.",
+"■Gently shake the basket or\nuse tongs to get all of the\nportions into the oil.\n■Throw out any portions which\ndid not completely enter the\nfrying oil."
+]
+},
+{
+"t": "Cooking\n■When the duty timer rings,\npull the basket up and shake\nit. Put it back in the oil.",
+"a": [
+"■Shaking the basket prevents the\nportions from sticking together\nand helps to cook their surfaces\nmore evenly."
+]
+},
+{
+"t": "Cooking\n■When the timer rings, pull\nup the basket and cut the\noil.",
+"a": [
+"■Tilt the basket over the frier\nfor 5-10s to drain the oil.\nShake the basket 3-4 times\ngently.\n■Don't slam the basket into the\nfrier."
+]
+},
+{
+"t": "Cooking\n■Move portions\nfrom basket to\nUHC tray with\nwire rack.",
+"a": [
+"■Up to 50 nuggets can be lined\nup in the 1/2 UHC tray.\n■Up to 25 nuggets can be lined\nup in the 1/3 UHC tray.",
+"■Move the nuggets to the UHC\ntray with a wire rack. Gently\nshake the tray to evenly\ndistribute the nuggets.",
+"■Don't mix new and old nuggets.\n■Put the empty basket on top of\nthe vat to let the remaining\noil drop into it instead of\ngetting all over the floor."
+]
+},
+{
+"t": "Cooking\n■Put them in\nUHC and push\nthe timer.",
+"a": [
+"■Store the tray in the UHC's\ndesignated slot and press the\ntimer.\n■The holding time is 20m.\n■UHC temperature is 93°C/199°F."
+]
+}
+]
+},
+{
+"title": "④Shrimp Portions",
+"sub": "5 Pages",
+"pages": [
+{
+"t": "Cooking\n■Put shrimp portions into the\nbasket.",
+"a": [
+"■Put the chicken or pie basket\non a mesh tray.\n■Using both hands, put up to\n8 portions into the basket.",
+"■Use the attached wire guard\nto prevent the portions from\nfloating up during cooking."
+]
+},
+{
+"t": "Cooking\n■Don't splash the\noil! Put the\nbasket into the\noil and press\nthe timer.",
+"a": [
+"■Don't cook chicken products in\nthe fish vat.\n■Don't cook two baskets in one\nvat at the same time.",
+"■Wait at least 30s in between\nputting another basket in the\nsame vat as the first one.\n■Throw out any portions which\ndid not completely enter the\nfrying oil."
+]
+},
+{
+"t": "Cooking\n■When the timer rings, pull\nup the basket and cut the\noil.",
+"a": [
+"■Tilt the basket over the frier\nfor 5-10s to drain the oil.\nShake the basket 3-4 times\ngently.\n■Don't slam the basket into the\nfrier."
+]
+},
+{
+"t": "Cooking\n■Move portions\nfrom basket to\nUHC tray with\nwire rack.",
+"a": [
+"■Up to 12 portions can be lined\nup in the 1/2 UHC tray.\n■Up to 6 portions can be lined\nup in the 1/3 UHC tray.",
+"■To move the portions to the UHC\ntray with a wire rack, put the\nbasket sideways and use tongs to\nremove and place them.",
+"■Don't mix new and old portions.\n■Put the empty basket on top of\nthe vat to let the remaining\noil drop into it instead of\ngetting all over the floor."
+]
+},
+{
+"t": "Cooking\n■Put them in\nUHC and push\nthe timer.",
+"a": [
+"■Store the tray in the UHC's\ndesignated slot and press the\ntimer.\n■The holding time is 30m.\n■UHC temperature is 93°C/199°F."
+]
+}
+]
+},
+{
+"title": "⑤Apple Pie",
+"sub": "6 Pages",
+"pages": [
+{
+"t": "Cooking\n■Put the apple pies into the\nbasket.",
+"a": [
+"■Put the pie basket on the mesh\ntray.\n■Using both hands, put up to 8\npies into the basket. If it is\na two-tiered basket, you can put\nin up to 16 pies.",
+"■Use the wire guard attached to\nkeep the pies from floating up\nwhile they are cooking."
+]
+},
+{
+"t": "Cooking\n■Don't splash the\noil! Put the\nbasket into the\noil and press\nthe timer.",
+"a": [
+"■Don't cook two baskets in one\nvat at the same time.\n■Wait at least 30s in between\nputting another basket in the\nsame vat as the first one.",
+"■Use tongs to dip all of the\npies in the oil if needed.\n■Throw out any portions which\ndid not completely enter the\nfrying oil."
+]
+},
+{
+"t": "Cooking\n■When the timer rings, pull\nup the basket and cut the\noil.",
+"a": [
+"■Tilt the basket over the frier\nfor 5-10s to drain the oil.\nShake the basket 3-4 times\ngently.\n■Don't slam the basket into the\nfrier."
+]
+},
+{
+"t": "Cooking\n■Set the holding time with\nthe timer.",
+"a": [
+"■Pie holding time is 70m, plus\nan additional 20m for cooling.\nThis is 90m in total."
+]
+},
+{
+"t": "Cooking\n■Move the pies from the basket\nto the tray.",
+"a": [
+"■Tilt the basket to remove the\npies one by one by hand and put\nthem onto a clean tray (toasted-\nside-up).",
+"■Put the empty basket on top of\nthe vat to let the remaining\noil drop into it instead of\ngetting all over the floor."
+]
+},
+{
+"t": "Cooking\n■Package them and put them in\nthe pie merchandiser.",
+"a": [
+"■Maximum holding time is 90m.\n■Pie merchandiser temperature is\n60°C ± 5°C/140°F ± 9°F.",
+"■When you put pies in the pie\nmerchandiser, the open window on\nthe box faces the back. Otherwise,\nthe pie will contact the air and\ndecrease the temperature inside."
+]
+}
+]
+},
+{
+"title": "⑥Maintenance",
+"sub": "10 Pages",
+"pages": [
+{
+"t": "Safety\n■This station has\nhot oil. Use your\ngloves and be\nvery careful.",
+"a": [
+"Preventing Burns\n■Wear special gloves, an apron,\nand a face shield when handling\nthe hot oil.\n■Do not put your hands in the\noil or drop objects forcefully.",
+"Preventing Fires\n■Be sure that there is oil in\nthe vat before turning on the\nfrier.\n■Calibrate the frier and check\nthe high limit switch.",
+"Preventing Fires\n■Make sure the exhaust fan is\non before operating frier.\n■Clean the grease pan of the\nfrier duct regularly."
+],
+"p": 28
+},
+{
+"t": "The Six Enemies of Oil\n1. Carbon Build-Up   2. Air\n3. Salt   4. Heat   5. Cleaner\n6. Water",
+"a": [
+"■The six enemies of oil will\nshorten the lifespan of the\ncooking oil.\n■When the oil degrades, it\nlowers the quality."
+]
+},
+{
+"t": "Oil Care\n■Practice how to skim the oil\nand how to replenish it to\nthe levels needed.",
+"a": [
+"■If carbon build-up is left in\nthe vat, the oil will decay and\nwill need to be replaced more\noften, increasing store costs.",
+"■Cover the vat when not using it,\nsuch as during low volume.\n■Use a dry wipe to clean the\nvat area."
+]
+},
+{
+"t": "Oil Care\n■When oil levels drop below the\nreplenishment line, add more.\n■Always keep the oil level at\nthe replenishment line.",
+"a": [
+"■If there is too little oil,\nthe product will not be fully\ncovered and will not be fried\ncorrectly.\n■If there is too much oil, the\nproduct won't be fully cooked."
+]
+},
+{
+"t": "Caution!\n■When refilling the oil, slide it\nover the edge of the vat so it \ndoesn't splash and burn you."
+},
+{
+"t": "Cleanliness\n■Do you know why it's important\nto keep the frying station clean?",
+"a": [
+"■Properly handle unfinished food.\n■Keep stations neatly organised.\n■Clean the UHC tray.",
+"■Immediately wipe up spills and\nuse dry or antibacterial wet\nwipes.",
+"■If you area is not kept clean,\nit will negatively affect the\nquality of the food."
+]
+},
+{
+"t": "Cleanliness\n■Use a dry wipe to clean mirrors,\nglass panels, and ribbons.",
+"a": [
+"■If oil spills, mop or wipe it\nup immediately. This way, you\ncan prevent slipping and fire\nhazards."
+]
+},
+{
+"t": "Cleanliness\n■Use a dry wipe to clean spilled\nsalt or oil from the bagging\ntrays and fry ribbons.",
+"a": [
+"■Consult with your manager about\nhandling stock at your store.\n■During peak time, do not leave\nyour post. Let production team\nmembers know if your stock needs\nto be replenished.",
+"■Running out of ingredients will\nhinder food production.\n■Keep frozen chicken and fish in\nthe freezer for up to two hours."
+]
+},
+{
+"t": "Floor Cleaning\n■If a potato falls on the floor,\npick it up with a pair of tongs.",
+"a": [
+"■Use first the items that were\nstocked first."
+],
+"p": 29
+},
+{
+"t": "Floor Cleaning\n■Sweep the floor. Remove your\napron when cleaning and wash\nyour hands afterwards.",
+"a": [
+"■Bend your knees and lift with\nyour arms.\n■Do not lift items with your\nback."
+]
+}
+]
+}
+]
+},
+{
+"name": "Front Counter",
+"items": [
+{
+"title": "Getting Ready",
+"sub": "6 Pages",
+"pages": [
+{
+"t": "Customer's Expectations\n■Speedy\n■Accurately\nAssembled\n■Friendly\nService",
+"p": 148
+},
+{
+"t": "Material Checklist\n■Stock Levels\n■On-Going Promotions\n■Promotional Products\n■Happy Meal Toys\n■Well-Stocked Coin Changer"
+},
+{
+"t": "Washed Your Hands?\n■Use McDonald's\nhand soap. Wash\nproperly. Dry with\na paper towel.",
+"a": [
+"■At least once per hour, wash\nyour hands."
+],
+"p": 2
+},
+{
+"t": "Within 90s\n■From first greeting the\ncustomer to handing over the\nfinished order, it should\ntake less than 90s.",
+"a": [
+"■Don't wait more than 90s after\nsaying hello to take their\norder."
+]
+},
+{
+"t": "Within 60s\n■From telling the customer\nthe price to handing them\nthe order, it should take\nless than 60s."
+},
+{
+"t": "Within 3m 30s\n■From the time the customer\nenters the line until they\nget their finished order,\nit should take less than\n3m 30s.",
+"a": [
+"■Customers total time spent at\nthe front counter must not go\nove 3m 30s.\n■The line at the front counter\nneeds to keep moving without\ngetting stuck on one person.",
+"■The cashier/order taker stays\nat the counter, ready to welcome\nthe next customer.",
+"■Backup personnel must quickly\nassembly the orders to keep the\nline moving forward.\n■It is critical for both teams\nto work together."
+]
+}
+]
+},
+{
+"title": "①Greetings",
+"sub": "3 Pages",
+"pages": [
+{
+"t": "Within 10s\n■Customers should be greeted\nwith a smile within 10s of\nthem approaching you.",
+"a": [
+"■If you know the customer's\nname, use it when greeting.\n■Make eye contact."
+]
+},
+{
+"t": "Order Taker & Cashier\n■Come up with your own unique\n(but appropriate) greetings\nand change up how you greet\ncustomers every so often.",
+"a": [
+"■\"Good day, Mr./Ms. XXX,\nhow are you doing?\""
+]
+},
+{
+"t": "Order Taker & Cashier\n■Treat the customers in a\nfriendly manner. \"May I take\nyour order?\" does not count\nas a greeting.",
+"a": [
+"■Don't make unsolicited\nrecommendations while greeting."
+]
+}
+]
+},
+{
+"title": "②Taking Orders",
+"sub": "5 Pages",
+"pages": [
+{
+"t": "Within 20-25s\n■It should take you under\n20-25s for you to complete\ntaking the customer's order.",
+"a": [
+"■Take orders within 25s."
+]
+},
+{
+"t": "Order Taker & Cashier\n1. Don't interrupt the\ncustomer while they are\nspeaking.",
+"a": [
+"■Listen until all the orders\nare finished.\n■Wait patiently the orders\nare all given."
+]
+},
+{
+"t": "Order Taker & Cashier\n2. Make sure the order is\ncorrect.",
+"a": [
+"■If you missed an order, say\n\"I'm sorry, I didn't catch that.\"\nto get their attention.\n■Enter the order into the POS."
+]
+},
+{
+"t": "Order Taker & Cashier\n3. Make suggestions.",
+"a": [
+"■Making recommendations is used\nto help customers. You can\nsuggest missing items, special\nmenus or promotional products.",
+"■Make recommendations naturally.\nFor example, if they did not\nspecify what size drink they\nwanted, ask, \"is a medium drink\nokay?\"",
+"■Suggest only one item at a time."
+]
+},
+{
+"t": "Order Taker & Cashier\n4. Confirm the order again.",
+"a": [
+"■Confirm with the customer the\ncorrect size, flavour and kind\nof food they want. This is very\nimportant for taking an accurate\norder.",
+"■If the customer orders a coffee,\nask if they would like cream or\nsugar."
+]
+}
+]
+},
+{
+"title": "③Taking Payment",
+"sub": "5 Pages",
+"pages": [
+{
+"t": "Within 10-15s\n■If should take you under\n10-15s to complete the\ncustomer's payment after\nyou give them the amount."
+},
+{
+"t": "Order Taker & Cashier\n1. Tell the customer the\ntotal price of the order.",
+"a": [
+"■Pause for a moment to be sure\nthat the customer's order is\nfinished.\n■Now tell them the total price\nof the order."
+]
+},
+{
+"t": "Order Taker & Cashier\n2. Say back the\namount of money\nthey gave you.",
+"a": [
+"■Enter the amount of money\nreceived into the POS.\n■Be sure to unfold and examine\nthe banknotes.\n■Put bills in the bill holder to\nprevent people from stealing it.",
+"■Put the money into the POS\nregister and hand over any change.\nPut the banknotes into the drawer.\nThis more easily prevents mistakes\nwhen making change or any\nmisunderstandings by the customers."
+],
+"p": 149
+},
+{
+"t": "Order Taker & Cashier\n3. Tell the customer how\nmuch change you will give\nthem back.",
+"a": [
+"■Tell the customer their change\nand give them bills before coins.\n■When taking out change from the\ndrawer, count it yourself first.\nThen, show it to the customer and\ncount it again to prevent errors.",
+"■Customers get receipts whether\nor not they eat in the store or\nget takeaway."
+]
+},
+{
+"t": "Order Taker & Cashier\n4. Say \"thank you\" to the\ncustomer afterwards.",
+"a": [
+"■If necessary, move the tray to\nan empty position.\n■Place condiments on the tray or\nthe counter.",
+"■For higher denomination bills\n(over 5,000 yen), ask the manager\nto confirm it (according to your\nstore's rules about handling\nhigh denomination bills).",
+"■Learn from the more experienced\ncrew members about how to enter\nin coupons, Mac cards and gift\ncards into the POS.",
+"■Treat coupons from other stores\nthe same way you would McDonald's\ncoupons. Ask your manager which\nproducts they apply to."
+]
+}
+]
+},
+{
+"title": "④Making Orders",
+"sub": "17 Pages",
+"pages": [
+{
+"t": "Within 12-16s\n■From the time the last\nsandwich is placed on the HLZ,\nit should be within 12-16s to\nwhen they are all served."
+},
+{
+"t": "Runner\n■The runner should check the\norder by looking at the\nmonitor.",
+"a": [
+"■Prepare a tray with a mat on the\ncounter. Put the tray mat on so\nthat the customer can read it.",
+"■Assemble the remaining items of\nthe order and compare it with the\nreceipt.",
+"■For takeaway orders, make sure\nto put a straw in for each drink\nand a napkin in for each food\nitem."
+]
+},
+{
+"t": "Runner\n■Assemble the order according\nto the instructions.\n■Assemble drinks first, then\nassemble the food.",
+"a": [
+"■Assembly Order\n  ●Condiments & Cold Drinks\n  ●Shakes & Hot Drinks\n  ●Salads & Sandwiches\n  ●Pies & Fries\n  ●Cold Desserts"
+]
+},
+{
+"t": "Runner\n■When adding ice to a drink,\nonly use the scoop.\n■Don't touch ice with your\nbare hands."
+},
+{
+"t": "Runner\n■Put ice in\nthe iced-tea\ncup up to the\n2nd line from\nthe bottom.",
+"p": 150
+},
+{
+"t": "Runner\n■Put ice in\nthe soda cup\nup to the 1st\nline from\nthe bottom.",
+"p": 150
+},
+{
+"t": "Runner\n■Cover all the\ndrinks with\nlids and make\nsure they are\nstored safely.",
+"a": [
+"■Different kinds of drinks use\ndifferent kinds of cups/lids.\nCheck with your trainer.\n■If needed, indicate the kind\nof drink by pressing the\nmatching button on the lid."
+],
+"p": 151
+},
+{
+"t": "Runner\n■Don't use cold drinks who have\ndamp cups, as this means they\nhave been out too long.",
+"a": [
+"■If the cup becomes damp and\nsoft, it means that it's been\ntoo long since you put the drink\nin."
+]
+},
+{
+"t": "Runner\n■Make sure that the french fries\nare crispy, salty, golden brown,\nand served within 7m of being\nmade.",
+"a": [
+"■Never serve food that has passed\ntheir shelf life or holding time."
+]
+},
+{
+"t": "Runner\n■Only assemble orders if all of\ntheir components are ready at\nthe same time.",
+"a": [
+"■Don't put incomplete orders in\nthe HLZ or frying area.\n■Check with more experienced crew\nmembers for condiment locations\nand policies."
+]
+},
+{
+"t": "Runner\n■Soft serve is\nalways served\nwith the paper\non the cone.",
+"p": 152
+},
+{
+"t": "Runner\n■Arrange the\nitems on the\ntray like so,\nor choose the\nright size bag.",
+"a": [
+"■Compare orders with the receipt.\n■Prepare refrigerated condiments,\nforks and spoons.\n■Be sure that the products you're\nselling are of adequate quality."
+],
+"p": 153
+},
+{
+"t": "Runner\n■If using bags,\nfold the top\nin half life\nshown before\ngiving it.",
+"a": [
+"■Fold the top of the bag twice.\n■The M logo mark on the bag\nshould face the customer when\nbeing handed over."
+],
+"p": 154
+},
+{
+"t": "Runner\n■For takeaway,\narrange like\nshown.",
+"a": [
+"■French fries should stand upright\nwhen being put into the bag.\n■Check expiration dates on items\nwith shelf lives, like milk.\n■The final responsibility for\nthe order is the counter person."
+],
+"p": 155
+},
+{
+"t": "Runner\n■If there is one\nsundae, put it in\nthe bag with a\nspoon. Use a tray\nfor 3+ sundaes.",
+"p": 156
+},
+{
+"t": "Runner\n■If the order gets cancelled\nor a wrong item is set, you\ncan't reuse those items even\nif they haven't been opened."
+},
+{
+"t": "Runner\n■Arrange all the items neatly.\nPut fries between sandwiches\nand pies. This keeps them hot\nand prevents them from falling\nout of the bag.",
+"a": [
+"■Don't put hashbrowns or french\nfries together with cold drinks\nor shakes.",
+"■When placing weight cards, be\ncareful to not directly touch\nthe potatoes. Check the weight\ncards regularly and use only\nclean ones.",
+"■Don't forget to pack the\ncondiments first.\n■Don't forget to hand over the\npremiums when there are\npromotions."
+]
+}
+]
+},
+{
+"title": "⑤Giving the Order",
+"sub": "3 Pages",
+"pages": [
+{
+"t": "Within 10-15s\n■Hand over the order with a\nsmile.",
+"a": [
+"■A customer should not receive\ntheir order without a smile.\n■Your smile is included in the\nprice."
+]
+},
+{
+"t": "Runner\n■Slide the tray\nsmoothly over\nto the customer.",
+"a": [
+"■The M logo mark on the bag\nshould face the customer when\nbeing handed over."
+],
+"p": 153
+},
+{
+"t": "Runner\n■When ordering one hot drink,\nhold the middle of the cup and\nnot the lid.",
+"a": [
+"■Make sure that the customer is\nready to take their cup before\nhanding it over to them."
+]
+}
+]
+},
+{
+"title": "⑥Giving Thanks",
+"sub": "1 Pages",
+"pages": [
+{
+"t": "Runner\n■Convey your heartfelt thanks\nto customers and encourage\nthem to come again.",
+"a": [
+"■Thank the customer for coming\nand encourage them to come\nanother time.\n■Make eye contact with them\nand smile."
+]
+}
+]
+},
+{
+"title": "⑦Cold Dessert Summary",
+"sub": "5 Pages",
+"pages": [
+{
+"t": "Customer's Expectations\n(Cold Desserts)\n■Safe Food\n■Creamy But Not Melted\n■Good-Looking\n■Appropriate Amount"
+},
+{
+"t": "Washed Your Hands?\n■Use McDonald's\nhand soap. Wash\nproperly. Dry with\na paper towel.",
+"a": [
+"■At least once per hour, wash\nyour hands."
+],
+"p": 2
+},
+{
+"t": "Temperature\n■Mix Tank Temperature:\n1°C-4°C/34°F-39°F",
+"a": [
+"■The temperature of the shake mix\nand soft-serve mix should be\nbetween 1-4°C/34-39°F.\n■Check the temperature of the mix\nin the hopper of the shake/soft-\nserve ice cream machine."
+]
+},
+{
+"t": "Weights (Mix & Cup Only)\n■Soft-Serve\n■McFlurry\n \nConfirm weight with the\nmanager.",
+"a": [
+"■It is important to check the\nyield of shake/soft-serve\nmachines.\n■Regularly check the weight of\nshakes and cold desserts on\nthe scale."
+]
+},
+{
+"t": "Weights (Mix & Cup Only)\n■Sundaes\n \nConfirm weight with the\nmanager."
+}
+]
+},
+{
+"title": "⑧McShakes",
+"sub": "6 Pages",
+"pages": [
+{
+"t": "Choose The Right Cup\n■10oz Cold Cup: 190g ± 5g\n■14oz Cold Cup: 304g ± 8g"
+},
+{
+"t": "Press the Flavour Buttom\n■Place the cup in the cup\nholder under the appropriate\nnozzle and press the button."
+},
+{
+"t": "Pull The Handle Forward\n■Pull the handle all the\nway forward, unless this is\na model without a handle,\nsuch as a model using a\nbutton."
+},
+{
+"t": "Let Go Of The Handle\n■Let go of the handle after\npulling it forward (unless\nthe model has a button\ninstead).",
+"a": [
+"■When the handle is released,\nit automatically returns to\nthe closed position.\n■Do not return the handle to\nthe closed position yourself\nor it will overflow."
+]
+},
+{
+"t": "Clean The Nozzle\n■Remove any leftover mix\nfrom the nozzle. When the\nMcShake is full, the \nmachine will stop\nautmatically.",
+"a": [
+"■Gently wipe off anything left\non the nozzle with the rim of\nthe cup.\n■The centre of the mix should\nbe white."
+]
+},
+{
+"t": "Cover & Serve\n■Use two hands.\n■Serve the McShake with a\nsmile and a straw."
+}
+]
+},
+{
+"title": "⑨Soft-Serve",
+"sub": "8 Pages",
+"pages": [
+{
+"t": "Soft-Serve\n■It takes practice to be able\nto make soft-serve well.\n■Have experienced crew members\nshow you how to make a soft-\nserve and get practice."
+},
+{
+"t": "Disinfect Your Hands\n■Sterilise your hands with\nthe McDonald's hand sanitiser."
+},
+{
+"t": "Cone Preparation\n■Remove the cone from the\ncone dispenser.",
+"a": [
+"■Hold the ribbon paper on the\ncone and don't touch it \ndirectly with your bare hands."
+]
+},
+{
+"t": "Bring The Cone Under Spout\n■Hold the cone with your\nfingers only. It makes it\neasier to turn the cone."
+},
+{
+"t": "Pull Handle Forward All The Way\n■Idling time is over after the\nmelted mix in the draw gate is\nremoved from the spindle cup."
+},
+{
+"t": "Put The Mix In The Cone\n■Wrap the ice cream along the\nedge of the cone."
+},
+{
+"t": "Turn The Cone\n■Pour the mix into the rim of\nthe cone in a circle that is\nroughly the same size as the\ncircumference of the cone.",
+"a": [
+"■Rotate the cone horizontally\naround three times. Continue this\nto twist the tip of the mix and\nslowly lower the cone as it rises."
+]
+},
+{
+"t": "Raise The Handle & Serve\n■While lowering the hand with\nthe cone, raise the handle\nwith your other hand. This\ncreate the tall spiral above\nthe cone.",
+"a": [
+"■For orders with at least two\ncones, use the cone holder to\nhelp you handle them."
+]
+}
+]
+},
+{
+"title": "⑩Sundaes",
+"sub": "6 Pages",
+"pages": [
+{
+"t": "Sundaes\n■It takes practice to be able\nto make sundaes well.\n■Have experienced crew members\nshow you how to make a \nsundaes and get practice."
+},
+{
+"t": "Disinfect Your Hands\n■Sterilise your hands with\nthe McDonald's hand sanitiser."
+},
+{
+"t": "Bring The Cup Under Spout\n■Fully lower the handle of\nthe ice cream machine.",
+"a": [
+"■Idling time is over after the\nmelted mix in the draw gate is\nremoved from the spindle cup."
+]
+},
+{
+"t": "Put The Ice Cream In Cup\n■Hold the cup firmly in your\nhands and do not move it.",
+"a": [
+"■Pour the soft-serve ice cream\nup to the top of the cup, but\ndon't add too much.\n■As a guideline, fill the cup\nto about 80%-90% (about four\nand a half turns).",
+"■If you put too much soft-serve\nice cream in the cup, there\nwon't be enough space for the\ntoppings to spread to the sides\nand the top will get squished\nunder the lid."
+]
+},
+{
+"t": "Raise The Handle\n■When the mix reaches the top\nof the sundae cup, lift the\nhandle while lowering the cup\naway from the machine."
+},
+{
+"t": "Add The Toppings\n■Apply the toppings evenly\nwith the special tool while\nturning the cup under the\nspout.\n■Cover the sundae with a lid."
+}
+]
+},
+{
+"title": "⑪McFlurry",
+"sub": "8 Pages",
+"pages": [
+{
+"t": "Disinfect Your Hands\n■Sterilise your hands with\nthe McDonald's hand sanitiser."
+},
+{
+"t": "Bring The Cup Under Spout\n■Fully lower the handle of\nthe ice cream machine."
+},
+{
+"t": "Pour Mix Along Inner Wall\n■Pour the mix along the inner\nwall of the cup. Hold it firmly\nand turn the cup to fill up\nthe sides and centre.",
+"a": [
+"■Lower the cup slowly as the mix\nrises. The guideline is five and\na half turns, filling 9/10th of\nthe cup."
+]
+},
+{
+"t": "Put On The Lid\n■With the cup on a flat\nsurface, attach the lid to the\ncup from above and snap it on."
+},
+{
+"t": "Add Mix-Ins\n■Hold the cup under the mix-in\ndispenser.",
+"a": [
+"■Slide the handle of the\ndispenser to one side. Then,\nslide it to the other side to\napply the mix-ins."
+]
+},
+{
+"t": "Put The Mixing Spoon In\n■Push the mixing spoon into the\nshaft of the McFlurry blender\nuntil it clicks.",
+"a": [
+"■Don't touch the spoon's edge."
+]
+},
+{
+"t": "Push Up The Cup\n■Push the cup so that the mix\nsurrounds the spoon.\n■Mix for 5-8s.",
+"a": [
+"■Hold the cup with both hands\nand step on the foot pedal to\nmix for 5-8s.\n■Rotate the cup up and down,\nleft and right while mixing."
+]
+},
+{
+"t": "Serve It\n■Stop the machine and remove\nthe spoon.\n■Hold the cup with one hand\nand remove the spoon with the\nother hand.",
+"a": [
+"■Leave the spoon in the cup\nfor the customer.\n■Only touch the handle of the\nspoon.\n■Serve with a mixing spoon\nand a smile."
+]
+}
+]
+},
+{
+"title": "⑫Maintenance",
+"sub": "7 Pages",
+"pages": [
+{
+"t": "Proper Start-Up Time\n■The ice cream machines need\ntime to freeze the mix before\nthey can make the first\nserving.",
+"a": [
+"■The shake/soft-serve machine\nneeds 15m to start up fully."
+]
+},
+{
+"t": "Clean & Sterilise\n■The ice cream machines must\nbe cleaned and sanitised with\nthe appropriate brushes and\nprocedures.",
+"a": [
+"■Cleaning and sterilisation are\nespecially important when opening\nthe store, so master the procedure."
+]
+},
+{
+"t": "Maintain Temperature\n■The mixes have dairy and need\nto be kept at an internal\ntemperature of 1°C-4°C/34°F-\n39°F when stored in the\nrefrigerator or mix tank.",
+"a": [
+"■If there is a hand-washing\nstation near the machine,\ncheck for water spills.\n■Keep the machine area dry at\nall times."
+]
+},
+{
+"t": "Area Cleaning\n■The cold dessert area is one\nof the most visible area of\nthe store to customers.",
+"a": [
+"■Keep things clean and tidy.\n■Use a clean, pink counter cloth\nto clean things regularly.",
+"■Wipe on and in front of the\ncounters, McFlurry blenders,\nsplash guards and other surfaces\nand equipment.",
+"■Equipment should be cleaned\nand sterilised at least once\nevery four hours."
+]
+},
+{
+"t": "Area Cleaning\n■Clean the floor. Always wash\nyour hands after cleaning it.",
+"a": [
+"■To prevent slips and falls,\nclean up spilled drink/food \nwith wipes or a mop right away."
+]
+},
+{
+"t": "Stock Checking\n■Stock levels are checked\naccording to the 24/2 rule.",
+"a": [
+"■Paper products should last for\n24 hours. The sundae toppings\nshould also last for a day.\n■Check the mix volume during\npeak time and during closing.",
+"■Check with the manager about\nhow to manage stock at the store.\n■FIFO means \"first-in, first-out\".\nAlways use the stock you put in\nfirst."
+]
+},
+{
+"t": "Caution!\n■Cases containing raw items\nmust be lifted with special\ncare.",
+"a": [
+"■Bend your knees and lift with\nyour arms.\n■Do not lift items with your\nback."
+]
+}
+]
+}
+]
+},
+{
+"name": "Drive-Thru",
+"items": [
+{
+"title": "Getting Ready",
+"sub": "6 Pages",
+"pages": [
+{
+"t": "Customer's Expectations\n■Speedy\n■Accurately\nAssembled\n■Friendly\nService",
+"p": 157
+},
+{
+"t": "Materials Checklist\n■Stock Levels\n■Drive-Thru Goals\n■On-Going Promotions\n■Promotional Products\n■Happy Meal Toys"
+},
+{
+"t": "Washed Your Hands?\n■Use McDonald's\nhand soap. Wash\nproperly. Dry with\na paper towel.",
+"a": [
+"■At least once per hour, wash\nyour hands."
+],
+"p": 2
+},
+{
+"t": "Within 90s\n■From first greeting the\ncustomer to handing over the\nfinished order, it should\ntake less than 90s.",
+"a": [
+"■Don't wait more than 90s after\nsaying hello to take their\norder."
+]
+},
+{
+"t": "Within 45s\n■From the time the customer's\ncar stops at the cashing\nbooth until the product is\nhanded over."
+},
+{
+"t": "Within 3m 30s\n■From the time the customer's\ncar enters the line until\nthey get their finished order,\nit should take less than 3m\n30s.",
+"a": [
+"■The customer's TE time must\nnot exceed 3m 30s.\n■Most of McDonald's sales are\nfrom the Drive-Thru.",
+"■The Drive-Thru line must keep\nmoving without getting stuck.\n■Consider how to make a good\nimpression on the customers to\nfurther increase drive-thru\nsales."
+]
+}
+]
+},
+{
+"title": "①Greeting",
+"sub": "3 Pages",
+"pages": [
+{
+"t": "Within 10s\n■Customers should be greeted\nwith a smile within 10s of\nthem approaching you.",
+"a": [
+"■Greet the customer with a\ncheery voice.\n■Use a friendly and genuine\nsounding greeting.\n■Don't keep them waiting for\nmore than 10s."
+]
+},
+{
+"t": "Order Taker\n■Come up with your own unique\n(but appropriate) greetings\nand change up how you greet\ncustomers every so often.",
+"a": [
+"■\"Hello, thank you for coming\nto our store today.\""
+]
+},
+{
+"t": "Order Taker\n■Treat the customers in a\nfriendly manner. \"May I take\nyour order?\" does not count\nas a greeting.",
+"a": [
+"■Don't make recommendations while\nyou are greeting customers."
+]
+}
+]
+},
+{
+"title": "②Taking Orders",
+"sub": "6 Pages",
+"pages": [
+{
+"t": "Within 20-25s\n■It should take you under\n20-25s for you to complete\ntaking the customer's order."
+},
+{
+"t": "Order Taker\n1. Don't interrupt the\ncustomer while they are\nspeaking.",
+"a": [
+"■Listen until all the orders\nare finished.\n■Wait patiently the orders\nare all given."
+]
+},
+{
+"t": "Order Taker\n2. Make sure the order is\ncorrect.",
+"a": [
+"■If you missed an order, say\n\"I'm sorry, I didn't catch that.\"\nto get their attention."
+]
+},
+{
+"t": "Order Taker\n3. Make suggestions.",
+"a": [
+"■Making recommendations is used\nto help customers. You can\nsuggest missing items, special\nmenus or promotional products.",
+"■Make recommendations naturally.\nFor example, if they did not\nspecify what size drink they\nwanted, ask, \"is a medium drink\nokay?\"",
+"■Suggest only one item at a time."
+]
+},
+{
+"t": "Order Taker\n4. Confirm the order again.",
+"a": [
+"■Confirm with the customer the\ncorrect size, flavour and kind\nof food they want. This is very\nimportant for taking an accurate\norder."
+]
+},
+{
+"t": "Order Taker\n5. Tell them the price.",
+"a": [
+"■Pause for a moment to be sure\nthat the customer is finished.\n■Now tell them the total price\nof the order, guide the car to\nthe booth and press the store\nkey on the cash register."
+]
+}
+]
+},
+{
+"title": "③Making Orders",
+"sub": "14 Pages",
+"pages": [
+{
+"t": "Drinker\n■Look at the drink monitor and\ncheck for the drink you need.",
+"a": [
+"■Ask the runners to prepare\nthe drinks.\n■Put drinks on the assembly\ntable."
+]
+},
+{
+"t": "Drinker\n■When adding ice to a drink,\nonly use the scoop.\n■Don't touch ice with your\nbare hands."
+},
+{
+"t": "Drinker\n■Put ice in\nthe iced-tea\ncup up to the\n2nd line from\nthe bottom.",
+"p": 150
+},
+{
+"t": "Drinker\n■Put ice in\nthe soda cup\nup to the 1st\nline from\nthe bottom.",
+"p": 150
+},
+{
+"t": "Drinker\n■Cover all the\ndrinks with\nlids and make\nsure they are\nstored safely.",
+"a": [
+"■Different kinds of drinks use\ndifferent kinds of cups/lids.\nCheck with your trainer.\n■If needed, indicate the kind\nof drink by pressing the\nmatching button on the lid."
+],
+"p": 151
+},
+{
+"t": "Drinker\n■Don't use cold drinks who have\ndamp cups, as this means they\nhave been out too long.",
+"a": [
+"■If the cup becomes damp and\nsoft, it means that it's been\ntoo long since you put the drink\nin."
+]
+},
+{
+"t": "Drinker\n■Use paper trays\nfor orders with\nmore than three\ndrinks.",
+"a": [
+"■Make sure the cup is firmly\nseated in the holder.\n■Put the drinks on top of the\nassembly table."
+],
+"p": 158
+},
+{
+"t": "12-16s\nWithin 12-16s\n■From the time the last\nsandwich is placed on the HLZ,\nit should be within 12-16s to\nwhen they are all served.",
+"a": [
+"■Orders should take 12-16s to\nassemble."
+]
+},
+{
+"t": "Runner\n■Put the items\nin neatly as\nshown here.",
+"a": [
+"■Check the holding time and\nshelf life of food items.\n■While watching the drive-thru\nmonitor, confirm the order is\ncorrect.",
+"■Leave the unfinished bags open\nso that you can check on them."
+],
+"p": 155
+},
+{
+"t": "Runner\n■Make sure that the french fries\nare crispy, salty, golden brown,\nand served within 7m of being\nmade.",
+"a": [
+"■Never serve food that has passed\ntheir shelf life or holding time."
+]
+},
+{
+"t": "Runner\n■Review the grill orders to be\nsure that they are exactly as\nordered."
+},
+{
+"t": "Runner\n■Only assemble orders if all of\ntheir components are ready at\nthe same time.",
+"a": [
+"■Don't put incomplete orders in\nthe HLZ or frying area.\n■Check with more experienced crew\nmembers for condiment locations\nand policies."
+]
+},
+{
+"t": "Runner\n■Determine if the customer needs\nto park their car.",
+"a": [
+"■If you cannot hand over the\norder within 15s after the car\narrives at the booth, it is\nsafer to have it parked.",
+"■When parking in the lot, have\nthe car parked as soon as\npossible."
+]
+},
+{
+"t": "Runner\n■Soft serve is\nalways served\nwith the paper\non the cone.",
+"p": 152
+}
+]
+},
+{
+"title": "④Greeting (Cashier)",
+"sub": "1 Pages",
+"pages": [
+{
+"t": "Cashier\n■You are the first person\nthat the customer sees when\nthey pull up the the window.",
+"a": [
+"■You must have a good attitude,\nhonesty, motivation, \nself-confidence and a well-kept\nappearance. It is also important\nto have a smile.",
+"■Speak in a friendly voice to\ncompensate for the awkwardness\nof ordering through a speaker."
+]
+}
+]
+},
+{
+"title": "⑤Taking Payment",
+"sub": "5 Pages",
+"pages": [
+{
+"t": "Within 10-15s\n■From the time the customer\npulls up to the cashing\nbooth to the time you take\ntheir payment, it should\ntake under 10-15s."
+},
+{
+"t": "Cashier\n1. Tell the customer the\ntotal price of the order.",
+"a": [
+"■Pause for a moment to be sure\nthat the customer's order is\nfinished.\n■Now tell them the total price\nof the order."
+]
+},
+{
+"t": "Cashier\n2. Say back the\namount of money\nthey gave you.",
+"a": [
+"■Enter the amount of money\nreceived into the POS.\n■Be sure to unfold and examine\nthe banknotes.\n■Put bills in the bill holder to\nprevent people from stealing it.",
+"■Put the money into the POS\nregister and hand over any change.\nPut the banknotes into the drawer.\nThis more easily prevents mistakes\nwhen making change or any\nmisunderstandings by the customers."
+],
+"p": 149
+},
+{
+"t": "Cashier\n3. Tell the customer how\nmuch change you will give\nthem back.",
+"a": [
+"■Tell the customer their change\nand give them bills before coins.\n■When taking out change from the\ndrawer, count it yourself first.\nThen, show it to the customer and\ncount it again to prevent errors."
+]
+},
+{
+"t": "Cashier\n4. Say \"thank you\" to the\ncustomer afterwards.",
+"a": [
+"■For higher denomination bills\n(over 5,000 yen), ask the manager\nto confirm it (according to your\nstore's rules about handling\nhigh denomination bills).",
+"■Learn from the more experienced\ncrew members about how to enter\nin coupons, Mac cards and gift\ncards into the POS.",
+"■Treat coupons from other stores\nthe same way you would McDonald's\ncoupons. Ask your manager which\nproducts they apply to."
+]
+}
+]
+},
+{
+"title": "⑥Giving Food",
+"sub": "10 Pages",
+"pages": [
+{
+"t": "Within 10-15s\n■From the time the customer\narrives at the pick-up booth\nto the time you hand over\nthe order, it should be\n10-15s."
+},
+{
+"t": "Presenter\n■Check the order of assembly\non the drive-thru monitor.",
+"a": [
+"■Prepare the condiments that\nmatch with the order and put\nthem into the bag."
+]
+},
+{
+"t": "Presenter\n■Indicate the type of drink\nby pressing the right button\non the lid.",
+"a": [
+"■Use a paper tray for three\nor more drinks."
+]
+},
+{
+"t": "Presenter\n■Hold the drinks in the middle\nof the cup instead of the lid.",
+"a": [
+"■Make sure that the customer is\nready to take their cup before\nhanding it over to them."
+]
+},
+{
+"t": "Presenter\n■Greet the customer with a\nsmile and hand over the orders.",
+"a": [
+"■A customer should not receive\ntheir order without a smile.\n■Your smile is included in the\nprice."
+]
+},
+{
+"t": "Presenter\n■When handing\nover the bag,\nfold the top\nin half as\nshown.",
+"a": [
+"■The M logo mark on the bag\nshould face the customer when\nbeing handed over."
+],
+"p": 154
+},
+{
+"t": "Presenter\n■Hand the food over to the\ncustomer first, then give them\nthe drinks when they are ready."
+},
+{
+"t": "Presenter\n■When the order is completed,\nrefresh the monitor."
+},
+{
+"t": "Presenter\n■Organise your station and\nrefill any stock you need.",
+"a": [
+"■This allows you to find what\nyou need quickly."
+]
+},
+{
+"t": "Presenter\n■If an order is returned, even\nif it is fully wrapped/unopened,\nit cannot be reused or resold."
+}
+]
+},
+{
+"title": "⑦Thank You",
+"sub": "1 Pages",
+"pages": [
+{
+"t": "Presenter\n■Convey your heartfelt thanks to\nthe customers and encourage them\nto come again.",
+"a": [
+"■Serve the order.\n■Thank the customer for coming\nand encourage them to come\nanother time.\n■Make eye contact with them\nand smile."
+]
+}
+]
+}
+]
+}
+]

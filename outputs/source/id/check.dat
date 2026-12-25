@@ -1,0 +1,866 @@
+[
+ [
+  [
+   "Di mana kentang goreng mentah disimpan?",
+   "Freezer Kentang",
+   "Kulkas",
+   "Gudang",
+   "Freezer daging"
+  ],
+  [
+   "Saat penjualan tinggi, 1 kantong kentang dibagi menjadi berapa?",
+   "Menjadi 4",
+   "Menjadi 3",
+   "Menjadi 6",
+   "Menjadi 8"
+  ],
+  [
+   "Berapa suhu penggorengan saat memasak kentang?",
+   "168°C/334°F",
+   "166°C/331°F",
+   "178°C/352°F",
+   "182°C/360°F"
+  ],
+  [
+   "Berapa lama memasak kentang dalam bak penuh?",
+   "2 mnt 55 dtk ± 5 dtk",
+   "2 mnt 45 dtk ± 5 dtk",
+   "3 mnt ± 5 dtk",
+   "3 mnt 15 dtk ± 5 dtk"
+  ],
+  [
+   "Saat menambah kentang ke bak yang sama, berapa lama jeda antar keranjang?",
+   "Lebih dari 30 dtk",
+   "Lebih dari 10 dtk",
+   "Lebih dari 20 dtk",
+   "Tidak perlu menunggu"
+  ],
+  [
+   "Pilih kata yang paling tepat untuk [ ]. Jika kentang jatuh, ambil dengan [ ].",
+   "Penjepit besar",
+   "Sekop kentang",
+   "Tanganmu",
+   "Kantong kentang"
+  ],
+  [
+   "Pilih kata yang paling tepat untuk [ ]. Saat memberi garam, goyangkan membentuk [ ].",
+   "Lengkung tiga",
+   "M McDonald’s",
+   "Lengkung tunggal",
+   "Lingkaran"
+  ],
+  [
+   "Kentang goreng seperti apa yang TIDAK diharapkan pelanggan?",
+   "Dingin saat dimakan",
+   "Segar dan panas",
+   "Asinnya pas",
+   "Kantong terisi penuh"
+  ],
+  [
+   "Pilih kata yang paling tepat untuk [ ]. Saat menyaring minyak, pakai celemek, sarung tangan, dan [ ].",
+   "Pelindung wajah",
+   "Stopwatch",
+   "Topi visor",
+   "Sweter"
+  ],
+  [
+   "Mana yang BUKAN salah satu dari enam musuh minyak?",
+   "Nutrisi",
+   "Kerak karbon",
+   "Panas",
+   "Garam"
+  ]
+ ],
+ [
+  [
+   "Berapa suhu menggoreng hash brown?",
+   "182°C/360°F",
+   "166°C/331°F",
+   "168°C/334°F",
+   "178°C/352°F"
+  ],
+  [
+   "Berapa lama hash brown digoreng?",
+   "2 mnt 45 dtk ± 5 dtk",
+   "2 mnt 55 dtk ± 5 dtk",
+   "3 mnt ± 5 dtk",
+   "3 mnt 15 dtk ± 5 dtk"
+  ],
+  [
+   "Apa sebutan untuk membuang sisa kotoran di bak minyak?",
+   "Skimming",
+   "Kalibrasi",
+   "Penyaringan",
+   "Lemak padat"
+  ],
+  [
+   "Berapa hash brown paling banyak dalam keranjang?",
+   "8 hash brown",
+   "6 hash brown",
+   "9 hash brown",
+   "12 hash brown"
+  ],
+  [
+   "Berapa lama hash brown ditiriskan?",
+   "5-10 dtk",
+   "Tidak perlu",
+   "3-5 dtk",
+   "10-15 dtk"
+  ],
+  [
+   "Dengan apa hash brown dikemas?",
+   "Penjepit",
+   "Sekop kentang",
+   "Serokan",
+   "Lap kering"
+  ],
+  [
+   "Hash brown seperti apa yang diinginkan pelanggan?",
+   "Cokelat keemasan",
+   "Dingin saat dimakan",
+   "Berminyak",
+   "Lengket"
+  ],
+  [
+   "Dengan apa stasiun kentang dibersihkan?",
+   "Lap kering",
+   "Kain konter (merah muda)",
+   "Kain panggangan",
+   "Kantong M"
+  ],
+  [
+   "Berapa lama waktu simpan hash brown?",
+   "10 mnt",
+   "7 mnt",
+   "15 mnt",
+   "20 mnt"
+  ],
+  [
+   "Mana yang BUKAN salah satu dari enam musuh minyak?",
+   "Skimming",
+   "Udara",
+   "Sabun",
+   "Air"
+  ]
+ ],
+ [
+  [
+   "Jika pelanggan menumpahkan minuman, bagaimana kita menggantinya?",
+   "Gratis",
+   "Harga penuh",
+   "Setengah harga",
+   "Saat datang lagi"
+  ],
+  [
+   "Apa yang dibuat dengan kesopanan dan perhatian?",
+   "Harga makanan",
+   "Alat rusak",
+   "Kerak minyak",
+   "Pajak penjualan"
+  ],
+  [
+   "Kapan kita mengganti wadah nampan di area duduk?",
+   "Tiap 30 mnt",
+   "Tiap 60 mnt",
+   "Pagi dan siang",
+   "Minimal sekali sehari"
+  ],
+  [
+   "Apa yang dipakai saat mengepel lantai?",
+   "Tanda lantai basah",
+   "Tisu basah antibakteri",
+   "Pelindung wajah",
+   "Alas kantong"
+  ],
+  [
+   "Apa warna kain untuk mengelap kursi?",
+   "Hijau",
+   "Merah muda",
+   "Putih",
+   "Bebas"
+  ],
+  [
+   "Seberapa sering toilet diperiksa saat jam sibuk?",
+   "Tiap 15 mnt",
+   "Tiap 30 mnt",
+   "Tiap 60 mnt",
+   "Tiap 90 mnt"
+  ],
+  [
+   "Apa yang harus dilakukan saat membuang sampah?",
+   "Jangan diseret",
+   "Pakai pelindung wajah",
+   "Suruh anak baru",
+   "Pegang dengan kasar"
+  ],
+  [
+   "Apa yang TIDAK diperiksa di toilet?",
+   "Tepian",
+   "Tisu basah McDonald's",
+   "Tisu toilet",
+   "Bau"
+  ],
+  [
+   "Apa yang dilakukan saat membersihkan luar toko?",
+   "Pungut sampah yang terlihat",
+   "Bersihkan toilet",
+   "Isi ulang sabun",
+   "Atur suhu"
+  ],
+  [
+   "Apa yang dilakukan saat mengepel?",
+   "Pisahkan dapur dan lobi",
+   "Pisahkan pagi dan siang",
+   "Simpan di disinfektan",
+   "Pakai untuk jendela"
+  ]
+ ],
+ [
+  [
+   "Jaga kebersihan, bunuh kuman, dan…? Apa lagi yang mencegah keracunan makanan?",
+   "Jaga makanan tetap dingin",
+   "Sembunyikan",
+   "Laporkan",
+   "Jangan sentuh apa pun"
+  ],
+  [
+   "Berapa suhu untuk menyimpan makanan beku?",
+   "Kurang dari -18°C/0°F",
+   "Kurang dari -15°C/5°F",
+   "Kurang dari -10°C/14°F",
+   "Kurang dari 0°C/32°F"
+  ],
+  [
+   "Daging 10:1 harus mencapai suhu berapa?",
+   "Minimal 69°C/156°F",
+   "Minimal 68°C/154°F",
+   "Minimal 60°C/140°F",
+   "Minimal 74°C/165°F"
+  ],
+  [
+   "Berapa suhu yang tepat untuk makanan dingin?",
+   "Kurang dari 4°C/39°F",
+   "Kurang dari 5°C/41°F",
+   "Kurang dari 10°C/50°F",
+   "Kurang dari 6°C/43°F"
+  ],
+  [
+   "Apa nama lain kontaminasi silang?",
+   "Kontaminasi sekunder",
+   "Bahan mentah masuk",
+   "Tuduhan penipuan",
+   "Penyetelan alat"
+  ],
+  [
+   "Mana yang BUKAN aturan dasar kebersihan?",
+   "Telepon jika terlambat",
+   "Telepon jika sakit",
+   "Potong kuku",
+   "Ikat rambut panjang"
+  ],
+  [
+   "Berapa tinggi minimum makanan dari lantai?",
+   "Minimal 15 cm/6 in",
+   "Minimal 10 cm/4 in",
+   "Minimal 5 cm/2 in",
+   "Tidak ada minimum"
+  ],
+  [
+   "Apa yang bisa membahayakan keamanan pangan?",
+   "Semua yang dipajang",
+   "Virus",
+   "Mencampur logam",
+   "Salah pakai bahan kimia"
+  ],
+  [
+   "Apa yang TIDAK perlu saat mencuci tangan?",
+   "Gosok seluruh lengan",
+   "Gosok sela jari",
+   "Gosok sampai siku",
+   "Gosok bawah kuku"
+  ],
+  [
+   "Apa yang TIDAK mencegah kontaminasi silang?",
+   "Pastikan jadwal kerja",
+   "Cuci tangan",
+   "Pakai tisu antibakteri",
+   "Potong kuku"
+  ]
+ ],
+ [
+  [
+   "Dengan apa tangan dibersihkan minimal sekali per jam?",
+   "Tisu tangan McDonald's",
+   "Brankas steril",
+   "Deterjen McDonald's",
+   "Sapu dan pengki"
+  ],
+  [
+   "Berapa derajat spatula Hutzler kuning diputar agar kuning telur rata?",
+   "180°",
+   "90°",
+   "270°",
+   "360°"
+  ],
+  [
+   "Pada suhu berapa telur matang sempurna?",
+   "132°C-138°C/270°F-280°F",
+   "130°C-140°C/266°F-284°F",
+   "135°C-145°C/275°F-293°F",
+   "Minimal 140°C/284°F"
+  ],
+  [
+   "Dari jarak berapa cincin pemasak telur disemprot?",
+   "10 cm/4 in",
+   "5 cm/2 in",
+   "15 cm/6 in",
+   "20 cm/8 in"
+  ],
+  [
+   "Apa yang TIDAK diharapkan pelanggan dari English muffin?",
+   "Asinnya pas",
+   "Sedikit tidak rata",
+   "Renyah",
+   "Matang dengan benar"
+  ],
+  [
+   "Berapa English muffin paling banyak di nampan UHC?",
+   "5",
+   "6",
+   "8",
+   "9"
+  ],
+  [
+   "Bagian muffin mana yang disemprot minyak?",
+   "Bagian bawah",
+   "Bagian atas",
+   "Atas atau bawah",
+   "Di mana saja"
+  ],
+  [
+   "Berapa griddle cake sekaligus di nampan Q-ing?",
+   "4 potong",
+   "2 potong",
+   "3 potong",
+   "6 potong"
+  ],
+  [
+   "Berapa lama griddle cake didinginkan?",
+   "8 mnt",
+   "7 mnt",
+   "10 mnt",
+   "5 mnt"
+  ],
+  [
+   "Sisi muffin mana yang sejajar dengan gagang spatula?",
+   "Atas",
+   "Bawah",
+   "Sisi mana saja",
+   "Tengah"
+  ]
+ ],
+ [
+  [
+   "Setelah menekan tombol pelat untuk daging sosis, dengan apa tangan dilap?",
+   "Tisu basah antibakteri",
+   "Kain konter",
+   "Kain panggangan",
+   "Tisu dapur"
+  ],
+  [
+   "Berapa daging sosis yang bisa dimasak sekaligus?",
+   "8",
+   "6",
+   "9",
+   "12"
+  ],
+  [
+   "Berapa lama waktu simpan maksimum daging sosis?",
+   "60 mnt",
+   "15 mnt",
+   "20 mnt",
+   "30 mnt"
+  ],
+  [
+   "Berapa daging sosis yang muat di UHC?",
+   "4",
+   "3",
+   "6",
+   "8"
+  ],
+  [
+   "Berapa lama satu sisi bacon Kanada dimasak di pemasak telur?",
+   "4 dtk",
+   "3 dtk",
+   "5 dtk",
+   "6 dtk"
+  ],
+  [
+   "Berapa potong bacon Kanada yang dimasak sekaligus?",
+   "6 potong",
+   "4 potong",
+   "8 potong",
+   "9 potong"
+  ],
+  [
+   "Berapa lama waktu simpan maksimum bacon Kanada?",
+   "30 mnt",
+   "20 mnt",
+   "15 mnt",
+   "60 mnt"
+  ],
+  [
+   "Aturan apa yang berlaku untuk stok mentah?",
+   "24/2",
+   "2/24",
+   "Bawa pulang",
+   "Kebersihan"
+  ],
+  [
+   "Berapa suhu slot UHC untuk daging sosis?",
+   "79°C/174°F",
+   "85°C/200°F",
+   "93°C/216°F",
+   "60°C/150°F"
+  ],
+  [
+   "Berapa kali sehari spatula dan pengikis diperiksa?",
+   "Lima kali",
+   "Dua kali",
+   "Tiga kali",
+   "Empat kali"
+  ]
+ ],
+ [
+  [
+   "Apa yang TIDAK diharapkan pelanggan dari daging 10:1?",
+   "Warna agak tidak rata",
+   "Panas mengepul",
+   "Juicy",
+   "Matang sempurna"
+  ],
+  [
+   "Berapa suhu bagian dalam daging 10:1?",
+   "Minimal 69°C/156°F",
+   "Minimal 60°C/140°F",
+   "-18°C/0°F – -23°C/-9°F",
+   "Minimal 79°C/174°F"
+  ],
+  [
+   "Dengan apa stok bahan mentah dicatat?",
+   "Tabel stok UHC",
+   "Monitor KVS",
+   "Kalender PMC",
+   "Catatan kru"
+  ],
+  [
+   "Berapa suhu simpan daging teriyaki sebelum dimasak?",
+   "-18°C/0°F – -23°C/-9°F",
+   "1°C/34°F – 4°C/39°F",
+   "-10°C/14°F – -20°C/-4°F",
+   "69°C/156°F"
+  ],
+  [
+   "Seberapa sering nampan UHC dan alat panggang dicuci dan disterilkan?",
+   "Tiap 4 jam",
+   "Tiap 1 jam",
+   "Tiap 2 jam",
+   "Tiap 6 jam"
+  ],
+  [
+   "Berapa daging 10:1 yang dipanggang sekaligus?",
+   "8 daging",
+   "9 daging",
+   "6 daging",
+   "12 daging"
+  ],
+  [
+   "Dalam berapa detik daging 10:1 harus diangkat?",
+   "18 dtk",
+   "22 dtk",
+   "25 dtk",
+   "28 dtk"
+  ],
+  [
+   "Setelah menekan tombol pelat untuk daging 4:1, dengan apa tangan dilap?",
+   "Tisu basah antibakteri",
+   "Tisu dapur",
+   "Lap kering",
+   "Celemek"
+  ],
+  [
+   "Berapa suhu daging teriyaki di UHC?",
+   "85°C/185°F",
+   "79°C/174°F",
+   "93°C/199°F",
+   "Minimal 69°C/156°F"
+  ],
+  [
+   "Berapa daging 4:1 yang dipanggang sekaligus?",
+   "6 daging",
+   "8 daging",
+   "9 daging",
+   "4 daging"
+  ]
+ ],
+ [
+  [
+   "Siapa yang menanggapi pesanan KVS?",
+   "Inisiator",
+   "Perakitan",
+   "Petugas stok",
+   "Manajer"
+  ],
+  [
+   "Dengan apa pesanan khusus ditutup?",
+   "Stiker panggangan",
+   "Stiker tempering",
+   "Stiker hari",
+   "Struk"
+  ],
+  [
+   "Jika stok UHC sedikit, siapa yang diberi tahu bagian perakitan?",
+   "Petugas stok",
+   "Para bintang",
+   "Petugas cuci",
+   "Tim pengantar"
+  ],
+  [
+   "Berapa lama umur saus tartar setelah dibuka?",
+   "2 hari kerja",
+   "2 jam",
+   "Kurang dari sehari",
+   "3 hari kerja"
+  ],
+  [
+   "Apa yang salah tentang tempering saus?",
+   "Simpan di kulkas",
+   "Simpan di suhu ruang",
+   "Pakai stiker hari",
+   "Beri ventilasi baik"
+  ],
+  [
+   "Berapa lama daging sosis disimpan di UHC?",
+   "60 mnt",
+   "15 mnt",
+   "20 mnt",
+   "30 mnt"
+  ],
+  [
+   "Berapa lama ikan disimpan di UHC?",
+   "30 mnt",
+   "60 mnt",
+   "15 mnt",
+   "20 mnt"
+  ],
+  [
+   "Spatula apa untuk mengocok telur?",
+   "Spatula Hutzler kuning",
+   "Spatula Hutzler abu-abu",
+   "Penjepit telur",
+   "Pengikis"
+  ],
+  [
+   "Apa yang dilakukan pada bahan mentah yang lewat waktu simpan?",
+   "Segera buang",
+   "Tetap pakai",
+   "Hanya untuk pesanan berikut",
+   "Simpan di suhu ruang"
+  ],
+  [
+   "Berapa suhu UHC untuk telur?",
+   "79°C/174°F",
+   "85°C/185°F",
+   "93°C/199°F",
+   "Suhu ruang"
+  ]
+ ],
+ [
+  [
+   "Berapa lama menyiapkan satu pesanan?",
+   "35 dtk - 50 dtk",
+   "Dalam 60 dtk",
+   "Minimal 50 dtk",
+   "60 dtk - 90 dtk"
+  ],
+  [
+   "Berapa menu yang bisa dirakit satu orang?",
+   "Maksimal 2",
+   "Maksimal 3",
+   "Maksimal 4",
+   "Hanya 1"
+  ],
+  [
+   "Sandwich seperti apa yang TIDAK diinginkan pelanggan?",
+   "Kering",
+   "Hangat",
+   "Aman",
+   "Segar"
+  ],
+  [
+   "Apa yang TIDAK penting saat merakit sandwich?",
+   "Kekerasan",
+   "Kecepatan",
+   "Keindahan",
+   "Kesopanan"
+  ],
+  [
+   "Setelah roti masuk pemanggang, apa langkah inisiator berikutnya?",
+   "Siapkan kertas dan kotak",
+   "Masukkan roti lagi",
+   "Bersih-bersih",
+   "Tekan tombol bump"
+  ],
+  [
+   "Bagaimana seharusnya meja persiapan selalu?",
+   "Higienis",
+   "Kokoh",
+   "Sehat",
+   "Kuat"
+  ],
+  [
+   "Apa yang penting di semua posisi?",
+   "Jangan pergi tanpa izin",
+   "Pergi kapan saja",
+   "Kesopanan tidak wajib",
+   "Hanya kecepatan penting"
+  ],
+  [
+   "Mesin apa yang menyimpan stok?",
+   "UHC",
+   "Petugas stok",
+   "KVS",
+   "POS"
+  ],
+  [
+   "Berapa lama umur selada di meja persiapan?",
+   "2 jam",
+   "30 mnt",
+   "60 mnt",
+   "90 mnt"
+  ],
+  [
+   "Berapa lama daging 10:1 disimpan di UHC?",
+   "15 mnt",
+   "20 mnt",
+   "25 mnt",
+   "10 mnt"
+  ]
+ ],
+ [
+  [
+   "Berapa suhu menggoreng ayam?",
+   "182°C/360°F",
+   "177°C/351°F",
+   "218°C/424°F",
+   "168°C/334°F"
+  ],
+  [
+   "Berapa lama membuat ayam Premier?",
+   "3 mnt 30 dtk ± 5 dtk",
+   "3 mnt 35 dtk ± 5 dtk",
+   "2 mnt 55 dtk ± 5 dtk",
+   "5 mnt 55 dtk ± 7 dtk"
+  ],
+  [
+   "Berapa ayam beku yang muat di keranjang?",
+   "6 daging",
+   "8 daging",
+   "9 daging",
+   "12 daging"
+  ],
+  [
+   "Berapa porsi McNuggets paling banyak dalam kantong penuh?",
+   "Satu porsi",
+   "Setengah porsi",
+   "Dua porsi",
+   "Tidak ada aturan"
+  ],
+  [
+   "Berapa lama McNuggets disimpan di UHC?",
+   "20 mnt",
+   "15 mnt",
+   "30 mnt",
+   "60 mnt"
+  ],
+  [
+   "Berapa suhu udang di UHC?",
+   "93°C/199°F",
+   "79°C/174°F",
+   "85°C/185°F",
+   "69°C/156°F"
+  ],
+  [
+   "Berapa lama waktu simpan maksimum pai apel?",
+   "90 mnt",
+   "60 mnt",
+   "30 mnt",
+   "120 mnt"
+  ],
+  [
+   "Berapa lama pai apel didinginkan?",
+   "20 mnt",
+   "30 mnt",
+   "90 mnt",
+   "8 mnt"
+  ],
+  [
+   "Apa yang dilakukan setelah ikan masuk keranjang?",
+   "Pasang penutup kawat",
+   "Goyangkan keranjang",
+   "Isi ulang bahan",
+   "Lepas celemek"
+  ],
+  [
+   "Berapa porsi ikan muat di nampan 1/3?",
+   "7 porsi",
+   "8 porsi",
+   "9 porsi",
+   "12 porsi"
+  ]
+ ],
+ [
+  [
+   "Berapa lama dari sapaan sampai pesanan diserahkan di konter?",
+   "Dalam 90 dtk",
+   "Dalam 120 dtk",
+   "Dalam 3 mnt",
+   "Dalam 3 mnt 30 dtk"
+  ],
+  [
+   "Berapa lama dari menyebut harga sampai pesanan diserahkan?",
+   "Dalam 60 dtk",
+   "Dalam 90 dtk",
+   "Dalam 120 dtk",
+   "Dalam 3 mnt"
+  ],
+  [
+   "Apa yang pertama dilakukan saat melayani?",
+   "Menyapa",
+   "Menerima pesanan",
+   "Menyiapkan pesanan",
+   "Menerima pembayaran"
+  ],
+  [
+   "Berapa lama menerima pesanan dan menyebut harga?",
+   "20 dtk - 25 dtk",
+   "Dalam 60 dtk",
+   "Dalam 30 dtk",
+   "Dalam 45 dtk"
+  ],
+  [
+   "Sampai mana es diisi untuk minuman bersoda?",
+   "Sampai garis 1",
+   "Sampai garis 2",
+   "Sampai garis 3",
+   "Terserah"
+  ],
+  [
+   "Langkah ke berapa «menerima pembayaran» dari enam langkah konter?",
+   "Langkah 3",
+   "Langkah 4",
+   "Langkah 2",
+   "Langkah 5"
+  ],
+  [
+   "Apa yang TIDAK boleh dilakukan saat melayani?",
+   "Bicara terlalu cepat",
+   "Menyapa dengan senyum",
+   "Bersikap ramah",
+   "Menatap mata"
+  ],
+  [
+   "Langkah ke berapa «menyiapkan pesanan» dari enam langkah konter?",
+   "Langkah 4",
+   "Langkah 3",
+   "Langkah 2",
+   "Langkah 5"
+  ],
+  [
+   "Apa yang TIDAK diharapkan pelanggan dari hidangan penutup dingin?",
+   "Panas sekali",
+   "Aman",
+   "Lembut dan tidak meleleh",
+   "Tampilan menarik"
+  ],
+  [
+   "Bagaimana kentang bawa pulang dimasukkan ke kantong?",
+   "Tegak",
+   "Menyamping",
+   "Dipadatkan",
+   "Dipaksa"
+  ]
+ ],
+ [
+  [
+   "Berapa lama dari mobil tiba sampai pesanan diserahkan?",
+   "Dalam 3 mnt 30 dtk",
+   "Dalam 7 mnt",
+   "Dalam 5 mnt 30 dtk",
+   "Dalam 10 mnt"
+  ],
+  [
+   "Berapa lama sampai pelanggan yang tiba dengan mobil disapa?",
+   "Dalam 10 dtk",
+   "Dalam 15 dtk",
+   "Dalam 20 dtk",
+   "Dalam 30 dtk"
+  ],
+  [
+   "Apa yang penting saat menerima pesanan?",
+   "Jangan menyela",
+   "Jangan dengarkan",
+   "Sering mengulang",
+   "Nada apa saja"
+  ],
+  [
+   "Berapa lama dari sandwich diambil dari HLZ sampai disajikan?",
+   "12 dtk - 16 dtk",
+   "25 dtk - 30 dtk",
+   "Di bawah 60 dtk",
+   "Di bawah 90 dtk"
+  ],
+  [
+   "Berapa lama kentang boleh disimpan saat dipesan?",
+   "Dalam 7 mnt",
+   "Dalam 10 mnt",
+   "Dalam 15 mnt",
+   "Dalam 20 mnt"
+  ],
+  [
+   "Apa yang dipakai untuk tiga minuman bawa pulang atau lebih?",
+   "Nampan gelas kertas",
+   "Alas nampan",
+   "Tisu basah antibakteri",
+   "Alas kantong"
+  ],
+  [
+   "Berapa lama pembayaran di loket kasir?",
+   "10 dtk - 15 dtk",
+   "25 dtk - 30 dtk",
+   "15 dtk - 30 dtk",
+   "Minimal 45 dtk"
+  ],
+  [
+   "Dengan apa es dimasukkan ke gelas?",
+   "Sekop es",
+   "Tanganmu",
+   "Penjepit",
+   "Gelas itu sendiri"
+  ],
+  [
+   "Apa yang dilakukan jika gelas lembek karena lembap?",
+   "Jangan disajikan",
+   "Jual bawa pulang",
+   "Pakai gelas lain",
+   "Ganti esnya"
+  ],
+  [
+   "Apa yang dilakukan pada produk yang dikembalikan?",
+   "Buang, jangan jual lagi",
+   "Pakai dan jual lagi",
+   "Tolak pengembalian",
+   "Masukkan ke UHC"
+  ]
+ ]
+]

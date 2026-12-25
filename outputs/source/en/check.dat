@@ -1,0 +1,866 @@
+[
+ [
+  [
+   "Where do the uncooked\nfrench fries go?",
+   "Potato Freezer",
+   "Refrigerator",
+   "Warehouse",
+   "Meat Freezer"
+  ],
+  [
+   "During high sales, how is\n1 bag of potatoes divided?",
+   "Into 4's",
+   "Into 3's",
+   "Into 6's",
+   "Into 8's"
+  ],
+  [
+   "What temperature is the\nfrier when cooking potatoes?",
+   "168°C/334°F",
+   "166°C/331°F",
+   "178°C/352°F",
+   "182°C/360°F"
+  ],
+  [
+   "How long does it take to\ncook the potatoes in a\nfull vat?",
+   "2m 55s ± 5s",
+   "2m 45s ± 5s",
+   "3m ± 5s",
+   "3m 15s ± 5s"
+  ],
+  [
+   "When you put more potatoes\ninto the same vat, how\nlong should you wait in\nbetween baskets?",
+   "More than 30s",
+   "More than 10s",
+   "More than 20s",
+   "You don't have to wait"
+  ],
+  [
+   "Choose the word that best\nfits in the [      ].\n\nIf a potato falls, use\n[      ] to pick it up.",
+   "Big Tongs",
+   "Bagging Scoop",
+   "Your hands",
+   "Potato Bag"
+  ],
+  [
+   "Choose the word that best\nfits in the [      ].\n\nWhen putting on salt, make\na [      ] when shaking.",
+   "Triple Arch",
+   "McDonald's M",
+   "Single Arch",
+   "Circle"
+  ],
+  [
+   "What do customers NOT\nexpect their french fries\nto be?",
+   "Cold when eaten",
+   "Fresh and piping hot",
+   "Salted just right",
+   "In full bags"
+  ],
+  [
+   "Choose the word that best\nfits in the [      ].\n\nWhen filtering oil,\nbe sure to wear an\napron, gloves and [      ].",
+   "Face Shield",
+   "Stopwatch",
+   "Visor",
+   "Sweater"
+  ],
+  [
+   "Which is NOT one of the\nsix enemies of oil?",
+   "Nutrients",
+   "Carbon build-up",
+   "Heat",
+   "Salt"
+  ]
+ ],
+ [
+  [
+   "What temperature should\nyou cook the hashbrowns?",
+   "182°C/360°F",
+   "166°C/331°F",
+   "168°C/334°F",
+   "178°C/352°F"
+  ],
+  [
+   "How long should you\ncook the hashbrowns?",
+   "2m 45s ± 5s",
+   "2m 55s ± 5s",
+   "3m ± 5s",
+   "3m 15s ± 5s"
+  ],
+  [
+   "What is the removal of the\nbuild-up in the vat called?",
+   "Skimming",
+   "Calibration",
+   "Filtering",
+   "Shortening"
+  ],
+  [
+   "What is the maximum amount\nyou can put in the basket?",
+   "8 Hashbrowns",
+   "6 Hashbrowns",
+   "9 Hashbrowns",
+   "12 Hashbrowns"
+  ],
+  [
+   "After removing the hashbrowns\nfrom the vat, how long do you\nhave to stop the oil?",
+   "5-10s",
+   "You don't have to stop",
+   "3-5s",
+   "10-15s"
+  ],
+  [
+   "What do you use to\npackage the hashbrowns?",
+   "Tongs",
+   "Bagging Scoop",
+   "Fry Skimmer",
+   "Dry Wiper"
+  ],
+  [
+   "What do the customers expect\nthe hashbrowns to be?",
+   "Golden brown",
+   "Cold when eaten",
+   "Greasy",
+   "Sticky"
+  ],
+  [
+   "What do you use to clean\nup the fry station?",
+   "Dry Wiper",
+   "Counter Cloth (Pink)",
+   "Grill Cloth",
+   "M-Bag"
+  ],
+  [
+   "What is the holding time\nfor the hashbrowns?",
+   "10m",
+   "7m",
+   "15m",
+   "20m"
+  ],
+  [
+   "Which is NOT one of the\n6 enemies of oil?",
+   "Skimming",
+   "Air",
+   "Soap",
+   "Water"
+  ]
+ ],
+ [
+  [
+   "Choose the word that best\nfits in the [      ].\n\nIf a customer spills a drink\nwe replace it [      ].",
+   "For free",
+   "At full price",
+   "At half price",
+   "Next time they come"
+  ],
+  [
+   "Choose the word that best\nfits in the [      ].\n\nThe [      ] are created\nwith politeness and\nconsideration.",
+   "Food Prices",
+   "Broken Equipment",
+   "Oil Build-Up",
+   "Sales Taxes"
+  ],
+  [
+   "Choose the word that best\nfits in the [      ].\n\nWe change out the tray bins\nby the guest seating [　　　].",
+   "Every 30m",
+   "Every 60m",
+   "Morning & Afternoon",
+   "At least once a day"
+  ],
+  [
+   "When mopping the floor,\nwhat do you use?",
+   "Wet Floor Sign",
+   "Antibacterial Wet Wipes",
+   "Face Shield",
+   "Pack Liner"
+  ],
+  [
+   "What colour is the cloth\nused to wipe the chairs?",
+   "Green",
+   "Pink",
+   "White",
+   "It doesn't matter"
+  ],
+  [
+   "How often do you check the\nbathroom at peak time?",
+   "Every １５m",
+   "Every ３０m",
+   "Every ６０m",
+   "Every ９０m"
+  ],
+  [
+   "When taking out the trash,\nwhat should you do?",
+   "Don't drag it",
+   "Wear a face shield",
+   "Make the rookies do it",
+   "Handle it roughly"
+  ],
+  [
+   "Which of the following are\nNOT checked in bathrooms?",
+   "The Ledges",
+   "McDonald's Wet Wipes",
+   "Toilet Paper",
+   "The Smell"
+  ],
+  [
+   "What must be done when you\nclean the store's outside?",
+   "Pick up trash you see",
+   "Clean the toilets",
+   "Refill the hand soap",
+   "Adjust the temperature"
+  ],
+  [
+   "Which of the following do\nyou do when mopping floors?",
+   "Separate kitchen & lobby",
+   "Separate morning & afternoon",
+   "Store it in disinfectant",
+   "Use it to clean windows"
+  ]
+ ],
+ [
+  [
+   "To prevent food poisoning,\n1. Keep area clean\n2. Kill bacteria & germs\n3. ????",
+   "Keep food cool",
+   "Keep it out of sight",
+   "Report it",
+   "Don't touch anything"
+  ],
+  [
+   "What temperature is right\nfor storing frozen food?",
+   "Less than -18°C/0°F",
+   "Less than -15°C/5°F",
+   "Less than -10°C/14°F",
+   "Less than 0°C/32°F"
+  ],
+  [
+   "What temperature should the\n1/10 patty be cooked to?",
+   "At least 69°C/156°F",
+   "At least 68°C/154°F",
+   "At least 60°C/140°F",
+   "At least 74°C/165°F"
+  ],
+  [
+   "What temperature is right\nfor refrigerated food?",
+   "Less than 4°C/39°F",
+   "Less than 5°C/41°F",
+   "Less than 10°C/50°F",
+   "Less than 6°C/43°F"
+  ],
+  [
+   "Another term for cross\ncontamination is...",
+   "Secondary contamination",
+   "Incoming raw ingredients",
+   "Fraud accusation",
+   "Equipment adjustments"
+  ],
+  [
+   "Which of the following is\nNOT a basic hygiene rule?",
+   "Call when you are late",
+   "Call when you are sick",
+   "Trim your nails",
+   "Tie back long hair"
+  ],
+  [
+   "What is the minimum height\nfrom the floor to keep food?",
+   "At least 15 cm/6 in",
+   "At least 10 cm/4 in",
+   "At least 5 cm/2 in",
+   "There is no minimum height"
+  ],
+  [
+   "What thing in the store can\nbe a food safety hazard?",
+   "All the display items",
+   "Viruses",
+   "Mixing metals",
+   "Misusing chemicals"
+  ],
+  [
+   "Which is NOT required\nwhen you wash your hands?",
+   "Scrub your whole arms",
+   "Scrub between your fingers",
+   "Scrub up to the elbow",
+   "Scrub under your nails"
+  ],
+  [
+   "Which of the following is\nnot a step to prevent cross\ncontamination?",
+   "Confirm your schedule",
+   "Wash your hands",
+   "Use antibacterial wipes",
+   "Trim your nails"
+  ]
+ ],
+ [
+  [
+   "Choose the word that best\nfits in the [      ].\n\nUsing [      ], wash your\nhands at least once an hour.",
+   "McDonald's Hand Wipes",
+   "Disinfected Safe",
+   "McDonald's Detergent",
+   "Broom & Dustpan"
+  ],
+  [
+   "What angle should you twist\nthe yellow Hutzler spatula\nin order to uniformly flatten\nthe egg yolks?",
+   "１８０°",
+   "９０°",
+   "２７０°",
+   "３６０°"
+  ],
+  [
+   "At what temperature are the\neggs fully cooked?",
+   "132°C-138°C/270°F-280°F",
+   "130°C-140°C/266°F-284°F",
+   "135°C-145°C/275°F-293°F",
+   "At least 140°C/284°F"
+  ],
+  [
+   "When spraying the rings of\nthe egg cooker, how far\napart should you spray?",
+   "10 cm/4 in",
+   "5 cm/2 in",
+   "15 cm/6 in",
+   "20 cm/8 in"
+  ],
+  [
+   "Which of these do the\ncustomers NOT expect their\nEnglish muffins to be?",
+   "Salted just right",
+   "A little bit uneven",
+   "Crunchy in texture",
+   "Correctly baked"
+  ],
+  [
+   "What is the highest number\nof English muffins you can\nput on the UHC tray?",
+   "５",
+   "６",
+   "８",
+   "９"
+  ],
+  [
+   "What part of the English\nmuffin do you spray the\noil on?",
+   "The heel",
+   "The crown",
+   "The crown or heel",
+   "Anywhere"
+  ],
+  [
+   "When assembling griddle\ncakes, how many pieces\ncan you put on the Q-ing\ntray at once?",
+   "４ pieces",
+   "２ pieces",
+   "３ pieces",
+   "６ pieces"
+  ],
+  [
+   "How long do the griddle\ncakes need to cool off?",
+   "８m",
+   "７m",
+   "１０m",
+   "５m"
+  ],
+  [
+   "When cooking the English\nmuffins, which side should\nline up with the spatula\nhandle?",
+   "Crown",
+   "Heel",
+   "Either side",
+   "Club"
+  ]
+ ],
+ [
+  [
+   "When cooking sausage\npatties, what do you\nuse to wipe your hands\nwith after pushing the\nplaten switch?",
+   "Antibacterial Wet Wipes",
+   "Counter Cloth",
+   "Grill Cloth",
+   "Paper Towels"
+  ],
+  [
+   "How many sausage patties\ncan be cooked at a time?",
+   "8",
+   "6",
+   "9",
+   "12"
+  ],
+  [
+   "The maximum holding time\nfor sausage patties is...",
+   "60m",
+   "15m",
+   "20m",
+   "30m"
+  ],
+  [
+   "How many sausage patties\ncan you fit on the UHC?",
+   "4",
+   "3",
+   "6",
+   "8"
+  ],
+  [
+   "Roughly how long does it\ntake to cook one side of\nCanadian bacon on the egg\ncooker?",
+   "4s",
+   "3s",
+   "5s",
+   "6s"
+  ],
+  [
+   "How many pieces of Canadian\nbacon can you cook in one\nrun?",
+   "6 pieces",
+   "4 pieces",
+   "8 pieces",
+   "9 pieces"
+  ],
+  [
+   "What is the maximum holding\ntime of the Canadian bacon?",
+   "30m",
+   "20m",
+   "15m",
+   "60m"
+  ],
+  [
+   "Choose the word that best\nfits in the [      ].\n\nRaw stock should follow\nthe [      ] rule.",
+   "24/2",
+   "2/24",
+   "Takeout",
+   "Cleanliness"
+  ],
+  [
+   "What is the temperature of\nthe slot in the UHC where\nthe sausage patties are kept?",
+   "79°C/174°F",
+   "85°C/200°F",
+   "93°C/216°F",
+   "60°C/150°F"
+  ],
+  [
+   "How many times during \nbusiness should you check\nthe spatula and scraper?",
+   "Five times",
+   "Two times",
+   "Three times",
+   "Four times"
+  ]
+ ],
+ [
+  [
+   "What are the customers\nNOT expecting the 10:1\npatties to be?",
+   "Somewhat unevenly coloured",
+   "Piping hot",
+   "Juicy",
+   "Correctly cooked"
+  ],
+  [
+   "What should the internal\ntemperature of the 10:1\npatty be?",
+   "At least 69°C/156°F",
+   "At least 60°C/140°F",
+   "-18°C/0°F to -23°C/-9°F",
+   "At least 79°C/174°F"
+  ],
+  [
+   "What do you use to keep\ntrack of the stock of\nraw ingredients?",
+   "UHC Stock Chart",
+   "KVS Monitor",
+   "PMC Calendar",
+   "Crew Notes"
+  ],
+  [
+   "What temperature should\nthe teriyaki patties be\nstored at before cooking?",
+   "-18°C/0°F to -23°C/-9°F",
+   "1°C/34°F to 4°C/39°F",
+   "-10°C/14°F to -20°C/-4°F",
+   "69°C/156°F"
+  ],
+  [
+   "How often should you wash\nand sterilise the UHC tray\nand grilling tools?",
+   "Every 4h",
+   "Every 1h",
+   "Every 2h",
+   "Every 6h"
+  ],
+  [
+   "How many 10:1 patties\ncan be grilled at once?",
+   "8 patties",
+   "9 patties",
+   "6 patties",
+   "12 patties"
+  ],
+  [
+   "How many seconds can you\nwait before removing\n10:1 patties?",
+   "18s",
+   "22s",
+   "25s",
+   "28s"
+  ],
+  [
+   "What do you use to wipe\nyour hands after pushing\nthe platen switch when\ncooking 4:1 patties?",
+   "Antibacterial Wet Wipes",
+   "Paper Towels",
+   "Dry Wiper",
+   "Your Apron"
+  ],
+  [
+   "When keeping teriyaki\npatties in the UHC, what\nshould the temperature be?",
+   "85°C/185°F",
+   "79°C/174°F",
+   "93°C/199°F",
+   "At least 69°C/156°F"
+  ],
+  [
+   "How many 4:1 patties\ncan you grill at once?",
+   "6 patties",
+   "8 patties",
+   "9 patties",
+   "4 patties"
+  ]
+ ],
+ [
+  [
+   "Whose job is it to respond\nto the KVS orders?",
+   "Initiator",
+   "Assembly",
+   "Stocker",
+   "Manager"
+  ],
+  [
+   "When there is a special\norder, what do you use\nto wrap and box it?",
+   "Grill Seal",
+   "Tempering Seal",
+   "Day-of-the-Week Seal",
+   "Receipt"
+  ],
+  [
+   "When UHC stock levels\nare low, who should the\nAssembly crew tell?",
+   "The stockers",
+   "The stars",
+   "The sink person",
+   "The delivery crew"
+  ],
+  [
+   "What is the secondary\nshelf life of tartar\nsauce?",
+   "2 business days",
+   "2 hours",
+   "Less than a day",
+   "3 business days"
+  ],
+  [
+   "Which of the following\nis incorrect about\ntempering sauce?",
+   "Keep it refrigerated",
+   "Keep at room temperature",
+   "Use day-of-the-week seals",
+   "Give it good ventilation"
+  ],
+  [
+   "What is the holding time\nin the UHC for sausage\npatties?",
+   "60m",
+   "15m",
+   "20m",
+   "30m"
+  ],
+  [
+   "What is the holding time\nin the UHC for fish portions?",
+   "30m",
+   "60m",
+   "15m",
+   "20m"
+  ],
+  [
+   "What is the spatula that\nis used to beat the eggs\ncalled?",
+   "Yellow Hutzler spatula",
+   "Grey Hutzler spatula",
+   "Egg tongs",
+   "Scraper"
+  ],
+  [
+   "What should you do with\nraw ingredients that are\npast their holding time?",
+   "Immediately trash it",
+   "Use it anyway",
+   "Use for next order only",
+   "Keep it at room temperature"
+  ],
+  [
+   "When storing eggs in the\nUHC, what temperature\nshould you set it to?",
+   "79°C/174°F",
+   "85°C/185°F",
+   "93°C/199°F",
+   "Room temperature"
+  ]
+ ],
+ [
+  [
+   "How long is the prep time\nfor one order?",
+   "35s - 50s",
+   "Within 60s",
+   "At least 50s",
+   "60s - 90s"
+  ],
+  [
+   "How many items can one\nperson assemble?",
+   "Up to 2",
+   "Up to 3",
+   "Up to 4",
+   "Only 1"
+  ],
+  [
+   "What do the customers\nNOT expect their\nsandwiches to be?",
+   "Dry",
+   "Warm",
+   "Safe",
+   "Fresh"
+  ],
+  [
+   "Which of the following is\nNOT important for sandwich\noperations?",
+   "Forcefulness",
+   "Speed",
+   "Beauty",
+   "Politeness"
+  ],
+  [
+   "After the initiator puts\nthe buns in the toaster,\nwhat happens next?",
+   "Prepare wraps & boxes",
+   "Put in another bun",
+   "Clean up",
+   "Press the bump key"
+  ],
+  [
+   "Choose the word that best\nfits in the [      ].\n\nThe prep table should\nalways be [      ].",
+   "Hygienic",
+   "Sturdy",
+   "Healthy",
+   "Powerful"
+  ],
+  [
+   "Which of the following\nis important for all\npositions?",
+   "Don't leave without asking",
+   "Leave whenever you want",
+   "Politeness is optional",
+   "Only speed is important"
+  ],
+  [
+   "What is the\nname of the\nmachine\nthat stores\nraw stock?",
+   "UHC",
+   "Stocker",
+   "KVS",
+   "POS"
+  ],
+  [
+   "What is the secondary\nshelf life of lettuce\non the prep table?",
+   "2h",
+   "30m",
+   "60m",
+   "90m"
+  ],
+  [
+   "What is the holding time\nof the 10:1 patties in\nthe UHC?",
+   "15m",
+   "20m",
+   "25m",
+   "10m"
+  ]
+ ],
+ [
+  [
+   "At what temperature do\nyou fry chicken?",
+   "182°C/360°F",
+   "177°C/351°F",
+   "218°C/424°F",
+   "168°C/334°F"
+  ],
+  [
+   "How long does it take\nto make a premier\nchicken patty?",
+   "3m 30s ± 5s",
+   "3m 35s ± 5s",
+   "2m 55s ± 5s",
+   "5m 55s ± 7s"
+  ],
+  [
+   "How many frozen chicken\npatties can go into the\nbasket at once?",
+   "6 patties",
+   "8 patties",
+   "9 patties",
+   "12 patties"
+  ],
+  [
+   "What is the maximum\nnumber of McNugget\nportions that can go\ninto a full bag?",
+   "One portion",
+   "1/2 portion",
+   "Two portions",
+   "There are no rules"
+  ],
+  [
+   "What is the holding time\nof the McNuggets in the\nUHC?",
+   "20m",
+   "15m",
+   "30m",
+   "60m"
+  ],
+  [
+   "What temperature are the\nshrimp portions stored\nat in the UHC?",
+   "93°C/199°F",
+   "79°C/174°F",
+   "85°C/185°F",
+   "69°C/156°F"
+  ],
+  [
+   "What is the maximum\nholding time of the\napple pie?",
+   "90m",
+   "60m",
+   "30m",
+   "120m"
+  ],
+  [
+   "What is the cooling time\nof the apple pie?",
+   "20m",
+   "30m",
+   "90m",
+   "8m"
+  ],
+  [
+   "What do you do after\nyou put the fish\nportions into the basket?",
+   "Put on a wire guard",
+   "Shake the basket",
+   "Replenish ingredients",
+   "Remove your apron"
+  ],
+  [
+   "How many fish portions\ncan you put into a 1/3\nsize fry tray?",
+   "7 portions",
+   "8 portions",
+   "9 portions",
+   "12 portions"
+  ]
+ ],
+ [
+  [
+   "How long should it take\nto greet the customer\nat the counter and\ngive them the order?",
+   "Within 90s",
+   "Within 120s",
+   "Within 3m",
+   "Within 3m 30s"
+  ],
+  [
+   "How long should it take\nto hand over the order\nafter telling the\ncustomer its price?",
+   "Within 60s",
+   "Within 90s",
+   "Within 120s",
+   "Within 3m"
+  ],
+  [
+   "What do you do first\nwhen serving customers?",
+   "Greet them",
+   "Take their order",
+   "Make their order",
+   "Take their payment"
+  ],
+  [
+   "How much time should it\ntake to get the order\nand then say the price?",
+   "20s - 25s",
+   "Within 60s",
+   "Within 30s",
+   "Within 45s"
+  ],
+  [
+   "Choose the word that best\nfits in the [      ].\n\nWhen making soft drinks,\nadd the ice [　　　　].",
+   "From bottom to line 1",
+   "From bottom to line 2",
+   "From bottom to line 3",
+   "To wherever you want"
+  ],
+  [
+   "\"Taking payment\" is which\nstep in the six-step\ncounter procedure?",
+   "Step 3",
+   "Step 4",
+   "Step 2",
+   "Step 5"
+  ],
+  [
+   "What should you NOT do\nwhen serving customers?",
+   "Talk too quickly",
+   "Greet with a smile",
+   "Be friendly",
+   "Make eye contact"
+  ],
+  [
+   "\"Making the order\" is\nwhich step in the six-\nstep counter procedure?",
+   "Step 4",
+   "Step 3",
+   "Step 2",
+   "Step 5"
+  ],
+  [
+   "What do the customers\nNOT expect the cold\ndesserts to be?",
+   "Piping Hot",
+   "Safe",
+   "Creamy & Unmelted",
+   "Good-Looking"
+  ],
+  [
+   "Choose the word that best\nfits in the [      ].\n\nTakeaway fries are put\ninto the bag [      ].",
+   "Upright",
+   "Sideways",
+   "Packed tightly",
+   "Forcibly"
+  ]
+ ],
+ [
+  [
+   "How long should it take\nto give the customer\ntheir order after they\npull up in their car?",
+   "Within 3m 30s",
+   "Within 7m",
+   "Within 5m 30s",
+   "Within 10m"
+  ],
+  [
+   "How long should it be\nbefore you greet the\ncustomer when they pull\nup in their car?",
+   "Within 10s",
+   "Within 15s",
+   "Within 20s",
+   "Within 30s"
+  ],
+  [
+   "Which of the following\nshould you be sure to\ndo when taking orders?",
+   "Don't interrupt",
+   "Don't listen to them",
+   "Repeat yourself a lot",
+   "Use whatever tone"
+  ],
+  [
+   "How much time passes from\nthe time the sandwich is\ntaken from the HLZ until\nit is served in a bag or\ntray?",
+   "12s - 16s",
+   "25s - 30s",
+   "Under 60s",
+   "Under 90s"
+  ],
+  [
+   "The holding time of the\nfrench fries should be\nwithin how many minutes\nof ordering?",
+   "Within 7m",
+   "Within 10m",
+   "Within 15m",
+   "Within 20m"
+  ],
+  [
+   "Choose the word that best\nfits in the [      ].\n\nUse the [      ] with at\nleast three takeaway\ndrinks.",
+   "Paper Tray",
+   "Tray Liner",
+   "Antibacterial Wet Wipes",
+   "Pack Liner"
+  ],
+  [
+   "How long should it take\nto complete a payment\nat the cashier booth?",
+   "10s - 15s",
+   "25s - 30s",
+   "15s - 30s",
+   "At least 45s"
+  ],
+  [
+   "What do you use to put\nthe ice in the drink cup?",
+   "Ice scoop",
+   "Your hands",
+   "Tongs",
+   "The cup itself"
+  ],
+  [
+   "What should you do when\nthe drink cup becomes\nsoft from too much \nmoisture?",
+   "Don't serve it",
+   "Sell takeaway",
+   "Use a different cup",
+   "Replace the ice"
+  ],
+  [
+   "How should you properly\nhandle a product that \na customer returned?",
+   "Recycle: Don't resell it",
+   "Reuse: You can resell it",
+   "Returns aren't accepted",
+   "Put it in the UHC"
+  ]
+ ]
+]

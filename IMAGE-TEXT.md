@@ -11,7 +11,7 @@ Done in Build 04 for English, French and Japanese. To change wording, edit `work
 | Patty films | t_* (10:1), f_* (4:1), k_* (Teriyaki) with open names like the sausage films, also without words |
 | Burgers | c_* (Cheeseburger), g_* (Big Mac), y_* (Teriyaki McBurger), o_* (Filet-O-Fish) and u_* (shared stations): no words, except choice and card0–4, which exist per language and are made by `work/b12/translate_cards.py` |
 | Bacon and fish | b_* (Canadian Bacon) and p_* (Fish Portions) with other names: stations, films and loose parts, without words |
-| Live text | `strings.dat`, `quiz.dat` |
+| Live text | `strings.dat`, `check.dat` |
 
 Missing files fall back to English. finish_word is 300 × 80, pass and fail are 180 × 124, all transparent.
 

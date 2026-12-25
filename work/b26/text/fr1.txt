@@ -1,0 +1,222 @@
+0 Fraîches et bien chaudes|Juste assez salées|Sachet bien rempli
+1 Température : 168 °C|Temps : 2 min 55 s ± 5 s, cuve pleine
+2 L'huile est très chaude !|Avant de remplir le panier, réglez la minuterie sur « Frites » !
+3 -(sachet compris)|Petite : 75 g|Moyenne : 143 g|Grande : 181 g
+4 Vérifiez le poids avec la balance à frites.|Prévoyez assez de sachets, de boîtes et de sel.|Vérifiez que l'huile atteint le repère.
+5 Utilisez le savon McDonald's. Lavez-vous bien les mains et séchez-les avec du papier.
+6 Lavez-vous les mains au moins une fois par heure.
+7 Sortez les frites. Ouvrez le haut du sac.
+8 Manipulez les frites surgelées avec soin : elles se cassent facilement.|Elles se gardent au congélateur. Ne sortez que la quantité nécessaire, au moment voulu.
+9 Ne recongelez pas des frites décongelées.|S'il en reste à la fermeture, jetez-les.|Jetez aussi les frites couvertes de givre.
+10 Placez le sac dans la trémie et versez doucement les frites.
+11 Les frites sont fragiles. Versez-les avec soin, sans secouer le sac.|Pour garder leur qualité, suivez toutes les procédures.
+12 Versez le sac suivant dans l'autre sens, puis fermez la trémie.
+13 Versez les sacs dans la trémie en alternant leur sens.|Repliez les sacs entamés et remettez-les au congélateur. Jetez les sacs vides.
+14 Réglez la quantité par panier.
+15 Réglez le sélecteur de charge sur la quantité voulue.
+16 Posez le panier sur le guide supérieur. Il se remplit à intervalles réglés.
+17 Retirez du panier les restes de frites cuites.|N'utilisez pas de panier aux fils lâches ou abîmés.
+18 Posez le plateau sur la table et alignez quatre paniers.
+19 =7
+20 Remplissez les paniers deux par deux, de gauche à droite.
+21 Répartissez les frites également entre les paniers.|Elles sont fragiles : ne secouez pas le sac.|En versant, guidez-les doucement avec les mains.
+22 Faible affluence : six paniers par sac.|Affluence normale et pointe : quatre paniers par sac.|Les frites tombées sur le plateau spécial vont dans le panier.
+23 Accrochez les paniers au rack dans l'ordre indiqué.
+24 Suivez les procédures pour garder les frites en parfait état.|Repliez les sacs entamés et remettez-les au congélateur. Jetez les sacs vides.
+25 Prenez le panier à l'avant du distributeur.
+26 Prenez le panier du bas, côté friteuse.
+27 Si le poste d'ensachage est à droite, plongez les paniers dans l'ordre indiqué.
+28 Alternez les paniers dans la cuve pour garder l'huile à bonne température.|Attendez au moins 30 s entre deux paniers.
+29 Plongez le panier dans la cuve et lancez la minuterie.
+30 Quand elle sonne (après 30 s), levez le panier et secouez-le 3 ou 4 fois.
+31 Secouer les frites les empêche de coller et donne une cuisson plus régulière.
+32 Avec le côté plat de la pelle, poussez les frites du bac vers le rail à frites.
+34 Quand elle sonne, arrêtez-la. Sortez le panier et égouttez 5 à 10 s.
+35 Secouez doucement le panier au-dessus de la cuve, sans le cogner.|Vérifiez la couleur : bien dorée.
+36 Une fois l'huile égouttée, lancez la minuterie de maintien.
+37 Vérifiez l'aspect des frites, puis lancez la minuterie de maintien.
+38 Versez maintenant les frites dans le bac d'ensachage.
+39 Ne mélangez pas anciennes et nouvelles frites.
+41 Reposez le panier au-dessus de la cuve pour l'égoutter.
+42 Posez le panier vide au-dessus de la cuve : l'huile y retombe au lieu de couler au sol.|Remettez ensuite le panier au rack.
+43 Salez aussitôt et mélangez le tout.
+44 Salez en triple arche avec la salière.|Le sel abîme l'huile : gardez-le loin de la cuve.
+45 Après avoir salé, remuez les frites avec la pelle, sans les casser !
+46 Tenez la pelle d'une main et le sachet ou la boîte de l'autre.
+47 Faible affluence : n'ensachez qu'à la demande.|Gardez les frites dans le bac, pas sur le rail.
+48 Affluence normale et pointe : préparez des formats L, M et S sur le rail.|Laissez libres les deux premières rangées.
+49 Glissez le bout étroit de la pelle dans le sachet. Pressez les côtés de la boîte et poussez le fond pour l'ouvrir.
+50 Tenez la pelle et le sachet d'une seule main.
+51 Tenez le manche avec le pouce et l'index. Les autres doigts tiennent le dos du sachet et soutiennent la pelle.
+52 Inclinez la pelle de chaque côté pour dresser les frites, puis versez.
+53 Ne forcez pas les frites dans le sachet.
+54 Tenez la pelle et la boîte séparément. N'écrasez pas la boîte.
+55 Posez les frites ensachées sur le rail.
+57 Servez dans les 7 minutes.
+58 Si le temps de maintien est dépassé, jetez les frites aussitôt.
+59 Plongez le panier 1 dans l'huile.
+60 Ici, le poste d'ensachage est à droite.|Utilisez cette méthode quand le restaurant est calme.
+61 Quand la minuterie sonne, levez le panier, égouttez et lancez le maintien.
+62 Égouttez 5 à 10 s.
+63 Après avoir plongé le panier 2, versez le panier 1 dans le bac.
+64 =47
+65 Plongez le panier 1. Après 30 s, levez-le et secouez-le, puis plongez le 2.
+66 Utilisez cette méthode quand le restaurant est plein.
+67 Plongez le panier 3 après 30 s, puis le 4 après encore 30 s.
+68 Quand la minuterie sonne, sortez les paniers dans l'ordre.
+69 Sortez le panier, égouttez 5 à 10 s et lancez le maintien.|Versez dans le bac, salez, mélangez, puis ensachez.
+70 Répétez ce cycle jusqu'à la fin de la pointe.
+71 Chauds et frais|Croustillants|Bien dorés
+72 Température : 182 °C|Temps : 2 min 45 s ± 5 s
+73 L'huile est très chaude !|Prévoyez assez de sachets.|Vérifiez que l'huile atteint le repère.
+74 =5
+75 Remplissez les paniers comme indiqué (ensachage à droite).
+76 Remplissez-les loin de l'huile pour éviter que des miettes n'y tombent.
+77 Posez la grille sur le panier.|Un panier contient jusqu'à huit hashbrowns, un par case.
+78 Plongez le panier et lancez la minuterie.
+79 Si la cuve contient déjà un panier, attendez au moins 30 s.
+80 Quand elle sonne, sortez le panier et égouttez 5 à 10 s.
+81 Secouez doucement le panier au-dessus de la cuve, sans le cogner.
+82 Une fois égouttés, lancez la minuterie de maintien.
+83 Vérifiez l'aspect du produit, puis lancez la minuterie de maintien.
+84 Versez dans le bac d'ensachage. Remettez le panier vide sur la cuve.
+85 Inclinez le panier sur le côté pour vider dans le bac.|Ne mélangez pas anciens et nouveaux produits.
+86 Au besoin, sortez-les avec la pince.|Posez le panier vide au-dessus de la cuve : l'huile y retombe au lieu de couler au sol.
+88 Ensachez les hashbrowns selon les besoins.
+89 =47
+90 Ouvrez le sachet avec la pince et glissez-y le hashbrown.|En pointe, rangez les sachets d'avant en arrière et de droite à gauche.
+92 Servez dans les 10 minutes.
+93 Premier entré, premier sorti.|Si le temps de maintien est dépassé, jetez-les aussitôt.
+94 L'huile est brûlante à ce poste. Portez vos gants et soyez très prudent.
+95 Portez gants, tablier et visière pour manipuler l'huile.|Ne touchez pas l'huile chaude et n'y jetez rien brusquement.
+96 Remplissez la cuve d'huile avant d'allumer.|Calibrez la friteuse et testez le thermostat de sécurité.
+97 Allumez la hotte avant d'utiliser la friteuse.|Nettoyez le bac à graisse du conduit.
+98 -1. Résidus brûlés\2. Air   3. Sel\4. Chaleur\5. Détergent\6. Eau
+99 Les six ennemis raccourcissent la vie de l'huile.|Une huile dégradée donne des produits moins bons.
+100 Apprenez à filtrer l'huile et à compléter le niveau.
+101 Si des résidus restent dans la cuve, l'huile s'abîme et doit être changée plus souvent, ce qui coûte cher.
+102 Couvrez la cuve quand elle ne sert pas, par exemple aux heures calmes.|Essuyez autour avec un chiffon sec.
+103 Sous le repère, rajoutez de l'huile.|Gardez toujours l'huile au niveau du repère.
+104 Trop peu d'huile : le produit n'est pas couvert et cuit mal.|Trop d'huile : le produit n'est pas assez cuit.
+105 Versez l'huile le long du bord de la cuve pour éviter les éclaboussures.
+106 Savez-vous pourquoi le poste de friture doit rester propre ?
+107 C'est l'endroit le plus visible du restaurant : il doit toujours être propre.
+108 Essuyez miroirs, vitres et rails avec un chiffon sec.
+109 Pas de matériel de ménage dans la zone des aliments. Un poste d'ensachage sale nuit à la qualité.
+110 Essuyez le sel et l'huile des bacs et des rails avec un chiffon sec.
+111 L'huile ou le sel renversés rendent les frites grasses ou trop salées.
+112 Ramassez les frites tombées au sol avec une pince.
+113 Lavez-vous les mains après le nettoyage.
+114 Balayez le sol. Retirez votre tablier et lavez-vous les mains ensuite.
+115 Essuyez aussitôt l'huile renversée pour éviter les glissades et les incendies.
+116 Écumoire|Chiffon sec|Huile d'appoint|Pince à hashbrowns|Sachets à hashbrowns
+117 Demandez à votre manager comment gérer les stocks du restaurant.
+118 Pelle à frites|Sel|Salière|Sachets et boîtes
+119 En pointe, ne quittez pas votre poste. Prévenez l'équipe s'il faut réapprovisionner.|Un ingrédient manquant ralentit la production.
+120 Connaissez-vous la règle « premier entré, premier sorti » ?
+121 Utilisez d'abord ce qui a été rangé en premier.
+122 Prudence en portant les bidons d'huile !
+123 Pliez les genoux et soulevez avec les deux bras.|Ne soulevez pas avec le dos.
+124 Uniforme soigné|Chaussures propres
+125 Portez votre badge|Portez casquette ou visière|Attachez les cheveux longs|Portez un uniforme propre
+149 Nettoyez les toilettes toutes les 30 minutes.
+150 Nettoyez et désinfectez cuvettes, urinoirs et tables à langer.|Utilisez le nettoyant sanitaire McDonald's et des lingettes jetables.
+151 En pointe, nettoyez toutes les 15 minutes.
+152 Portez des gants jetables.
+153 Utilisez le matériel réservé aux toilettes.|Utilisez du papier jetable, comme du papier toilette.
+154 Nettoyez miroirs et lavabos.
+155 Nettoyez murs, cloisons, portes et équipements.
+156 Nettoyez cuvettes, urinoirs et réservoirs.
+157 Nettoyez sols et portes pour éliminer les odeurs.
+158 Éliminez les odeurs avec le nettoyant sanitaire McDonald's.|Pour plus de détails, voir le « guide C&S ».
+159 Vérifiez la poubelle à plateaux. Tassez ou videz-la au besoin.
+160 Vérifiez-la toutes les 30 minutes et tassez au besoin.|Changez le sac avant qu'il déborde.
+161 Essuyez les restes et les taches sur les bords du couvercle.
+162 Ramassez les déchets au sol. Balayez poussière et débris.
+163 Balayez les petits déchets : pailles, mégots, papiers.
+164 Nettoyez les aliments renversés.
+165 Rincez les taches d'aliments à l'eau chaude.
+166 Lavez les rebords.
+167 Lavez régulièrement les rebords.
+168 Portez les déchets à la benne.
+169 Ne traînez pas les sacs jusqu'à la benne.|Ne laissez pas de sacs visibles sur le parking.
+170 Gardez l'enclos de la benne fermé et propre. Ne jetez pas les sacs par-dessus.|Lavez-vous les mains au retour.
+171 S'il neige, déneigez.
+172 Au besoin, retirez neige et verglas des trottoirs avec du sel et une pelle.
+173 Inspectez l'aire de jeux.|Vérifiez qu'elle est propre.
+174 Inspectez souvent le PlayPlace dans la journée.|Cherchez taches, déchets et saletés.
+175 =159
+176 Videz et nettoyez les poubelles, puis mettez des sacs neufs.
+177 Au besoin, fermez la zone pendant le nettoyage.
+178 En cas de problème, vous pouvez fermer l'entrée.|Le PlayPlace peut se trouver dans le restaurant.
+179 Votre façon de manipuler les aliments influe sur leur qualité et leur sécurité.
+180 De mauvais gestes déçoivent les clients et font baisser les ventes.
+181 McDonald's applique la méthode HACCP.|HACCP : analyse des dangers et points critiques pour leur maîtrise.
+182 Des contrôles efficaces garantissent des aliments sans bactéries, virus ni substances nocives.
+183 Qu'est-ce qui met en danger la sécurité des aliments ?
+184 Bactéries et virus nocifs|Produits chimiques (nettoyants mal utilisés)|Corps étrangers : verre, métal
+185 Ces micro-organismes sont partout : aliments, eau, air et même notre corps.
+186 Toutes ne sont pas nocives, mais certaines causent des intoxications.
+187 Comment éviter que des bactéries nocives se fixent aux aliments ?
+188 Bien se laver les mains|Utiliser des désinfectants|Bien manipuler les aliments crus
+189 Garder propre|Garder au froid|Tuer les bactéries
+190 Les bactéries se multiplient dans les aliments mal conservés ou jetés.
+191 Suivez les procédures de préparation et de conservation.
+192 Gardez le froid au froid et le chaud au chaud pour empêcher les bactéries de se développer.
+193 La température de maintien est celle du cœur des aliments gardés dans l'UHC ou l'armoire à nuggets.
+194 Œufs : 74 °C|Steak 10:1 : 69 °C
+195 Bien cuire les ingrédients crus, comme les steaks 10:1 et les œufs, tue les bactéries nocives.
+196 Entre 4 et 60 °C (zone de danger), les bactéries se multiplient vite dans la viande, les œufs ou les légumes.
+197 L'armoire de maintien est à 60 °C.|Respectez la durée de vie secondaire de chaque produit.
+198 Gardez les produits frais à moins de 4 °C.
+199 Gardez les surgelés à -18 °C ou moins.
+200 Malade ? Appelez et ne venez pas : rhume, diarrhée, nausée ou autre signe d'infection.
+201 Le risque de transmettre des microbes aux autres et aux aliments est élevé.
+202 Si vous vous sentez mal au travail, dites-le à votre manager.
+203 Prévenez-le aussitôt : le risque de transmettre des microbes est élevé.
+204 Ne touchez pas les aliments si vous avez une plaie ou une coupure aux mains.
+205 Les plaies favorisent les bactéries, qui passent aux aliments et causent des intoxications.
+206 Gardez les ongles courts.
+207 Des ongles longs sont difficiles à bien laver.|Les bactéries se logent sous les ongles et entre les doigts, puis passent aux aliments.
+208 Attachez les cheveux longs sous la casquette ou la visière.
+209 Sinon, des cheveux peuvent tomber dans les aliments.|Une tenue négligée déplaît aux clients.
+210 Lavez-vous les mains au savon McDonald's avant de commencer.
+211 Du savon et la bonne méthode éliminent efficacement bactéries et virus.
+212 Des bactéries ou virus sur vos mains passent à tout ce que vous touchez, comme les tables.
+213 C'est la contamination secondaire (ou croisée).|La sécurité des aliments commence par des mains propres.
+214 Lavez-vous les mains au moins une fois par heure.
+215 Des mains lavées souvent et bien garantissent un service sûr.
+216 -1. Casquette/visière et tablier\2. Tenue propre\3. Laver jusqu'aux coudes
+217 -4. Assez de savon\5. Frotter\6. Rincer\7. Sécher avec du papier
+218 Frottez les paumes l'une contre l'autre.
+219 Croisez les doigts et frottez entre eux.
+220 Frottez le dos d'une main avec la paume de l'autre.
+221 Frottez le dos des doigts avec les paumes.
+222 Tenez le pouce dans l'autre main et frottez depuis la base.
+223 Le pouce de la main qui serre frotte l'autre pouce.
+224 Frottez bien sous les ongles.
+225 Une brosse à ongles est efficace ici.
+226 Lavez avec soin du poignet au coude.
+227 Rincez à l'eau courante et séchez avec du papier.|Rincez cinq secondes avec un gobelet de 18 oz rempli à 80 % au moins.
+228 Au moins une fois par heure|Après les toilettes et le ménage|Avant le travail|Avant de toucher les aliments
+229 Après une pause|Après les poubelles|Après avoir ramassé un objet au sol|Après avoir touché votre visage
+230 Des micro-organismes nocifs passent d'aliments crus à des aliments cuits.
+231 Steaks 10:1, œufs et steaks de porc crus peuvent porter des bactéries dangereuses.
+232 Ils peuvent aussi passer à des aliments servis sans cuisson.
+233 Les bactéries passent des aliments crus aux autres par les mains, les ustensiles et le matériel.
+234 L'image montre comment cela se produit.
+235 Un équipier touche un aliment cru, puis un appareil. Un autre touche cet appareil, puis d'autres aliments.
+236 Après avoir touché du cru, essuyez-vous les mains avec une lingette ou lavez-les aussitôt.
+237 Un aliment contaminé par un produit chimique est dangereux.
+238 Gardez les aliments à au moins 15 cm du sol.|Suivez le mode d'emploi des détergents.
+239 Un produit mal utilisé ou mal rangé peut contaminer les aliments.
+240 Rangez les produits chimiques à part, loin des aliments.|Étiquetez-les pour éviter les erreurs.|N'utilisez que les détergents fournis.
+241 Près des aliments, n'utilisez que le spray d'alcool McDonald's.
+242 Un morceau de métal ou de plastique dans un aliment est très dangereux.
+243 Signalez aussitôt tout matériel abîmé au manager : vis desserrée, panier cassé, plastique fendu...
+244 Empêchez tout corps étranger d'entrer dans les aliments.
+245 Emballez les aliments avant de les ranger.|Ne posez pas les cartons d'aliments au sol.
+246 Ne découpez pas les bords des cartons.|Couvrez d'un film les steaks du congélateur du gril.
+247 C'est le temps entre la sortie du froid d'un ingrédient et son utilisation.
+248 Une fois ouvert, un ingrédient ne reste frais qu'un temps limité.
+249 Au-delà, l'ingrédient ne répond plus aux normes McDonald's et doit être jeté.

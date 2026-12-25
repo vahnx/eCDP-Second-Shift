@@ -1,4 +1,6 @@
-# eCDP Remastered · Continue from Build 16
+# eCDP Remastered · Continue from Build 26
+
+**The goal, confirmed by the user on 2026-12-25: Original is a replica of the DS game, screen for screen.** Our own additions are only the languages, plus Modern and Sound Test on Home. The replica is not finished: see "What the replica still lacks". Do not end a plan or a list of next steps without it, and do not invent replacement screens.
 
 **Renamed from Stack Shift on 2026-12-24, at the user's request.** The builds are now eCDP-Remastered.exe, eCDP-Remastered.apk and eCDP-Remastered-source.zip. archive\ and the scripts for older builds keep the old name. The Android ID stays org.stackshift.practice, so updates install over the existing app. Scores on the PC are kept in a folder named after the game.
 
@@ -12,10 +14,20 @@ Read outputs\README.md for controls and scope. Read outputs\source\main.gd, audi
 
 ## Current state
 
-- Original opens the translated main menu. Tap eCDP Exercise twice, Self Study twice, French Fries twice, then check five cards and start. Other menu entries are mostly still art. Self Check runs a separate 10-question fries quiz. My History shows locally saved completions and best scores. No original crew login, progression or DS save import.
+- **Build 26 has the page and Advice texts of the SOC Guide in French and Japanese**: see "Build 26".
+- **Build 25 has the new Sound Test** (deck.gd): see "Sound Test redesign".
+- **Build 24 draws Hashbrowns live with the original's own 3D props** (hash3d.gd): see "Build 24".
+- **Build 23 has the logos, all films, the activities' sound effects and the moving menus** (film.gd, noises.gd): see "Build 23".
+- **Build 22 has the quiz Challenge the McDonald's** (quiz.gd): see "Build 22".
+- **Build 21 has MGR Mode** (mgr.gd, and the manager side of the chart in crew.gd): see "Build 21".
+- **Build 20 has the whole SOC Guide** (soc.gd): see "Build 20".
+- **Build 19 draws French Fries live with the original's own 3D props** (fries3d.gd, kitchen3d.gd): see "Build 19". Hashbrowns followed in Build 24; the other 15 stations with 3D props still use pictures.
+- **Build 18 replaced our French Fries quiz with the original's complete Self Check** (check.gd): twelve categories of ten questions, see "Build 18".
+- **Build 17 replaced our own My History list with the original's screens** (crew.gd): graph, crew list and Recognition Chart, plus the two-tap tiles of the main menu. Pictures come straight from the game's files, see "Build 17".
+- Original opens the translated main menu. Tap eCDP Exercise twice, Self Study twice, French Fries twice, then check five cards and start. Other menu entries are mostly still art. Self Check is the original one since Build 18. My History and the Recognition Chart are the original ones since Build 17. No original crew login, progression or DS save import.
 - French Fries and Hashbrowns are playable from the Self Study list to FINISH!, Your Score, Try Again (procedure cards) and Finish (eCDP Exercise). Fries lives in main.gd. Hashbrowns is a data table of steps in **hash.gd**; new activities can follow that pattern. Fries controls changed from Build 02: stir four times ending at the top, shake each carton ten times, fast-forward runs 60 clock seconds a second.
 - main.gd earn(), fault() and final_score() hold the shared scoring. My History keeps runs and best score for both activities.
-- **Build 15 added the original's music.** songs in main.gd holds the song for each screen: 4 on the title, main menu, eCDP Exercise and Self Check; 9 in My History and Self Study, which French Fries keeps; 2 in the SOC Guide; 3 in Eggs, English Muffins, Lot & Lobby, Front Counter and Drive-Thru; 10 in the burgers and Egg McMuffin. The other activities have none, as in the original. Sources: ecdp-rust Docs (RE_NOTES "Sound", SELFSTUDY_RE) and scenes/selfstudy/mod.rs. The numbers are those of archive 1 in our Sound Test, and every song loops to its first note (checked in the supplied game). tunes is a second audio.gd player, so effects do not cut the music. Give a new activity an entry in songs. Ours: Modern is silent, and music through FINISH! and Your Score carries on because the notes name no change there, except Front Counter, which goes silent.
+- **Build 15 added the original's music.** songs in main.gd holds the song for each screen: 4 on the title, main menu, eCDP Exercise and the questions of Self Check; 9 in My History, Self Study and the Self Check list, which French Fries keeps; 2 in the SOC Guide; 3 in Eggs, English Muffins, Lot & Lobby, Front Counter and Drive-Thru; 10 in the burgers and Egg McMuffin. The other activities have none, as in the original. Sources: ecdp-rust Docs (RE_NOTES "Sound", SELFSTUDY_RE) and scenes/selfstudy/mod.rs. The numbers are those of archive 1 in our Sound Test, and every song loops to its first note (checked in the supplied game). tunes is a second audio.gd player, so effects do not cut the music. Give a new activity an entry in songs. Ours: Modern is silent, and music through FINISH! and Your Score carries on because the notes name no change there, except Front Counter, which goes silent.
 - **Build 14 added Front Counter and Drive-Thru, so all 20 Self Study activities are playable.** Both are in service.gd: a list of scenes, spoken lines, questions and picture events.
 - **Build 13 added Quarter Pounder, Double Quarter Pounder and Egg McMuffin** (qp.gd and emc.gd, both made from the steps in burger.gd).
 - **Build 12 added Cheeseburger, Big Mac, Teriyaki McBurger and Filet-O-Fish.** One file, burger.gd, builds the table for all four from shared steps; main.gd makes one act.gd instance for each.
@@ -27,9 +39,9 @@ Read outputs\README.md for controls and scope. Read outputs\source\main.gd, audi
 - **Build 06 added Eggs** (egg.gd, a step table like hash.gd). kitchens in main.gd maps a state to its step table; add the next activity there, in reviews, stations, the study menu and My History.
 - **Build 05 scores hints like the original.** hint_cost and carton_cost in main.gd and cost in hash.gd hold the prices. Misplacing things is free. A perfect fries run needs each carton filled and racked in one stroke.
 - **Build 04 translated every picture.** English, French and Japanese were confirmed by the user on 2026-12-24, who also allowed copying wording from the stackshift-localization project (read only, never edit it). IMAGE-TEXT.md explains where each word lives and how to change it.
-- Modern has a five-order pickup game with six invented menu choices. Sound Test uses two supplied banks, 20 music entries and 246 effects across the banks, with approximate event/sample playback. In-game sounds are sparse. No new music is needed.
-- Node2D draws at 512 × 768, two stacked screens. The menus and stations rely on captured English frames and cropped regions, with native GDScript input, game state, timing and some animations. This is a partial reconstruction. Static highlights, rough sprite cutouts and approximated gesture thresholds remain. No claim of frame-accurate behavior. The quiz treats the first stored answer as correct before shuffling.
-- main.gd contains go, press, move_pointer, release, _process, _draw, draw_station, draw_finish and run_tests. History is a ConfigFile at user://practice.cfg. Tests use separate storage. Main input uses mouse events, relying on Godot touch emulation. audio.gd reads events.dat and samples.dat. en\quiz.dat is UTF-8 JSON. The language button on Home opens a list of 18 (see "Eighteen languages"); en, fr and ja have their own pictures. Matching PNGs, strings.dat, quiz.dat and an optional font.ttf live under each locale with English fallback. Use scene() for station pictures so their labels are drawn, and filled() for text with numbers in it. New text needs an entry in work/b4/words.py (fr, ja) and in work/b16 (the other 15), or the tests fail.
+- Modern has a five-order pickup game with six invented menu choices. Sound Test (deck.gd) plays both supplied archives with approximate event/sample playback; see "Sound Test redesign". In-game sounds are sparse. No new music is needed.
+- Node2D draws at 512 × 768, two stacked screens. The menus and stations rely on captured English frames and cropped regions, with native GDScript input, game state, timing and some animations. This is a partial reconstruction. Static highlights, rough sprite cutouts and approximated gesture thresholds remain. No claim of frame-accurate behavior.
+- main.gd contains go, press, move_pointer, release, _process, _draw, draw_station, draw_finish and run_tests. History is a ConfigFile at user://practice.cfg. Tests use separate storage. Main input uses mouse events, relying on Godot touch emulation. audio.gd reads events.dat and samples.dat. check.dat holds the questions, as UTF-8 JSON. The language button on Home opens a list of 18 (see "Eighteen languages"); en, fr and ja have their own pictures. Matching PNGs, strings.dat, check.dat and an optional font.ttf live under each locale with English fallback. Use scene() for station pictures so their labels are drawn, and filled() for text with numbers in it. New text needs an entry in work/b4/words.py (fr, ja) and in work/b16 (the other 15), or the tests fail.
 - work\base.gd and work\extend.py, polish.py, cartons.py, readme.py are historical transformations. **Do not rerun them to build.** They can overwrite current edits. work\package.py only zips the source, license and README. The source ZIP omits work scripts, the engine, credentials and original reference.
 
 ## Local paths and preservation
@@ -45,7 +57,7 @@ $godot = (Get-Item "$old\work\godot\*console.exe").FullName
 $env:NODE_PATH = (Resolve-Path "$ref\work\node_modules").Path
 ~~~
 
-- $old\outputs\Build02 holds the preserved EXE, APK, web folder, source ZIP, README and license. $old\outputs\source is the older Build 01. Do not edit either. Build 16 (18 languages) in the current D: outputs folder is the working copy, archived in archive\Build16, with its source in archive\Build16-source; it was exported by work/build16.sh. Build 15 (music and loading screen) is in archive\Build15, with its source in archive\Build15-source; it was exported by work/splash/build.sh. Build 14 is in archive\Build14 with its source in archive\Build14-source, and under the new name in archive\Build14-renamed. Builds 13, 12, 11 and 10 are archived the same way. archive\Build10 and archive\Build10-source hold the build before it. archive\Build09 holds the build before it (source in its ZIP and in Git). archive\Build08 and archive\Build08-source hold the build before it. archive\Build07 and archive\Build07-source hold the build before it. archive\Build06-source is the source before Lot & Lobby. Build 03 is in archive\Build03, and its source with the untouched original pictures is in archive\Build03-source-before-languages, which work/b4 reads. Keep both. Archive each new verified build separately before the next export.
+- $old\outputs\Build02 holds the preserved EXE, APK, web folder, source ZIP, README and license. $old\outputs\source is the older Build 01. Do not edit either. The newest build in the D: outputs folder is the working copy. Every build NN since 17 is archived in archive\BuildNN, its source in archive\BuildNN-source, exported by work/buildNN.sh; since 20 work/release.sh NN does the copying. Build 18 (Self Check) is in archive\Build18, with its source in archive\Build18-source. Build 17 (My History) is in archive\Build17, with its source in archive\Build17-source. Build 16 (18 languages) is in archive\Build16, with its source in archive\Build16-source; it was exported by work/build16.sh. Build 15 (music and loading screen) is in archive\Build15, with its source in archive\Build15-source; it was exported by work/splash/build.sh. Build 14 is in archive\Build14 with its source in archive\Build14-source, and under the new name in archive\Build14-renamed. Builds 13, 12, 11 and 10 are archived the same way. archive\Build10 and archive\Build10-source hold the build before it. archive\Build09 holds the build before it (source in its ZIP and in Git). archive\Build08 and archive\Build08-source hold the build before it. archive\Build07 and archive\Build07-source hold the build before it. archive\Build06-source is the source before Lot & Lobby. Build 03 is in archive\Build03, and its source with the untouched original pictures is in archive\Build03-source-before-languages, which work/b4 reads. Keep both. Archive each new verified build separately before the next export.
 - $ref\outputs\Original.html is the playable original reference including the user's snapshot. Use locally only as a comparison tool. $ref\outputs\StackShift.html is the earlier launcher. $ref\outputs\StackShift contains the earlier web prototype, content.json, audio.json and site. $ref\work has parsing and testing scripts. $old\work has Godot portable editor, matching templates, local signing setup and earlier captures. Keep private keys and credentials out of code, logs and deliverables.
 - Supplied game, translation and save are in C:\Users\fishf\Downloads\Kurutore eCDP (Japan) (Not for Resale) (T-En by KabanFriends v1.1.2) (i). Use an explicit trusted path only if needed. No need to open or copy them for normal builds. Rights to game content and translation have not been cleared for redistribution.
 - ecdp-rust is Buck9874/ecdp-rust at reported commit 8550f32861b17b748f8ed83928aa6f380e8683bb. It is the main reference for rules, as RUST-REFERENCE.md explains (the user's decision, passed on by another session). No published license was found: do not run, vendor, copy or translate its code. Its claim of 20 passing games was not verified here. Use the supplied game for pictures, and when something looks wrong or disagrees with an earlier measurement. Avoid automatic ROM discovery or third-party extraction tools.
@@ -155,7 +167,7 @@ Built in Build 10. Captures of their first cards and steps are work/b9/cap/O_ten
 
 ## Build 04 tools
 
-- work/b4/words.py holds all wording. work/b4/translate.py removes the old words and writes the pictures, strings.dat and quiz.dat. It is safe to rerun and stops if a text cannot fit. **It overwrites the station pictures in outputs/source/en**, so put changes to that art in the script or its input. Do not rerun work/b3/assets.py, which would bring the old words back.
+- work/b4/words.py holds all wording. work/b4/translate.py removes the old words and writes the pictures, strings.dat. It is safe to rerun and stops if a text cannot fit. **It overwrites the station pictures in outputs/source/en**, so put changes to that art in the script or its input. Do not rerun work/b3/assets.py, which would bring the old words back.
 - work/b4/shots.gd draws 127 screens per language and lists missing or overflowing text. work/b4/wall.py makes contact sheets.
 - work/build4.sh exports all three builds at once from separate project copies in work/b4/copies, which can be deleted.
 - Verified for Build 04: editor and packaged Windows tests, both activities played in all three languages in the staged web build (99 and 100), APK signature and contents. Not verified: an Android device, and review by a native French or Japanese reader.
@@ -255,6 +267,17 @@ Built in Build 10. Captures of their first cards and steps are work/b9/cap/O_ten
 - work/splash/build.sh makes test exports in work/splash/stage without touching the numbered builds.
 - Not verified: an Android device.
 
+### Sound Test redesign (2026-12-25, in Build 25)
+
+- deck.gd is the whole screen: tabs, scrolling list, the panel with the track playing, loop, previous, play/stop, next, volume. Mouse wheel, arrow keys and Enter work too.
+- The game has no song titles, only numbers. SONGS, EFFECTS and GROUPS in deck.gd hold **our own titles**, after where ecdp-rust or our screens play each number. Songs 0, 1 and 7 are "Unknown Song": no use was found. The screen says that titles are not official.
+- Archive 2 repeats archive 1. Only its entries whose recordings differ are listed, under Spare versions (SPARE: songs 0 to 4 and 29 effects). The original never opens that archive.
+- Landscape: deck.adapt() switches the window's content_scale_size to 960 x 540 while the Sound Test is open in a wide window, and back to 512 x 768 on leaving. Phones stay upright, as project.godot still locks the orientation.
+- Wording: work/b25/words.py. **Run it last, after build_lang.py, translate.py and the other words scripts**, which would drop it. Written by Claude, not checked by native readers.
+- Checks: work/b25/test.sh (test_deck in main.gd) and shots.sh (every title in both layouts, 18 languages).
+- work/build25.sh exports; with the .godot folders of the last build copied into work/b25/copies first it took 4 minutes. NODE_PATH as above, then node work/b25/web_deck.cjs tall (or wide) plays the staged web build.
+- Verified: editor and packaged Windows tests; the Sound Test in the staged web build, upright and wide; APK signed with the same key as Build 24. Not verified: listening to it by ear, playing the Windows build by hand, or an Android device.
+
 ### Adding an activity with act.gd
 
 1. **Rules.** Read its file in ecdp-rust and write the table: one line per state, places as at(x, y) and box(x, y, w, h) with the numbers from Rust. The fields are explained at the top of act.gd; bacon.gd, fish.gd, burger.gd, qp.gd and emc.gd are examples. A step that needs something new gets a new kind in act.gd.
@@ -288,16 +311,125 @@ Order: try the current portrait APK on the user's phone (are small drag targets 
 - The 15 new ones have no pictures of their own. They share outputs/source/blank (pictures without words, plus art.dat with the place, size and colour of each word), and words_on in main.gd writes the words, shrinking and wrapping them to fit. en, fr and ja are unchanged (the list called drawn).
 - Fonts: scripts in main.gd names the font for each script, in outputs/source/fonts. All but round.ttf come from inside Godot 4.4.1. Keep loaded fonts referenced (loaded_fonts), or their text draws as solid blocks.
 - Arabic and Urdu are shaped right to left by Godot. build_lang.py wraps number pairs such as 1 / 5 so they keep their order.
-- work/b16: base.py (the numbered list of 412 phrases), lang/<code>.txt (the wording, one phrase a line), build_lang.py (makes strings.dat and quiz.dat), blank.py (makes the wordless pictures and art.dat), shots.sh and sheet.py (screenshots and contact sheets; shots.gd takes the word menus for the menus only), web_lang.cjs, web_table.cjs and web_service.cjs (browser; any language code). patch.py was a one time change and is already applied.
+- work/b16: base.py (the numbered list of 412 phrases), lang/<code>.txt (the wording, one phrase a line), build_lang.py (makes strings.dat), blank.py (makes the wordless pictures and art.dat), shots.sh and sheet.py (screenshots and contact sheets; shots.gd takes the word menus for the menus only), web_lang.cjs, web_table.cjs and web_service.cjs (browser; any language code). patch.py was a one time change and is already applied.
 - Verified: editor and packaged Windows tests; all 2026 screens in each of 18 languages with no missing or overflowing text; in the staged web build, device language (German), picking Arabic and reloading, Cheeseburger 100 in Arabic and Front Counter 100 in Korean; APK signed with the same key as Build 15. Not verified: an Android device, the other activities played by hand in the new languages, or review by native readers. The wording was written by Claude.
 
-## Next milestones, suggested
+## Build 17
 
-All twenty Self Study activities are done. Do one of these per chat, one at a time, because they edit main.gd:
+- **work/b17/nds.py reads the supplied game's own picture files** (NCLR, NCGR, NCER, NANR, NSCR, LZ). Use it instead of screenshots for every menu, SOC Guide, Self Check, MGR and Challenge picture. Our own code; formats only. `python work/b17/look.py list tit_` lists files, `look.py out.png data/x.NCER data/x.NCGR data/x.NCLR data/x.NANR` makes a sheet of every animation. Colours equal the game's. The user's game file stays in Downloads and is only read.
+- work/b17/assets.py writes outputs/source/en/w_*.png and crew_art.gd (safe to rerun). ART in crew.gd holds each sprite's frames and origin, so positions from ecdp-rust can be used as they are, in DS pixels. Lower slot numbers there lie on top.
+- work/b17/words.py adds the wording of Build 17 to all strings.dat. **Run it after work/b16/build_lang.py or work/b4/translate.py**, which would drop it.
+- Progress is in user://practice.cfg: sections crew0 to crew9 (name, avatar, ses0-19, sec0-11, soc0-10, status0-11, passed0-11), and crew/now. ensure() makes one crew member (no name, shown as Crew, avatar 0) who takes over the best scores of earlier builds. status: 1 ready, 2 signed off, 3 seen; Take-Off 0x11 sent, 0x12 read. MGR Mode has to write passed and status 2.
+- from_chart in main.gd makes everything opened from the chart lead back to it. Rows without content yet, eCDP Ranking, MGR Mode and Challenge say that they are not ready.
+- As in ecdp-rust, any crew member can be picked without a password. The fan translation leaves empty places blank; we write Not registered, as the Japanese game does.
+- work/b17/shots.sh draws the crew screens in all 18 languages in half a minute; test.sh runs the tests; work/build17.sh exports.
 
-1. Wire more of the supplied sound effects into the other eighteen activities (FINISH!, misses, timers). They only have menu sounds now; Front Counter and Drive-Thru show how.
-2. Have native readers check the wording: French and Japanese in work/b4/words.py, the other 15 in work/b16/lang.
-3. Try the APK on a real Android device. No device has been connected for any build so far.
+## Build 18
+
+- **check.gd is the whole Self Check**: category list, START!, countdown, questions, FINISH!, Your Score, and the tile on the eCDP Exercise menu. Pictures: work/b18/assets.py writes en/x_*.png, start_word.png, stop_word.png and check_art.gd (safe to rerun).
+- Questions: check.dat in each language, [category][question] = [question, right answer, three others]. The first stored answer is the right one; three categories were played on the supplied game to confirm it, one of them to 100. work/b18/build_check.py writes check.dat and the new entries of strings.dat from work/b18/lang (15 languages) and frja.py (French and Japanese, wording from stackshift-localization). **Run it after build_lang.py, translate.py and b17/words.py.** quiz.dat is gone from all languages.
+- The supplied game and the notes of ecdp-rust differ; the supplied game was followed: START! is not dimmed, "Q1" stands under the icon, only question 8 of Assembly (Day) has a picture (the UHC), one tap answers, one tap on Try Again starts the countdown, a wrong answer does not show the right one, and there is no Back during a test. The device's own back key gives up a test.
+- Lengths in 1/60 s: 60 for each number of the countdown, 1872 for a question, 180 for O or X, 170 for FINISH!.
+- Your Score of all activities now has the lettering, lines and buttons of the original.
+- Not checked on the supplied game: where Back on START! leads when it was opened from the Recognition Chart. Ours goes to the list, then the chart, as in ecdp-rust.
+- Checks: work/b18/test.sh (tests; every category to 100), shots.sh (all 120 questions and the other screens in 18 languages, 40 seconds; reports text that is missing or does not fit), sheets.py (contact sheets), web_check.cjs (plays the staged web build). ref.cjs and s.sh drive the supplied game for comparison. work/build18.sh exports. The .state.gz files in work/b18/ref hold the user's snapshot: keep them local.
+- Verified: editor and packaged Windows tests; in the staged web build a Self Check to 100, one of 30, Try Again, Finish, the chart row and the score after a reload; 18 languages with no text problems; side by side with captures of the supplied game; APK signature. Not verified: an Android device, playing the Windows build by hand, or the wording by native readers.
+
+## Build 19
+
+- **French Fries is drawn live with the 3D props of the supplied game**, with their own shapes, textures and movements. The user left the choice between that and modelling by hand to us ("do whatever makes most sense"). Everything about it, with traps and how to do the next kitchen, is in work/blender/station/README.md.
+- work/blender/station/g3d.py is our own reader for the DS 3D files (nsbmd, nsbca, nsbva); export.py packs one kitchen into a .dat file. kitchen3d.gd draws any kitchen at 256 x 192 in a SubViewport; fries3d.gd only decides which prop is where. Steps, points and touch areas are still in main.gd.
+- **As in the original a step goes on as soon as the prop is where it belongs**, without lifting the finger (arrived() in fries3d.gd). Lifting it there still works, so do the penalties for letting go. The bag pours on reaching the next basket in order.
+- Edit fries3d.gd and kitchen3d.gd in outputs/source now. work/blender/station/add, hook.py and sync.sh were for joining it to Build 18 and are done.
+- Not like the original: the pink ring on touching and the four arrows on a held prop are missing; hints use our own ring. The slide between two kitchens takes our 0.23 s.
+- editor and packaged Windows tests, including French Fries played with one touch that is never lifted; the staged web build played to 100 in English and Japanese, and Hashbrowns in English; every step beside stills and six replayed films of the supplied game; 59 to 61 frames a second in Edge, also with the processor slowed six times (measured on the private copy just before joining); APK signature. Not verified: an Android device, or playing the Windows build by hand.
+
+## Build 20
+
+- **soc.gd is the original's SOC Guide**: category list, item lists, 622 pages with 299 pictures, 672 pages of Advice, and the tile on eCDP Exercise. The old chapter in lot.gd is gone; the pink book of Lot & Lobby and the soc rows of the Recognition Chart open the right place and lead back.
+- **ui.gd is the base of all screens made since then**: sprites from one sheet per feature at the DS's size, positions in DS pixels, lettering. work/b20/pack.py packs the sheets from the supplied game's files.
+- Text: en/soc.dat holds chapters, items and pages. The other languages have a soc.dat with English text to translation; anything missing shows English. work/b20/build_soc.py writes them from titles.txt and text/<language>.txt. **Run it after work/b18/build_check.py.**
+- Missing translations: see "Texts still in English".
+- Some page pictures contain Japanese words, as in the original with the English patch.
+- Leaving an item list records the chapter as read for the current crew member.
+- Checks: work/b20/test.sh, shots.sh (18 languages), cmp.py (beside captures of the supplied game), node work/web.cjs b20 en work/b20/web_steps.cjs (plays the staged web build; web.cjs works for every later build). Verified: editor and packaged Windows tests, all 18 languages, the web build in English, French and Japanese, APK signature.
+
+## Build 21
+
+- **mgr.gd is MGR Mode**: menu, Crew Entry (register and delete), Store Layout, Wi-Fi Network and the eCDP Ranking screen. **Verification is crew.gd's Recognition Chart with manager = true**: change of crew, SOC Passed, Take-Off message.
+- Records: crewN has id, age and store besides name and face; passed and status as in RUST-REFERENCE.md (Take-Off: sent 2, seen 3). crew/started says that crew entry has been used, so having no crew member at all is possible; without it the default crew member is made as before. shop holds prep, bagging, arch and any. As in the original, the layout settings change nothing in the activities.
+- Two or more crew members: scores go to the one chosen in My History. Existing scores belong to the default crew member and stay.
+- Wording: work/b21/words.txt (17 languages, order of keys.json) through build_mgr.py. **Run it after work/b20/build_soc.py.** Japanese is the original's wording, the rest are drafts. Art: work/b21/assets.py. patch.py and patch2.py were one-time changes.
+- Approximations: the supplied game waits forever for a connection in the emulator, so the last Wi-Fi page (service ended) and the eCDP Ranking page follow ecdp-rust and the game's own texts, not a capture. The original asks for a manager password first; left out on purpose.
+- Checks: work/b21/test.sh, shots.sh (18 languages), captures of the original in work/b20/ref. Verified: editor and packaged Windows tests, APK signature, browser play in English, French and Japanese with a restart in between. Not checked: a real Android device, play by hand on Windows.
+
+## Build 22
+
+- **quiz.gd is Challenge the McDonald's**: course choice, dialog, countdown, ten questions, result. Order and texts from ecdp-rust (challenge.rs), all times and sounds from captures and the overlay's own calls: 64 frames per countdown number, START! 48, one letter every 3.3 frames, 1280 frames per question, O or X 19, then three blinks, FINISH! 100. Effects: 110 on the tenth question, 111 every 64 frames in the last 320, 118 next question, 119 right, 120 wrong.
+- quiz.dat in each language, [course][50] = [question, picture or -1, right, wrong, wrong]. The answers are shuffled in the game. work/b22/lang/<code>.txt has a translation in the order of questions.txt, "/" separates nothing there: plain text, four fields with |.
+- **Order of the text builders: work/b20/build_soc.py, work/b21/build_mgr.py, work/b22/build_quiz.py.** Art: work/b22/assets.py.
+- Tools: work/b22/cast.js saves every emulator frame with its time, changes.py and regions.py read the timing out of it, find.py finds a sprite in a capture.
+- Checks: test.sh, shots.sh (18 languages), web_steps.cjs. Verified: editor and packaged Windows tests, APK signature, a full round in the browser in English, French and Japanese. Not checked: a real Android device, play by hand on Windows.
+
+## Build 23
+
+- **film.gd** holds the opening (state opening), the film player of the SOC Guide (state film) and the figures and stars of the menus (menu_top, exercise_top, tile). The opening plays once per start of the program, on the first tap on Original, and any tap ends it. Our own choice: the original plays it at power-on, but our Home comes first.
+- Times: logo 8+60+8 frames, 43 white frames, film out of the white in 16; music 4 with the film, fading at film picture 616, sound 122 at 680, the M below fades in at the start and out at the end. All changes go through white. Checked frame by frame against the supplied game (work/b22/cast.js).
+- **Films**: films/adv.ogv and films/soc<page id>.ogv, 22 MB together (110 MB in the game file), 256x192 at 24 pictures a second, no sound track, as in the original. work/b23/extract.py takes them out of the supplied game, work/b23/films.sh converts them with the FFmpeg 9.0.2 already on this PC (it reads MODS and Mobiclip by itself; the filter does the YCgCo colours). Nothing was installed. data/salt.mods is not used by the original either. Godot cannot seek in Theora, only start again.
+- **noises.gd** gives each step's sound effect, found by its hint, by "activity|hint" or by "picture|hint". main.gd: noise(step) at the end or the beginning of a step, bell(number, frames later) for one sound; several can sound at once. Numbers are from ecdp-rust. French Fries: FRIES in noises.gd and the calls in main.gd. Every step that earns points also has OK (8), FINISH! is 12.
+- A wrong tap has no sound in the original's activities, only the hint. Lot & Lobby does have one (3).
+- Menu taps use the original's numbers now: 1 open, 2 select, 3 back, 5 row of a list.
+- Art: work/b23/assets.py. Words: build_film.py after build_quiz.py; film_titles.py after build_soc.py.
+- run_tests checks the opening, opens and plays all 24 films, and that every hint in noises.gd belongs to a step. It also prints "never played" for a kitchen sound that no activity made; it prints none now, and leaves out 0x15, 0x2d, 0x2e, 0x49 and 0x4a on purpose.
+- Size against Build 22: Windows 166 to 188 MB, Android 144 to 167 MB, browser 107 to 129 MB, all from the films.
+- Verified: editor and packaged Windows tests, APK signature, browser play with films in English, French and Japanese, pictures in 18 languages. Not checked: a real Android device, the sounds by ear side by side with the original.
+
+## Build 24
+
+- **Hashbrowns is drawn live with the 3D props of the supplied game**, like French Fries in Build 19. hash3d.gd decides which prop is where, hash3d.dat holds the props, kitchen3d.gd is unchanged. Steps, points, hint costs and touch areas are still in hash.gd. The backgrounds are those of French Fries (blank/k_*.png), plus k_bars.png: the rack's front bars, drawn over the sleeves.
+- A step goes on as soon as the prop is where it belongs, without lifting the finger; lifting still works. The tongs stay in the hand from picking up to filling, and the basket from draining to the table.
+- Timings from the original: each of the eight patties takes 15 frames to drop in, tipping takes 120 frames.
+- noises.gd: one sound as each patty lands (it had six in the first second), and the basket's closing sound only once it is full, not again after draining. Both from hash.rs.
+- Edit hash3d.gd in outputs/source now. work/hash3d has the tools, traps and measurements; its hook.py, sync.sh and add/ were for the joining and are done.
+- Not like the original: the pink ring on touching and the four arrows on a held prop are missing, as in French Fries. Our touch areas differ in size at the tip, sleeve, box and rack, so some steps go on a few frames earlier or later.
+- Checks: work/b24/test.sh, node work/hash3d/web_hash.cjs en work/b24/stage, node work/b24/web_fries.cjs en (work/b24/opening.cjs takes any play script past the opening film). work/build24.sh exports; copying the .godot folders of the last build into work/b24/copies first cut the export to about 5 minutes.
+- Verified: editor and packaged Windows tests, with Hashbrowns played with touches that are never lifted at the goal; the staged web build to 100 in Hashbrowns (English and Japanese) and French Fries (English), 60 frames a second in Edge; 19 filmed parts of the supplied game beside ours; APK signature. Not checked: a real Android device, playing the Windows build by hand, the sounds by ear, the other languages by eye.
+
+## Build 26
+
+- Only wording: all 942 page and Advice texts of the SOC Guide in French and Japanese. No code changed.
+- Source: work/b26/text/titles.txt (English|French|Japanese headlines), fr*.txt and ja*.txt ("number text": | begins a new point, \ a plain new line, a leading - leaves the square out, =n takes the text of n). work/b23/todo.txt has the numbers with the English texts.
+- After a change run, in this order: work/b26/build_pages.py, work/b20/build_soc.py, work/b21/build_mgr.py, work/b22/build_quiz.py, work/b23/build_film.py, work/b23/film_titles.py, work/b25/words.py. For another language, add it to the loop in build_pages.py and a column to titles.txt.
+- Metric units only: °F, ounces and inches of the English texts are left out. Where the English has slips, the translation follows the sense: "1/14th patties" are 4:1 patties, and "remove the eggs" in Canadian Bacon is the bacon.
+- Written by Claude, not the original Japanese wording (the supplied game file has only English), and not checked by native readers.
+- work/b26/look.sh measures all pages and Advices (none smaller than 23 of 24) and draws a selection.
+- Verified: editor and packaged Windows tests, the SOC Guide in the browser build in French and Japanese, APK signature. Not checked: a real Android device.
+
+## Texts still in English
+
+- The SOC Guide's page and Advice texts in the 15 languages other than English, French and Japanese (942 texts). Titles, lists and buttons are translated, and so is the chapter Cleaning Store. To add a language, see "Build 26".
+- The titles of the 24 films in the 15 languages other than English, French and Japanese.
+- The 100 questions of Challenge the McDonald's and their answers in the 15 languages other than English, French and Japanese.
+
+## What the replica still lacks
+
+In the agreed order. Steps that edit main.gd go one at a time, one per chat. ecdp-rust has all of them, see the files named.
+
+1. ~~SOC Guide~~: done in Build 20, except the page translations.
+2. ~~MGR Mode~~: done in Build 21.
+3. ~~Challenge the McDonald's~~: done in Build 22.
+4. ~~Opening logos, opening film and 24 SOC films~~: done in Build 23.
+5. ~~Sound effects in the activities, and the moving figures and stars of the menus~~: done in Build 23.
+6. Kitchens in real 3D instead of still pictures: 15 left. French Fries (Build 19) and Hashbrowns (Build 24) are done. See work/blender/station/README.md and work/hash3d/README.md.
+
+Also open: native readers for the wording (work/b4/words.py, work/b16/lang, work/b17/words.py, work/b18/lang), and a real Android device.
+
+## Small fixes to do
+
+Reported by the user, not started.
+
+- **Quiz typo in Challenge the McDonald's (reported 2026-12-25).** The English question "Where was the first McDonald's store ever located?" shows as "McDonald'" / "sstore": the line breaks before the s and the space after it is lost. Screenshot: screenshots/quiz-typo-01.png. Cause not checked (text data or line wrapping in quiz.gd); check the other questions for the same break.
+- **Lots of typos during the quizzes (reported 2026-12-25).** The user sees many, not only the one above. Proofread every question and answer in all quizzes as shown on screen, both the wording and the line breaks, instead of fixing only the screenshot.
 
 ## Ideas for the remastered / remake variant (user's notes, 2026-12-24)
 
@@ -308,5 +440,6 @@ Possibilities for later, not agreed scope and not part of the milestones above. 
 - Modern serving items such as wooden spoons and paper straws.
 - Maybe anime cutscenes, in the spirit of the 2016 "Join the Crew" (Crew ni Narō) recruitment drive.
 - Remastered soundtracks: new versions of the original music, or fan remasters shared free on YouTube. For each fan track, record the maker, link and licence or permission before adding it; free to listen to is not the same as free to reuse.
+- Main menu theme: an orchestral remake with a male choir, as an optional theme the player can choose (added 2026-12-25). The original is song 4 in main.gd, also used on the title, eCDP Exercise and the Self Check questions.
 
 The user prefers concrete implementation and tested builds. Report remaining gaps plainly, keep the working release recoverable, and do not treat a research note as a request to stop.

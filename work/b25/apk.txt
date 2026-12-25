@@ -1,0 +1,22 @@
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Godot, OU=Godot Engine, O=Stichting Godot, C=NL
+Signer #1 certificate SHA-256 digest: 2475a6ad31206f4d35c68a1f5f96527c2204e4125ef9140c3973e2c0423147a4
+Signer #1 certificate SHA-1 digest: 486dbcba2a7f17dab350df082aa8bf1edde58ece
+Signer #1 certificate MD5 digest: fbc9715a53f1d89d4abb3521749c0d90
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 1638b0419c25194f7553d8daed408f73871af4ad69a1c44cbac6bebec971a1b5
+Signer #1 public key SHA-1 digest: 429bc6032a6ea2b912652f1daa9c32be5ac653ff
+Signer #1 public key MD5 digest: f2b3374f1eb175fe15e2c58c1a1bfed9
+--- old
+Signer #1 certificate DN: CN=Godot, OU=Godot Engine, O=Stichting Godot, C=NL
+Signer #1 certificate SHA-256 digest: 2475a6ad31206f4d35c68a1f5f96527c2204e4125ef9140c3973e2c0423147a4
+Signer #1 certificate SHA-1 digest: 486dbcba2a7f17dab350df082aa8bf1edde58ece
+Signer #1 certificate MD5 digest: fbc9715a53f1d89d4abb3521749c0d90

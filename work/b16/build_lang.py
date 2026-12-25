@@ -1,4 +1,4 @@
-# Turns work/b16/lang/<code>.txt into outputs/source/<code>/strings.dat and quiz.dat. Safe to rerun:
+# Turns work/b16/lang/<code>.txt into outputs/source/<code>/strings.dat. Safe to rerun:
 #   python work/b16/build_lang.py
 # One phrase a line, in the order of "python work/b16/base.py 999 0"; @n marks line n; | is a line break.
 import re,json
@@ -60,5 +60,5 @@ for f in sorted(Path('work/b16/lang').glob('*.txt')):
   return t(int(m[1]),int(m[2])) if m[2] else '%s%s%s ± 5%s%s'%(m[1],sp,mn,sp,sc)
  for i,q in enumerate(QUIZ):Q.append([T['?%d'%i]]+[ans(a) for a in q[1:]])
  d=Path('outputs/source')/code;d.mkdir(exist_ok=True)
- for n,v in(('strings',O),('quiz',Q)):(d/(n+'.dat')).write_text(json.dumps(v,ensure_ascii=False,indent=1),encoding='utf8')
+ for n,v in(('strings',O),):(d/(n+'.dat')).write_text(json.dumps(v,ensure_ascii=False,indent=1),encoding='utf8')
  print(code,len(O),len(Q))

@@ -1,1 +1,706 @@
-[["Where do the uncooked french fries go?", "Potato Freezer", "Refrigerator", "Warehouse", "Meat Freezer"], ["During high sales, how is 1 bag of potatoes divided?", "Into 4's", "Into 3's", "Into 6's", "Into 8's"], ["What temperature is the frier when cooking potatoes?", "168°C/334°F", "166°C/331°F", "178°C/352°F", "182°C/360°F"], ["How long does it take to cook the potatoes in a full vat?", "2m 55s ± 5s", "2m 45s ± 5s", "3m ± 5s", "3m 15s ± 5s"], ["When you put more potatoes into the same vat, how long should you wait in between baskets?", "More than 30s", "More than 10s", "More than 20s", "You don't have to wait"], ["Choose the word that best fits in the [ ]. If a potato falls, use [ ] to pick it up.", "Big Tongs", "Bagging Scoop", "Your hands", "Potato Bag"], ["Choose the word that best fits in the [ ]. When putting on salt, make a [ ] when shaking.", "Triple Arch", "McDonald's M", "Single Arch", "Circle"], ["What do customers NOT expect their french fries to be?", "Cold when eaten", "Fresh and piping hot", "Salted just right", "In full bags"], ["Choose the word that best fits in the [ ]. When filtering oil, be sure to wear an apron, gloves and [ ].", "Face Shield", "Stopwatch", "Visor", "Sweater"], ["Which is NOT one of the six enemies of oil?", "Nutrients", "Carbon build-up", "Heat", "Salt"]]
+[
+[
+[
+"What kind of cheese does\nMcDonald's use?",
+-1,
+"McDonald's Orignal Cheese",
+"Store-Bought Cheese",
+"Ranch-Made Cheese"
+],
+[
+"How does the McDonald's\nfactory check egg quality?",
+-1,
+"Shine Light On It",
+"Float Egg On Water",
+"Pour Hot Water On It"
+],
+[
+"How often are grill settings\nchecked to ensure proper patt\nycooking temperature?",
+-1,
+"Every Day",
+"Every Three Days",
+"Once A Week"
+],
+[
+"Which sandwich has lettuce in\nit?",
+-1,
+"Big Mac",
+"Double Cheeseburger",
+"Filet-O-Fish"
+],
+[
+"What percentage beef is used\nin the patties?",
+-1,
+"100%",
+"80%",
+"It Varies"
+],
+[
+"Where are Japanese french fry\npotatoes mainly grown?",
+-1,
+"Washington/Oregon",
+"Idaho/Minnesota",
+"Hokkaido/Miyazaki"
+],
+[
+"Where does the lettuce used i\nnJapanese McDonald's come fro\nm?",
+-1,
+"Domestic (Japan)",
+"USA",
+"China"
+],
+[
+"Where do McDonald's beef\npatties come from?",
+-1,
+"Australia/NZ",
+"USA/Canada",
+"Matsuzaka/Iwate"
+],
+[
+"How are the small bones in th\newhitefish used in Filet-O-Fi\nsh removed?",
+-1,
+"With Tweezers",
+"Removed Manually",
+"They're Dissolved"
+],
+[
+"What other\neffect does\nthe hand\nsoap have?",
+0,
+"Makes Hands Smooth",
+"Improves Circulation",
+"Makes Skin Brighter"
+],
+[
+"How do you\nreplace the\nnail brush\nused to\nwash hands?",
+1,
+"Use Odd/Even Days",
+"Morning & Afternoon",
+"As You Feel Like It"
+],
+[
+"What is the\nhygenic way\nto use the\nMcDonald's\nmop?",
+2,
+"Use Different Areas",
+"Use Odd/Even Days",
+"Use Different Colours"
+],
+[
+"McDonald's\nholds a\ncontest.\nWhat is it\nabout?",
+3,
+"Skills",
+"Academics",
+"Athletics"
+],
+[
+"McDonald's\nhas a\ntraining\nschool.\nWhat is its\nname?",
+4,
+"Hamburger University",
+"Big Mac University",
+"Donald University"
+],
+[
+"What is the manufacturing\nsystem for providing freshly-\nmade burgers called?",
+-1,
+"Made For You",
+"Present For You",
+"Make A Chance"
+],
+[
+"How do you cook Filet-O-Fish\nbuns?",
+-1,
+"Steam Them",
+"Bake Them",
+"Fry Them"
+],
+[
+"How many\nburgers\ntall are\nRonald\nMcDonald's\nlegs?",
+5,
+"Four Burgers",
+"Two Burgers",
+"Six Burgers"
+],
+[
+"I'm Ronald\nMcDonald.\nWhat do\npeople in\nJapan call\nme?",
+6,
+"Donald",
+"Mac",
+"McDonald's"
+],
+[
+"Where in Japan was the first\nMcDonald's?",
+-1,
+"Tokyo",
+"Osaka",
+"Fukuoka"
+],
+[
+"How long did it take to build\nthe first McDonald's in Japan\n?",
+-1,
+"39 Hours",
+"Three Days",
+"One Week"
+],
+[
+"Where in Japan was the 5,000t\nhMcDonald's store built?",
+-1,
+"Enoshima, Kanagawa",
+"Shinjuku, Tokyo",
+"Nagoya, Aichi"
+],
+[
+"Which sandwich has sesame on\nthe bun?",
+-1,
+"Teriyaki Burger",
+"Double Cheeseburger",
+"Egg McMuffin"
+],
+[
+"Is it true that the world\nstandard for McDonald's\npickles are the Japanese ones\n?",
+-1,
+"Yes, That's True",
+"American Pickles Are",
+"None Are Standard"
+],
+[
+"Where on\nthe cow is\nthe tag\nwith the\nbreeding\nhistory\nattached?",
+7,
+"Ears",
+"Nose",
+"Tail"
+],
+[
+"What does\nthis scale\nmeasure at\nMcDonald's?",
+8,
+"Potato Size",
+"Shake Temperature",
+"Bun Softness"
+],
+[
+"What do the\nbrushes\npictured\nclean?",
+9,
+"Shake Machine",
+"Bathroom",
+"Uniforms"
+],
+[
+"How long does it take to bake\nMcDonald's buns?",
+-1,
+"Under 15s",
+"About 30s",
+"About 1m"
+],
+[
+"How high can you stack beef\npatties in the freezer?",
+-1,
+"Nine Cases",
+"Six Cases",
+"Until They Fall"
+],
+[
+"Which ingredient do you bring\nin first when delivering the\ningredients?",
+-1,
+"Vegetables",
+"Beef Patties",
+"Potatoes"
+],
+[
+"How long do you steam the\nFilet-O-Fish buns for?",
+-1,
+"About 8s",
+"About 30s",
+"About 1m"
+],
+[
+"Why do the McDonald's crew\nwear short-sleeved shirts all\nyear round?",
+-1,
+"For Cleaner Elbows",
+"It's Cheaper",
+"Heat Sensitivity"
+],
+[
+"Why are\nthere two\ntypes of\nspatulas\nfor cooking\neggs?",
+10,
+"For Food Safety",
+"To Not Waste Spatulas",
+"It's Cool To Have Two"
+],
+[
+"Where was the first McDonald'\nsDrive-Thru in Japan?",
+-1,
+"Suginami, Tokyo",
+"Omiya City, Saitama",
+"Yokohama, Kanagawa"
+],
+[
+"What is the first step in\ncustomer service?",
+-1,
+"Greet Them",
+"Make The Order",
+"Clean The Area"
+],
+[
+"Where are the beef patties\nstored?",
+-1,
+"Freezer",
+"Refrigerator",
+"Store at Room Temp."
+],
+[
+"In a cheeseburger, does the\ncheese or the patty go on top\n?",
+-1,
+"Cheese",
+"Patty",
+"Doesn't Matter"
+],
+[
+"Where was the first McDonald'\nsstore ever located?",
+-1,
+"America",
+"Japan",
+"England"
+],
+[
+"Where in Japan are the Filet-\nO-Fish fish caught?",
+-1,
+"Bering Sea",
+"Sea of Okhotsk",
+"Indian Ocean"
+],
+[
+"What is the mysterious\ninvestigator of McDonald's\nstores called?",
+-1,
+"Mystery Shopper",
+"Mystery Circle",
+"Mystery Tour"
+],
+[
+"How many beef patties are in\naBig Mac?",
+-1,
+"Two",
+"Three",
+"Four"
+],
+[
+"How many pickles are in a\ndouble cheeseburger?",
+-1,
+"Two",
+"One",
+"Three"
+],
+[
+"Which of these has the same\nnumber of calories as a 150g\nbowl of rice?",
+-1,
+"Hamburger (250 cal)",
+"Hot Cake (300 cal)",
+"Soft-Serve (150 cal)"
+],
+[
+"Which of the following is mos\ntabundant in milk?",
+-1,
+"Calcium",
+"Iron",
+"Vitamin A"
+],
+[
+"Which of the following is mos\ntabundant in tomatoes?",
+-1,
+"Vitamin A",
+"Vitamin C",
+"Lipids"
+],
+[
+"Which are bigger, Japanese or\nAmerican hamburgers?",
+-1,
+"Same Size",
+"America",
+"Japan"
+],
+[
+"When was the first Japanese\nMcDonald's opened?",
+-1,
+"In 1971",
+"In 1965",
+"in 1976"
+],
+[
+"Which of these is true about\nadouble cheeseburger?",
+-1,
+"2 Patties, 2 Cheese",
+"2 Patty 0 Cheese",
+"0 Patty, 2 Cheese"
+],
+[
+"What are part-time McDonald's\nworkers called?",
+-1,
+"Crew",
+"Guests",
+"Staff"
+],
+[
+"What are the special meals fo\nr children called?",
+-1,
+"Happy Meal",
+"Lucky Meal",
+"Kids Meal"
+],
+[
+"Where at McDonald's do you bu\nyfood from your car?",
+-1,
+"Drive-Thru",
+"Drive-In",
+"Takeaway"
+]
+],
+[
+[
+"What are precautions taken\nwhen handling food called?",
+-1,
+"Hygiene",
+"Safety",
+"Food Poisoning"
+],
+[
+"Which of these is what\nrequires appointing a food\nsanitation office?",
+-1,
+"Local Bylaws",
+"Government Orders",
+"The Constitution"
+],
+[
+"What does the Food Safety\nOfficer do?",
+-1,
+"Hygiene Training",
+"Recruitment",
+"Management Policy"
+],
+[
+"What does the Food Sanitation\nInspector do?",
+-1,
+"Looks At The Food",
+"Business Survey",
+"Performance Survey"
+],
+[
+"What is the PL Method?",
+-1,
+"Liability Law",
+"Cooking Method",
+"Food Safety Basic Law"
+],
+[
+"What is the most important\naspect of effective hand-\nwashing?",
+-1,
+"Method",
+"Time",
+"Water Temperature"
+],
+[
+"Which part are you most likel\nyto forget when washing hands\n?",
+-1,
+"Thumb",
+"Fingers & Wrists",
+"Middle/Little Finger"
+],
+[
+"Which of these is a pest whic\nhcarries diseases?",
+-1,
+"House Flies",
+"Horseflies",
+"Stink Bugs"
+],
+[
+"Which of these is a health\ncheckpoint when entering the\nstore?",
+-1,
+"Illnesses",
+"Communication",
+"Moderate Exercise"
+],
+[
+"Which of these is false\nregarding food poisoning\noutbreaks?",
+-1,
+"None In Winter",
+"More in Summer",
+"Norovirus in Winter"
+],
+[
+"Which food is most likely to\ncontain salmonella?",
+-1,
+"Meat & Eggs",
+"Fresh Fish",
+"Vegetables/Fruits"
+],
+[
+"Which of these causes\nCampylobacter poisoning?",
+-1,
+"Undercooked Chicken",
+"Short Incubation",
+"Paralysed Nerves"
+],
+[
+"Which of these causes\nStaphylococcus Aureus\nfood poisoning?",
+-1,
+"Unwashed Hands",
+"Unheated Food",
+"Staph Isn't Harmful"
+],
+[
+"How often is the digital\nthermometer calibrated to\n0°C/32°F?",
+-1,
+"Once A Week",
+"Every Day",
+"Once A Month"
+],
+[
+"Which of these is most likely\nto cause food poisoning?",
+-1,
+"Bacteria/Viruses",
+"Mosquitos & Flies",
+"Mites & Parasites"
+],
+[
+"Which of these is the most\nimportant in preventing\nfoodborne illness?",
+-1,
+"Clean Hands & Tools",
+"Keep Facility Clean",
+"Good Grooming"
+],
+[
+"Which of these is not one of\nthe three prevention\nprinciples?",
+-1,
+"Remove Moisture",
+"Keep Food Cool",
+"Kill Bacteria"
+],
+[
+"How long do you keep the\n'Health & Handwashing Record'\nsheet?",
+-1,
+"3 Months",
+"6 months",
+"12 Months"
+],
+[
+"What does it take to kill\ngerms?",
+-1,
+"High Temperatures",
+"Hydration",
+"Humidity"
+],
+[
+"Which of these is the correct\nway to store things in the\nfridge?",
+-1,
+"Keep it 70% Full",
+"Cram The Materials",
+"Turn Off At Night"
+],
+[
+"How do you sterilise milk?",
+-1,
+"High Temperature",
+"UV Sterilisation",
+"Radiation"
+],
+[
+"Do frozen foods carry harmful\nbacteria?",
+-1,
+"It Can Grow There",
+"It Can't Grow There",
+"It Isn't There"
+],
+[
+"How often should I check the\nice cubes in the freezer?",
+-1,
+"Once Every 30m",
+"Once Every Hour",
+"Once Every 2 Hours"
+],
+[
+"At what temperature does\nbacteria start to stop\ngrowing?",
+-1,
+"8°C/46°F",
+"10°C/50°F",
+"15°C/59°F"
+],
+[
+"Which of these must you have\nin hand-washing areas?",
+-1,
+"McDonald's Hand Soap",
+"Grill Cleaner",
+"Calander"
+],
+[
+"How much bacteria does it tak\neto spoil food?",
+-1,
+"At least 1,000",
+"At Least 1,000,000",
+"At Least 10"
+],
+[
+"Which of these is false about\nfood spoilage?",
+-1,
+"Bacteria Irrelevant",
+"Caused By Bacteria",
+"Depends On Bacteria"
+],
+[
+"What is the correct way to us\nethe broom & dustpan?",
+-1,
+"Wash Hands Afterward",
+"Don't Wash Hands",
+"Do Whatever You Want"
+],
+[
+"How many microbes-per-gramme\nis safe for meat-based\nMcDonald's sandwiches?",
+-1,
+"300",
+"3,000",
+"30,000"
+],
+[
+"How many times is the\nMcDonald's hand soap diluted?",
+-1,
+"Undiluted",
+"Twice",
+"Five Times"
+],
+[
+"What is most important for th\neeffectiveness of cleaning?",
+-1,
+"Avoiding Human Error",
+"Sterilisation",
+"Effective Tools"
+],
+[
+"Which of these is\nsterilisation?",
+-1,
+"Killing Bad Microbes",
+"Killing All Microbes",
+"Reducing Microbes"
+],
+[
+"Which of these is the alcohol\ndisinfection method?",
+-1,
+"Wash→Dry→Sterilise",
+"Dry→Wash→Sterilise",
+"Wash→Sterilise→Dry"
+],
+[
+"Which of these is the correct\ntemperature for beef patties?",
+-1,
+"69-74°C/156-165°F",
+"69-72°C/156-162°F",
+"68-74°C/154-165°F"
+],
+[
+"Which of these is true about\ngrease trap cleaning?",
+-1,
+"Clean Once A Week",
+"Clean 1-a-month",
+"Don't Clean In Store"
+],
+[
+"How often should you perform\nresidual chlorine testing on\nthe tap water?",
+-1,
+"Every Day",
+"Every Month",
+"Every Six Months"
+],
+[
+"When washing your hands, we\nfill the cup to 80% full. Wha\ntsize cup are we using?",
+-1,
+"18 oz Cup",
+"14 oz Cup",
+"10 Oz Cup"
+],
+[
+"How many soda nozzle brushes\ndo you use?",
+-1,
+"Three Types",
+"Four Types",
+"Five Types"
+],
+[
+"Which of these is the right\nterm for when food goes bad?",
+-1,
+"Expiration Date",
+"Shelf Life",
+"Quality Deadline"
+],
+[
+"Which of these should a hand\nwashing area not have or be?",
+-1,
+"A Shared Sink",
+"An Automatic Faucet",
+"Only In Kitchen"
+],
+[
+"What is the scientific basis\nfor predicting hazard analysi\ns(HA)?",
+-1,
+"Microbial",
+"Hygenic",
+"Mental"
+],
+[
+"Which of these is the Critica\nlControl Point (CCP) for maki\nnghamburgers?",
+-1,
+"Beef Patty Temp.",
+"Wash & Disinfect",
+"Storing Raw Food"
+],
+[
+"Which of these is not a\ncondition for growing\nbacteria?",
+-1,
+"Oxygen",
+"Temperature",
+"Nutrients"
+],
+[
+"What is the law regarding\nproper labeling of agricultur\neand fishing products?",
+-1,
+"JAS Method",
+"PL Method",
+"Cooking Method"
+],
+[
+"What is the term for how long\nfood stays in the best qualit\nywhen stored properly?",
+-1,
+"Best-By Date",
+"Expiration Date",
+"Sell-By Date"
+],
+[
+"What do you call symptoms suc\nhas hives caused by protein\ncontent?",
+-1,
+"Food Allergy",
+"House Dust",
+"Metal Allergy"
+],
+[
+"Which of these is not one of\nthe seven allergens?",
+-1,
+"Soy",
+"Soba",
+"Dairy"
+],
+[
+"What type of food poisoning\ncomes from seafood?",
+-1,
+"V. Parahaemolyticus",
+"Salmonella",
+"Bacillus Cereus"
+],
+[
+"Which of these is not a valid\nsetting for a McDonald's\ndisinfection bin?",
+-1,
+"80m at 80°C/176°F",
+"90m at 90°C/194°F",
+"120m at 80°C/176°F"
+],
+[
+"What is the standard\ntemperature of the fridge at\nMcDonald's?",
+-1,
+"1-4°C/34-39°F",
+"0-4°C/32-39°F",
+"1-5°C/34-41°F"
+]
+]
+]

@@ -1,0 +1,221 @@
+503 De l'affichage sur le KVS à l'arrivée au HLZ, comptez 35 à 50 s.
+504 Dès que la commande s'affiche sur le KVS, chaque seconde compte.
+505 Plus les ventes montent, plus l'assemblage doit aller vite.
+506 Ne quittez pas votre poste.|L'initiateur suit le KVS.
+507 Dès l'affichage, il met les pains au toaster ou au cuiseur vapeur et prépare l'emballage.
+508 Il place les pains toastés dans l'emballage, les passe à l'assembleur, puis efface la commande du KVS.
+509 L'initiateur continue l'assemblage et ne toaste le pain suivant que quand le premier est au HLZ.
+510 Une personne assemble deux produits au plus à la fois.|L'initiateur toaste en surveillant la ligne.
+511 L'assembleur monte les produits et prépare des sandwichs chauds et frais.
+512 Ils sont deux. L'un met les condiments. L'autre sort la viande, la pose et emballe le sandwich.
+513 Elle commence dès que la commande s'affiche sur le KVS.
+514 Le KVS indique à l'initiateur les pains à toaster ou à passer à la vapeur.
+515 Les commandes spéciales (grill orders) s'affichent aussi sur le KVS.
+516 L'initiateur colle un autocollant grill sur l'emballage pour prévenir l'assembleur.
+517 L'assembleur reconnaît le sandwich à l'emballage et aux pains.
+518 Il prévient l'équipe friteuse/gril quand le stock de l'UHC baisse.
+519 Préparez les lingettes antibactériennes.|Demandez au manager les règles de sécurité alimentaire.
+520 Suivez-vous le temps de maintien des produits ?
+521 De bons ingrédients et un temps de maintien respecté donnent des plats frais.
+522 Utilisez les bonnes pinces et spatules pour éviter la contamination par le porc ou les œufs crus.
+523 Des procédures suivies permettent aussi aux clients allergiques de manger sereinement.
+524 La spatule Hutzler jaune ne sert qu'à tourner les jaunes d'œufs, jamais à l'assemblage.
+525 Respectez la rotation en rangeant les ingrédients.
+526 Elle suit la règle « premier entré, premier sorti ».\(Le nouveau se range derrière l'ancien.)
+527 Vérifiez les dates et prenez d'abord les plus proches.
+528 Mal rangés, les anciens produits périment avant usage : c'est du gaspillage et de l'argent perdu.
+529 Vérifiez la qualité et jetez ce qui n'est pas conforme.|Chaque restaurant a ses règles de rangement : voyez votre manager.
+530 Vérifiez que la table est allumée.
+531 Allumez-la en passant au menu normal.
+532 Ne laissez pas longtemps des ingrédients sur la table. Jetez-les quand leur temps est dépassé.
+533 Quelle est la durée de vie secondaire de chaque ingrédient ?
+534 -Laitue émincée\Fromage en tranches
+535 -Bacon en tranches\Griddle cakes (3 h 8 min)
+536 -Sauce tartare\Trois jours :\Sauce Caesar
+537 C'est ramener une sauce à température ambiante. Un bon sandwich en dépend.
+538 Sans tempérage, le sandwich refroidit.|Collez l'étiquette du jour sur chaque bouteille.
+539 Laissez de l'espace entre les bouteilles pour que l'air circule.|Rangez-les à l'endroit prévu, sous la table.
+540 Collez l'étiquette du jour dans le cadre en pointillés.
+541 Collez-la sur une partie sans film.|La sauce s'utilise 3 heures après. Respectez aussi la date de la bouteille.
+542 Suivez la durée de vie secondaire des produits.
+543 Pour les produits frais posés sur la table, suivez le temps avec une minuterie à 8 ou 10 canaux.
+544 Comment faire tourner les ingrédients de la table ?
+545 Finissez les anciens avant de sortir les nouveaux.|Apportez les nouveaux dans des bacs propres et stérilisés.
+546 Ne mélangez pas anciens et nouveaux ingrédients.
+547 Pourquoi respecter le temps de maintien ?
+548 Vérifiez les stocks sur le tableau UHC. Prévenez le gril si un produit baisse.
+549 =521
+550 Quel est le temps de maintien de chaque produit dans l'UHC ?
+551 Temps de maintien\Steak de porc : 60 min\Œuf : 20 min\Bacon canadien : 30 min\Muffin : 20 min
+552 Temps de maintien\Nuggets : 20 min\Poisson : 30 min\Premier Chicken : 30 min
+553 Gardez viande, fritures et œufs à au moins 60 °C.
+554 -(assemblage)|Ingrédients frais|Assemblage correct
+555 Voici un Egg McMuffin bien assemblé.
+556 Préparez l'emballage. Posez-y le talon du muffin.
+557 Talon au centre, face coupée vers le haut. Chapeau derrière, face coupée vers le haut.
+558 Posez une tranche de fromage.
+559 Posez le fromage sur le talon du muffin.
+560 Ajoutez un œuf rond de l'UHC.
+561 Posez l'œuf sur le fromage avec la pince dédiée.|Prenez d'abord les œufs les plus anciens.
+562 Ajoutez une tranche de bacon canadien de l'UHC.
+563 Posez le bacon sur l'œuf avec la pince dédiée.|Prenez d'abord le plus ancien.
+564 Posez enfin le chapeau.
+565 Posez-le face coupée vers le bas, sur le bacon.
+566 Emballez le produit et glissez-le vers le HLZ.
+568 Mettez trois pancakes.
+569 Mettez trois pancakes décongelés dans la boîte.|Empilez-les bien droit et fermez le couvercle.
+570 Mettez les pancakes dans le four Q-ing.
+571 Une portion : parallèle à la porte. Deux portions peuvent être superposées.
+572 Réchauffez les pancakes.
+573 Voici le sandwich terminé.
+574 =573
+575 Pourquoi la table doit-elle être propre et désinfectée ?
+576 Nettoyez la zone avec des lingettes antibactériennes.|Une zone propre évite la contamination croisée.
+577 Préparez assez d'ingrédients et d'emballages.
+578 Ainsi, les assembleurs n'ont pas à s'arrêter pour en chercher.
+579 -(menu normal)|Ingrédients frais|Assemblage correct
+580 Utilisez les bonnes pinces et spatules pour éviter la contamination par les steaks 10:1 ou les œufs crus.
+581 -Laitue émincée\Fromage en tranches\Oignons déshydratés\Oignons en rondelles
+582 -Bacon en tranches\Sauce teriyaki
+583 -Sauce tartare\Sauce Big Mac
+584 -Sauce citron douce\Sauce Caesar\Garniture Southern
+585 -Moutarde\Ketchup\Cornichons
+586 Temps de maintien\Steak 10:1 : 15 min\Steak 4:1 : 15 min\Teriyaki : 60 min\Nuggets : 20 min
+587 Temps de maintien\Poisson : 30 min\Premier Chicken : 30 min\Crevettes : 30 min
+588 Bien chaud|Toasté uniformément|Pas écrasé
+589 Vérifiez les réglages.|Préparez un bac pour les pains à jeter.
+590 Toaster (chapeau 3, talon B)\Temps maximal : 15 s\Plaque principale : 293 ± 3 °C\Plaque auxiliaire : 204 ± 3 °C
+591 Vapeur maximale : 8 ± 1 s|Cuiseur vapeur : 130-150 °C
+592 Choisissez les pains, mettez-les au toaster et sortez l'emballage.
+593 Types : classique, Quarter Pounder et Big Mac.|Deux pains au plus à la fois.
+594 Pains classiques et Quarter Pounder\Talon dans la fente avant, chapeau dans la fente arrière.
+595 Pains Big Mac\Talon et club devant, chapeau derrière. Face coupée contre la plaque centrale. Le club n'est toasté que d'un côté.
+597 Commande grill : ajoutez un autocollant grill.
+598 Collez-le sur la boîte ou au centre du papier.
+599 Posez ensuite les pains sur le papier ou dans la boîte.
+600 Pains classiques\Chapeau au centre du papier, talon côté HLZ.
+601 Pains Big Mac\Face toastée vers le haut : talon au fond de la boîte, chapeau dans le couvercle, puis club sur le chapeau.
+602 Si l'assembleur garnit encore la commande précédente, l'initiateur commence la garniture.
+603 Effacez la commande quand l'assembleur prend le sandwich.
+604 Seul à la table ? Effacez-la une fois tous les sandwichs au HLZ.
+605 Choisissez les pains et mettez-en 1 ou 2 sur le plateau vapeur.
+606 Types : classique et Quarter Pounder|Talon côté poignée, chapeau de l'autre côté.|Face coupée vers le bas.
+607 Glissez le plateau et appuyez sur Start.|Sortez l'emballage.|À la sonnerie, tirez le plateau et sortez les pains.
+609 =602
+610 =603
+611 Le dessin de droite montre l'assemblage du produit fini.
+612 Posez les pains toastés sur l'emballage prévu.
+613 Face coupée vers le haut : chapeau au centre, talon côté HLZ.
+614 Mettez une dose de moutarde au centre du chapeau.
+615 À 2,5 cm du centre du chapeau, actionnez franchement le levier.
+616 Ajoutez une dose de ketchup au centre, sur la moutarde.
+617 Ajoutez une dose d'oignons réhydratés.
+618 Avec l'outil à oignons, mettez 3,5 g d'oignons réhydratés sur le ketchup.
+619 Posez un cornichon sur les oignons.
+620 S'il est petit, mettez-en deux côte à côte, sans les superposer.
+621 Pour un cheeseburger, posez une tranche de fromage sur le cornichon.
+622 Posez le fromage sur le cornichon.
+623 Posez un steak 10:1 de l'UHC.
+624 Posez le steak 10:1 sur le cornichon ou le fromage avec la pince dédiée.|Prenez d'abord les plus anciens.
+625 Posez le talon pour finir le sandwich.
+626 Soignez l'assemblage : le sandwich doit donner envie.
+627 Emballez le sandwich et glissez-le vers le HLZ.
+629 Voici un Teriyaki McBurger bien assemblé.
+630 Mettez les pains Quarter Pounder toastés dans l'emballage en sachet.
+631 Placez-les côté HLZ, face coupée vers le haut : chapeau devant, talon derrière.
+632 Mettez une dose de sauce citron douce sur le chapeau.
+633 Pistolet à manche noir, à 2,5 cm du centre du chapeau : une dose.
+634 Ajoutez la laitue.
+635 Mettez 14-16 g de laitue sur la sauce citron douce.
+636 Posez le steak teriyaki mariné.
+637 Avec la pince dédiée, trempez le steak dans la sauce teriyaki. Égouttez un côté sur le fil, puis posez-le sur la laitue.
+638 Prenez d'abord les steaks les plus anciens.
+639 Posez le talon pour finir le burger.
+640 =566
+641 Voici un Big Mac bien assemblé.
+642 Placez les pains Big Mac toastés dans la boîte prévue.
+643 Dans le couvercle : chapeau face coupée vers le haut, club face toastée vers le haut.|Talon côté HLZ, face coupée vers le haut.
+644 Mettez une dose de sauce Big Mac sur le club et sur le talon.
+645 Pistolet à manche rouge, à 2,5 cm : une dose au centre du club, une au centre du talon.
+646 Mettez les oignons sur le talon et le club.
+647 Avec l'outil à oignons, mettez 3,5 g sur le club et 3,5 g sur le talon, soit 7 g en tout.
+648 Mettez de la laitue sur chaque pain.
+649 Mettez 8-10 g de laitue sur le club et sur le talon, soit 18 g en tout.
+650 Posez deux cornichons sur le club.
+651 Posez-les sur la laitue du club, sans les superposer.|S'ils sont petits, mettez-en trois.
+652 Posez une tranche de fromage sur le talon.
+653 Posez le fromage sur la laitue du talon.
+654 Posez un steak 10:1 de l'UHC sur chaque pain.
+655 Avec la pince dédiée, un steak 10:1 sur le talon et un sur le club.|Prenez d'abord les plus anciens.
+656 Posez enfin le club garni sur le talon garni, puis le chapeau.
+657 Fermez la boîte et glissez-la vers le HLZ.
+659 Voici le sandwich terminé.
+660 Posez les pains classiques vapeur sur l'emballage prévu.
+661 =613
+662 Mettez une dose de sauce tartare sur le chapeau.
+663 Posez une portion de poisson de l'UHC.
+664 Posez le poisson sur la sauce tartare avec la pince dédiée.|Prenez d'abord les plus anciennes portions.
+665 Posez une tranche de fromage.
+666 Posez une demi-tranche au centre, son long côté parallèle à celui du poisson.
+667 Posez le talon sur le chapeau garni.
+668 =627
+670 =573
+671 Mettez les pains Quarter Pounder toastés dans la boîte prévue.
+672 Placez-les avec le talon côté HLZ.
+673 Chapeau posé, face toastée vers le haut ; talon à côté, face coupée vers le haut.
+674 Mettez une dose de moutarde sur le chapeau.
+675 Ajoutez une dose de 15 ml de ketchup.
+676 Mettez le levier à gauche et poussez à fond.
+677 Mettez 7 g d'oignons sur le ketchup.
+678 Posez 2 cornichons sur les oignons.
+679 Ne les superposez pas.
+680 Posez une tranche de fromage sur le talon et une sur le chapeau.
+681 Posez un steak 4:1 sur le fromage du chapeau.
+682 Posez le talon sur le chapeau garni.
+683 Décalez les tranches de fromage.
+684 Rabattez le côté talon de la boîte sur le burger.
+685 Retournez la boîte et glissez-la doucement vers le HLZ.
+686 Posez 2 cornichons sur les oignons, sans les superposer.
+687 Posez une tranche de fromage sur le talon et une sur les cornichons.
+688 Posez 2 steaks 4:1 sur le fromage du chapeau.
+689 Soulevez le steak 4:1 du dessus et glissez-y une tranche de fromage.
+690 Reposez le 2e steak 4:1 sur ce fromage.
+691 Posez le côté talon sur le côté chapeau.
+692 Fermez la boîte côté talon.
+693 =685
+694 =573
+695 =573
+696 =573
+697 =573
+698 =575
+699 =577
+700 Bien chaud|Goût frais|Croustillant dehors|Tendre dedans|Bien préparé
+701 Poulet et tartes : 182 °C|Poisson : 166 °C
+702 Vérifiez les températures une fois par jour.|Un mauvais réglage donne du poulet ou du poisson trop ou pas assez cuit.
+703 Le temps et la température sont donc essentiels pour la sécurité.
+704 Ajustez le temps pour atteindre la bonne température à cœur.
+705 Poulet : 3 min 30 s ± 5 s|Poisson et crevettes : 3 min 35 s ± 5 s
+706 Vérifiez les temps une fois par jour.|Consultez votre manager avant de changer un réglage.
+707 Tarte aux pommes : 5 min 55 s ± 7 s
+708 Si les réglages ont changé, le manager les a peut-être modifiés lors de son contrôle.
+709 Attention aux brûlures à la friteuse.|Évitez les éclaboussures et le contact de l'huile avec la peau.
+710 Cuisez les mêmes produits ensemble : poisson avec poisson, poulet avec poulet.
+711 Ne cuisez rien d'autre que les produits prévus : l'odeur passe dans l'huile.
+712 Vérifiez souvent le niveau d'huile.
+713 Contrôlez-le toute la journée et complétez au besoin jusqu'au repère.
+714 Gardez toujours le bon niveau. Voir « Fritures ⑥ Entretien ».
+715 Respectez le maintien au chaud.
+716 Lancez toujours la minuterie de l'UHC en y mettant un produit.
+717 Ainsi, le client reçoit un produit frais et bien chaud.
+718 Quand l'UHC sonne et affiche « 00 », jetez le produit. Ne relancez pas la minuterie.
+719 Attention à la panure avant cuisson.
+720 Posez le panier sur un plateau à grille qui retient ce qui tombe.|La panure crue ne touche ainsi pas les produits cuits.
+721 Ce plateau évite aussi que la panure tombe dans l'huile et l'abîme.
+722 Mettez les portions dans le panier.
+723 Posez le panier à filets sur le plateau à grille. À deux mains, mettez jusqu'à 8 portions, petit côté vers le bas.
+724 Jusqu'à 8 portions pour un plateau UHC 1/2, jusqu'à 6 pour un 1/3.
+725 La grille du panier empêche les portions de flotter.
+726 Sans éclabousser, plongez le panier dans l'huile et lancez la minuterie.
+727 Pas de poisson dans la cuve à poulet.|Pas deux paniers à la fois dans une cuve.
+728 Attendez au moins 30 s avant un autre panier dans la même cuve.
+729 Secouez doucement ou prenez la pince pour bien plonger les portions.|Jetez celles qui n'ont pas trempé entièrement.

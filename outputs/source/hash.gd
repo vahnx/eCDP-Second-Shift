@@ -24,12 +24,13 @@ var drained = 0.0
 var gripped = false
 var active = false # false once a step completes mid-touch, so lifting the finger does nothing
 var previous = ""
+var carried = false # the tongs were already in the hand when this step began
 
 func _init(game):
 	g = game
 	steps = [
 		{"kind":"drag","img":"h_bag","hit":Rect2(300,624,136,144),"goal":Vector2(165,590),"r":95,"pts":5,"cost":1,"hint":"Drag the hashbrowns into the basket"},
-		{"kind":"wait","img":"h_bag","time":1.1,"pts":5},
+		{"kind":"wait","img":"h_bag","time":150/60.0,"pts":5},
 		{"kind":"slide","img":"h_freezer","spr":"h_basket","at":Vector2(100,490),"hit":Rect2(112,484,112,190),"dir":1,"hint":"Slide basket to the right."},
 		{"kind":"drag","img":"h_vat","enter":1,"spr":"h_basket2","at":Vector2(0,510),"hit":Rect2(6,500,134,200),"goal":vat_goal,"r":85,"pts":5,"cost":3,"hint":"Lower into the right side of the vat"},
 		{"kind":"tap","img":"h_oil","goal":timer,"pts":5,"cost":2,"hint":"Tap the far right timer"},
@@ -40,7 +41,7 @@ func _init(game):
 		{"kind":"slide","img":"h_vat","spr":"h_fried","at":Vector2(330,500),"hit":Rect2(334,500,128,190),"dir":1,"hint":"Slide basket to the right."},
 		{"kind":"tap","img":"h_table0","enter":1,"spr":"h_fried2","at":Vector2(0,470),"goal":Vector2(254,415),"pts":5,"cost":2,"hint":"Start the holding timer"},
 		{"kind":"drag","img":"h_table","spr":"h_fried2","at":Vector2(0,470),"hit":Rect2(6,460,134,190),"goal":Vector2(175,625),"r":85,"pts":5,"cost":2,"hint":"Tip the basket into the left tray"},
-		{"kind":"wait","img":"h_table","spr":"h_tip","at":Vector2(90,490),"time":0.7},
+		{"kind":"wait","img":"h_table","spr":"h_tip","at":Vector2(90,490),"time":120/60.0},
 		{"kind":"slide","img":"h_pile","spr":"h_empty","at":Vector2(110,520),"hit":Rect2(118,520,120,186),"dir":-1,"carry":true,"hint":"Slide the empty basket left"},
 		{"kind":"drag","img":"h_vat","enter":-1,"spr":"h_empty2","at":Vector2(390,490),"hit":Rect2(386,490,126,186),"goal":Vector2(403,500),"r":80,"pts":4,"cost":1,"hint":"Hang the basket on the bar"},
 		{"kind":"edge","img":"h_hung","goal":Vector2(478,570),"hint":"Press right on the D-pad."}
@@ -62,6 +63,8 @@ func start():
 	begin()
 
 func begin():
+	carried = false
+	g.noise(now(),true)
 	time = 0.0
 	quiet = 0.0
 	held = false
@@ -76,6 +79,7 @@ func now():
 
 func advance():
 	var s = now()
+	g.noise(s)
 	g.earn(s.get("pts",0))
 	if not s.has("carry"):
 		if hinted:
@@ -103,9 +107,19 @@ func process(dt):
 	if s.kind=="wait" and time>=s.time or s.kind=="clock" and time>=165/60.0+0.25:
 		advance()
 	elif s.kind=="drain" and lifted():
+		if drained==0:
+			g.bell(g.noises.DRIP)
 		drained += dt
 		if drained>=5:
 			advance()
+			keep(pos) # it stays in the hand
+
+func keep(p):
+	# The next step goes on with the same prop in the same touch.
+	held = true
+	active = true
+	carried = true
+	origin = p
 
 func lifted():
 	return held and origin.y-pos.y>40
@@ -124,6 +138,12 @@ func move(p):
 	# The tongs have to touch the pile before they can carry anything.
 	if held and now().get("part","")=="tongs" and Rect2(112,590,130,110).has_point(p):
 		gripped = true
+	# As in the original a step goes on as soon as the prop is in place, without lifting the finger.
+	if held and active and g.hash3.arrived(p):
+		var on = now().get("part","")=="tongs"
+		advance()
+		if on: # the tongs stay in the hand for the way down
+			keep(p)
 
 func release(p):
 	if not active:
@@ -138,12 +158,12 @@ func release(p):
 				g.message(s.hint)
 			elif p.distance_to(s.goal)<=s.r and (s.get("part","")!="tongs" or gripped):
 				advance()
-			else:
+			elif not carried:
 				g.message(s.hint)
 		"slide":
 			if had and (p.x-origin.x)*s.dir>64:
 				advance()
-			else:
+			elif not carried:
 				g.message(s.hint)
 		"tap":
 			if p.distance_to(s.goal)<60:
@@ -163,43 +183,7 @@ func release(p):
 
 func draw():
 	var s = now()
-	var shift = 0
-	if s.has("enter") and time<0.25 and previous!="":
-		shift = int(512*(1-smoothstep(0.0,0.25,time)))*s.enter
-		g.scene(previous,Vector2(shift-512*s.enter,0))
-	g.scene(s.img,Vector2(shift,0))
-	if s.has("n"):
-		# This sleeve has left the stack: show the stack from the next frame.
-		g.part(["h_s2","h_s3","h_end"][s.n],240,684,112,84,Vector2(240+shift,684))
-		if s.part!="tongs" and s.part!="sleeve" and s.part!="full" or s.part=="tongs":
-			g.part("h_pile",186,692,50,72,Vector2(186,692))
-		if s.part=="tongs" or s.part=="grip" and not held:
-			g.draw_texture(g.picture("h_sleeve"),Vector2(60,600))
-		if s.part=="grip" and held:
-			g.draw_texture(g.picture("h_full"),Vector2(60,590))
-	var delta = pos-origin if held else Vector2.ZERO
-	if s.kind=="slide":
-		delta.y = 0
-	elif s.kind=="drain":
-		delta = Vector2(0,clampf(delta.y,-84,0))
-	if s.has("spr") and not (s.kind=="drain" and not lifted()):
-		var key = s.spr
-		if s.get("part","")=="tongs" and gripped:
-			g.draw_texture(g.picture("h_grip"),pos-Vector2(44,52))
-		elif s.get("part","")=="grip" and held:
-			g.draw_texture(g.picture("h_tongs"),pos-Vector2(30,28))
-		else:
-			g.draw_texture(g.picture(key),s.at+delta+Vector2(shift,0))
-	elif s.kind=="drain":
-		g.part("h_oil",256,600,256,84,Vector2(256,600))
-	if step==0 and held:
-		patty(pos)
-	if step==1:
-		for i in 6:
-			var f = clampf(time*2.2-i*0.24,0,1)
-			if f>0 and f<1:
-				patty(Vector2(330,650).lerp(Vector2(165,560),f)-Vector2(0,sin(f*PI)*90))
-		g.draw_texture_rect(g.picture("h_basket"),Rect2(100,490,162,172),false,Color(1,1,1,smoothstep(0.35,1.0,time)))
+	g.hash3.draw()
 	if s.kind=="clock":
 		g.clock(maxi(0,165-int(time*60)))
 	if s.kind=="drain" and lifted():
@@ -208,10 +192,3 @@ func draw():
 	elif s.has("hint") and not held and (quiet>g.HINT_AFTER or g.ttl>0):
 		g.banner(s.hint)
 		g.pulse(s.hit.get_center() if s.has("hit") and fmod(time,3.0)<1.5 else s.get("goal",Vector2(490 if s.get("dir",1)>0 else 22,560)))
-
-func patty(at):
-	# A single raw hashbrown, cropped from the loaded basket.
-	g.draw_set_transform(at,0.5,Vector2(0.62,0.36))
-	g.draw_circle(Vector2.ZERO,42,Color("d99a3c"))
-	g.draw_circle(Vector2(-2,-4),38,Color("f7cf74"))
-	g.draw_set_transform(Vector2.ZERO)

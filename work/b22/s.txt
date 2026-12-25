@@ -1,0 +1,13 @@
+-11 57a 569 323 69c 58a 122 7ad
+24 fff fff fff fff fff fff fff
+64 f49 523 444 111 111 111 f49
+226 f6a 745 666 333 333 444 f6a
+227 f8b 978 888 666 666 666 f8b
+228 fbd bab bbb aaa aaa aaa fbd
+229 fde ddd ddd ccc ccc ddd fde
+230 fff fff fff fff fff fff fff
+257 fff fff dee fde fff dee fde
+258 fff fff abc fac fff abd fac
+259 fff fff 78a f6a fff 79b f6a
+260 fff fff 569 f49 fff 58a f49
+308 fff fff fff fff fff 58a fff

@@ -47,3 +47,30 @@ node_modules/
 /work/b16/*.png
 /work/b16/menus/
 /work/*/web2/
+
+# Build 17: captures and sheets of the original, only for comparison
+/work/b17/ref/
+/work/b17/look/
+/work/b17/tour/
+/work/b17/*.png
+/work/b17/r*.txt
+/work/b17/shots_all.txt
+
+# Build 18: the same
+/work/b18/ref/
+/work/b18/*.png
+/work/b18/r*.txt
+/work/b18/web/
+
+# Build 19: the same
+/work/b19/*.png
+/work/b19/web/
+
+# Builds 20 to 26: the same, and the raw films taken out of the game
+*.mods
+/work/b2[0-9]/ref/
+/work/b2[0-9]/look/
+/work/b2[0-9]/*.png
+
+# Windows shortcuts only work on this PC
+*.lnk

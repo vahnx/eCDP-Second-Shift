@@ -1,0 +1,866 @@
+[
+ [
+  [
+   "Dove vanno le patatine non ancora cotte?",
+   "Freezer patatine",
+   "Frigorifero",
+   "Magazzino",
+   "Freezer della carne"
+  ],
+  [
+   "Quando si vende molto, in quante parti si divide 1 sacco di patatine?",
+   "In 4 parti",
+   "In 3 parti",
+   "In 6 parti",
+   "In 8 parti"
+  ],
+  [
+   "A che temperatura è la friggitrice quando si cuociono le patatine?",
+   "168°C/334°F",
+   "166°C/331°F",
+   "178°C/352°F",
+   "182°C/360°F"
+  ],
+  [
+   "Quanto cuociono le patatine con la vasca piena?",
+   "2 min 55 s ± 5 s",
+   "2 min 45 s ± 5 s",
+   "3 min ± 5 s",
+   "3 min 15 s ± 5 s"
+  ],
+  [
+   "Se metti altre patatine nella stessa vasca, quanto devi aspettare tra un cestello e l’altro?",
+   "Più di 30 s",
+   "Più di 10 s",
+   "Più di 20 s",
+   "Non serve aspettare"
+  ],
+  [
+   "Scegli ciò che completa meglio [ ]. Se cade una patatina, usa [ ] per raccoglierla.",
+   "Pinza grande",
+   "Paletta per patatine",
+   "Le mani",
+   "Sacco di patatine"
+  ],
+  [
+   "Scegli ciò che completa meglio [ ]. Quando sali, scuoti formando [ ].",
+   "Un arco triplo",
+   "La M di McDonald’s",
+   "Un arco singolo",
+   "Un cerchio"
+  ],
+  [
+   "Come NON si aspettano le patatine i clienti?",
+   "Fredde quando si mangiano",
+   "Fresche e caldissime",
+   "Salate al punto giusto",
+   "In sacchetti pieni"
+  ],
+  [
+   "Scegli ciò che completa meglio [ ]. Quando filtri l’olio, indossa grembiule, guanti e [ ].",
+   "Visiera protettiva",
+   "Cronometro",
+   "Cappellino",
+   "Maglione"
+  ],
+  [
+   "Quale NON è uno dei sei nemici dell’olio?",
+   "Sostanze nutritive",
+   "Residui di carbone",
+   "Calore",
+   "Sale"
+  ]
+ ],
+ [
+  [
+   "A che temperatura si friggono gli hash brown?",
+   "182°C/360°F",
+   "166°C/331°F",
+   "168°C/334°F",
+   "178°C/352°F"
+  ],
+  [
+   "Per quanto tempo si friggono gli hash brown?",
+   "2 min 45 s ± 5 s",
+   "2 min 55 s ± 5 s",
+   "3 min ± 5 s",
+   "3 min 15 s ± 5 s"
+  ],
+  [
+   "Come si chiama la rimozione dei residui dalla vasca?",
+   "Schiumatura",
+   "Calibrazione",
+   "Filtraggio",
+   "Grasso"
+  ],
+  [
+   "Quanti hash brown entrano al massimo nel cestello?",
+   "8 hash brown",
+   "6 hash brown",
+   "9 hash brown",
+   "12 hash brown"
+  ],
+  [
+   "Per quanto si scolano gli hash brown?",
+   "5-10 s",
+   "Non serve",
+   "3-5 s",
+   "10-15 s"
+  ],
+  [
+   "Con che cosa si confezionano gli hash brown?",
+   "Pinze",
+   "Paletta per patatine",
+   "Schiumarola",
+   "Panno asciutto"
+  ],
+  [
+   "Come vogliono gli hash brown i clienti?",
+   "Ben dorati",
+   "Fredde quando si mangiano",
+   "Unti",
+   "Appiccicosi"
+  ],
+  [
+   "Con che cosa si pulisce la postazione patatine?",
+   "Panno asciutto",
+   "Panno da banco (rosa)",
+   "Panno da piastra",
+   "Sacchetto M"
+  ],
+  [
+   "Per quanto si conservano gli hash brown?",
+   "10 min",
+   "7 min",
+   "15 min",
+   "20 min"
+  ],
+  [
+   "Quale NON è uno dei sei nemici dell'olio?",
+   "Schiumatura",
+   "Aria",
+   "Sapone",
+   "Acqua"
+  ]
+ ],
+ [
+  [
+   "Se un cliente rovescia la bibita, come la sostituiamo?",
+   "Gratis",
+   "A prezzo pieno",
+   "A metà prezzo",
+   "Alla prossima visita"
+  ],
+  [
+   "Che cosa si stabilisce con cortesia e attenzione?",
+   "I prezzi",
+   "Attrezzi rotti",
+   "Residui d'olio",
+   "Imposte"
+  ],
+  [
+   "Quando cambiamo i contenitori dei vassoi in sala?",
+   "Ogni 30 min",
+   "Ogni 60 min",
+   "Mattina e pomeriggio",
+   "Almeno una volta al giorno"
+  ],
+  [
+   "Che cosa serve per lavare il pavimento?",
+   "Cartello pavimento bagnato",
+   "Salviette antibatteriche",
+   "Visiera protettiva",
+   "Fodera del sacchetto"
+  ],
+  [
+   "Di che colore è il panno per le sedie?",
+   "Verde",
+   "Rosa",
+   "Bianco",
+   "Non importa"
+  ],
+  [
+   "Ogni quanto si controllano i bagni nelle ore di punta?",
+   "Ogni 15 min",
+   "Ogni 30 min",
+   "Ogni 60 min",
+   "Ogni 90 min"
+  ],
+  [
+   "Che cosa fare portando fuori i rifiuti?",
+   "Non trascinarli",
+   "Usare la visiera",
+   "Farlo fare ai novellini",
+   "Maneggiarli bruscamente"
+  ],
+  [
+   "Che cosa NON si controlla nei bagni?",
+   "I bordi",
+   "Salviette McDonald's",
+   "Carta igienica",
+   "L'odore"
+  ],
+  [
+   "Che cosa si fa pulendo l'esterno?",
+   "Raccogliere i rifiuti",
+   "Pulire i bagni",
+   "Ricaricare il sapone",
+   "Regolare la temperatura"
+  ],
+  [
+   "Che cosa si fa lavando i pavimenti?",
+   "Separare cucina e sala",
+   "Separare mattina e pomeriggio",
+   "Tenerlo nel disinfettante",
+   "Usarlo per i vetri"
+  ]
+ ],
+ [
+  [
+   "Tenere pulito, eliminare i germi e… cos'altro previene le intossicazioni?",
+   "Tenere il cibo al fresco",
+   "Nasconderlo",
+   "Segnalarlo",
+   "Non toccare nulla"
+  ],
+  [
+   "A che temperatura si conservano i surgelati?",
+   "Meno di -18°C/0°F",
+   "Meno di -15°C/5°F",
+   "Meno di -10°C/14°F",
+   "Meno di 0°C/32°F"
+  ],
+  [
+   "Che temperatura deve raggiungere la carne 10:1?",
+   "Almeno 69°C/156°F",
+   "Almeno 68°C/154°F",
+   "Almeno 60°C/140°F",
+   "Almeno 74°C/165°F"
+  ],
+  [
+   "Qual è la temperatura giusta per i prodotti refrigerati?",
+   "Meno di 4°C/39°F",
+   "Meno di 5°C/41°F",
+   "Meno di 10°C/50°F",
+   "Meno di 6°C/43°F"
+  ],
+  [
+   "Come si chiama anche la contaminazione crociata?",
+   "Contaminazione secondaria",
+   "Arrivo degli ingredienti",
+   "Accusa di frode",
+   "Regolazione attrezzi"
+  ],
+  [
+   "Quale NON è una regola d'igiene di base?",
+   "Avvisare se fai tardi",
+   "Avvisare se stai male",
+   "Tagliarsi le unghie",
+   "Legare i capelli lunghi"
+  ],
+  [
+   "A che altezza minima da terra si tiene il cibo?",
+   "Almeno 15 cm/6 in",
+   "Almeno 10 cm/4 in",
+   "Almeno 5 cm/2 in",
+   "Nessuna altezza minima"
+  ],
+  [
+   "Che cosa può mettere a rischio il cibo?",
+   "Tutto ciò che è esposto",
+   "Virus",
+   "Mescolare metalli",
+   "Uso errato di prodotti chimici"
+  ],
+  [
+   "Che cosa NON serve quando ti lavi le mani?",
+   "Strofinare tutto il braccio",
+   "Strofinare tra le dita",
+   "Strofinare fino al gomito",
+   "Strofinare sotto le unghie"
+  ],
+  [
+   "Che cosa NON previene la contaminazione crociata?",
+   "Confermare il tuo turno",
+   "Lavarsi le mani",
+   "Usare salviette antibatteriche",
+   "Tagliarsi le unghie"
+  ]
+ ],
+ [
+  [
+   "Con che cosa ti pulisci le mani almeno una volta all'ora?",
+   "Salviette mani McDonald's",
+   "Cassaforte disinfettata",
+   "Detergente McDonald's",
+   "Scopa e paletta"
+  ],
+  [
+   "Di quanto si gira la spatola Hutzler gialla per appiattire bene i tuorli?",
+   "180°",
+   "90°",
+   "270°",
+   "360°"
+  ],
+  [
+   "A che temperatura le uova sono cotte?",
+   "132°C-138°C/270°F-280°F",
+   "130°C-140°C/266°F-284°F",
+   "135°C-145°C/275°F-293°F",
+   "Almeno 140°C/284°F"
+  ],
+  [
+   "Da che distanza si spruzzano gli anelli del cuociuova?",
+   "10 cm/4 in",
+   "5 cm/2 in",
+   "15 cm/6 in",
+   "20 cm/8 in"
+  ],
+  [
+   "Che cosa NON si aspettano i clienti dagli English muffin?",
+   "Salate al punto giusto",
+   "Un po' irregolari",
+   "Croccanti",
+   "Ben cotti"
+  ],
+  [
+   "Quanti muffin entrano al massimo sul vassoio UHC?",
+   "5",
+   "6",
+   "8",
+   "9"
+  ],
+  [
+   "Su che parte del muffin si spruzza l'olio?",
+   "La base",
+   "La corona",
+   "Corona o base",
+   "Ovunque"
+  ],
+  [
+   "Quanti griddle cake entrano insieme sul vassoio Q-ing?",
+   "4 fette",
+   "2 fette",
+   "3 fette",
+   "6 fette"
+  ],
+  [
+   "Per quanto si raffreddano i griddle cake?",
+   "8 min",
+   "7 min",
+   "10 min",
+   "5 min"
+  ],
+  [
+   "Quale lato del muffin va verso il manico della spatola?",
+   "Corona",
+   "Base",
+   "Entrambi vanno bene",
+   "Centro"
+  ]
+ ],
+ [
+  [
+   "Dopo il pulsante della piastra per le salsicce, con che cosa ti pulisci le mani?",
+   "Salviette antibatteriche",
+   "Panno da banco",
+   "Panno da piastra",
+   "Carta assorbente"
+  ],
+  [
+   "Quante salsicce si cuociono insieme?",
+   "8",
+   "6",
+   "9",
+   "12"
+  ],
+  [
+   "Per quanto si conservano al massimo le salsicce?",
+   "60 min",
+   "15 min",
+   "20 min",
+   "30 min"
+  ],
+  [
+   "Quante salsicce entrano nell'UHC?",
+   "4",
+   "3",
+   "6",
+   "8"
+  ],
+  [
+   "Quanto cuoce un lato del bacon canadese nel cuociuova?",
+   "4 s",
+   "3 s",
+   "5 s",
+   "6 s"
+  ],
+  [
+   "Quante fette di bacon canadese si cuociono insieme?",
+   "6 fette",
+   "4 fette",
+   "8 fette",
+   "9 fette"
+  ],
+  [
+   "Per quanto si conserva al massimo il bacon canadese?",
+   "30 min",
+   "20 min",
+   "15 min",
+   "60 min"
+  ],
+  [
+   "Quale regola vale per i prodotti crudi?",
+   "24/2",
+   "2/24",
+   "Da asporto",
+   "Pulizia"
+  ],
+  [
+   "A che temperatura è lo scomparto UHC delle salsicce?",
+   "79°C/174°F",
+   "85°C/200°F",
+   "93°C/216°F",
+   "60°C/150°F"
+  ],
+  [
+   "Quante volte al giorno si controllano spatola e raschietto?",
+   "Cinque volte",
+   "Due volte",
+   "Tre volte",
+   "Quattro volte"
+  ]
+ ],
+ [
+  [
+   "Che cosa NON si aspettano i clienti dalla carne 10:1?",
+   "Colore un po' irregolare",
+   "Bollente",
+   "Succosa",
+   "Ben cotta"
+  ],
+  [
+   "Quale temperatura interna deve avere la carne 10:1?",
+   "Almeno 69°C/156°F",
+   "Almeno 60°C/140°F",
+   "-18°C/0°F – -23°C/-9°F",
+   "Almeno 79°C/174°F"
+  ],
+  [
+   "Con che cosa si tiene conto delle scorte crude?",
+   "Tabella scorte UHC",
+   "Monitor KVS",
+   "Calendario PMC",
+   "Note del crew"
+  ],
+  [
+   "A che temperatura si conserva la carne teriyaki prima della cottura?",
+   "-18°C/0°F – -23°C/-9°F",
+   "1°C/34°F – 4°C/39°F",
+   "-10°C/14°F – -20°C/-4°F",
+   "69°C/156°F"
+  ],
+  [
+   "Ogni quanto si lavano e sterilizzano vassoi UHC e utensili?",
+   "Ogni 4 h",
+   "Ogni 1 h",
+   "Ogni 2 h",
+   "Ogni 6 h"
+  ],
+  [
+   "Quante carni 10:1 si cuociono insieme?",
+   "8 carni",
+   "9 carni",
+   "6 carni",
+   "12 carni"
+  ],
+  [
+   "Entro quanti secondi si tolgono le carni 10:1?",
+   "18 s",
+   "22 s",
+   "25 s",
+   "28 s"
+  ],
+  [
+   "Dopo il pulsante della piastra per le 4:1, con che cosa ti pulisci le mani?",
+   "Salviette antibatteriche",
+   "Carta assorbente",
+   "Panno asciutto",
+   "Il grembiule"
+  ],
+  [
+   "A che temperatura sta la carne teriyaki nell'UHC?",
+   "85°C/185°F",
+   "79°C/174°F",
+   "93°C/199°F",
+   "Almeno 69°C/156°F"
+  ],
+  [
+   "Quante carni 4:1 si cuociono insieme?",
+   "6 carni",
+   "8 carni",
+   "9 carni",
+   "4 carni"
+  ]
+ ],
+ [
+  [
+   "Chi risponde agli ordini del KVS?",
+   "Iniziatore",
+   "Assemblaggio",
+   "Addetto scorte",
+   "Manager"
+  ],
+  [
+   "Con che cosa si chiude un ordine speciale?",
+   "Adesivo piastra",
+   "Adesivo tempera",
+   "Adesivo del giorno",
+   "Scontrino"
+  ],
+  [
+   "Se le scorte UHC sono basse, chi avvisa l'assemblaggio?",
+   "Gli addetti alle scorte",
+   "Le star",
+   "Chi lava i piatti",
+   "Chi fa le consegne"
+  ],
+  [
+   "Quanto dura la salsa tartara dopo l'apertura?",
+   "2 giorni lavorativi",
+   "2 ore",
+   "Meno di un giorno",
+   "3 giorni lavorativi"
+  ],
+  [
+   "Che cosa è sbagliato nel temperare le salse?",
+   "Tenerla in frigo",
+   "Tenerla a temp. ambiente",
+   "Usare adesivi del giorno",
+   "Arieggiarla bene"
+  ],
+  [
+   "Per quanto restano le salsicce nell'UHC?",
+   "60 min",
+   "15 min",
+   "20 min",
+   "30 min"
+  ],
+  [
+   "Per quanto resta il pesce nell'UHC?",
+   "30 min",
+   "60 min",
+   "15 min",
+   "20 min"
+  ],
+  [
+   "Con quale spatola si sbattono le uova?",
+   "Spatola Hutzler gialla",
+   "Spatola Hutzler grigia",
+   "Pinze per uova",
+   "Raschietto"
+  ],
+  [
+   "Che cosa si fa con gli ingredienti crudi scaduti?",
+   "Buttarli subito",
+   "Usarli lo stesso",
+   "Solo per il prossimo ordine",
+   "Tenerli a temp. ambiente"
+  ],
+  [
+   "A che temperatura stanno le uova nell'UHC?",
+   "79°C/174°F",
+   "85°C/185°F",
+   "93°C/199°F",
+   "Temperatura ambiente"
+  ]
+ ],
+ [
+  [
+   "Quanto ci vuole per preparare un ordine?",
+   "35 s - 50 s",
+   "Entro 60 s",
+   "Almeno 50 s",
+   "60 s - 90 s"
+  ],
+  [
+   "Quanti prodotti può assemblare una persona?",
+   "Fino a 2",
+   "Fino a 3",
+   "Fino a 4",
+   "Solo 1"
+  ],
+  [
+   "Come NON vogliono i panini i clienti?",
+   "Secchi",
+   "Caldi",
+   "Sicuri",
+   "Freschi"
+  ],
+  [
+   "Che cosa NON conta nell'assemblaggio?",
+   "La forza bruta",
+   "La velocità",
+   "L'aspetto",
+   "La cortesia"
+  ],
+  [
+   "Dopo aver messo il pane nel tostapane, che cosa fa l'iniziatore?",
+   "Preparare carta e scatole",
+   "Mettere altro pane",
+   "Pulire",
+   "Premere il tasto bump"
+  ],
+  [
+   "Come dev'essere sempre il tavolo di preparazione?",
+   "Igienico",
+   "Robusto",
+   "Sano",
+   "Potente"
+  ],
+  [
+   "Che cosa conta in tutte le postazioni?",
+   "Non andarsene senza chiedere",
+   "Andarsene quando si vuole",
+   "La cortesia è facoltativa",
+   "Conta solo la velocità"
+  ],
+  [
+   "Quale macchina conserva le scorte?",
+   "UHC",
+   "Addetto scorte",
+   "KVS",
+   "POS"
+  ],
+  [
+   "Quanto dura l'insalata sul tavolo di preparazione?",
+   "2 h",
+   "30 min",
+   "60 min",
+   "90 min"
+  ],
+  [
+   "Per quanto restano le carni 10:1 nell'UHC?",
+   "15 min",
+   "20 min",
+   "25 min",
+   "10 min"
+  ]
+ ],
+ [
+  [
+   "A che temperatura si frigge il pollo?",
+   "182°C/360°F",
+   "177°C/351°F",
+   "218°C/424°F",
+   "168°C/334°F"
+  ],
+  [
+   "Quanto cuoce il pollo Premier?",
+   "3 min 30 s ± 5 s",
+   "3 min 35 s ± 5 s",
+   "2 min 55 s ± 5 s",
+   "5 min 55 s ± 7 s"
+  ],
+  [
+   "Quanti pezzi di pollo surgelato entrano nel cestello?",
+   "6 carni",
+   "8 carni",
+   "9 carni",
+   "12 carni"
+  ],
+  [
+   "Quante porzioni di McNuggets entrano al massimo in un sacchetto pieno?",
+   "Una porzione",
+   "Mezza porzione",
+   "Due porzioni",
+   "Nessuna regola"
+  ],
+  [
+   "Per quanto restano i McNuggets nell'UHC?",
+   "20 min",
+   "15 min",
+   "30 min",
+   "60 min"
+  ],
+  [
+   "A che temperatura stanno i gamberi nell'UHC?",
+   "93°C/199°F",
+   "79°C/174°F",
+   "85°C/185°F",
+   "69°C/156°F"
+  ],
+  [
+   "Per quanto si conserva al massimo la torta di mele?",
+   "90 min",
+   "60 min",
+   "30 min",
+   "120 min"
+  ],
+  [
+   "Per quanto si raffredda la torta di mele?",
+   "20 min",
+   "30 min",
+   "90 min",
+   "8 min"
+  ],
+  [
+   "Che cosa si fa dopo aver messo il pesce nel cestello?",
+   "Mettere la griglia",
+   "Scuotere il cestello",
+   "Rifornire gli ingredienti",
+   "Togliersi il grembiule"
+  ],
+  [
+   "Quante porzioni di pesce entrano in un vassoio da 1/3?",
+   "7 porzioni",
+   "8 porzioni",
+   "9 porzioni",
+   "12 porzioni"
+  ]
+ ],
+ [
+  [
+   "Quanto passa dal saluto alla consegna al banco?",
+   "Entro 90 s",
+   "Entro 120 s",
+   "Entro 3 min",
+   "Entro 3 min 30 s"
+  ],
+  [
+   "Quanto passa dal prezzo alla consegna?",
+   "Entro 60 s",
+   "Entro 90 s",
+   "Entro 120 s",
+   "Entro 3 min"
+  ],
+  [
+   "Che cosa si fa per prima cosa servendo?",
+   "Salutare",
+   "Prendere l'ordine",
+   "Preparare l'ordine",
+   "Incassare"
+  ],
+  [
+   "Quanto ci vuole per prendere l'ordine e dire il prezzo?",
+   "20 s - 25 s",
+   "Entro 60 s",
+   "Entro 30 s",
+   "Entro 45 s"
+  ],
+  [
+   "Fin dove si mette il ghiaccio nelle bibite?",
+   "Fino alla riga 1",
+   "Fino alla riga 2",
+   "Fino alla riga 3",
+   "Fin dove vuoi"
+  ],
+  [
+   "Quale dei sei passi del banco è «incassare»?",
+   "Passo 3",
+   "Passo 4",
+   "Passo 2",
+   "Passo 5"
+  ],
+  [
+   "Che cosa NON devi fare servendo?",
+   "Parlare troppo in fretta",
+   "Salutare con un sorriso",
+   "Essere gentile",
+   "Guardare negli occhi"
+  ],
+  [
+   "Quale dei sei passi del banco è «preparare l'ordine»?",
+   "Passo 4",
+   "Passo 3",
+   "Passo 2",
+   "Passo 5"
+  ],
+  [
+   "Che cosa NON si aspettano i clienti dai dessert freddi?",
+   "Bollenti",
+   "Sicuri",
+   "Cremosi, non sciolti",
+   "Belli da vedere"
+  ],
+  [
+   "Come si mettono nel sacchetto le patatine da asporto?",
+   "In piedi",
+   "Di lato",
+   "Ben stipate",
+   "Con forza"
+  ]
+ ],
+ [
+  [
+   "Quanto passa dall'arrivo dell'auto alla consegna?",
+   "Entro 3 min 30 s",
+   "Entro 7 min",
+   "Entro 5 min 30 s",
+   "Entro 10 min"
+  ],
+  [
+   "Entro quanto si saluta chi arriva in auto?",
+   "Entro 10 s",
+   "Entro 15 s",
+   "Entro 20 s",
+   "Entro 30 s"
+  ],
+  [
+   "Che cosa conta prendendo gli ordini?",
+   "Non interrompere",
+   "Non ascoltare",
+   "Ripetersi molto",
+   "Usare un tono qualsiasi"
+  ],
+  [
+   "Quanto passa dal prelievo del panino dalla HLZ al servizio?",
+   "12 s - 16 s",
+   "25 s - 30 s",
+   "Meno di 60 s",
+   "Meno di 90 s"
+  ],
+  [
+   "Da quanto possono essere pronte le patatine all'ordine?",
+   "Entro 7 min",
+   "Entro 10 min",
+   "Entro 15 min",
+   "Entro 20 min"
+  ],
+  [
+   "Che cosa si usa con tre o più bibite da asporto?",
+   "Portabicchieri di carta",
+   "Tovaglietta",
+   "Salviette antibatteriche",
+   "Fodera del sacchetto"
+  ],
+  [
+   "Quanto dura il pagamento alla cassa del Drive?",
+   "10 s - 15 s",
+   "25 s - 30 s",
+   "15 s - 30 s",
+   "Almeno 45 s"
+  ],
+  [
+   "Con che cosa si mette il ghiaccio nel bicchiere?",
+   "Paletta per ghiaccio",
+   "Le mani",
+   "Pinze",
+   "Il bicchiere stesso"
+  ],
+  [
+   "Che cosa fai se il bicchiere si ammorbidisce per l'umidità?",
+   "Non servirlo",
+   "Venderlo da asporto",
+   "Usare un altro bicchiere",
+   "Cambiare il ghiaccio"
+  ],
+  [
+   "Che cosa si fa con un prodotto restituito?",
+   "Smaltirlo, non rivenderlo",
+   "Riusarlo e rivenderlo",
+   "Rifiutare i resi",
+   "Metterlo nell'UHC"
+  ]
+ ]
+]

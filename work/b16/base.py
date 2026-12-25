@@ -24,7 +24,7 @@ EN={'program':'eCrew Development Program','history':'My History','exercise':'eCD
  'hold':'Are holding times respected?','speedy':'Speedy','correct':'Correct order','friendly':'Friendly','taking':'Taking orders','listen':'Listen to the customer to the end without interrupting.','smile':'Smile and keep eye contact.','repeat':'If the order is unclear, repeat it.',
  'card0':'Greeting','card1':'Take order','card2':'Payment','card3':'Assembly','card4':'Drink','card5':'Sandwich','card7':'Hand over','card8':'Suggest','card9':'Cleaning','card10':'Wash hands'}
 FIXED=('255','245','200','230','50','85','82','38','80','335','3550','target','locations','led_ten') # built from units
-QUIZ=json.load(open('outputs/source/en/quiz.dat',encoding='utf8'))
+QUIZ=json.load(open('work/b16/quiz_en.dat',encoding='utf8'))
 QA=['Refrigerator','Warehouse','Meat Freezer',"Into %s's",'More than %s s',"You don't have to wait",'Big Tongs','Bagging Scoop','Your hands','Potato Bag','Triple Arch',"McDonald's M",'Single Arch','Circle','Cold when eaten','Face Shield','Stopwatch','Visor','Sweater','Nutrients','Carbon build-up','Heat','Salt']
 def items():
  o=[];made={t%x for t,xs in TEMPLATES for x in xs}

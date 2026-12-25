@@ -1,0 +1,8 @@
+# Can be made again: see README.md. cap/ holds frames of the original.
+/copies/
+/cap/
+/stage/
+/_*
+/tex_*.png
+*.log
+__pycache__/

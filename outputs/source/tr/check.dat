@@ -1,0 +1,866 @@
+[
+ [
+  [
+   "Pişmemiş patatesler nereye konur?",
+   "Patates dondurucusu",
+   "Buzdolabı",
+   "Depo",
+   "Et dondurucusu"
+  ],
+  [
+   "Satışlar yoğunken 1 torba patates kaça bölünür?",
+   "4 parçaya",
+   "3 parçaya",
+   "6 parçaya",
+   "8 parçaya"
+  ],
+  [
+   "Patates kızartırken fritözün sıcaklığı kaç derecedir?",
+   "168°C/334°F",
+   "166°C/331°F",
+   "178°C/352°F",
+   "182°C/360°F"
+  ],
+  [
+   "Dolu haznede patatesler ne kadar sürede pişer?",
+   "2 dk 55 sn ± 5 sn",
+   "2 dk 45 sn ± 5 sn",
+   "3 dk ± 5 sn",
+   "3 dk 15 sn ± 5 sn"
+  ],
+  [
+   "Aynı hazneye tekrar patates koyarken sepetler arasında ne kadar beklenir?",
+   "30 sn’den fazla",
+   "10 sn’den fazla",
+   "20 sn’den fazla",
+   "Beklemek gerekmez"
+  ],
+  [
+   "[ ] için en uygun olanı seç. Bir patates düşerse almak için [ ] kullan.",
+   "Büyük maşa",
+   "Patates küreği",
+   "Ellerin",
+   "Patates torbası"
+  ],
+  [
+   "[ ] için en uygun olanı seç. Tuz serperken [ ] çizerek salla.",
+   "Üçlü kemer",
+   "McDonald’s M’si",
+   "Tek kemer",
+   "Daire"
+  ],
+  [
+   "Müşteriler patateslerinin nasıl olmasını BEKLEMEZ?",
+   "Yerken soğuk",
+   "Taze ve sıcacık",
+   "Tam kararında tuzlu",
+   "Dolu paketlerde"
+  ],
+  [
+   "[ ] için en uygun olanı seç. Yağ süzerken önlük, eldiven ve [ ] tak.",
+   "Yüz siperi",
+   "Kronometre",
+   "Siperlik",
+   "Kazak"
+  ],
+  [
+   "Hangisi yağın altı düşmanından biri DEĞİLDİR?",
+   "Besinler",
+   "Karbon birikimi",
+   "Isı",
+   "Tuz"
+  ]
+ ],
+ [
+  [
+   "Hash brown kaç derecede kızartılır?",
+   "182°C/360°F",
+   "166°C/331°F",
+   "168°C/334°F",
+   "178°C/352°F"
+  ],
+  [
+   "Hash brown ne kadar kızartılır?",
+   "2 dk 45 sn ± 5 sn",
+   "2 dk 55 sn ± 5 sn",
+   "3 dk ± 5 sn",
+   "3 dk 15 sn ± 5 sn"
+  ],
+  [
+   "Haznedeki tortunun alınmasına ne denir?",
+   "Köpük alma",
+   "Kalibrasyon",
+   "Filtreleme",
+   "Katı yağ"
+  ],
+  [
+   "Sepete en çok kaç hash brown konur?",
+   "8 hash brown",
+   "6 hash brown",
+   "9 hash brown",
+   "12 hash brown"
+  ],
+  [
+   "Hash brown yağı ne kadar süzülür?",
+   "5-10 sn",
+   "Süzmek gerekmez",
+   "3-5 sn",
+   "10-15 sn"
+  ],
+  [
+   "Hash brown neyle paketlenir?",
+   "Maşa",
+   "Patates küreği",
+   "Kevgir",
+   "Kuru silici"
+  ],
+  [
+   "Müşteri nasıl hash brown ister?",
+   "Altın sarısı",
+   "Yerken soğuk",
+   "Yağlı",
+   "Yapışkan"
+  ],
+  [
+   "Patates istasyonu neyle temizlenir?",
+   "Kuru silici",
+   "Tezgâh bezi (pembe)",
+   "Izgara bezi",
+   "M poşeti"
+  ],
+  [
+   "Hash brown ne kadar bekletilir?",
+   "10 dk",
+   "7 dk",
+   "15 dk",
+   "20 dk"
+  ],
+  [
+   "Hangisi yağın altı düşmanından biri DEĞİLDİR?",
+   "Köpük alma",
+   "Hava",
+   "Sabun",
+   "Su"
+  ]
+ ],
+ [
+  [
+   "Müşteri içeceğini dökerse yenisini nasıl veririz?",
+   "Ücretsiz",
+   "Tam fiyata",
+   "Yarı fiyata",
+   "Bir sonraki gelişte"
+  ],
+  [
+   "Nezaket ve özenle ne belirlenir?",
+   "Yiyecek fiyatları",
+   "Bozuk ekipman",
+   "Yağ birikintisi",
+   "Satış vergisi"
+  ],
+  [
+   "Salondaki tepsi kutuları ne sıklıkta değişir?",
+   "30 dk arayla",
+   "60 dk arayla",
+   "Sabah ve öğleden sonra",
+   "Günde en az bir kez"
+  ],
+  [
+   "Yerler silinirken ne kullanılır?",
+   "Islak zemin levhası",
+   "Antibakteriyel mendil",
+   "Yüz siperi",
+   "Poşet altlığı"
+  ],
+  [
+   "Sandalyeleri silen bezin rengi nedir?",
+   "Yeşil",
+   "Pembe",
+   "Beyaz",
+   "Fark etmez"
+  ],
+  [
+   "Yoğun saatte tuvaletler ne sıklıkta denetlenir?",
+   "15 dk arayla",
+   "30 dk arayla",
+   "60 dk arayla",
+   "90 dk arayla"
+  ],
+  [
+   "Çöp çıkarırken ne yapmalısın?",
+   "Sürüklememek",
+   "Yüz siperi takmak",
+   "Acemilere yaptırmak",
+   "Sert davranmak"
+  ],
+  [
+   "Tuvaletlerde ne denetlenMEZ?",
+   "Kenarlar",
+   "McDonald's ıslak mendili",
+   "Tuvalet kâğıdı",
+   "Koku"
+  ],
+  [
+   "Dış alan temizliğinde ne yapılır?",
+   "Görülen çöpü toplamak",
+   "Tuvaletleri temizlemek",
+   "Sabunu doldurmak",
+   "Sıcaklığı ayarlamak"
+  ],
+  [
+   "Yerler silinirken ne yapılır?",
+   "Mutfak ve salonu ayırmak",
+   "Sabah ve öğleni ayırmak",
+   "Dezenfektanda saklamak",
+   "Camları silmek"
+  ]
+ ],
+ [
+  [
+   "Temiz tut, mikropları öldür ve…? Gıda zehirlenmesini başka ne önler?",
+   "Gıdayı soğuk tut",
+   "Gözden uzak tut",
+   "Bildir",
+   "Hiçbir şeye dokunma"
+  ],
+  [
+   "Donmuş gıda kaç derecede saklanır?",
+   "-18°C/0°F altında",
+   "-15°C/5°F altında",
+   "-10°C/14°F altında",
+   "0°C/32°F altında"
+  ],
+  [
+   "10:1 köfte kaç dereceye ulaşmalı?",
+   "En az 69°C/156°F",
+   "En az 68°C/154°F",
+   "En az 60°C/140°F",
+   "En az 74°C/165°F"
+  ],
+  [
+   "Soğutulan gıda için doğru sıcaklık nedir?",
+   "4°C/39°F altında",
+   "5°C/41°F altında",
+   "10°C/50°F altında",
+   "6°C/43°F altında"
+  ],
+  [
+   "Çapraz bulaşmanın diğer adı nedir?",
+   "İkincil bulaşma",
+   "Gelen çiğ malzeme",
+   "Dolandırıcılık suçlaması",
+   "Ekipman ayarı"
+  ],
+  [
+   "Hangisi temel hijyen kuralı DEĞİLDİR?",
+   "Gecikince aramak",
+   "Hastalanınca aramak",
+   "Tırnakları kesmek",
+   "Uzun saçı toplamak"
+  ],
+  [
+   "Gıda yerden en az ne kadar yüksekte durur?",
+   "En az 15 cm/6 in",
+   "En az 10 cm/4 in",
+   "En az 5 cm/2 in",
+   "Alt sınır yok"
+  ],
+  [
+   "Gıda güvenliğini ne tehdit edebilir?",
+   "Sergilenen her şey",
+   "Virüsler",
+   "Metalleri karıştırmak",
+   "Kimyasalı yanlış kullanmak"
+  ],
+  [
+   "El yıkarken ne gerekli DEĞİLDİR?",
+   "Bütün kolu ovmak",
+   "Parmak aralarını ovmak",
+   "Dirseğe kadar ovmak",
+   "Tırnak altlarını ovmak"
+  ],
+  [
+   "Hangisi çapraz bulaşmayı önleMEZ?",
+   "Vardiyanı doğrulamak",
+   "El yıkamak",
+   "Antibakteriyel mendil kullanmak",
+   "Tırnakları kesmek"
+  ]
+ ],
+ [
+  [
+   "Eller saatte en az bir kez neyle temizlenir?",
+   "McDonald's el mendili",
+   "Dezenfekte kasa",
+   "McDonald's deterjanı",
+   "Süpürge ve faraş"
+  ],
+  [
+   "Sarıları eşit yaymak için sarı Hutzler spatula ne kadar döndürülür?",
+   "180°",
+   "90°",
+   "270°",
+   "360°"
+  ],
+  [
+   "Yumurta kaç derecede tam pişer?",
+   "132°C-138°C/270°F-280°F",
+   "130°C-140°C/266°F-284°F",
+   "135°C-145°C/275°F-293°F",
+   "En az 140°C/284°F"
+  ],
+  [
+   "Yumurta pişiricinin halkalarına ne kadar uzaktan sıkılır?",
+   "10 cm/4 in",
+   "5 cm/2 in",
+   "15 cm/6 in",
+   "20 cm/8 in"
+  ],
+  [
+   "Müşteri İngiliz muffininden ne bekleMEZ?",
+   "Tam kararında tuzlu",
+   "Biraz pürüzlü",
+   "Çıtır çıtır",
+   "İyi pişmiş"
+  ],
+  [
+   "UHC tepsisine en çok kaç muffin konur?",
+   "5",
+   "6",
+   "8",
+   "9"
+  ],
+  [
+   "Yağ muffinin neresine sıkılır?",
+   "Alt yüz",
+   "Üst yüz",
+   "Üst veya alt yüz",
+   "Her yeri"
+  ],
+  [
+   "Q-ing tepsisine aynı anda kaç griddle cake konur?",
+   "4 dilim",
+   "2 dilim",
+   "3 dilim",
+   "6 dilim"
+  ],
+  [
+   "Griddle cake ne kadar soğutulur?",
+   "8 dk",
+   "7 dk",
+   "10 dk",
+   "5 dk"
+  ],
+  [
+   "Muffinin hangi yüzü spatula sapına gelir?",
+   "Üst",
+   "Alt",
+   "İki yüz de olur",
+   "Orta"
+  ]
+ ],
+ [
+  [
+   "Sosis köftesinde plaka düğmesine bastıktan sonra eller neyle silinir?",
+   "Antibakteriyel mendil",
+   "Tezgâh bezi",
+   "Izgara bezi",
+   "Kâğıt havlu"
+  ],
+  [
+   "Aynı anda kaç sosis köftesi pişer?",
+   "8",
+   "6",
+   "9",
+   "12"
+  ],
+  [
+   "Sosis köftesi en çok ne kadar bekletilir?",
+   "60 dk",
+   "15 dk",
+   "20 dk",
+   "30 dk"
+  ],
+  [
+   "UHC'ye kaç sosis köftesi sığar?",
+   "4",
+   "3",
+   "6",
+   "8"
+  ],
+  [
+   "Yumurta pişiricide Kanada pastırmasının bir yüzü ne kadar pişer?",
+   "4 sn",
+   "3 sn",
+   "5 sn",
+   "6 sn"
+  ],
+  [
+   "Bir seferde kaç dilim Kanada pastırması pişer?",
+   "6 dilim",
+   "4 dilim",
+   "8 dilim",
+   "9 dilim"
+  ],
+  [
+   "Kanada pastırması en çok ne kadar bekletilir?",
+   "30 dk",
+   "20 dk",
+   "15 dk",
+   "60 dk"
+  ],
+  [
+   "Çiğ stokta hangi kural geçerlidir?",
+   "24/2",
+   "2/24",
+   "Paket",
+   "Temizlik"
+  ],
+  [
+   "UHC'de sosis köftesi bölmesi kaç derecedir?",
+   "79°C/174°F",
+   "85°C/200°F",
+   "93°C/216°F",
+   "60°C/150°F"
+  ],
+  [
+   "Spatula ve kazıyıcı günde kaç kez denetlenir?",
+   "Beş kez",
+   "İki kez",
+   "Üç kez",
+   "Dört kez"
+  ]
+ ],
+ [
+  [
+   "Müşteri 10:1 köfteden ne bekleMEZ?",
+   "Rengi biraz eşitsiz",
+   "Sımsıcak",
+   "Sulu",
+   "İyi pişmiş (köfte)"
+  ],
+  [
+   "10:1 köftenin iç sıcaklığı kaç olmalı?",
+   "En az 69°C/156°F",
+   "En az 60°C/140°F",
+   "-18°C/0°F – -23°C/-9°F",
+   "En az 79°C/174°F"
+  ],
+  [
+   "Çiğ malzeme stoku neyle izlenir?",
+   "UHC stok tablosu",
+   "KVS ekranı",
+   "PMC takvimi",
+   "Ekip notları"
+  ],
+  [
+   "Teriyaki köfte pişmeden önce kaç derecede saklanır?",
+   "-18°C/0°F – -23°C/-9°F",
+   "1°C/34°F – 4°C/39°F",
+   "-10°C/14°F – -20°C/-4°F",
+   "69°C/156°F"
+  ],
+  [
+   "UHC tepsisi ve ızgara aletleri ne sıklıkta yıkanıp sterilize edilir?",
+   "4 sa arayla",
+   "1 sa arayla",
+   "2 sa arayla",
+   "6 sa arayla"
+  ],
+  [
+   "Aynı anda kaç 10:1 köfte pişer?",
+   "8 köfte",
+   "9 köfte",
+   "6 köfte",
+   "12 köfte"
+  ],
+  [
+   "10:1 köfteler kaç saniye içinde alınmalı?",
+   "18 sn",
+   "22 sn",
+   "25 sn",
+   "28 sn"
+  ],
+  [
+   "4:1 köftede plaka düğmesinden sonra eller neyle silinir?",
+   "Antibakteriyel mendil",
+   "Kâğıt havlu",
+   "Kuru silici",
+   "Önlüğün"
+  ],
+  [
+   "Teriyaki köfte UHC'de kaç derecede tutulur?",
+   "85°C/185°F",
+   "79°C/174°F",
+   "93°C/199°F",
+   "En az 69°C/156°F"
+  ],
+  [
+   "Aynı anda kaç 4:1 köfte pişer?",
+   "6 köfte",
+   "8 köfte",
+   "9 köfte",
+   "4 köfte"
+  ]
+ ],
+ [
+  [
+   "KVS siparişlerine kim yanıt verir?",
+   "Başlatıcı",
+   "Montaj",
+   "Stok görevlisi",
+   "Yönetici"
+  ],
+  [
+   "Özel sipariş neyle kapatılır?",
+   "Izgara etiketi",
+   "Temperleme etiketi",
+   "Gün etiketi",
+   "Fiş"
+  ],
+  [
+   "UHC stoku azalınca montaj kime haber verir?",
+   "Stok görevlilerine",
+   "Yıldızlara",
+   "Bulaşıkçıya",
+   "Teslimat ekibine"
+  ],
+  [
+   "Tartar sosun açıldıktan sonraki ömrü ne kadar?",
+   "2 iş günü",
+   "2 saat",
+   "Bir günden az",
+   "3 iş günü"
+  ],
+  [
+   "Sos temperlemede hangisi yanlıştır?",
+   "Buzdolabında tutmak",
+   "Oda sıcaklığında tutmak",
+   "Gün etiketi kullanmak",
+   "İyi havalandırmak"
+  ],
+  [
+   "Sosis köftesi UHC'de ne kadar kalır?",
+   "60 dk",
+   "15 dk",
+   "20 dk",
+   "30 dk"
+  ],
+  [
+   "Balık UHC'de ne kadar kalır?",
+   "30 dk",
+   "60 dk",
+   "15 dk",
+   "20 dk"
+  ],
+  [
+   "Yumurta hangi spatulayla çırpılır?",
+   "Sarı Hutzler spatula",
+   "Gri Hutzler spatula",
+   "Yumurta maşası",
+   "Kazıyıcı"
+  ],
+  [
+   "Bekleme süresi geçen çiğ malzeme ne yapılır?",
+   "Hemen atılır",
+   "Yine de kullanılır",
+   "Yalnız sonraki siparişte",
+   "Oda sıcaklığında tutulur"
+  ],
+  [
+   "Yumurta için UHC kaç dereceye ayarlanır?",
+   "79°C/174°F",
+   "85°C/185°F",
+   "93°C/199°F",
+   "Oda sıcaklığı"
+  ]
+ ],
+ [
+  [
+   "Bir sipariş ne kadar sürede hazırlanır?",
+   "35 sn - 50 sn",
+   "En çok 60 sn",
+   "En az 50 sn",
+   "60 sn - 90 sn"
+  ],
+  [
+   "Bir kişi kaç ürün hazırlayabilir?",
+   "En çok 2",
+   "En çok 3",
+   "En çok 4",
+   "Yalnız 1"
+  ],
+  [
+   "Müşteri nasıl sandviç isteMEZ?",
+   "Kuru",
+   "Sıcak",
+   "Güvenli",
+   "Taze"
+  ],
+  [
+   "Sandviç yaparken ne önemli DEĞİLDİR?",
+   "Kaba kuvvet",
+   "Hız",
+   "Güzel görünüm",
+   "Nezaket"
+  ],
+  [
+   "Ekmekler kızartıcıya konunca başlatıcı ne yapar?",
+   "Kâğıt ve kutu hazırlar",
+   "Bir ekmek daha koyar",
+   "Temizlik yapar",
+   "Bump tuşuna basar"
+  ],
+  [
+   "Hazırlık masası hep nasıl olmalı?",
+   "Hijyenik",
+   "Dayanıklı",
+   "Sağlıklı",
+   "Güçlü"
+  ],
+  [
+   "Her pozisyonda ne önemlidir?",
+   "Sormadan ayrılmamak",
+   "İstediğin zaman gitmek",
+   "Nezaket isteğe bağlı",
+   "Yalnız hız önemli"
+  ],
+  [
+   "Stoku saklayan makine hangisidir?",
+   "UHC",
+   "Stok görevlisi",
+   "KVS",
+   "POS"
+  ],
+  [
+   "Hazırlık masasında marulun ömrü ne kadar?",
+   "2 sa",
+   "30 dk",
+   "60 dk",
+   "90 dk"
+  ],
+  [
+   "10:1 köfte UHC'de ne kadar kalır?",
+   "15 dk",
+   "20 dk",
+   "25 dk",
+   "10 dk"
+  ]
+ ],
+ [
+  [
+   "Tavuk kaç derecede kızartılır?",
+   "182°C/360°F",
+   "177°C/351°F",
+   "218°C/424°F",
+   "168°C/334°F"
+  ],
+  [
+   "Premier tavuk ne kadar sürede pişer?",
+   "3 dk 30 sn ± 5 sn",
+   "3 dk 35 sn ± 5 sn",
+   "2 dk 55 sn ± 5 sn",
+   "5 dk 55 sn ± 7 sn"
+  ],
+  [
+   "Sepete kaç donmuş tavuk sığar?",
+   "6 köfte",
+   "8 köfte",
+   "9 köfte",
+   "12 köfte"
+  ],
+  [
+   "Dolu poşete en çok kaç porsiyon McNuggets girer?",
+   "Bir porsiyon",
+   "Yarım porsiyon",
+   "İki porsiyon",
+   "Kural yok"
+  ],
+  [
+   "McNuggets UHC'de ne kadar kalır?",
+   "20 dk",
+   "15 dk",
+   "30 dk",
+   "60 dk"
+  ],
+  [
+   "Karides UHC'de kaç derecede tutulur?",
+   "93°C/199°F",
+   "79°C/174°F",
+   "85°C/185°F",
+   "69°C/156°F"
+  ],
+  [
+   "Elmalı turta en çok ne kadar bekletilir?",
+   "90 dk",
+   "60 dk",
+   "30 dk",
+   "120 dk"
+  ],
+  [
+   "Elmalı turta ne kadar soğutulur?",
+   "20 dk",
+   "30 dk",
+   "90 dk",
+   "8 dk"
+  ],
+  [
+   "Balık sepete konduktan sonra ne yapılır?",
+   "Tel kapak konur",
+   "Sepet sallanır",
+   "Malzeme doldurulur",
+   "Önlük çıkarılır"
+  ],
+  [
+   "1/3 tepsiye kaç porsiyon balık sığar?",
+   "7 porsiyon",
+   "8 porsiyon",
+   "9 porsiyon",
+   "12 porsiyon"
+  ]
+ ],
+ [
+  [
+   "Tezgâhta selamdan teslime kadar süre ne olmalı?",
+   "En çok 90 sn",
+   "En çok 120 sn",
+   "En çok 3 dk",
+   "En çok 3 dk 30 sn"
+  ],
+  [
+   "Fiyatı söyledikten sonra teslim ne kadar sürmeli?",
+   "En çok 60 sn",
+   "En çok 90 sn",
+   "En çok 120 sn",
+   "En çok 3 dk"
+  ],
+  [
+   "Hizmette önce ne yapılır?",
+   "Selamlamak",
+   "Sipariş almak",
+   "Siparişi hazırlamak",
+   "Ödeme almak"
+  ],
+  [
+   "Siparişi alıp fiyatı söylemek ne kadar sürmeli?",
+   "20 sn - 25 sn",
+   "En çok 60 sn",
+   "En çok 30 sn",
+   "En çok 45 sn"
+  ],
+  [
+   "Gazlı içecekte buz nereye kadar konur?",
+   "1. çizgiye kadar",
+   "2. çizgiye kadar",
+   "3. çizgiye kadar",
+   "İstediğin yere kadar"
+  ],
+  [
+   "“Ödeme alma” altı tezgâh adımının kaçıncısıdır?",
+   "3. adım",
+   "4. adım",
+   "2. adım",
+   "5. adım"
+  ],
+  [
+   "Hizmette ne yapMAMALISIN?",
+   "Çok hızlı konuşmak",
+   "Gülümseyerek selamlamak",
+   "Güler yüzlü olmak",
+   "Göz teması kurmak"
+  ],
+  [
+   "“Siparişi hazırlama” altı tezgâh adımının kaçıncısıdır?",
+   "4. adım",
+   "3. adım",
+   "2. adım",
+   "5. adım"
+  ],
+  [
+   "Müşteri soğuk tatlıdan ne bekleMEZ?",
+   "Çok sıcak",
+   "Güvenli",
+   "Kremamsı ve erimemiş",
+   "Güzel görünümlü"
+  ],
+  [
+   "Paket patates poşete nasıl konur?",
+   "Dik",
+   "Yan",
+   "Sıkıştırılarak",
+   "Zorla"
+  ]
+ ],
+ [
+  [
+   "Araç geldikten sonra teslim ne kadar sürmeli?",
+   "En çok 3 dk 30 sn",
+   "En çok 7 dk",
+   "En çok 5 dk 30 sn",
+   "En çok 10 dk"
+  ],
+  [
+   "Araçla gelen müşteri ne kadar sürede selamlanır?",
+   "En çok 10 sn",
+   "En çok 15 sn",
+   "En çok 20 sn",
+   "En çok 30 sn"
+  ],
+  [
+   "Sipariş alırken ne önemlidir?",
+   "Söz kesmemek",
+   "Dinlememek",
+   "Çok tekrar etmek",
+   "Herhangi bir ton"
+  ],
+  [
+   "Sandviçin HLZ'den alınıp sunulması ne kadar sürer?",
+   "12 sn - 16 sn",
+   "25 sn - 30 sn",
+   "60 sn altında",
+   "90 sn altında"
+  ],
+  [
+   "Sipariş anında patates en çok ne kadar beklemiş olabilir?",
+   "En çok 7 dk",
+   "En çok 10 dk",
+   "En çok 15 dk",
+   "En çok 20 dk"
+  ],
+  [
+   "Üç veya daha çok paket içecekte ne kullanılır?",
+   "Kâğıt bardak taşıyıcı",
+   "Tepsi kâğıdı",
+   "Antibakteriyel mendil",
+   "Poşet altlığı"
+  ],
+  [
+   "Kasa gişesinde ödeme ne kadar sürer?",
+   "10 sn - 15 sn",
+   "25 sn - 30 sn",
+   "15 sn - 30 sn",
+   "En az 45 sn"
+  ],
+  [
+   "Bardağa buz neyle konur?",
+   "Buz küreği",
+   "Ellerin",
+   "Maşa",
+   "Bardağın kendisi"
+  ],
+  [
+   "Bardak nemden yumuşarsa ne yaparsın?",
+   "Servis etme",
+   "Paket olarak sat",
+   "Başka bardak kullan",
+   "Buzu değiştir"
+  ],
+  [
+   "İade edilen ürün ne yapılır?",
+   "Atılır, yeniden satılmaz",
+   "Yeniden satılır",
+   "İade kabul edilmez",
+   "UHC'ye konur"
+  ]
+ ]
+]

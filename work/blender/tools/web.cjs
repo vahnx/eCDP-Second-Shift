@@ -1,0 +1,7 @@
+// Runs the exported test in Edge at normal speed and with the processor slowed 4 and 6 times. node tools/web.cjs [1|4|6]
+const pw=require('playwright-core'),http=require('http'),fs=require('fs'),path=require('path'),root=path.join(__dirname,'../stage/web'),slow=+(process.argv[2]||1)
+const type={'.html':'text/html','.js':'text/javascript','.wasm':'application/wasm','.png':'image/png'}
+const s=http.createServer((q,r)=>{const f=path.join(root,q.url==='/'?'index.html':path.basename(q.url.split('?')[0]));fs.readFile(f,(e,d)=>{r.writeHead(e?404:200,{'content-type':type[path.extname(f)]||'application/octet-stream'});r.end(d)})}).listen(0,'127.0.0.1',async()=>{
+ const b=await pw.chromium.launch({channel:'msedge',args:['--mute-audio','--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist']}),p=await b.newPage({viewport:{width:512,height:768}})
+ p.on('console',m=>{const t=m.text();if(/SPEED|rror/.test(t))console.log(slow+'x slower:',t.slice(0,200));if(/SPEED renderer/.test(t))p.screenshot({path:path.join(__dirname,'../out/web_'+slow+'.png')}).then(()=>b.close()).then(()=>process.exit(0))})
+ await p.goto('http://127.0.0.1:'+s.address().port+'/');console.log(await p.evaluate(()=>{const g=document.createElement('canvas').getContext('webgl2'),x=g.getExtension('WEBGL_debug_renderer_info');return g.getParameter(x.UNMASKED_RENDERER_WEBGL)}));const c=await p.context().newCDPSession(p);await c.send('Emulation.setCPUThrottlingRate',{rate:slow});setTimeout(()=>{console.log('timeout');process.exit(1)},75000)})

@@ -1,6 +1,6 @@
 extends RefCounted
 # Lot & Lobby, fourth Self Study activity: find the 18 places to clean in three connected areas.
-# Same interface as hash.gd and egg.gd. Also holds the SOC Guide chapter opened by the pink book.
+# Same interface as hash.gd and egg.gd.
 # Measured on the supplied game: the score starts at 100. Five idle seconds or a tap on nothing shows a hint,
 # and the next place tapped then costs 3, even one that is already clean. Finished areas cost nothing.
 # Opening the SOC Guide ends the training without a score.
@@ -40,34 +40,6 @@ const areas = {
 		{"hit":[Rect2(170,662,150,36)],"say":Vector2(142,158),"text":"Ledges\n\nMop the ledges\nregularly."},
 		{"hit":[Rect2(110,698,250,70)],"mid":Vector2(166,706),"say":Vector2(84,178),"text":"Car Park\n\nSweep up dirt\nwith a broom."}]
 }
-# SOC Guide, chapter 1: heading, text, then the pink Advice pages.
-const CHAPTER = "①Cleaning Store"
-const book = [
-	["Courtesy to Customers","■Try your best to find what\nthe customer needs.",[
-		"■If a customer forgets their\nnapkin, bring them one.\n■Hold the door open for the\ncustomers.",
-		"■Spilled drinks are replaced for\nfree.\n■If a customer is unsatisfied,\nreplace the order and apologise.\n■If a customer has a lot of food,\nhelp them carry it."]],
-	["Courtesy to Customers","■The prices of the food are\ncreated with consideration\nfor the customer.",[]],
-	["Cleaning the Store","■For details on the\ncleaning tools,\nrefer to the \"C&S\nGuide\".",[]],
-	["Cleaning the Store","■Check the trash can in the\ntray bin and compress or\nempty it if needed.",[
-		"■The tray bin is checked every\n30m. Check it every 15m during\npeak time.\n■Wipe off any spilled food or\ndrink off of the top and the\ndoor of the tray bin.",
-		"■Clean up food and drink spills\non the tray bin.\n■Compress the trash in the tray\nbin when necessary.\n■Replace the pack liner before\nit overflows.",
-		"■Make sure the pack liner is\ninvisible from the tray bin.\n■Change the tray bins every\nday and wipe with clean,\nsterile washcloths."]],
-	["Cleaning the Store","■When you mop the floor, put\nthe wet floor sign out to let\ncustomers know to be careful.",[
-		"■Sweep before mopping. Don't\nleave any corners unchecked\nor anything unswept.\n■Clean partially during peak time\nand stay 1.5m/5ft away from the\ncustomers while doing so.",
-		"■Fill a clean mop bucket with\nthe McDonald's floor cleaner\nand hot water.\n■Mop the floors 15m before\npeak time to allow the floors\nto dry first.",
-		"■Mop each section. Clean each\n3m x 3m/10ft x 10ft section\nin a figure-eight pattern.\n■Place the \"wet-floor\" signs\naround mopped areas until\nthey are fully dry.",
-		"■Use separate mops for the\nlobby and the kitchen. This\nprevents grease from the\ngrilling area from getting\ninto the lobby."]],
-	["Cleaning the Store","■Stock up the napkins and the\nashtrays.",[
-		"■Stock the ashtrays.\n■Refill the napkin dispenser.",
-		"■Return newspapers left in the\nseating area to where they\nbelong. Make sure it is up-to-\ndate."]],
-	["Cleaning the Store","■Clean up the seats.",[
-		"■Clear all trays and remove any\ntrash from the tables.\n■Return used trays to the counter\nand wipe with the (pink) counter\ncloth. Wash, rinse and sanitise\nin the sink once a day.",
-		"■Use a clean, pink counter cloth\nto wipe the tables and the trays\nof the high chairs.\n■Remove dust and grease from\nphotos, dividers and other\nupholstery.",
-		"■Use a clean, green counter\ncloth to wipe the seats of\nthe upholstery and chairs.\n■Always use a clean counter\ncloth. Get a new one if you\nneed to.",
-		"■If there is a smoking area,\nclean up any ashes around it.\nMake sure that there is water\ninside too."]],
-	["Cleaning Windows & Doors","■For details on\ncleaning the doors\nand windows, refer\nto the \"C&S Guide\".",[]]
-]
-
 var g
 var area = "lobby"
 var done = {}
@@ -77,8 +49,6 @@ var clock = 0.0
 var quiet = 0.0
 var hinted = false
 var leaving = -1.0 # FINISH! before the SOC Guide opens
-var leaf = 0
-var tip = -1
 
 func _init(game):
 	g = game
@@ -128,11 +98,13 @@ func release(p):
 	if spot>=0 or leaving>=0 or p.y<384:
 		return
 	if BOOK.has_point(p):
-		g.sound.play(0,1,0)
+		g.bell(g.noises.FINISH)
 		leaving = 0.0
 	elif area=="lobby" and WC.has_point(p):
+		g.sound.play(0,1,2)
 		enter("wc")
 	elif EXIT.has_point(p):
+		g.sound.play(0,1,2)
 		enter("out" if area=="lobby" else "lobby")
 	else:
 		var i = find(p)
@@ -143,17 +115,19 @@ func release(p):
 			spot = i
 			clock = 0.0
 			calm()
-			g.sound.play(0,1,0)
+			g.sound.play(0,1,8)
 		elif i<0 and not complete(area):
+			g.sound.play(0,1,3)
 			hinted = true
 
 func process(dt):
 	if leaving>=0:
 		leaving += dt
 		if leaving>=3:
-			leaf = 0
-			tip = -1
+			# The book opens on what this room is about, and closes to START.
+			g.page = g.reviews.lot.size()-1
 			g.go("guide")
+			g.soc.open(1,{"lobby":1,"wc":2,"out":3}[area],"review")
 	elif spot>=0:
 		clock += dt
 		if clock>=READ_TIME:
@@ -223,64 +197,3 @@ func draw():
 func icon(key,word,at):
 	g.draw_texture(g.picture(key),at)
 	g.text_line(word,at.y+60,17,Color("5b5b5b"),at.x+2,62)
-
-# --- SOC Guide ---------------------------------------------------------------------------------------------
-
-func turn(by):
-	if tip>=0:
-		tip = clampi(tip+by,0,book[leaf][2].size()-1)
-	else:
-		leaf = clampi(leaf+by,0,book.size()-1)
-	g.sound.play(0,1,0)
-
-func guide_back():
-	if tip>=0:
-		tip = -1
-	else:
-		g.page = g.reviews.lot.size()-1
-		g.go("review")
-
-func guide_release(p):
-	if p.x<76 and p.y>687:
-		guide_back()
-	elif Rect2(32,402,200,200).has_point(p):
-		turn(-1)
-	elif Rect2(276,402,200,200).has_point(p):
-		turn(1)
-	elif tip<0 and book[leaf][2].size()>0 and Rect2(404,656,108,112).has_point(p):
-		tip = 0
-		g.sound.play(0,1,0)
-	g.queue_redraw()
-
-func guide_draw():
-	var now = book[leaf]
-	var tips = now[2].size()
-	var photo = tip<0 and leaf in [2,7]
-	g.draw_texture(g.picture("l_tip" if tip>=0 else ("l_pagepic" if photo else "l_page")),Vector2.ZERO)
-	g.text_line(CHAPTER,48,24,Color("fb92c3"),62,392,g.pixel)
-	if tip>=0:
-		g.block(now[2][tip],38,120,24,440,40)
-		for i in tips:
-			var at = Vector2(482-20*(tips-i),88)
-			g.draw_circle(at,8,Color("51413c"))
-			g.draw_circle(at,6,g.pink if i==tip else Color.WHITE)
-	else:
-		g.block(now[0],38,120,24,430,40,1)
-		g.block(now[1],38,160,24,244 if photo else 440,40,5)
-		if tips>0:
-			g.draw_texture(g.picture("l_mark"),Vector2.ZERO)
-			g.part("l_advice",0,0,102,108,Vector2(410,660))
-			g.draw_rect(Rect2(422,674,78,19),Color("fbbae3"))
-			g.text_line("Advice",690,18,Color("cb0061"),418,86)
-	if leaf==book.size()-1:
-		g.text_line("- END -",350,22,Color.BLACK,30,130,g.pixel)
-	g.text_line(g.filled("page.%02d/%02d",[leaf+1,book.size()]),358,22,Color("cb0061"),330,140,g.pixel)
-	var first = (tip if tip>=0 else leaf)==0
-	var last = (tip if tip>=0 else leaf)==(tips if tip>=0 else book.size())-1
-	if first:
-		g.draw_texture(g.picture("l_noprev"),Vector2(28,398))
-	if last:
-		g.draw_texture(g.picture("l_nonext"),Vector2(272,398))
-	g.text_line("Prev Page",455,30,Color("5b5b5b") if first else g.pink,36,190)
-	g.text_line("Next Page",455,30,Color("5b5b5b") if last else g.pink,280,190)
-	g.text_line("Back",757,18,Color("717171"),8,60)

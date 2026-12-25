@@ -19327,5 +19327,49 @@
 "gap": 1.15,
 "lines": 1
 }
+],
+"start_word": [
+{
+"word": "start",
+"box": [
+10,
+8,
+290,
+72
+],
+"size": 58,
+"fill": "fb51a2",
+"font": "round",
+"align": "c",
+"valign": "c",
+"least": 24,
+"stroke": 9,
+"edge": "6969a2",
+"gap": 1.15,
+"lines": 1,
+"led": true
+}
+],
+"stop_word": [
+{
+"word": "finish",
+"box": [
+10,
+8,
+290,
+72
+],
+"size": 58,
+"fill": "fb51a2",
+"font": "round",
+"align": "c",
+"valign": "c",
+"least": 24,
+"stroke": 9,
+"edge": "6969a2",
+"gap": 1.15,
+"lines": 1,
+"led": true
+}
 ]
 }

@@ -1,0 +1,246 @@
+250 Lavez-vous les mains au moins une fois par heure.
+251 Du blanc d'œuf cru sur la coquille peut être contaminé et causer une intoxication. Suivez bien les procédures.
+252 Mettez des lingettes antibactériennes au poste et changez-les au moins une fois par heure, ou dès qu'elles sont sèches ou sales.
+253 Cuiseur à œufs : 132-138 °C
+254 Un mauvais réglage donne des aliments trop ou pas assez cuits.|La température de chaque appareil est donc très importante.
+255 Cuiseur à œufs\Standard : 2 min\Prolongé : 2 min 30 s
+256 Pour régler le temps, consultez la fiche de sécurité et partez du temps de la veille.
+257 Consultez votre manager avant de changer un temps. C'est lui qui contrôle les températures de cuisson et ajuste.
+258 Le tableau UHC indique la quantité à préparer.
+259 Vérifiez-y les niveaux d'ingrédients. Ils suivent les ventes du restaurant.
+260 Il indique les ingrédients à préparer selon l'affluence (faible, normale, pointe).
+261 Sans suivre le tableau UHC, on a trop ou pas assez de produits, et le restaurant y perd.
+262 Évitez la contamination croisée.
+263 Jetez la coquille aussitôt l'œuf cassé, dans le bac à côté du cuiseur. Ne la remettez jamais dans le plateau.
+264 L'œuf cru resté sur la coquille peut contaminer les œufs entiers.
+265 La spatule Hutzler jaune ne sert qu'aux œufs crus. Elle a son propre bac carré.
+266 Percez les jaunes avec la spatule Hutzler jaune.|Prenez la pelle à œufs pour le bacon canadien et pour retirer les œufs.
+267 Reposez la spatule dans son bac carré et nettoyez-la toutes les quatre heures.
+268 Contre la contamination, pressez le bout de la spatule sur la plaque chaude pour la stériliser.
+269 Gardez les œufs à au moins 60 °C à cœur.
+270 Au-dessus de 60 °C, les bactéries nocives ne se développent pas.
+271 Bien cuits|Bonne forme|Chauds et moelleux
+272 132-138 °C|Standard : 2 min|Prolongé : 2 min 30 s
+273 Les œufs doivent être à température ambiante.|Mettez de l'eau tiède dans le pot à œufs.
+274 Huilez le cuiseur à œufs au spray.
+275 2 ou 3 pressions par anneau, à 10 cm de hauteur.
+276 Cassez les œufs un par un au centre des anneaux.
+277 Fêlez l'œuf sur une surface plane et ouvrez-le au centre de l'anneau.|Jetez la coquille dans le bac à côté, sans laisser d'éclats dans l'œuf.
+278 Retirez les éclats de coquille avec la pince stérilisée.|Jetez tout œuf de couleur ou d'aspect anormal.
+279 Essuyez-vous les mains avec une lingette antibactérienne pour éviter la contamination.
+280 Tournez le jaune avec la spatule Hutzler jaune, comme indiqué.
+281 N'utilisez que la spatule Hutzler jaune pour les œufs crus, afin d'éviter la contamination.
+282 Posez le bout de la spatule sur chaque jaune et tournez de 180° pour l'étaler.
+283 Couvrez les anneaux, versez l'eau tiède dans l'entonnoir et lancez la minuterie.
+284 Si l'eau est trop froide, il n'y a pas assez de vapeur et les œufs cuisent mal.
+286 Préparez un plateau UHC avec un papier propre.
+287 Utilisez toujours des plateaux et papiers propres.|Le papier garde la chaleur et évite la contamination.
+288 Retirez les œufs du cuiseur.
+289 À la deuxième sonnerie, ouvrez aussitôt le couvercle puis les anneaux, dans l'ordre.
+290 Retirez-les avec la pelle à œufs et posez-les sur le plateau UHC.|Jusqu'à 18 œufs par plateau (3 colonnes, 6 rangées).
+291 Le jaune doit être gélifié et ne pas couler.|L'œuf reste moelleux, mais sans partie liquide.
+292 Les bords doivent être intacts et l'œuf ne doit pas trembler.
+294 Mettez le plateau dans l'UHC et lancez la minuterie.
+295 Rangez le plateau à sa place dans l'UHC et lancez la minuterie.|Temps de maintien : 20 min.|Température de l'UHC : 79 °C.
+296 Nettoyez et rangez le cuiseur à œufs.
+297 Nettoyez matériel à œufs, plateaux UHC et ustensiles au moins toutes les quatre heures.
+298 Surface un peu inégale|Croustillants|Bien toastés
+299 Temps pour 5 muffins\(vérifiez à l'œil)|HEMT-12 : 50-55 s|MT12 : 85-90 s
+300 Séparez les moitiés du muffin.
+301 Tenez le muffin à deux mains et écartez doucement les moitiés avec les pouces.|Ne tordez pas, il se déchirerait.
+302 Rangez-les sur la grande spatule.
+303 Face coupée vers le haut : chapeau côté manche, talon devant.
+304 Glissez la grande spatule dans le toaster.
+305 Glissez la spatule chargée dans le toaster, puis tirez le levier pour la retirer.|Rangez les spatules sous le toaster.
+307 Sortez les muffins du toaster.
+308 Quand le toaster sonne, tirez le levier pour l'arrêter.
+309 Glissez la spatule dans le toaster pour sortir les muffins.|Vérifiez que toutes les moitiés sont là.
+310 Vaporisez l'huile de cuisson sur les muffins.
+311 Trois pressions sur la face toastée du chapeau donnent un goût de beurre.
+312 Rangez les muffins sur le plateau UHC.
+313 Passez de la spatule au plateau, talon face toastée vers le haut.
+314 Posez ensuite le chapeau sur le talon, face toastée vers le bas, bords alignés.|Maximum 5 par plateau UHC (1 colonne, 5 rangées).
+316 Mettez-les dans l'UHC et lancez la minuterie.
+317 Rangez le plateau à sa place dans l'UHC et lancez la minuterie.|Temps de maintien maximal : 20 min.|Température de l'UHC : 79 °C.
+318 Jetez les muffins restants après ce temps ou à la fin du petit-déjeuner.
+319 Surface un peu inégale|Élastique dehors, tendre dedans.
+320 Lancez le pré-Q-ing des griddle cakes encore surgelés.
+321 Après le Q-ing, laissez refroidir 8 min avant d'assembler le McGriddle.|Le grand bac de Q-ing contient au plus 3 portions (6 pièces).
+322 Refaites un pré-Q-ing pendant le petit-déjeuner au besoin.|Pour la qualité, ne dépassez pas une fournée complète.
+323 Sortez du congélateur le nombre de cakes voulu.
+324 À la fin du petit-déjeuner, remettez les sacs dans la chambre froide. Utilisez-les en premier le lendemain.
+325 Mettez un papier dans le grand bac de Q-ing et alignez les griddle cakes.
+326 Posez-les un par un, logo M en dessous, puis couvrez.|Le papier sert tout le petit-déjeuner ; changez-le s'il se déchire.
+327 Mettez le grand bac dans le four Q-ing.
+328 À la sonnerie, ouvrez la porte et sortez les griddle cakes du bac avec la pince.
+329 Sortez-les avec soin pour que le papier ne colle pas aux griddle cakes.
+330 Changez le papier s'il se déchire.
+331 Posez-les dans le bac de décongélation ou le plateau en aluminium.|Utilisez la pince et ne les couvrez pas.
+332 Ce bac ou plateau ne sert qu'aux griddle cakes. Nettoyez-le avant chaque usage.
+333 Bac de décongélation : 20 portions (40 pièces), 2 colonnes, 20 rangées|Plateau en aluminium : 18 portions (36 pièces), 2 colonnes, 18 rangées
+334 Ces bacs et plateaux peuvent être chauds.
+335 Pliez le papier UHC en deux, notez-y le temps de maintien et posez-le sur le bac.
+336 En haut, notez l'heure 8 min après le dernier griddle cake posé. En bas, notez cette heure plus trois heures.
+337 Pas de crayon dans cette zone, pour éviter la contamination. Prenez un stylo à bille.
+338 L'heure notée, laissez refroidir en haut du bunker ou sous l'UHC.
+339 Une fois refroidis, posez-les avec la pince dans un bac carré à grille, sans couvrir.
+340 Bac 1/2 : 24 portions maximum (48 pièces), 6 colonnes, 8 rangées|Bac 1/3 : 12 portions maximum (24 pièces), 6 colonnes, 4 rangées
+341 Le papier avec l'heure suit les cakes dans le bac carré.
+342 Si ce papier se déchire, faites-en un nouveau.
+343 Ne prenez pas les cakes directement dans le bac de décongélation ou le plateau.|Suivez l'heure notée dessus.
+344 Bien chaud|Juteux|Bien cuit
+345 Les steaks de porc surgelés sont crus et peuvent porter des bactéries.
+346 Contre la contamination, suivez bien les règles de sécurité.
+347 Mettez des lingettes antibactériennes au congélateur du gril et changez-les au moins une fois par heure, ou dès qu'elles sont sèches ou sales.
+348 Plateau supérieur : 218 °C|Gril : 177 °C
+349 Un mauvais réglage donne des steaks trop ou pas assez cuits.|La température du gril est donc très importante.
+350 Steak de porc : 82 s
+351 Les réglages se font sur le panneau avant du gril.
+352 Le gril à écart automatique règle seul sa hauteur selon le produit choisi.
+353 Plateau supérieur : 218 °C|Gril : 177 °C|Temps : environ 82 s\(steaks de porc)
+354 Préparez les lingettes.|Demandez les règles d'hygiène au manager.
+355 Ouvrez le plateau et sortez les steaks du congélateur du gril.
+356 Posez les steaks d'avant en arrière et de gauche à droite.
+357 Fermez le plateau et essuyez-vous les mains avec une lingette.
+358 Retirez 4 steaks, d'avant en arrière et de gauche à droite, vers le plateau UHC.
+359 Temps de retrait maximal : 18 s.|Maximum 24 steaks par plateau UHC (4 colonnes, 6 rangées).
+360 Glissez la spatule sous le steak et retenez-le avec la spatule Hutzler grise.|Retirez-les un par un et empilez-en quatre.
+361 Avec une lame mal affûtée, les steaks se cassent, puis sèchent pendant le maintien.
+362 Inclinez la spatule pour égoutter le jus. Pressez avec la spatule Hutzler grise, puis posez sur un plateau UHC avec papier.
+363 Ne mélangez pas anciens et nouveaux steaks sur un plateau.
+364 Mettez-les dans l'UHC et lancez la minuterie.
+365 Rangez le plateau à sa place dans l'UHC et lancez la minuterie.|Temps de maintien maximal : 60 min.|Température de l'UHC : 79 °C.
+366 Quand l'UHC sonne et affiche « 00 », jetez les steaks. Ne relancez pas la minuterie. La qualité en dépend.
+367 Gardez les steaks à au moins 60 °C.
+368 Nettoyez le gril, appuyez sur veille, puis essuyez-vous les mains avec une lingette.
+369 Contre la contamination, essuyez-vous les mains après avoir appuyé sur veille.
+370 =356
+373 Cuiseur à œufs : 135 °C (4 s)|Gril : 177 °C (3 s)
+374 Utilisez toujours des plateaux et papiers propres.
+375 Sortez le bacon canadien du réfrigérateur.
+376 Ne sortez que ce que vous utiliserez en 30 minutes.
+377 Posez le bacon sur la zone froide du cuiseur à œufs ou du gril.
+378 Posez-le à 5-10 cm du bord avant.|Six tranches au maximum.
+379 Retournez le bacon canadien.
+380 Une fois les six tranches posées, retournez-les.|Après 3-4 s, retournez-les dans le même ordre avec la pelle à œufs ou la spatule à viande.
+381 Retirez le bacon canadien par trois.
+382 Retirez-le après avoir retourné les six tranches.|Avec la pelle à œufs ou la spatule à viande, suivez l'ordre de pose.
+383 Posez une tranche sur sa voisine, jusqu'à trois.|Placez-les sur un plateau UHC avec papier.
+385 =364
+386 Rangez le plateau à sa place dans l'UHC et lancez la minuterie.|Temps de maintien maximal : 30 min.|Température de l'UHC : 79 °C.
+387 Quand l'UHC sonne et affiche « 00 », jetez le bacon. Ne relancez pas la minuterie. La qualité en dépend.
+388 Le gril est brûlant. Prudence.|En cas de brûlure, passez aussitôt sous l'eau froide.
+389 Portez des gants pour éviter les brûlures.
+390 Pour le nettoyage final, portez des gants et prenez le nettoyant McDonald's haute température.
+391 Nettoyez le gril après chaque lot.
+392 -1. Raclez le gril d'avant en arrière.\2. Passez la raclette de haut en bas sur la feuille du plateau.
+393 -3. Avec la raclette, poussez l'huile de l'arrière du gril vers le bac à graisse.\4. Essuyez les bords de la feuille et du plateau au moins toutes les 15 min.
+394 -5. Essuyez les outils avec un chiffon humide et rangez-les.\6. Appuyez sur veille pour fermer le plateau.
+395 Les stocks suivent la règle 24/2.
+396 Papier : stock pour 24 h. Surgelés au congélateur du gril : pour 2 h.|Demandez au manager les règles du restaurant.
+397 En pointe, ne quittez pas votre poste. Prévenez l'équipe s'il faut réapprovisionner, pour que le gril tourne bien.
+398 S'il manque un ingrédient, le service ralentit.
+399 Nettoyez les lames de rechange de la spatule et du racloir.
+400 Une lame mal affûtée casse les steaks quand on les retire du gril.
+401 Un steak cassé perd son jus, sèche pendant le maintien et perd en qualité.
+402 Nettoyez spatule et racloir cinq fois par jour.
+403 Ouverture|Avant le déjeuner|Après le déjeuner|Avant le dîner|Après le dîner
+404 Nettoyez et stérilisez le matériel.
+405 Nettoyez et désinfectez plateaux UHC, ustensiles et supports au moins toutes les quatre heures.
+406 Cela stoppe la multiplication des bactéries sur le matériel.
+407 Lavez le sol autour du gril.
+408 Lavez les sols au moins cinq fois par jour.
+409 Changez la feuille de cuisson chaque jour.
+410 Quand les aliments collent.|Quand la feuille se déchire.|Quand le revêtement noir ou brun s'use.
+411 Des résidus brûlés sur la feuille réduisent la chaleur et nuisent au goût et à l'aspect des steaks.
+412 Essuyez souvent le dessus et l'avant du gril.
+413 Utilisez un chiffon propre et stérile.|La surface doit être sans graisse ni traces de doigts.
+414 Quand le bac à graisse est plein aux 3/4, videz-le dans le seau prévu.
+415 Demandez d'abord à votre formateur de vous montrer.
+416 Le bac à graisse est lourd. Ne le renversez pas et ne vous brûlez pas.
+417 Nettoyez aussitôt la graisse renversée.|Portez des gants contre les brûlures.
+418 Une mauvaise température donne des steaks trop ou pas assez cuits.
+419 Un steak 10:1 doit atteindre 69 °C à cœur. Bien régler le gril pour chaque produit est donc très important.
+420 Ajustez le temps pour que le steak 10:1 atteigne la bonne température à cœur.|Mettez des lingettes antibactériennes au congélateur du gril.
+421 Steak 10:1 : 38 s|Steak teriyaki : 80 s|Steak 4:1 : voir le manager
+422 Ils sont roses et se séparent facilement.
+423 La qualité baisse si :\・ils restent trop longtemps au congélateur du gril ;\・la porte du congélateur reste ouverte.
+424 La qualité baisse aussi si :\・la température n'est pas entre -23 et -18 °C.
+425 Jetez les steaks crus devenus bruns, rouge vif ou blancs.|Jetez ceux qui se séparent mal ou sont pleins de givre.
+426 Plateau supérieur : 218 °C|Gril : 177 °C|Temps : environ 38 s
+427 Faites vérifier le choix du produit par le manager.
+428 =355
+429 Posez les steaks 10:1 de gauche à droite.|Si les bords sont rouges après cuisson, ne les utilisez pas.
+430 Posez le plateau UHC près du gril.|Utilisez toujours des plateaux et papiers propres.|Le papier garde la chaleur et évite la contamination.
+431 Quand le plateau s'ouvre, assaisonnez les steaks.
+432 L'assaisonnement ne doit pas être sous le repère du distributeur.|En dessous, il peut en sortir le double.
+433 Deux premières rangées : tenez les trous du distributeur parallèles aux steaks. À l'arrière, inclinez-le.
+434 Si les steaks du fond bougent, même un peu, l'assaisonnement sera inégal.
+435 Retirez les steaks d'avant en arrière vers le plateau UHC.
+436 Retirez-les dès la fin de la cuisson. Trop cuits, ils sèchent et perdent leur goût.
+437 Avec la spatule à viande et la Hutzler grise, retirez-les un par un et empilez-en quatre.
+438 N'égouttez pas le jus.|Essuyez le jus sur la spatule avec une lingette avant de la réutiliser.
+439 Respectez le temps de retrait. Il va de l'ouverture du plateau jusqu'au dernier steak posé sur le plateau UHC.
+440 Temps de retrait maximal : 18 s.|Maximum 16 steaks par plateau UHC (4 colonnes, 4 rangées).
+441 Évitez la contamination croisée.
+442 Utilisez deux spatules pour ne pas toucher les aliments à mains nues.
+443 Rangez le plateau à sa place dans l'UHC et lancez la minuterie.|Temps de maintien maximal : 15 min.|Température de l'UHC : 85 °C.
+444 =366
+445 Si les bords des steaks 10:1 sont rouges après cuisson, ne les utilisez pas.
+446 Plateau supérieur : 218 °C|Gril : 177 °C|Temps : voir le manager
+447 =354
+448 =355
+449 Posez les steaks 4:1 d'avant en arrière.
+450 Suivez le plan de pose.|Six steaks au maximum à la fois.
+451 =357
+452 Mettez le papier dans le plateau UHC 1/3 et accrochez-le au gril.
+453 =430
+454 Quand le plateau s'ouvre, assaisonnez les steaks 4:1 comme indiqué.
+455 Ne touchez pas le plateau supérieur.|Assaisonnez d'avant en arrière, dans le sens horaire.
+456 Retirez les steaks 4:1 d'avant en arrière vers le plateau UHC.
+457 Retirez-les trois par trois, d'avant en arrière.|N'égouttez pas le jus.|Manipulez-les avec soin pour ne pas les casser.
+458 Essuyez la spatule après chaque usage et remettez-la sur son support.|Respectez la rotation et rangez à la place prévue.
+459 Temps de retrait : 15 s (six steaks).|Maximum 12 steaks par plateau (3 colonnes, 4 rangées).
+460 =364
+461 =366
+462 Gardez les steaks 4:1 à au moins 60 °C.
+463 =368
+464 Nettoyez le gril avec le racloir et la raclette.|Enlevez les résidus brûlés avec un chiffon à gril.
+465 =369
+466 Coupez le bord du steak. Épais, un 4:1 peut rester rouge après cuisson. Vérifiez que le centre n'est pas cru.
+467 Si les steaks viennent à manquer en pointe, lancez le lot suivant avant d'avoir vidé l'UHC.
+468 Ne touchez pas le plateau supérieur.|Assaisonnez en S inversé (zigzag), d'avant en arrière.
+469 =458
+470 C'est cuire à la suite plusieurs lots de steaks 10:1.
+471 Elle sert à garder assez de steaks dans l'UHC.|Demandez au manager quand l'utiliser.
+472 Vérifiez les stocks.
+473 Ouvrez le plateau.
+474 Posez le lot A et fermez le plateau.
+475 Vous avez 10 s pour poser les steaks 10:1.
+476 Posez le lot B et fermez le plateau.
+477 =286
+478 Assaisonnez et retirez le lot A.
+479 Assaisonnez les steaks, retirez-les et empilez-les sur le plateau UHC.
+480 Assaisonnez et retirez le lot B.
+481 Mettez le plateau dans l'UHC.
+482 Lancez la minuterie de l'UHC.
+483 Plateau supérieur : 218 °C|Gril : 177 °C|Temps : environ 80 s
+484 Choix du produit :\TERIYAKI (gril à écart automatique)
+485 =355
+486 Jusqu'à 9 steaks à la fois, posés comme les 10:1.|Pas besoin de lingettes : la sauce teriyaki tue les bactéries.
+487 Fermez le plateau et préparez un plateau UHC avec un papier propre.
+488 Quand le plateau s'ouvre, retirez les steaks d'avant en arrière vers le plateau UHC.
+489 Utilisez la spatule à viande et la Hutzler grise.|Retirez-les un par un et empilez-en quatre.
+490 Essuyez le jus sur la spatule avec une lingette avant de la réutiliser.|Maximum 16 steaks par plateau UHC (4 colonnes, 4 rangées).
+491 =364
+492 Rangez le plateau à sa place dans l'UHC et lancez la minuterie.|Temps de maintien maximal : 60 min.|Température de l'UHC : 85 °C.
+493 =366
+494 Nettoyez le gril et appuyez sur veille pour fermer le plateau.
+495 Jusqu'à 8 steaks à la fois, posés comme les 10:1.|Pas besoin de lingettes : la sauce teriyaki tue les bactéries.
+496 =400
+497 =401
+498 Le travail de chacun compte pour la satisfaction du client.
+499 Notre but : des plats frais, faits d'ingrédients gardés à la bonne température.
+500 La vitesse compte : un service lent fait attendre le client. Mais les sandwichs doivent aussi être beaux.
+501 Tout le monde touche les aliments : chacun est responsable de leur sécurité.
+502 -(sandwich)|Chaud|Frais|Appétissant|Sûr

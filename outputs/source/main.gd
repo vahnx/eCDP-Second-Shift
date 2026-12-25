@@ -77,7 +77,10 @@ var hinted = false
 var begun = false # the basket, shaker or scoop of this step was picked up, so its first hint is settled
 var slips = {} # what letting go halfway costs, each charged once when the step is finished
 var carton_cost = {} # each charged once, when the third carton is racked
+var arriving = false # a prop of French Fries reached its goal during this touch
+var fries3 = preload("res://fries3d.gd").new(self)
 var browns = preload("res://hash.gd").new(self)
+var hash3 = preload("res://hash3d.gd").new(self)
 var eggs = preload("res://egg.gd").new(self)
 var lots = preload("res://lot.gd").new(self)
 var muffins = preload("res://muf.gd").new(self)
@@ -98,6 +101,21 @@ var counters = preload("res://service.gd").new(self,"counter")
 var drives = preload("res://service.gd").new(self,"drive")
 var kitchens = {"hash":browns,"egg":eggs,"lot":lots,"muf":muffins,"sau":sausages,"ten":tens,"four":fours,"teri":teriyakis,"bacon":bacons,"fish":fishes,"cheese":cheeseburgers,"big":bigs,"mcteri":mcteris,"filet":filets,"qp":quarters,"dq":doubles,"emc":mcmuffins,"counter":counters,"drive":drives} # activities that run from their own step table
 var selected = false
+var tile = "exercise" # the highlighted tile of the main menu
+var crew = preload("res://crew.gd").new(self)
+var check = preload("res://check.gd").new(self)
+var soc = preload("res://soc.gd").new(self)
+var mgr = preload("res://mgr.gd").new(self)
+var quiz = preload("res://quiz.gd").new(self)
+var deck = preload("res://deck.gd").new(self)
+var noises = preload("res://noises.gd")
+const fries_steps = ["freezer","fill","rack","slide","vat","lower","fast","clock","shake","lift","resume","finish_clock","alarm","drain","transfer","tray","tip","dump","returning","hang","right","salt","mix","bag","filled"]
+var bells = [] # players for sound effects, so that one does not cut off another
+var due = [] # [seconds left, sound] of effects still to come
+var rung = [] # what was played, for run_tests
+var film = preload("res://film.gd").new(self)
+var quizzes = [] # the questions of the Challenge
+var from_chart = false # opened from the Recognition Chart, so leaving goes back there
 var study_top = 0 # first visible row of the Self Study list
 var page = 0
 var tex = {}
@@ -107,16 +125,11 @@ var sound = preload("res://audio.gd").new()
 var tunes = preload("res://audio.gd").new() # the music, so that effects do not cut it off
 # Song for each screen, from the original (ecdp-rust Docs, "Sound"). -1 is silence. A screen that is
 # not listed keeps what is playing: French Fries keeps the Self Study song, as in the original.
-const songs = {"home":4,"main":4,"exercise":4,"quiz":4,"history":9,"study":9,"review":9,"guide":2,
+const songs = {"home":4,"main":4,"exercise":4,"check":9,"history":9,"chart":9,"study":9,"review":9,"guide":9,"mgr":9,"challenge":5,"opening":-1,"film":3,
 	"egg":3,"muf":3,"lot":3,"counter":3,"drive":3,
 	"cheese":10,"big":10,"mcteri":10,"filet":10,"qp":10,"dq":10,"emc":10,
 	"hash":-1,"sau":-1,"ten":-1,"four":-1,"teri":-1,"bacon":-1,"fish":-1,
-	"result":-1,"sound":-1,"modern":-1,"packed":-1}
-var bank = 0
-var kind = 0
-var track = 0
-var loop = false
-var playing = false
+	"sound":-1,"modern":-1,"packed":-1}
 var pos = Vector2.ZERO
 var origin = Vector2.ZERO
 var held = false
@@ -140,9 +153,6 @@ var records = ConfigFile.new()
 var testing = false
 const STATS = "user://practice.cfg"
 var questions
-var question = 0
-var order = []
-var picked = -1
 var score = 0
 var ticket = []
 var packed = []
@@ -170,6 +180,7 @@ func _ready():
 	testing = "--test" in OS.get_cmdline_user_args()
 	if not testing and FileAccess.file_exists(STATS):
 		records.load(STATS)
+	crew.ensure()
 	set_language(records.get_value("settings","language",match_locale(OS.get_locale())))
 	if testing:
 		run_tests()
@@ -206,8 +217,10 @@ func set_language(code):
 	fits.clear()
 	var path = "res://"+lang+"/strings.dat"
 	strings = JSON.parse_string(FileAccess.get_file_as_string(path)) if FileAccess.file_exists(path) else {}
+	path = "res://"+lang+"/check.dat"
+	questions = JSON.parse_string(FileAccess.get_file_as_string(path if FileAccess.file_exists(path) else "res://en/check.dat"))
 	path = "res://"+lang+"/quiz.dat"
-	questions = JSON.parse_string(FileAccess.get_file_as_string(path if FileAccess.file_exists(path) else "res://en/quiz.dat"))
+	quizzes = JSON.parse_string(FileAccess.get_file_as_string(path if FileAccess.file_exists(path) else "res://en/quiz.dat"))
 	font = script_font(lang)
 	pixel = DOT
 	rounded = DOT
@@ -243,15 +256,15 @@ func rtl():
 	return lang in ["ar","ur"]
 
 func pieces(line):
-	# Where a line may break: after a space, and in Chinese between characters but not before closing marks.
-	if not lang in ["zh","zh-TW"]:
+	# Where a line may break: after a space, and in Chinese and Japanese between characters but not before closing marks.
+	if not lang in ["zh","zh-TW","ja"]:
 		return Array(line.split(" ",false)).map(func(w): return w+" ")
 	var out = []
 	for i in line.length():
 		var c = line[i]
 		var before = line[i-1] if i>0 else ""
 		var joined = c.unicode_at(0)<0x2e80 and before!="" and before.unicode_at(0)<0x2e80 and before!=" "
-		if i>0 and (joined or c in "，。！？：；、）」》”…～ ■" or before in "（「《“■"):
+		if i>0 and (joined or c in "，。！？：；、）」》”…～ ■]ーっゃゅょッャュョ・" or before in "（「《“■["):
 			out[-1] += c
 		else:
 			out.append(c)
@@ -345,7 +358,7 @@ func words_on(key,at=Vector2.ZERO,region=Rect2(0,0,512,768),tint=Color.WHITE,str
 		var left = place.x+b.position.x
 		if e.has("led"):
 			write({"lines":found.lines,"size":found.size,"gap":found.gap},left,place.y+y,b.size.x,"c",f,Color(e.edge),Color(e.edge),18)
-			led.show_words(found.lines[0],Vector2(left+(b.size.x-width(found.lines[0],found.size,f))/2,place.y+y),f,found.size,Color(e.fill),Vector2(130,574) if key=="finish_word" else Vector2.ZERO,stretch)
+			led.show_words(found.lines[0],Vector2(left+(b.size.x-width(found.lines[0],found.size,f))/2,place.y+y),f,found.size,Color(e.fill),Vector2(130,574) if key=="finish_word" and at==Vector2.ZERO else Vector2.ZERO,stretch)
 		else:
 			write(found,left,place.y+y,b.size.x,e.align,f,Color(e.fill)*tint,Color(e.edge)*tint,int(e.stroke*2))
 
@@ -354,11 +367,35 @@ func paint(key,at=Vector2.ZERO,tint=Color.WHITE):
 	draw_texture(picture(key),at,tint)
 	words_on(key,at,Rect2(0,0,512,768),tint)
 
+func save_records():
+	if not testing and records.save(STATS)!=OK:
+		message("Could not save practice history")
+
 func go(next):
+	if next in ["home","main","exercise","history","chart"]:
+		from_chart = false
+	if next=="history":
+		crew.manager = false
+	if next=="mgr":
+		mgr.enter()
+	if next=="challenge":
+		quiz.enter()
+	if next=="sound":
+		deck.open()
+	elif state=="sound":
+		deck.adapt(true)
+	if next=="opening":
+		film.opening()
+	if next=="history" and state!="chart":
+		crew.open_history()
+	if next=="chart" and state!="history":
+		crew.open_chart(false)
 	if next=="study" and state=="exercise":
 		study_top = 0
-	if next=="quiz" and state!="quiz" or next=="done" and activity=="counter":
-		tunes.music(-1) # Self Check starts its song from the top; Front Counter ends in silence
+	if next=="check":
+		check.open()
+	if next=="done" and activity=="counter":
+		tunes.music(-1) # Front Counter ends in silence
 	tunes.music(songs.get(next,tunes.song))
 	quiet = 0.0
 	# A hint shown before the first pour, or before sliding the empty basket back, still counts.
@@ -366,13 +403,20 @@ func go(next):
 		hinted = false
 	begun = false
 	slips.clear()
+	if next=="finish":
+		bell(noises.FINISH)
+	elif next!="done" and not next in fries_steps and not kitchens.has(next):
+		hush()
+	elif noises.FRIES.has(next):
+		bell(noises.FRIES[next])
 	state = next
-	if next in ["packed","result","done"]:
-		var key = {"packed":"pickup","result":"quiz","done":activity}[next]
+	if next in ["packed","done"]:
+		var key = {"packed":"pickup","done":activity}[next]
 		records.set_value(key,"runs",records.get_value(key,"runs",0)+1)
 		records.set_value(key,"best",maxi(final_score() if next=="done" else score,records.get_value(key,"best",0)))
-		if not testing and records.save(STATS)!=OK:
-			message("Could not save practice history")
+		if next=="done":
+			crew.best("ses",study_list.find(study_list.filter(func(e): return e[0]==activity)[0]),final_score())
+		save_records()
 	if next in ["lift","shake"]:
 		strokes = 0
 	if next=="tray":
@@ -400,7 +444,43 @@ func go(next):
 		bag = Vector2(275,480)
 	queue_redraw()
 
+# --- sound effects of the activities --------------------------------------------------------------------------
+
+func bell(n,frames=0):
+	if frames>0:
+		due.append([frames/60.0,n])
+		return
+	rung.append(n)
+	var free = null
+	for b in bells:
+		if b.voices.is_empty() and b.index>=b.queue.size():
+			free = b
+	if free==null:
+		if bells.size()<8:
+			free = preload("res://audio.gd").new()
+			add_child(free)
+			bells.append(free)
+		else:
+			free = bells.pop_front()
+			bells.append(free)
+	free.gain = sound.gain
+	free.play(0,1,n)
+
+func noise(s,begin=false):
+	# What a step of an activity sounds like. Everything that earns points also gets the OK sound, as in the original.
+	if not begin and s.get("pts",0)>0:
+		bell(noises.OK)
+	for e in noises.at(noises.BEGIN if begin else noises.DONE,state,s):
+		bell(e[1],e[0])
+
+func hush():
+	due.clear()
+	for b in bells:
+		b.halt()
+
 func earn(n):
+	if n>0 and state in fries_steps:
+		bell(noises.OK)
 	if hinted:
 		if not begun:
 			fault(hint_cost.get(state,0))
@@ -425,16 +505,31 @@ func message(s):
 
 func back():
 	sound.halt()
-	playing = false
+	deck.playing = false
 	if state == "home":
 		get_tree().quit()
+	elif state == "check":
+		if check.back():
+			go("chart" if from_chart else "exercise")
 	elif state == "guide":
-		lots.guide_back()
+		soc.back_key()
+	elif state == "mgr":
+		mgr.back_key()
+	elif state == "challenge":
+		quiz.back_key()
+	elif state in ["opening","film"]:
+		film.skipping = state=="opening"
+		film.back_key()
+	elif state == "chart" and crew.manager:
+		crew.leave_manager()
 	elif state == "review" and page > 0:
 		page -= 1
+		sound.play(0,1,3)
 		queue_redraw()
 	else:
-		go({"history":"main","exercise":"main","study":"exercise","review":"study","quiz":"exercise","result":"exercise","main":"home","sound":"home","modern":"home","packed":"home","langs":"home","done":"exercise"}.get(state,"study"))
+		var to = {"chart":"history","history":"main","exercise":"main","study":"exercise","review":"study","main":"home","sound":"home","modern":"home","packed":"home","langs":"home","done":"exercise"}.get(state,"study")
+		sound.play(0,1,3)
+		go("chart" if from_chart and to in ["study","exercise"] else to)
 
 func _notification(what):
 	if what == NOTIFICATION_WM_GO_BACK_REQUEST:
@@ -449,6 +544,8 @@ func _input(e):
 		kitchens[state].left_key()
 	elif e.is_action_pressed("ui_cancel"):
 		back()
+	elif state=="sound" and deck.key(e):
+		return
 	elif e is InputEventMouseButton and e.button_index == MOUSE_BUTTON_LEFT:
 		if e.pressed:
 			press(e.position)
@@ -458,10 +555,35 @@ func _input(e):
 		move_pointer(e.position)
 
 func _process(dt):
+	if state in ["history","chart"] or state=="main" and selected:
+		crew.process(dt)
+		queue_redraw()
+	if state=="check":
+		check.process(dt)
+		queue_redraw()
+	if state=="guide":
+		soc.process(dt)
+		queue_redraw()
+	if state=="mgr":
+		mgr.process(dt)
+		queue_redraw()
+	if state=="challenge":
+		quiz.process(dt)
+		queue_redraw()
+	if state in ["opening","film"]:
+		film.process(dt)
+		queue_redraw()
+	if state in ["home","main","exercise"]:
+		film.idle += dt*60
+		queue_redraw()
 	if not (state=="drain" and held and grab==5 and pos.y<594):
 		quiet += dt
 		if quiet>HINT_AFTER:
 			hinted = true
+	for i in range(due.size()-1,-1,-1):
+		due[i][0] -= dt
+		if due[i][0]<=0:
+			bell(due.pop_at(i)[1])
 	age += dt
 	if pour_time>0:
 		pour_time -= dt
@@ -480,13 +602,15 @@ func _process(dt):
 		queue_redraw()
 	if state=="done" and age<1:
 		queue_redraw()
-	if state=="dump" and age>0.7:
+	if state=="dump" and age>44/60.0: # as long as the original tips the basket
 		go("returning")
 	if state=="finish_clock":
 		if age >= 145/60.0+0.25:
 			go("alarm")
 		queue_redraw()
 	if state == "drain" and held and grab==5 and pos.y<594:
+		if drain_time==0:
+			bell(noises.DRIP)
 		drain_time += dt
 		if drain_time>=5:
 			earn(8)
@@ -496,24 +620,39 @@ func _process(dt):
 			earn(3)
 			go("shake")
 		queue_redraw()
-	if state == "sound" and playing:
-		if sound.elapsed > sound.duration+0.1:
-			if loop:
-				sound.play(bank,kind,track)
-			else:
-				playing = false
+	if state == "sound":
+		deck.process(dt)
 		queue_redraw()
 	if state in hints or state == "review":
 		queue_redraw()
+	fries3.process(dt)
+	hash3.process(dt)
+	if state=="dump":
+		queue_redraw()
 
 func press(p):
+	arriving = false
 	origin = p
 	last_y = p.y
 	pos = p
 	hold = 0
 	held = true
 	grab = -1
-	if kitchens.has(state):
+	if state in ["history","chart"]:
+		crew.press(p)
+	elif state=="check":
+		check.press(p)
+	elif state=="guide":
+		soc.press(p)
+	elif state=="mgr":
+		mgr.press(p)
+	elif state=="challenge":
+		quiz.press(p)
+	elif state=="sound":
+		deck.press(p)
+	elif state in ["opening","film"]:
+		film.press(p)
+	elif kitchens.has(state):
 		kitchens[state].press(p)
 	elif state=="study" and p.x>452 and absf(p.y-474-study_top*KNOB)<30:
 		grab = 9
@@ -554,12 +693,24 @@ func move_pointer(p):
 	var before = strokes
 	if kitchens.has(state):
 		kitchens[state].move(p)
-	if grab==9:
+	if state=="check":
+		check.move(p)
+	elif state=="guide":
+		soc.move(p)
+	elif state=="mgr":
+		mgr.move(p)
+	elif state=="sound":
+		deck.move(p)
+	elif state=="history":
+		crew.move(p)
+	elif grab==9:
 		study_top = clampi(roundi((p.y-474)/KNOB),0,study_list.size()-4)
 	if grab==6 and p.x<248 and p.y>558:
 		# Track alternating crests and troughs in either direction.
 		if crossed%2==0 and p.y<644 or crossed%2==1 and p.y>656:
 			crossed += 1
+			if crossed%2==0:
+				bell(0x1f)
 	if grab==8 and p.x<234 and p.y>560:
 		if last_x==0:
 			last_x = p.x
@@ -570,6 +721,15 @@ func move_pointer(p):
 			last_x = maxf(last_x,p.x)
 		else:
 			last_x = minf(last_x,p.x)
+	if state in ["freezer","fill"] and grab in [4,10]:
+		# As in the original the bag pours as soon as it is over the next basket, and then goes on with the pen.
+		var i = fries3.over_basket(p)
+		if i>=0 and i==fills.find(fills.min()) and fills[i]<2 and (grab==4 or i!=poured and fries3.pour_left<=0):
+			if state=="freezer":
+				go("fill")
+				held = true
+			grab = 10
+			pour(p)
 	if (state in ["shake","lift"] and grab==5) or (grab==7 and p.x<220 and p.y>545):
 		if strokes%2==0 and p.y<=last_y-36 or strokes%2==1 and p.y>=last_y+36:
 			strokes += 1
@@ -578,6 +738,13 @@ func move_pointer(p):
 			last_y = maxf(p.y,last_y)
 		else:
 			last_y = minf(p.y,last_y)
+	if strokes>before:
+		if state=="lift" and strokes%2==0:
+			bell(0x1a)
+		elif state=="mix" and strokes%2==1:
+			bell(0x1d)
+		elif state=="bag" and strokes%4==1:
+			bell(0x1e if strokes==1 else 0x20)
 	if grab==8 and before<20 and strokes>=20:
 		if hinted:
 			carton_cost["slow"] = 5
@@ -585,6 +752,9 @@ func move_pointer(p):
 		quiet = 0.0
 	pos = p
 	queue_redraw()
+	if held and not arriving and fries3.active() and fries3.arrived(p):
+		arriving = true
+		release(p)
 
 func back_top():
 	# Below the balloon where people talk, so that it does not cover their words.
@@ -594,7 +764,13 @@ func on_back(y):
 	return y>back_top()-24 and y<back_top()+82
 
 func release(p):
-	move_pointer(p)
+	if not arriving:
+		move_pointer(p)
+		if arriving: # that was the last bit of the way, and it is dealt with
+			arriving = false
+			return
+	elif not held:
+		return
 	held = false
 	var drag = grab
 	grab = -1
@@ -605,7 +781,13 @@ func release(p):
 	if (state in hints or kitchens.has(state)) and p.x<85 and on_back(p.y) and on_back(origin.y):
 		back()
 		return
-	if state in ["history","quiz","sound","modern","packed","result"] and p.y>690 and p.x<156:
+	if state in ["history","chart"]:
+		crew.release(p,drag==9)
+		return
+	if state=="check":
+		check.release(p)
+		return
+	if state in ["modern","packed"] and p.y>690 and p.x<156:
 		back()
 		return
 	if kitchens.has(state):
@@ -613,18 +795,25 @@ func release(p):
 		return
 	match state:
 		"guide":
-			lots.guide_release(p)
+			soc.release(p)
+		"mgr":
+			mgr.release(p,drag==9)
+		"challenge":
+			quiz.release(p)
+		"opening","film":
+			film.release(p)
 		"done":
 			if age>0.5 and Rect2(80,514,376,68).has_point(p):
-				sound.play(0,1,0)
+				sound.play(0,1,1)
 				page = 0
 				go("review")
 			elif age>0.5 and Rect2(80,594,376,68).has_point(p):
-				sound.play(0,1,0)
-				go("exercise")
+				sound.play(0,1,1)
+				go("chart" if from_chart else "exercise")
 		"home":
 			if p.y>409 and p.y<491:
-				go("main")
+				sound.play(0,1,1)
+				go("main" if film.seen else "opening")
 			elif p.y>501 and p.y<583:
 				score = 0
 				round_no = 0
@@ -640,16 +829,24 @@ func release(p):
 			else:
 				for i in languages.size():
 					if language_box(i).has_point(p):
-						sound.play(0,1,0)
+						sound.play(0,1,1)
 						choose_language(languages.keys()[i])
 						go("home")
 		"main","exercise","study":
-			if state=="main" and Rect2(14,396,228,151).has_point(p):
-				go("history")
-				return
 			if state=="main" and p.y<100 and p.x<90:
 				go("home")
 				return
+			if state=="main" and crew.tile_at(p)!="":
+				var again = selected and tile==crew.tile_at(p)
+				tile = crew.tile_at(p)
+				selected = true
+				sound.play(0,1,1 if again else 2)
+				if again:
+					go(tile)
+				return
+			if state=="main" and tile!="exercise":
+				tile = "exercise"
+				selected = false
 			var hit = {"main":Rect2(258,393,242,172),"exercise":Rect2(265,425,217,178),"study":Rect2(78,415,380,80)}[state]
 			if state=="study":
 				if drag==9:
@@ -663,17 +860,29 @@ func release(p):
 					selected = false
 					if hit.has_point(p):
 						activity = other
+			if state=="exercise" and (check.TILE.has_point(p) or soc.TILE.has_point(p)):
+				# one tap highlights the tile, the next opens the list
+				var which = "check" if check.TILE.has_point(p) else "soc"
+				if selected and tile==which:
+					sound.play(0,1,check.OK)
+					go("check" if which=="check" else "guide")
+					if which=="soc":
+						soc.open()
+				else:
+					sound.play(0,1,check.SELECT)
+					selected = true
+					tile = which
+				return
+			if state=="exercise" and tile!="exercise":
+				tile = "exercise"
+				selected = false
 			if hit.has_point(p):
-				sound.play(0,1,0 if not selected else 1)
+				sound.play(0,1,1 if selected else 5 if state=="study" else 2)
 				if selected:
 					page = 0
 					go({"main":"exercise","exercise":"study","study":"review"}[state])
 				else:
 					selected = true
-			elif state=="exercise" and Rect2(138,610,221,144).has_point(p):
-				score = 0
-				question = 0
-				new_question()
 			else:
 				selected = false
 				message({"main":"Choose eCDP Exercise","exercise":"Choose Self Study or Self Check","study":"Choose a training area"}[state])
@@ -681,23 +890,29 @@ func release(p):
 			var last = reviews[activity].size()-1
 			if page<last and Rect2(380,618,84,86).has_point(p):
 				page += 1
-				sound.play(0,1,0)
+				sound.play(0,1,2)
 			elif page==last and Rect2(112,483,290,150).has_point(p):
+				sound.play(0,1,1)
 				go("freezer" if activity=="fries" else activity)
 		"freezer":
-			if drag==4 and p.y<615:
+			if drag==10:
+				pass
+			elif drag==4 and p.y<615:
 				go("fill")
 				pour(p)
 			else:
 				message(hints[state])
 		"fill":
-			if drag==4:
+			if drag==10:
+				pass # poured on the way
+			elif drag==4:
 				pour(p)
 			else:
 				message(hints[state])
 		"rack":
 			if drag>=0 and p.distance_to(hooks[hung.size()])<56:
 				hung.append(drag)
+				bell(0x12)
 				quiet = 0.0
 				if hung.size()==4:
 					earn(6)
@@ -782,18 +997,7 @@ func release(p):
 				go(next)
 			else:
 				message(hints[state])
-		"sound": deck_input(p)
-		"quiz":
-			if picked>=0 and p.y>690 and p.x>260:
-				question += 1
-				if question==questions.size():
-					go("result")
-				else:
-					new_question()
-			elif picked<0 and p.y>=390 and p.y<678:
-				picked = order[int((p.y-390)/72)]
-				if picked==1:
-					score += 1
+		"sound": deck.release(p)
 		"modern":
 			if p.y>=390 and p.y<660 and packed.size()<3:
 				packed.append(int((p.y-390)/90)*2+int(p.x>=256))
@@ -809,7 +1013,7 @@ func release(p):
 					new_ticket()
 			elif p.y>685 and p.x>=156:
 				packed.clear()
-		"result","packed":
+		"packed":
 			if p.y>690 and p.x>225:
 				go("home")
 
@@ -817,7 +1021,7 @@ func study_scroll(rows):
 	var to = clampi(study_top+rows,0,study_list.size()-4)
 	if to!=study_top:
 		study_top = to
-		sound.play(0,1,0)
+		sound.play(0,1,2)
 
 func draw_study():
 	# The pictures hold the upper screen and the Back button. The list below is drawn row by row.
@@ -841,6 +1045,8 @@ func on_rack(p):
 	return p.x>=272 and p.y>=562 and p.y<710
 
 func rack_carton():
+	bell(0x21)
+	bell(noises.OK)
 	if carton==3:
 		return "finish"
 	carton += 1
@@ -855,6 +1061,7 @@ func pour(p):
 		poured = i
 		pour_time = 0.42
 		bag = Vector2(minf(427,238+i*78),470)
+		bell(0x16)
 		if fills.min()>before:
 			earn(3)
 		if fills.min()==2:
@@ -863,44 +1070,10 @@ func pour(p):
 		bag = Vector2(clampf(p.x,90,427),clampf(p.y,470,540))
 		message(hints["fill"])
 
-func new_question():
-	order = [1,2,3,4]
-	order.shuffle()
-	picked = -1
-	go("quiz")
-
 func new_ticket():
 	ticket = [randi_range(0,2),randi_range(0,3),randi_range(4,5)]
 	packed = []
 	go("modern")
-
-func entries():
-	return sound.banks[bank].groups[kind]
-
-func deck_input(p):
-	if p.y>690:
-		loop = not loop
-	elif p.y>588:
-		sound.gain = clampf((p.x-50)/412,0,1)
-		tunes.gain = sound.gain
-	elif p.y>490:
-		if p.x<155 or p.x>357:
-			track = posmod(track+(-1 if p.x<155 else 1),entries().size())
-			playing = true
-		else:
-			playing = not playing
-		if playing:
-			sound.play(bank,kind,track)
-		else:
-			sound.halt()
-	elif p.y>380:
-		if p.x<256:
-			bank = 1-bank
-		else:
-			kind = 1-kind
-		sound.halt()
-		playing = false
-		track = 0
 
 func translated(s):
 	return strings.get(s,s)
@@ -910,18 +1083,22 @@ func clock(seconds):
 	draw_rect(Rect2(190,285,210,78),Color.BLACK)
 	text_line("%02d : %02d" % [seconds/60,seconds%60],344,46,Color("ff69af"),190,210)
 
-func draw_score():
+func draw_score(n=final_score(),good=final_score()>=PASS,lines=[],time=age,wait=0.4):
+	# Your Score, for Self Study and Self Check.
 	paint("result")
-	text_line("Try Again",558,25,Color("5b5b5b"),88,360)
-	text_line("Finish",638,25,Color("5b5b5b"),88,360)
-	if age<0.4:
+	draw_texture(picture("x_floor"),Vector2(0,384))
+	if time<wait and state=="check":
 		return
-	var n = final_score()
-	var good = n>=PASS
-	var lines = ["Here we go!","Let's challenge the next stage!"] if good else ["Hmmm, sorry...","Review the eCDP and try again!"]
 	for i in 2:
-		text_line(lines[i],108+i*27,24,Color.BLACK,2,512)
-		text_line(lines[i],106+i*27,24)
+		check.pic("row",132,78+40*i,192,0)
+		check.text(["Try Again","Finish"][i],132,78+40*i,168,Color("626262"),192)
+	if time<wait:
+		return
+	if lines.is_empty():
+		lines = ["Here we go!","Let's challenge the next stage!"] if good else ["Hmmm, sorry...","Review the eCDP and try again!"]
+	for i in 2:
+		check.text(lines[i],124,42.5+i*13,240,Color.BLACK)
+		check.text(lines[i],123,41.5+i*13,240,Color.WHITE)
 	var digits = str(n)
 	for i in digits.length():
 		part("digits",36*int(digits[i]),0 if good else 72,36,72,Vector2(276-36*(digits.length()-i),172))
@@ -1053,6 +1230,7 @@ func _draw():
 	match state:
 		"home":
 			part("main",0,0,512,384,Vector2.ZERO)
+			film.menu_top()
 			box(104,320,304,52,ink)
 			filled_in["eCDP REMASTERED"] = testing # the name stays the same everywhere
 			text_line("eCDP REMASTERED",356,29,gold,104,304)
@@ -1073,8 +1251,24 @@ func _draw():
 		"study":
 			draw_study()
 		"main","exercise":
-			var key = {"main":"pink","exercise":"self"}[state] if selected else state
-			paint(key)
+			var other = selected and tile!="exercise"
+			paint({"main":"pink","exercise":"self"}[state] if selected and not other else state)
+			if state=="main":
+				film.menu_top()
+			else:
+				film.exercise_top()
+			if selected and not other:
+				if state=="main":
+					film.tile("main",Rect2(256,392,248,176),Rect2(264,402,226,154),Vector2(190,49),Vector2(229,70))
+				else:
+					film.tile("exercise",Rect2(260,426,230,176),Rect2(270,432,206,160),Vector2(185,65),Vector2(224,74))
+			if other:
+				if tile=="check":
+					check.draw_tile()
+				elif tile=="soc":
+					soc.draw_tile()
+				else:
+					crew.draw_tile(tile)
 			if state=="main":
 				box(8,8,66,42,ink)
 				text_line("‹",42,34,Color.WHITE,8,66)
@@ -1083,10 +1277,20 @@ func _draw():
 			if page<reviews[activity].size()-1 and age>3:
 				pulse(Vector2(422,667))
 		"guide":
-			lots.guide_draw()
+			soc.draw()
+		"mgr":
+			mgr.draw()
+		"challenge":
+			quiz.draw()
+		"opening","film":
+			film.draw()
 		"finish":
 			if activity in ["lot","counter","drive"]:
 				kitchens[activity].draw()
+			elif activity=="fries":
+				fries3.draw()
+			elif activity=="hash":
+				hash3.draw()
 			else:
 				scene(ends[activity])
 			finish_word(age)
@@ -1097,49 +1301,18 @@ func _draw():
 		"resume","alarm","drain","transfer","tray","tip","dump","returning","hang","right","salt","mix","bag","filled":
 			draw_finish()
 		"slide","vat","lower","fast","shake","lift","clock","finish_clock":
-			scene("clock" if state=="finish_clock" else state)
+			fries3.draw()
 			if state in ["clock","finish_clock"]:
 				var t = maxi(0,145-int(age*60)) if state=="finish_clock" else maxi(145,175-int(age*60))
 				draw_rect(Rect2(190,285,210,78),Color.BLACK)
 				text_line("%02d : %02d" % [t/60,t%60],344,46,Color("ff69af"),190,210)
 			elif grab==5:
 				if state in ["lift","shake"]:
-					part("drain",340,530,110,138,Vector2(340,530))
-					part("lift",352,552,76,107,Vector2(352,clampf(pos.y-14,506,555)))
 					banner(filled("Shake  %d / 3",mini(3,strokes/2)))
-				draw_arc(pos,28,0,TAU,32,gold,6)
-				draw_line(origin,pos,gold,3)
-		"quiz":
-			text_line("SELF CHECK   /   FRENCH FRIES",74,22,gold)
-			text_line("%02d   /   10" % (question+1),130,27)
-			if lang in drawn:
-				draw_multiline_string(font,Vector2(32,210),questions[question][0],HORIZONTAL_ALIGNMENT_CENTER,448,25)
-			else:
-				write(fit(questions[question][0],448,5,35,25,16,font),32,200,448,"c",font,Color.WHITE)
-			for i in 4:
-				var id = order[i]
-				filled_in[questions[question][id]] = testing
-				button(questions[question][id],24,390+i*72,464,61,picked>=0 and id==1)
-				if id==picked and picked!=1:
-					draw_circle(Vector2(44,421+i*72),9,pink)
-			if picked>=0:
-				button("Next",265,695,223,56,true)
+		"check":
+			check.draw()
 		"sound":
-			text_line("SOUND TEST",92,27,gold)
-			draw_string(font,Vector2(0,205),entries()[track][0],HORIZONTAL_ALIGNMENT_CENTER,512,48)
-			text_line("%03d   /   %03d" % [track+1,entries().size()],264,22)
-			draw_rect(Rect2(50,330,412,6),Color("405672"))
-			if playing:
-				draw_rect(Rect2(50,330,412*minf(1,sound.elapsed/maxf(0.1,sound.duration)),6),gold)
-			button(["Main","Mini"][bank],24,394,222,67)
-			button(["Music","Effects"][kind],266,394,222,67)
-			button("‹",24,502,116,66)
-			button("Stop" if playing else "Play",155,502,202,66,true)
-			button("›",372,502,116,66)
-			text_line("Volume",618,18)
-			draw_line(Vector2(50,645),Vector2(462,645),Color.WHITE,4)
-			draw_circle(Vector2(50+412*sound.gain,645),14,gold)
-			button("Loop on" if loop else "Loop off",266,695,222,56,loop)
+			deck.draw()
 		"modern":
 			text_line("MODERN   /   PICKUP",52,24,gold)
 			text_line(filled("Order %d   /   5",round_no+1),100,21)
@@ -1157,39 +1330,16 @@ func _draw():
 			button("Clear",166,695,162,56)
 			button("Serve",342,695,150,56,packed.size()==3)
 		"history":
-			text_line("MY HISTORY",92,31,gold)
-			text_line("Local practice",145,23)
-			# One row per playable activity, in the order of the list. They get lower as more are added.
-			var rows = study_list+[["quiz","Self Check",10],["pickup","Modern pickup",5]]
-			var pitch = 528.0/rows.size()
-			for i in rows.size():
-				var k = rows[i][0]
-				var y = 154+pitch*i
-				box(28,y,456,pitch-4,Color("273f60"))
-				text_line(rows[i][1],y+pitch/2+4,18,gold,34,222)
-				var detail = "%d %s" % [records.get_value(k,"runs",0),translated("completed")]
-				if records.has_section_key(k,"best"):
-					detail += ("  ·  %s \u2066%d / %d\u2069" if rtl() else "  ·  %s %d / %d") % [translated("Best"),records.get_value(k,"best",0),rows[i][2] if rows[i].size()>2 else 100]
-				if testing:
-					filled_in[detail] = true
-				text_line(detail,y+pitch/2+4,15,Color.WHITE,254,226)
-		"result","packed":
+			crew.draw_history()
+		"chart":
+			crew.draw_chart()
+		"packed":
 			part("fries",351,136,90,90,Vector2(211,124))
-			text_line({"packed":"Pickup complete","result":"French Fries"}[state],312,32,gold)
-			text_line("%d / %d" % [score,5 if state=="packed" else 10],417,54)
+			text_line("Pickup complete",312,32,gold)
+			text_line("%d / 5" % score,417,54)
 			button("Home",235,695,253,56,true)
-	if state in ["history","sound","quiz","result","modern","packed","langs"]:
+	if state in ["modern","packed","langs"]:
 		button("Back",18,695,136,56)
-	if state in ["tray","hang","salt"] and age<0.23:
-		var previous = {"tray":"transfer","hang":"returning","salt":"right"}[state]
-		var direction = -1 if state=="hang" else 1
-		var shift = int(512*smoothstep(0.0,0.23,age))
-		scene(previous,Vector2(-shift*direction,0))
-		scene("arches" if state=="salt" else state,Vector2((512-shift)*direction,0))
-	if state=="vat" and age<0.27:
-		var offset = int(512*smoothstep(0.0,0.27,age))
-		scene("slide",Vector2(-offset,0))
-		scene("vat",Vector2(512-offset,0))
 	if state in hints or kitchens.has(state):
 		box(8,back_top(),62,42,ink)
 		text_line("‹",back_top()+33,32,Color.WHITE,8,62)
@@ -1202,90 +1352,36 @@ func _draw():
 		banner(note)
 
 func draw_finish():
-	var key = state
-	if state in ["bag","filled"]:
-		key = state+str(carton)
-	elif state=="salt":
-		key = "arches"
-	elif state=="drain" and grab==5 and pos.y<594:
-		key = "transfer"
-	scene(key)
+	fries3.draw()
 	if state in ["bag","filled"]:
 		if state=="bag":
-			var center = Vector2(251+carton*34,729)
-			if grab==8:
-				part("filled1",116,580,66,90,pos-Vector2(33,45))
-				if strokes<20:
-					banner(filled("Fill  %d / 10",mini(10,strokes/2)))
-				else:
-					banner(hints["filled"])
+			if grab!=8:
+				pulse(Vector2(251+carton*34,729))
+			elif strokes<20:
+				banner(filled("Fill  %d / 10",mini(10,strokes/2)))
 			else:
-				pulse(center)
-		elif held:
-			part("filled1",116,580,66,90,pos-Vector2(33,45))
-	if state in ["bag","filled"]:
+				banner(hints["filled"])
 		box(168,16,176,47,ink)
 		text_line(filled("Carton %d / 3",carton),48,22,gold,168,176)
 	if state=="drain" and grab==5:
 		banner(filled("Drain   %.1f / 5 s",drain_time))
 		draw_rect(Rect2(0,365,512*drain_time/5,6),gold)
 	elif grab==6:
-		part("salt",395,697,40,60,pos-Vector2(20,30))
 		banner(filled("Salt   %d / 3",mini(3,(crossed+1)/2)))
-		for j in 9:
-			draw_circle(pos+Vector2(sin(j*2.0)*15,30+fmod(age*110+j*9,40)),2,Color.WHITE)
 	elif grab==7:
-		part("scoop",103,587,96,67,pos-Vector2(48,30))
 		banner(filled("Stir   %d / 4",mini(4,(strokes+1)/2)))
 	elif state=="right":
 		button("›",433,535,65,67,true)
-	elif held and state in ["transfer","tip","returning","hang"]:
-		draw_line(origin,pos,gold,4)
-		draw_arc(pos,22,0,TAU,36,pink,4)
 
 func draw_station():
-	scene("freezer")
-	if state=="freezer" and grab<0:
-		if age>2:
+	fries3.draw()
+	if state=="freezer":
+		if grab<0 and age>2:
 			pulse(Vector2(317,700))
-		return
-	# The full rack has a clear counter where the bag was.
-	part("full",250,632,134,136,Vector2(250,632))
-	for i in 4:
-		var x = [111,191,267,337][i]
-		var w = [80,76,70,76][i]
-		if hung.has(i) or grab==i:
-			draw_texture_rect_region(picture("slide"),Rect2(x,514,w,112),Rect2(100,514,8,112))
-		elif fills[i]>0:
-			part("four" if fills[i]==1 else "full",x,543,w,82,Vector2(x,543))
-	if state=="rack":
-		for i in hung.size():
-			var a = hooks[i]
-			var x = 362 if i<2 else 280
-			var y = 510 if i%2==0 else 398
-			part("slide",x,y,86,82 if i%2==0 else 112,Vector2(x,y))
-			if i%2==0:
-				part("slide",x+42,480,32,30,Vector2(x+42,480))
+	elif state=="rack":
 		pulse(hooks[hung.size()])
-		if grab>=0:
-			part("full",191,516,74,110,pos-Vector2(33,14))
-	else:
-		var center = pos if grab==4 else bag
-		if state=="freezer":
-			part("freezer",254,638,124,130,center-Vector2(62,65))
-		else:
-			draw_set_transform(center,-0.25 if grab==4 or pour_time>0 else 0.22)
-			draw_texture_rect_region(picture("freezer"),Rect2(-70,-32,140,64),Rect2(260,646,110,110))
-			draw_set_transform(Vector2.ZERO)
-			if grab<0 and pour_time>0:
-				var mouth = center+Vector2(-61,8)
-				var dest = Vector2(146+poured*78,587)
-				for k in 14:
-					var f = fposmod((0.42-pour_time)*3+k*0.071,1.0)
-					var point = mouth.lerp(dest, f*f) + Vector2(sin(k*7.0)*12*f,0)
-					draw_line(point,point+Vector2(4,11).rotated(k),gold if k%2 else Color("fff29a"),4)
-			elif grab<0:
-				pulse(center)
+	elif grab<0 and pour_time<=0:
+		pulse(bag)
 
 func tap(x,y):
 	press(Vector2(x,y))
@@ -1304,7 +1400,7 @@ func test_languages():
 	for s in browns.steps+eggs.steps+muffins.steps+sausages.steps+tens.steps+fours.steps+teriyakis.steps+bacons.steps+fishes.steps+cheeseburgers.steps+bigs.steps+mcteris.steps+filets.steps+quarters.steps+doubles.steps+mcmuffins.steps:
 		if s.has("hint"):
 			words.append(s.hint)
-	var blocks = [lots.FIRST,lots.ANOTHER,lots.AREA_DONE,lots.ALL_DONE,lots.CHAPTER,lots.READ,"SOC Guide"]
+	var blocks = [lots.FIRST,lots.ANOTHER,lots.AREA_DONE,lots.ALL_DONE,lots.READ,"SOC Guide"]
 	for a in lots.areas.values():
 		for s in a:
 			blocks.append(s.text)
@@ -1314,14 +1410,13 @@ func test_languages():
 				if c is Array:
 					blocks.append(c[1])
 	blocks.append_array([counters.STEP,counters.READY,counters.PANEL,counters.MOTTO,counters.TIME,counters.EXACT,"You","Customer"])
-	for leaf in lots.book:
-		blocks.append_array([leaf[0],leaf[1]]+leaf[2])
+	blocks.append_array(crew.words()+check.words()+soc.words()+mgr.words()+quiz.words()+film.words())
 	for code in languages:
 		if not code in drawn:
 			shared_language(code,words,blocks)
 	for code in drawn:
 		set_language(code)
-		assert(lang==code and questions.size()==10)
+		assert(lang==code and check_questions())
 		for word in words:
 			assert(code=="en" or strings.has(word),word)
 			for line in translated(word).split("\n"):
@@ -1334,9 +1429,6 @@ func test_languages():
 		for title in stations:
 			for line in translated(title).split("\n"):
 				assert(pixel.get_string_size(line,HORIZONTAL_ALIGNMENT_LEFT,-1,16).x<=234,line)
-		for q in questions:
-			assert(q.size()==5)
-			assert(font.get_multiline_string_size(q[0],HORIZONTAL_ALIGNMENT_CENTER,448,25).y<=175,q[0])
 		for key in reviews["bacon"]+reviews["fish"]+reviews["cheese"]+reviews["big"]+reviews["mcteri"]+reviews["filet"]+reviews["qp"]+reviews["dq"]+reviews["emc"]+reviews["counter"]+reviews["drive"]+["v_fc_choice","v_dt_choice","v_card0","v_card1","v_card2","v_card3","v_card4","v_card5","v_card6","v_card7","v_card8","v_card9","v_card10","q_choice","d_choice","z_choice","c_choice","g_choice","y_choice","o_choice","b_choice","p_choice","main","pink","exercise","self","study","choice","choice_hash","choice_egg","choice_lot","choice_muf","t_choice","t_card0","t_card1","t_card2","t_card3","t_card4","t_card5","f_choice","f_card0","f_card1","f_card2","f_card3","f_card4","f_card5","k_choice","k_card0","k_card1","k_card2","k_card3","k_card4","k_card5","choice_sau","sc0","sc1","sc2","sc3","sc4","sc5","mc0","mc1","mc2","mc3","mc4","lc0","lc1","lc2","fries","p1","p2","p3","p4","p5","hc0","hc1","hc2","hc3","hc4","ec0","ec1","ec2","ec3","ec4","finish_word","result","pass","fail"]:
 			assert(ResourceLoader.exists("res://"+code+"/"+key+".png"),key)
 			assert(picture(key).get_size()==load("res://en/"+key+".png").get_size(),key)
@@ -1361,14 +1453,25 @@ func test_languages():
 	set_language("en")
 	return true
 
+func check_questions():
+	# Twelve categories of ten questions, each with four different answers.
+	assert(questions.size()==12)
+	for c in questions:
+		assert(c.size()==10)
+		for q in c:
+			assert(q.size()==5 and not "" in q,str(q))
+			for i in range(1,5):
+				assert(q.count(q[i])==1,str(q))
+	return true
+
 func shared_language(code,words,blocks):
 	# A language without pictures of its own: no phrase missing, every letter in its font, and every text on a picture fits.
 	set_language(code)
-	assert(lang==code and questions.size()==10)
+	assert(lang==code and check_questions())
 	for s in words+blocks:
 		assert(strings.has(s),code+" "+s)
 	var letters = {}
-	for s in strings.values()+questions.reduce(func(a,b): return a+b,[]):
+	for s in strings.values()+questions.reduce(func(a,b): return a+b,[]).reduce(func(a,b): return a+b,[]):
 		for c in s:
 			letters[c] = true
 	for c in letters:
@@ -1377,9 +1480,6 @@ func shared_language(code,words,blocks):
 	for word in words:
 		if not stations.has(word):
 			assert(width(translated(word).replace("\n"," "),12,font)<=502,word)
-	for q in questions:
-		assert(q.size()==5)
-		fit(q[0],448,5,35,25,16,font)
 	for key in art:
 		assert(load("res://blank/"+key+".png").get_size()==load("res://en/"+key+".png").get_size(),key)
 		assert(picture(key)==load("res://blank/"+key+".png"),key)
@@ -1514,7 +1614,7 @@ func test_hash():
 	tap(256,575)
 	assert(state=="hash" and points==0)
 	drag_test(Vector2(368,632),Vector2(160,588))
-	_process(1.2)
+	_process(2.6)
 	assert(points==10)
 	drag_test(Vector2(170,540),Vector2(505,560))
 	drag_test(Vector2(82,585),Vector2(400,620))
@@ -1540,7 +1640,7 @@ func test_hash():
 	drag_test(Vector2(403,542),Vector2(507,505))
 	tap(256,416)
 	drag_test(Vector2(84,500),Vector2(182,621))
-	_process(0.8)
+	_process(2.1)
 	assert(points==45)
 	drag_test(Vector2(180,590),Vector2(6,540))
 	drag_test(Vector2(420,570),Vector2(403,497))
@@ -1748,20 +1848,9 @@ func test_lot():
 	assert(lots.spot<0)
 	_process(3.1)
 	assert(state=="guide" and records.get_value("lot","runs")==runs)
-	tap(130,500)
-	assert(lots.leaf==0)
-	tap(460,730)
-	assert(lots.tip==0)
-	tap(376,500)
-	tap(376,500)
-	assert(lots.tip==1)
-	tap(36,740)
-	assert(state=="guide" and lots.tip==-1)
-	for i in 9:
-		tap(376,500)
-	assert(lots.leaf==7)
-	tap(460,730)
-	assert(lots.tip==-1)
+	assert(soc.mode=="pages" and soc.cat==1 and soc.item==2) # the chapter about the room
+	tap(384,500)
+	assert(soc.page==1)
 	back()
 	assert(state=="review" and page==2)
 	tap(256,575)
@@ -2597,15 +2686,15 @@ func test_music():
 	assert(tunes.song==4 and tunes.voices.size()>0)
 	tunes._process(5.0)
 	var at = tunes.elapsed
-	sound.play(0,1,0)
+	sound.play(0,1,1)
 	go("main")
 	go("exercise")
 	assert(tunes.song==4 and tunes.elapsed==at) # carries on through the menus and under effects
 	tunes._process(tunes.span-at+0.1)
 	assert(absf(tunes.elapsed-0.1)<0.001 and tunes.index>0) # loops
-	go("quiz")
-	assert(tunes.song==4 and tunes.elapsed==0)
-	for pair in [["result",-1],["study",9],["review",9],["freezer",9],["fill",9],["study",9],["guide",2],["home",4],["modern",-1],["history",9],["sound",-1]]:
+	go("check")
+	assert(tunes.song==9 and tunes.elapsed==0)
+	for pair in [["study",9],["review",9],["freezer",9],["fill",9],["study",9],["guide",9],["home",4],["modern",-1],["history",9],["chart",9],["sound",-1]]:
 		go(pair[0])
 		assert(tunes.song==pair[1])
 	for key in kitchens:
@@ -2620,9 +2709,635 @@ func test_music():
 	assert(tunes.song==-1)
 	return true
 
+func test_deck():
+	assert(state=="sound" and not deck.playing)
+	for t in 2:
+		for e in deck.lists[t]:
+			assert(e is String or sound.banks[e[0]].groups[t].size()>e[1])
+	var r = deck.places()
+	var k = deck.keys(r.keys).map(func(b): return b.get_center())
+	tap(k[2].x,k[2].y)
+	assert(deck.playing and deck.heard==[0,1] and sound.voices.size()>0)
+	tap(k[3].x,k[3].y)
+	assert(deck.heard==[0,2] and deck.playing)
+	tap(k[1].x,k[1].y)
+	tap(k[1].x,k[1].y) # from the first back to the last, over the headings
+	assert(deck.heard==[0,deck.lists[0].size()-1] and deck.top==deck.most())
+	tap(k[2].x,k[2].y)
+	assert(not deck.playing and sound.voices.is_empty())
+	var c = r.list.get_center()
+	drag_test(c,c+Vector2(0,120)) # scrolls without choosing
+	assert(deck.top==deck.most()-120 and not deck.playing)
+	deck.speed = 0.0
+	var row = deck.row_at(c)
+	tap(c.x,c.y)
+	assert(deck.playing and deck.heard==[0,row])
+	tap(c.x,c.y)
+	assert(not deck.playing)
+	tap(k[0].x,k[0].y)
+	assert(deck.loop)
+	tap(c.x,c.y)
+	sound.elapsed = sound.duration+1
+	deck.process(0.0)
+	assert(deck.playing and sound.elapsed==0)
+	tap(k[0].x,k[0].y)
+	sound.elapsed = sound.duration+1
+	deck.process(0.0)
+	assert(not deck.playing)
+	tap(r.tabs.end.x-40,r.tabs.get_center().y)
+	assert(deck.tab==1 and deck.lists[1].size()==154)
+	var v = deck.slider(r.volume)
+	var gain = sound.gain
+	tap(v.position.x+v.size.x*0.25,v.get_center().y)
+	assert(absf(sound.gain-0.25)<0.01 and tunes.gain==sound.gain)
+	sound.gain = gain
+	tunes.gain = gain
+	tap(r.back.get_center().x,r.back.get_center().y)
+	assert(state=="home" and not deck.playing)
+	return true
+
+func keys_test(s):
+	# Types on the board of MGR Mode, by the keys' own places.
+	for name in s.split(" "):
+		var k = mgr.keys().filter(func(e): return e[0]==name)[0]
+		tap(k[2]*2,384+k[3]*2)
+
+func test_mgr():
+	records.clear()
+	crew.ensure()
+	crew.put(0,"ses",0,97)
+	go("home")
+	go("main")
+	tap(130,640)
+	tap(130,640)
+	assert(state=="mgr" and mgr.mode=="menu" and tunes.song==9)
+	# A new crew member. Twenty is too long a name, so only six letters stay.
+	tap(194,670)
+	assert(mgr.mode=="menu" and mgr.chosen=="entry")
+	tap(194,670)
+	assert(mgr.mode=="entry")
+	tap(256,488)
+	keys_test("A B 1 2 C done")
+	assert(mgr.mode=="id" and mgr.typed=="AB12C") # six are needed
+	keys_test("space hira 3 4 done")
+	assert(mgr.mode=="name" and mgr.form.id=="AB12C3" and mgr.kana)
+	keys_test("か voiced は half つ small turn カ voiced delete abc case b case A B C D done")
+	assert(mgr.mode=="face" and mgr.form.name=="がぱっbAB" and mgr.form.face==8)
+	tap(166,714)
+	assert(mgr.form.face==0)
+	tap(424,600)
+	assert(mgr.form.face==7)
+	tap(390,714)
+	keys_test("A 2 1 done")
+	assert(mgr.mode=="store" and mgr.form.age=="21")
+	back()
+	assert(mgr.mode=="age" and mgr.typed=="21")
+	back()
+	assert(mgr.mode=="face" and mgr.form.face==7)
+	tap(390,714)
+	keys_test("done 1 6 0 7 0 0 done")
+	assert(mgr.mode=="confirm")
+	tap(256,576)
+	tap(256,624)
+	assert(mgr.mode=="confirm" and crew.everyone()==[0])
+	tap(256,576)
+	tap(256,528)
+	assert(mgr.mode=="saved" and crew.everyone()==[0,1] and crew.called(1)=="がぱっbAB" and crew.face(1)==7 and crew.now()==0)
+	_process(1.1)
+	assert(mgr.mode=="entry" and crew.value(0,"ses",0)==97)
+	# The same ID again is refused.
+	tap(256,488)
+	assert(mgr.form.store=="")
+	keys_test("A B 1 2 C 3 done")
+	assert(mgr.mode=="twice")
+	tap(256,600)
+	assert(mgr.mode=="id" and mgr.typed=="")
+	tap(30,730)
+	# Deleting asks first, and an empty place cannot be chosen.
+	tap(256,584)
+	assert(mgr.mode=="pick")
+	tap(256,700)
+	assert(mgr.mode=="pick")
+	tap(256,580)
+	assert(mgr.mode=="delete" and mgr.doomed==1)
+	tap(256,624)
+	assert(mgr.mode=="pick" and crew.used(1))
+	tap(30,730)
+	tap(30,730)
+	assert(mgr.mode=="menu" and mgr.chosen=="entry")
+	# Verification: sign-offs, the Take-Off message and the next crew member.
+	for n in [0,1]:
+		crew.put(1,"ses",n,95)
+		crew.put(1,"sec",n,100)
+	tap(192,482)
+	tap(192,482)
+	assert(state=="chart" and crew.manager and crew.who()==0 and crew.shown(0)==0)
+	tap(296,734)
+	assert(crew.passed(0)==0)
+	tap(176,172)
+	assert(crew.who()==1 and crew.now()==0 and crew.shown(0)==2 and crew.can_sign())
+	tap(296,734)
+	assert(crew.passed(1)==1 and crew.value(1,"status",0)==2 and crew.shown(0)==1)
+	crew.area = 2
+	tap(296,734)
+	assert(crew.asking)
+	tap(310,660)
+	assert(not crew.asking and crew.value(1,"status",2)==0)
+	tap(296,734)
+	tap(198,660)
+	assert(crew.value(1,"status",2)==crew.SENT and crew.passed(1)==2 and not crew.can_sign())
+	# What the manager opens counts for that crew member and leads back.
+	crew.area = 1
+	tap(200,594)
+	assert(state=="review" and activity=="lot" and crew.now()==1)
+	back()
+	assert(state=="chart" and crew.manager and crew.who()==1 and crew.value(1,"status",2)==crew.SENT)
+	tap(30,730)
+	assert(state=="mgr" and mgr.mode=="menu" and not crew.manager)
+	back()
+	tap(130,470)
+	tap(130,470)
+	tap(256,580)
+	assert(state=="chart" and crew.area==2 and crew.typed==0 and crew.value(1,"status",2)==crew.READ and crew.fresh.has(0) and crew.value(1,"status",0)==3)
+	_process(20.0)
+	# eCDP Ranking ends as the original's since the service closed, and leads back to the chart.
+	tap(296,734)
+	assert(state=="mgr" and mgr.mode=="ranking")
+	tap(256,672)
+	assert(mgr.mode=="link")
+	_process(2.6)
+	assert(mgr.mode=="closed")
+	tap(256,600)
+	assert(mgr.mode=="ranking")
+	tap(30,730)
+	assert(state=="chart" and not crew.manager)
+	go("mgr")
+	# Store layout and Wi-Fi settings are kept.
+	tap(384,672)
+	tap(384,672)
+	assert(mgr.mode=="layout" and mgr.picks==[1,1,1])
+	tap(216,472)
+	tap(216,640)
+	tap(244,724)
+	assert(records.get_value("shop","prep")==0 and records.get_value("shop","bagging")==1 and records.get_value("shop","arch")==0 and mgr.said>0)
+	tap(30,730)
+	tap(384,482)
+	tap(384,482)
+	assert(mgr.mode=="wifi")
+	tap(256,592)
+	tap(256,592)
+	tap(316,544)
+	tap(180,668)
+	assert(mgr.mode=="settings" and records.get_value("shop","any")==1)
+	tap(30,730)
+	tap(256,512)
+	tap(256,512)
+	assert(mgr.mode=="card")
+	tap(256,512)
+	tap(256,592)
+	assert(mgr.mode=="wifi")
+	tap(256,512)
+	tap(256,512)
+	tap(256,512)
+	assert(mgr.mode=="link")
+	_process(2.6)
+	assert(mgr.mode=="closed")
+	tap(256,600)
+	assert(mgr.mode=="wifi")
+	# With nobody left, Verification and Wi-Fi say so, and nobody comes back by itself.
+	go("mgr")
+	mgr.show("pick")
+	for i in [0,1]:
+		tap(256,460+120*i)
+		tap(256,528)
+		assert(mgr.mode=="erased")
+		mgr.show("pick")
+	assert(crew.everyone().is_empty())
+	crew.ensure()
+	assert(crew.everyone().is_empty())
+	crew.best("ses",0,100)
+	assert(crew.everyone().is_empty())
+	mgr.open()
+	tap(192,482)
+	tap(192,482)
+	assert(state=="mgr" and mgr.chosen=="none")
+	go("history")
+	tap(256,460)
+	assert(state=="history")
+	records.clear()
+	crew.ensure()
+	go("home")
+	return true
+
+func test_quiz():
+	for course in 2:
+		assert(quizzes[course].size()==50)
+		for q in quizzes[course]:
+			assert(q.size()==5 and q[2]!=q[3] and q[3]!=q[4] and q[2]!=q[4] and q[1]<11)
+	go("main")
+	tap(380,650)
+	tap(380,650)
+	assert(state=="challenge" and tunes.song==5 and quiz.mode=="choose" and quiz.veil>0)
+	_process(0.7)
+	assert(quiz.veil==0)
+	tap(140,560)
+	assert(quiz.mode=="dialog" and quiz.course==0)
+	tap(368,632)
+	assert(quiz.mode=="choose")
+	tap(380,560)
+	tap(166,632)
+	assert(quiz.mode=="dialog" and quiz.course==1)
+	_process(0.55)
+	assert(quiz.mode=="count" and tunes.song==6 and quiz.round_.size()==10)
+	# all right, then one wrong and one too late on the second course played
+	for lap in 2:
+		_process(0.2)
+		assert(quiz.veil==0)
+		_process(3.21)
+		_process(0.55)
+		_process(0.2)
+		assert(quiz.mode=="start")
+		_process(0.81)
+		for i in 10:
+			assert(quiz.mode=="ask" and quiz.marks.size()==i)
+			var q = quiz.round_[i]
+			assert(quizzes[1].any(func(e): return e[0]==q[0] and e[2]==q[2][q[3]]))
+			if lap==1 and i==0:
+				_process(21.4)
+			else:
+				tap(256,490+100*((q[3]+(1 if lap==1 and i==1 else 0))%3))
+			assert(quiz.mode=="sign")
+			_process(0.33)
+			assert(quiz.mode=="blink")
+			_process(1.01)
+		assert(quiz.mode=="finish" and quiz.score()==(100 if lap==0 else 80))
+		_process(1.7)
+		_process(0.55)
+		assert(quiz.mode=="result" and tunes.song==8)
+		_process(0.2)
+		if lap==0:
+			tap(260,580)
+			_process(0.55)
+			assert(quiz.mode=="count" and quiz.marks.is_empty())
+	back()
+	_process(0.55)
+	assert(quiz.mode=="choose" and tunes.song==5)
+	_process(0.2)
+	back()
+	assert(state=="main")
+	go("home")
+	return true
+
+func test_crew():
+	records.clear()
+	records.set_value("fries","best",97) # scores of an earlier build go to the first crew member
+	records.set_value("quiz","best",7)
+	crew.ensure()
+	assert(crew.everyone()==[0] and crew.value(0,"ses",0)==97 and crew.value(0,"sec",0)==70 and crew.total(0)==167)
+	assert(crew.add("Ann",9)==1 and crew.add("Bo",3)==2)
+	go("home")
+	go("main")
+	tap(130,470) # one tap highlights the tile, the next opens it
+	assert(state=="main" and selected and tile=="history")
+	tap(130,640)
+	assert(state=="main" and tile=="mgr")
+	tap(380,640)
+	assert(state=="main" and tile=="challenge")
+	tap(380,470)
+	assert(state=="main" and selected and tile=="exercise")
+	tap(130,470)
+	tap(130,470)
+	assert(state=="history" and crew.top==0)
+	tap(256,580)
+	assert(state=="history" and crew.now()==1)
+	tap(480,702)
+	assert(crew.top==1)
+	drag_test(Vector2(480,384+2*crew.knob()),Vector2(480,760))
+	assert(crew.top==7)
+	tap(256,580)
+	assert(state=="history" and crew.now()==1) # an empty place
+	drag_test(Vector2(480,384+2*crew.knob()),Vector2(480,400))
+	assert(crew.top==0)
+	tap(256,580)
+	assert(state=="chart" and crew.area==0 and crew.rows().size()==5)
+	tap(480,700)
+	tap(480,700)
+	tap(480,700)
+	assert(crew.first==2)
+	tap(480,430+30)
+	assert(crew.first==1)
+	tap(306,432)
+	assert(crew.area==1 and crew.first==0)
+	tap(84,426)
+	assert(crew.area==11)
+	tap(410,426)
+	assert(crew.area==1)
+	# A row opens its training, and leaving it leads back to the chart.
+	tap(200,594)
+	assert(state=="review" and activity=="lot" and from_chart)
+	back()
+	assert(state=="chart" and crew.area==1)
+	tap(200,530)
+	assert(state=="guide" and soc.mode=="items" and soc.cat==1)
+	back()
+	assert(state=="chart" and crew.value(1,"soc",1)==1 and crew.value(0,"soc",1)==0)
+	tap(202,432)
+	tap(200,594)
+	assert(state=="review" and activity=="fries")
+	points = 100
+	faults = 9
+	go("done")
+	assert(crew.value(1,"ses",0)==91 and crew.value(0,"ses",0)==97)
+	points = 80
+	go("done")
+	assert(crew.value(1,"ses",0)==91) # the best is kept
+	_process(0.6)
+	tap(256,628)
+	assert(state=="chart")
+	crew.first = 2
+	tap(200,594)
+	assert(state=="check" and check.mode=="start" and check.cat==0 and tunes.song==-1)
+	play_check(10)
+	assert(check.mode=="result" and crew.value(1,"sec",0)==100 and crew.ready(1,0) and not crew.ready(1,1))
+	tap(264,620)
+	steps(40)
+	assert(state=="chart" and crew.value(1,"status",0)==1)
+	# START! leads back to the list, and that to the chart.
+	crew.area = 1
+	crew.first = 0
+	tap(200,658)
+	assert(state=="check" and check.cat==2)
+	tap(30,730)
+	assert(state=="check" and check.mode=="list" and check.chosen==2)
+	tap(30,730)
+	assert(state=="chart" and crew.area==1)
+	# The manager's Take-Off message is written out once.
+	assert(not crew.ready(1,2))
+	crew.put(1,"status",2,crew.SENT)
+	go("chart")
+	assert(crew.area==2 and crew.typed==0 and crew.value(1,"status",2)==crew.READ and crew.shown(2)==1)
+	_process(20.0)
+	assert(crew.typed<0)
+	crew.put(1,"passed",0,1)
+	assert(crew.passed(1)==1 and crew.place(1,[4,400])==Vector2(36+191*188/400,132-94/4))
+	tap(30,730)
+	assert(state=="history")
+	tap(30,730)
+	assert(state=="main")
+	for i in 7:
+		crew.add("x",0)
+	assert(crew.add("full",0)==-1)
+	activity = "fries"
+	from_chart = false
+	records.clear()
+	crew.ensure()
+	return true
+
+func steps(frames):
+	for i in frames:
+		_process(1/60.0)
+
+func play_check(good):
+	# From START! to Your Score with so many right answers; the next one is wrong and the rest run out of time.
+	tap(260,600)
+	assert(check.mode=="lead")
+	steps(21)
+	assert(check.mode=="count" and tunes.song==-1)
+	_process(3.0)
+	steps(33)
+	for i in 10:
+		assert(check.mode=="ask" and check.n==i and check.order.size()==4 and tunes.song==4)
+		if i<=good:
+			var q = questions[check.cat][check.asked[i]]
+			var rows = range(4).map(func(r): return check.shown(r))
+			assert(not q[0] in rows and q[1] in rows and q[2] in rows and q[3] in rows and q[4] in rows)
+			var row = rows.find(q[1] if i<good else q[3])
+			tap(264,384+2*check.ANSWERS[row])
+			assert(check.mode=="mark" and check.picked==row and check.right==mini(i+1,good))
+			tap(264,384+2*check.ANSWERS[check.order.find(0)]) # a second tap changes nothing
+			assert(check.right==mini(i+1,good))
+		else:
+			_process(31.0)
+			assert(check.mode=="ask")
+			_process(0.3)
+			assert(check.mode=="mark" and check.picked==-1)
+		_process(3.01)
+	assert(check.mode=="finish")
+	_process(2.9)
+	steps(33)
+	assert(check.mode=="result" and check.right==good and tunes.song==-1)
+	steps(31)
+
+func test_check():
+	records.clear()
+	crew.ensure()
+	from_chart = false
+	go("exercise")
+	tap(250,680) # one tap highlights the tile, the next opens the list
+	assert(state=="exercise" and selected and tile=="check")
+	tap(370,490)
+	assert(state=="exercise" and selected and tile=="exercise")
+	tap(250,680)
+	assert(state=="exercise" and tile=="check")
+	tap(250,680)
+	assert(state=="check" and check.mode=="list" and check.chosen==-1 and check.top==0 and tunes.song==9)
+	# Arrows and knob
+	tap(484,740)
+	assert(check.top==1)
+	tap(484,400)
+	tap(484,400)
+	assert(check.top==0)
+	drag_test(Vector2(484,384+2*check.knob()),Vector2(484,760))
+	assert(check.top==8)
+	drag_test(Vector2(484,384+2*check.knob()),Vector2(484,390))
+	assert(check.top==0)
+	# Choosing another one first only moves the highlight; START! has a way back.
+	tap(260,460)
+	tap(260,544)
+	assert(check.mode=="list" and check.chosen==1)
+	tap(260,544)
+	assert(check.mode=="start" and check.cat==1 and tunes.song==-1)
+	tap(30,730)
+	assert(check.mode=="list" and check.chosen==1 and tunes.song==9)
+	# Every category to 100
+	for c in 12:
+		check.top = clampi(c-3,0,check.TOP)
+		var y = 384+2*check.ROWS[c-check.top]
+		check.chosen = -1
+		tap(260,y)
+		tap(260,y)
+		assert(check.mode=="start" and check.cat==c)
+		play_check(10)
+		assert(crew.value(0,"sec",c)==100)
+		var seen = check.asked.duplicate()
+		seen.sort()
+		assert(seen==range(10))
+		tap(264,620)
+		steps(40)
+		assert(state=="exercise")
+		go("check")
+	# Wrong answers and no answers; Try Again starts the countdown at once. The best result is kept.
+	crew.put(0,"sec",3,0)
+	check.open_test(3)
+	play_check(6)
+	assert(crew.value(0,"sec",3)==60)
+	tap(264,540)
+	assert(check.mode=="lead" and check.cat==3 and check.right==0)
+	check.enter("start")
+	play_check(0)
+	assert(check.right==0 and crew.value(0,"sec",3)==60)
+	# The back key gives up a test, then leaves the list.
+	check.open_test(3)
+	tap(260,600)
+	steps(60)
+	back()
+	assert(state=="check" and check.mode=="start")
+	back()
+	back()
+	assert(state=="exercise")
+	return true
+
+func test_soc():
+	records.clear()
+	crew.ensure()
+	from_chart = false
+	go("exercise")
+	tap(130,520) # one tap highlights the tile, the next opens the chapters
+	assert(state=="exercise" and selected and tile=="soc")
+	tap(130,520)
+	assert(state=="guide" and soc.mode=="cats" and soc.chosen==-1 and tunes.song==9)
+	assert(soc.book.size()==11 and soc.book.reduce(func(n,c): return n+c.items.size(),0)==82)
+	drag_test(Vector2(484,384+2*soc.knob()),Vector2(484,760))
+	assert(soc.top==7)
+	drag_test(Vector2(484,384+2*soc.knob()),Vector2(484,390))
+	tap(484,740)
+	assert(soc.top==1)
+	tap(484,400)
+	tap(484,400)
+	assert(soc.top==0)
+	var pages = 0
+	var films = 0
+	for c in 11:
+		soc.top = clampi(c-3,0,soc.limit())
+		soc.chosen = -1
+		var y = 384+2*soc.ROWS[c-soc.top]
+		tap(260,y)
+		assert(soc.mode=="cats" and soc.chosen==c)
+		tap(260,y)
+		assert(soc.mode=="items" and soc.cat==c and soc.chosen==-1)
+		for i in soc.book[c].items.size():
+			soc.top = clampi(i-3,0,soc.limit())
+			y = 384+2*soc.ROWS[i-soc.top]
+			tap(260,y)
+			if soc.mode=="items":
+				tap(260,y)
+			assert(soc.mode=="pages" and soc.item==i and tunes.song==2)
+			var last = soc.book[c].items[i].pages.size()-1
+			tap(140,500)
+			assert(soc.page==0)
+			for n in last+1:
+				assert(soc.page==n)
+				pages += 1
+				var p = soc.now()
+				tap(470,734)
+				assert(soc.tip==(0 if p.has("a") else -1))
+				if p.has("a"):
+					for k in p.a.size()+1:
+						tap(384,500)
+					assert(soc.tip==p.a.size()-1 and soc.page==n)
+					tap(36,732)
+					assert(soc.mode=="pages" and soc.tip==-1)
+				films += int(p.has("f"))
+				tap(384,500)
+			assert(soc.page==last)
+			tap(36,732)
+			assert(soc.mode=="items" and soc.chosen==i and tunes.song==9)
+			soc.chosen = -1
+		assert(crew.value(0,"soc",c)==0)
+		tap(36,732)
+		assert(soc.mode=="cats" and soc.chosen==c and crew.value(0,"soc",c)==1)
+	assert(pages==622 and films==24)
+	back()
+	assert(state=="exercise")
+	return true
+
+func test_opening():
+	# Both logos and the film the first time, and a tap that ends it.
+	tap(242,450)
+	assert(state=="opening" and film.mode=="logo1")
+	for part in ["logo2","attract"]:
+		for i in 80:
+			film.process(1/60.0)
+		assert(state=="opening" and film.mode==part)
+	for i in 70:
+		film.process(1/60.0)
+	assert(film.player.is_playing() and film.player.stream!=null)
+	assert(tunes.song==4)
+	tap(300,300)
+	for i in 10:
+		film.process(1/60.0)
+	assert(state=="main" and tunes.song==4 and not film.player.is_playing())
+	back()
+	assert(state=="home")
+	tap(242,450)
+	assert(state=="main")
+	return true
+
+func test_films():
+	# Every film of the SOC Guide opens from its page, with all four buttons of the player.
+	var found = {}
+	go("guide")
+	soc.open()
+	for c in soc.book.size():
+		for i in soc.book[c].items.size():
+			for n in soc.book[c].items[i].pages.size():
+				if not soc.book[c].items[i].pages[n].has("f"):
+					continue
+				soc.cat = c
+				soc.read(i)
+				soc.page = n
+				soc.play_film()
+				assert(state=="film" and film.phase=="wait" and film.player.stream!=null and tunes.song==3)
+				found[film.player.stream.file] = true
+				for k in 40:
+					film.process(1/60.0)
+				assert(film.phase=="play" and film.player.is_playing())
+				tap(384,548)
+				assert(film.phase=="pause" and film.player.paused)
+				tap(384,548)
+				assert(film.phase=="play" and not film.player.paused)
+				tap(140,548)
+				assert(film.phase=="wait")
+				tap(32,722)
+				for k in 10:
+					film.process(1/60.0)
+				assert(state=="guide" and soc.mode=="pages" and soc.page==n and tunes.song==9)
+	assert(found.size()==24)
+	go("exercise")
+	return true
+
+func test_noises():
+	# Every sound in the table belongs to a step, and the activities played so far made theirs.
+	var spoken = {}
+	for name in kitchens:
+		if "steps" in kitchens[name]:
+			for s in kitchens[name].steps:
+				spoken[s.get("hint","")] = true
+				spoken[name+"|"+s.get("hint","")] = true
+				spoken[s.get("img","")+"|"+s.get("hint","")] = true
+	for table in [noises.DONE,noises.BEGIN]:
+		for hint in table:
+			if not spoken.has(hint):
+				print("no step for the sound of: ",hint)
+				return false
+	for n in range(0x0f,0x5d)+[8,12,0x6b,0x6c,0x6d]:
+		if not n in rung and not n in [0x15,0x2d,0x2e,0x49,0x4a]:
+			print("never played: ",n)
+	return true
+
 func run_tests():
 	await get_tree().process_frame
-	tap(242,450)
+	assert(test_opening())
 	for p in [Vector2(380,460),Vector2(370,490),Vector2(260,462)]:
 		tap(p.x,p.y)
 		assert(selected)
@@ -2705,6 +3420,8 @@ func run_tests():
 	tap(256,550)
 	assert(state=="review" and page==0 and activity=="fries")
 	assert(test_faults())
+	assert(fries3.test())
+	assert(hash3.test())
 	assert(test_languages())
 	assert(test_hash())
 	assert(test_egg())
@@ -2717,6 +3434,13 @@ func run_tests():
 	assert(test_burgers())
 	assert(test_service())
 	assert(test_music())
+	assert(test_crew())
+	assert(test_mgr())
+	assert(test_noises())
+	assert(test_quiz())
+	assert(test_films())
+	assert(test_soc())
+	assert(test_check())
 	go("home")
 	tap(230,540)
 	for i in 5:
@@ -2726,15 +3450,8 @@ func run_tests():
 	assert(state=="packed" and score==5)
 	tap(340,720)
 	tap(200,630)
-	tap(250,530)
-	assert(playing and sound.voices.size()>0)
-	tap(50,724)
+	assert(test_deck())
 	go("exercise")
-	tap(231,676)
-	for i in 10:
-		tap(260,420+72*order.find(1))
-		tap(370,720)
-	assert(state=="result" and score==10)
 	for b in 2:
 		for k in 2:
 			for entry in sound.banks[b].groups[k]:
@@ -2744,14 +3461,14 @@ func run_tests():
 	var temp = "user://test-roundtrip-%d.cfg" % Time.get_ticks_usec()
 	var saved = records.save(temp)
 	assert(saved==OK)
-	var check = ConfigFile.new()
-	var loaded = check.load(temp)
-	assert(loaded==OK and check.get_value("quiz","best")==10 and check.get_value("pickup","best")==5)
+	var kept = ConfigFile.new()
+	var loaded = kept.load(temp)
+	assert(loaded==OK and kept.get_value("crew0","sec11")==100 and kept.get_value("pickup","best")==5)
 	DirAccess.remove_absolute(ProjectSettings.globalize_path(temp))
 	for problem in problems:
 		push_error(problem)
 	assert(problems.is_empty())
-	print("PASS fries, hashbrowns, lot & lobby, eggs, muffins, all four grill patties, canadian bacon, fish portions, six burgers, egg mcmuffin, front counter and drive-thru to 100, scrolling list, SOC guide, penalties, score screen, modern, sound, quiz, languages, history round trip")
+	print("PASS fries, hashbrowns, lot & lobby, eggs, muffins, all four grill patties, canadian bacon, fish portions, six burgers, egg mcmuffin, front counter and drive-thru to 100, scrolling list, SOC guide, MGR mode, challenge quiz, opening, 24 films, activity sounds, penalties, score screen, modern, sound, self check in 12 categories to 100, languages, history round trip")
 	get_tree().quit()
 
 

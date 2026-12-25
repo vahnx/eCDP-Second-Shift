@@ -71,6 +71,9 @@ func begin():
 	shift = Vector2.ZERO
 	var last = item.y
 	item = now().get("from",Vector2.ZERO)
+	g.noise(now(),true)
+	if now().kind=="count":
+		g.bell(0x3d)
 	if now().has("height") and last>384:
 		item.y = clampf(last,410,744)
 	sliding = sliding and now().has("flick")
@@ -111,6 +114,7 @@ func reach():
 
 func arrive():
 	# The step is done. Play its animation first if it has one.
+	g.noise(now())
 	if not now().get("keep",false):
 		held = false
 		active = false
@@ -168,6 +172,8 @@ func process(dt):
 		check(item)
 		return
 	if s.kind=="hold" and held and s.area.has_point(pos):
+		if kept==0:
+			g.bell(g.noises.DRIP)
 		kept += dt
 		quiet = 0.0
 		if kept>=s.time:
@@ -254,6 +260,8 @@ func release(p):
 				trail.pop_front()
 			var way = p-trail[0][1]
 			sliding = way.x>20 and absf(way.y)<20
+			if sliding:
+				g.bell(g.noises.FLICK[g.state])
 		if now().has("slip") or now().kind=="hold":
 			wrong()
 		elif not sliding:

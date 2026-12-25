@@ -1,0 +1,3 @@
+exit 0
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+PASS fries, hashbrowns, lot & lobby, eggs, muffins, all four grill patties, canadian bacon, fish portions, six burgers, egg mcmuffin, front counter and drive-thru to 100, scrolling list, SOC guide, MGR mode, challenge quiz, penalties, score screen, modern, sound, self check in 12 categories to 100, languages, history round trip

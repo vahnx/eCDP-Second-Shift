@@ -1,0 +1,253 @@
+731 Quand la minuterie sonne, levez le panier et égouttez.
+732 Inclinez-le 5 à 10 s au-dessus de la cuve et secouez doucement 3 ou 4 fois.|Ne cognez pas le panier.
+733 Passez les portions du panier au plateau UHC à grille.
+734 Plateau UHC 1/2 : jusqu'à 14 portions.|Plateau UHC 1/3 : jusqu'à 7 portions.
+735 Couchez le panier et posez les portions sur le plateau à grille avec la pince.
+736 Ne mélangez pas anciennes et nouvelles portions.|Posez le panier vide sur la cuve pour que l'huile y retombe et non au sol.
+738 =364
+739 Rangez le plateau à sa place dans l'UHC et lancez la minuterie.|Temps de maintien : 30 min.|Température de l'UHC : 93 °C.
+740 Mettez les steaks de poulet dans le panier.
+741 Posez le panier à poulet sur le plateau à grille. À deux mains, mettez jusqu'à 6 pièces.
+742 =729
+743 Plateau UHC 1/2 : jusqu'à 12 pièces.|Plateau UHC 1/3 : jusqu'à 6 pièces.
+744 Couchez le panier et posez les pièces sur le plateau à grille avec la pince.
+745 =736
+746 Mettez les nuggets dans le panier.
+747 Versez-les dans le panier posé sur le plateau à grille (un sac = un lot complet).
+748 Inutile de bien les répartir, mais tous doivent tremper dans l'huile.
+749 Plateau UHC 1/2 : panier plein, sac entier. Plateau 1/3 : demi-panier, demi-sac.
+750 Secouez le panier pour bien placer les nuggets. Placez-en quelques-uns à la main au besoin.
+751 Quand la minuterie sonne, levez le panier, secouez-le et replongez-le.
+752 Secouer évite que les pièces collent et régularise la cuisson.
+753 Plateau UHC 1/2 : jusqu'à 50 nuggets.|Plateau UHC 1/3 : jusqu'à 25 nuggets.
+754 Versez les nuggets sur le plateau à grille et secouez-le doucement pour les répartir.
+755 =736
+756 Rangez le plateau à sa place dans l'UHC et lancez la minuterie.|Temps de maintien : 20 min.|Température de l'UHC : 93 °C.
+757 Mettez les portions de crevettes dans le panier.
+758 Posez le panier à poulet ou à tartes sur un plateau à grille.|À deux mains, mettez jusqu'à 8 portions.
+759 =725
+760 Pas de poulet dans la cuve à poisson.|Pas deux paniers à la fois dans une cuve.
+761 Attendez au moins 30 s avant un autre panier dans la même cuve.|Jetez les portions qui n'ont pas trempé entièrement.
+762 =743
+763 Mettez les tartes aux pommes dans le panier.
+764 Posez le panier à tartes sur le plateau à grille.|À deux mains, mettez jusqu'à 8 tartes, ou 16 dans un panier à deux étages.
+765 La grille du panier empêche les tartes de flotter.
+766 Pas deux paniers à la fois dans une cuve.|Attendez au moins 30 s avant un autre panier dans la même cuve.
+767 Au besoin, plongez bien les tartes avec la pince.|Jetez celles qui n'ont pas trempé entièrement.
+768 Réglez le temps de maintien avec la minuterie.
+769 Maintien des tartes : 70 min, plus 20 min pour refroidir, soit 90 min.
+770 Passez les tartes du panier au plateau.
+771 Inclinez le panier et posez les tartes une à une sur un plateau propre, face dorée vers le haut.
+772 Posez le panier vide sur la cuve pour que l'huile y retombe et non au sol.
+773 Emballez-les et mettez-les au présentoir à tartes.
+774 Temps de maintien maximal : 90 min.|Température du présentoir : 60 ± 5 °C.
+775 Placez la fenêtre de la boîte vers l'arrière. Sinon, l'air touche la tarte et la refroidit.
+776 Portez gants, tablier et visière pour manipuler l'huile chaude.|Ne mettez pas les mains dans l'huile et n'y jetez rien brusquement.
+777 =96
+778 =97
+779 Traitez bien les aliments non terminés.|Gardez les postes bien rangés.|Nettoyez le plateau UHC.
+780 Essuyez aussitôt les taches avec un chiffon sec ou une lingette antibactérienne.
+781 Une zone sale nuit à la qualité des aliments.
+782 Demandez au manager comment gérer les stocks.|En pointe, ne quittez pas votre poste. Prévenez l'équipe s'il faut réapprovisionner.
+783 Un ingrédient manquant ralentit la production.|Poulet et poisson surgelés : deux heures au plus au congélateur du poste.
+784 Utilisez d'abord ce qui a été rangé en premier.
+785 Pliez les genoux et soulevez avec les bras.|Ne soulevez pas avec le dos.
+786 Rapide|Commande exacte|Service aimable
+787 Niveau des stocks|Promotions en cours|Produits en promotion|Jouets Happy Meal|Réserve de monnaie
+788 Du premier bonjour à la remise de la commande : moins de 90 s.
+789 Pas plus de 90 s après le bonjour.
+790 De l'annonce du prix à la remise de la commande : moins de 60 s.
+791 De l'entrée dans la file à la remise de la commande : moins de 3 min 30 s.
+792 Le temps total au comptoir ne doit pas dépasser 3 min 30 s.|La file doit avancer sans blocage.
+793 La personne en caisse reste au comptoir, prête pour le client suivant.
+794 Les équipiers en renfort assemblent vite les commandes pour faire avancer la file.|Les deux équipes doivent travailler ensemble.
+795 Accueillez le client avec le sourire dans les 10 s.
+796 Si vous connaissez son nom, dites-le.|Regardez-le dans les yeux.
+797 Trouvez votre propre accueil (adapté) et variez-le de temps en temps.
+798 « Bonjour, M./Mme XXX, comment allez-vous ? »
+799 Soyez aimable. « Puis-je prendre votre commande ? » n'est pas un bonjour.
+800 Ne proposez rien pendant l'accueil.
+801 Prenez la commande en moins de 20-25 s.
+802 Prenez la commande en 25 s.
+803 -1. N'interrompez pas le client.
+804 Écoutez jusqu'à la fin de la commande.|Attendez patiemment.
+805 -2. Vérifiez la commande.
+806 Si vous avez manqué un mot, dites : « Excusez-moi, je n'ai pas bien entendu. »|Saisissez la commande dans le POS.
+807 -3. Faites une suggestion.
+808 Une suggestion aide le client : produit oublié, menu spécial ou promotion.
+809 Restez naturel. Si la taille de la boisson manque : « Une moyenne, ça ira ? »
+810 Ne proposez qu'un produit à la fois.
+811 -4. Confirmez la commande.
+812 Confirmez taille, parfum et produit. C'est essentiel pour une commande exacte.
+813 Pour un café, demandez si le client veut du lait ou du sucre.
+814 De l'annonce du prix à la fin du paiement : moins de 10-15 s.
+815 -1. Annoncez le total.
+816 Marquez une pause pour vérifier que la commande est finie.|Annoncez alors le total.
+817 -2. Répétez la somme reçue.
+818 Saisissez la somme reçue dans le POS.|Dépliez et vérifiez les billets.|Mettez-les sous la pince pour éviter les vols.
+819 Rendez la monnaie avant de ranger les billets dans le tiroir. Cela évite les erreurs et les malentendus.
+820 -3. Annoncez la monnaie à rendre.
+821 Annoncez-la et rendez les billets avant les pièces.|Comptez d'abord pour vous, puis devant le client.
+822 Donnez un ticket, sur place comme à emporter.
+823 -4. Dites « merci » au client.
+824 Au besoin, déplacez le plateau vers une place libre.|Posez les condiments sur le plateau ou le comptoir.
+825 Pour les gros billets (plus de 5 000 yens), faites vérifier par le manager, selon les règles du restaurant.
+826 Apprenez des équipiers expérimentés à saisir coupons, cartes Mac et cartes cadeaux.
+827 Traitez les coupons d'autres enseignes comme ceux de McDonald's. Demandez au manager pour quels produits.
+828 Du dernier sandwich posé au HLZ jusqu'au service : 12 à 16 s.
+829 Le runner vérifie la commande sur l'écran.
+830 Préparez un plateau avec son set, lisible par le client.
+831 Rassemblez le reste de la commande et comparez avec le ticket.
+832 À emporter : une paille par boisson et une serviette par produit.
+833 Assemblez la commande selon les consignes.|D'abord les boissons, puis les aliments.
+834 Ordre d'assemblage\●Condiments, boissons froides\●Shakes, boissons chaudes\●Salades, sandwichs\●Tartes, frites\●Desserts glacés
+835 N'utilisez que la pelle à glaçons.|Ne touchez pas les glaçons à mains nues.
+836 Thé glacé : glaçons jusqu'à la 2e ligne du bas.
+837 Soda : glaçons jusqu'à la 1re ligne du bas.
+838 Mettez un couvercle sur chaque boisson et posez-les bien stables.
+839 Gobelets et couvercles varient selon la boisson. Demandez à votre formateur.|Au besoin, enfoncez le bouton du couvercle qui indique la boisson.
+840 Ne servez pas une boisson froide au gobelet humide : elle attend depuis trop longtemps.
+841 Un gobelet humide et mou est rempli depuis trop longtemps.
+842 Les frites doivent être croustillantes, salées, dorées et servies dans les 7 minutes.
+843 Ne servez jamais un produit dont le temps est dépassé.
+844 N'assemblez que si tous les produits sont prêts en même temps.
+845 Ne posez pas de commande incomplète au HLZ ou à la friture.|Demandez aux équipiers expérimentés où sont les condiments.
+846 Servez toujours la glace avec le papier sur le cornet.
+847 Rangez les produits ainsi sur le plateau, ou choisissez un sac de bonne taille.
+848 Comparez avec le ticket.|Préparez condiments frais, fourchettes et cuillères.|Vérifiez la qualité des produits.
+849 Pour un sac, pliez le haut comme indiqué avant de le donner.
+850 Pliez le haut deux fois.|Le logo M doit faire face au client.
+851 À emporter : rangez comme indiqué.
+852 Les frites restent debout dans le sac.|Vérifiez les dates, comme celle du lait.|La personne au comptoir est responsable de la commande.
+853 Un sundae : dans un sac avec une cuillère. Trois ou plus : sur un plateau.
+854 Commande annulée ou erreur : ne réutilisez pas les produits, même fermés.
+855 Rangez bien le tout. Les frites entre sandwichs et tartes restent chaudes et ne tombent pas.
+856 Ne mettez pas hashbrowns ou frites avec des boissons froides ou des shakes.
+857 La carte de calage ne doit pas toucher les frites. Vérifiez-la souvent et n'utilisez que des cartes propres.
+858 Emballez d'abord les condiments.|En promotion, n'oubliez pas le cadeau.
+859 Remettez la commande avec le sourire.
+860 Aucun client ne doit partir sans un sourire.|Votre sourire est compris dans le prix.
+861 Glissez doucement le plateau vers le client.
+862 Le logo M du sac doit faire face au client.
+863 Pour une boisson chaude, tenez le milieu du gobelet, pas le couvercle.
+864 Assurez-vous que le client est prêt à prendre le gobelet.
+865 Remerciez sincèrement le client et invitez-le à revenir.
+866 Remerciez-le de sa visite et invitez-le à revenir.|Regardez-le et souriez.
+867 -(desserts glacés)|Produit sûr|Crémeux, pas fondu|Appétissant|Bonne quantité
+868 Réservoir du mix : 1-4 °C
+869 Le mix à shake et à glace doit rester entre 1 et 4 °C.|Contrôlez sa température dans la trémie de la machine.
+870 Glace à l'italienne|McFlurry\Poids : voir le manager.
+871 Il est important de vérifier le rendement des machines.|Pesez régulièrement shakes et desserts glacés.
+872 Sundaes\Poids : voir le manager.
+873 Gobelet froid 10 oz : 190 ± 5 g|Gobelet froid 14 oz : 304 ± 8 g
+874 Posez le gobelet sur le support, sous la bonne buse, et appuyez sur le bouton.
+875 Tirez le levier à fond, sauf si la machine a un bouton.
+876 Après l'avoir tiré, lâchez le levier (sauf modèle à bouton).
+877 Une fois lâché, il se referme tout seul.|Ne le refermez pas vous-même, le shake déborderait.
+878 Enlevez le mix resté sur la buse. La machine s'arrête seule quand le McShake est plein.
+879 Essuyez doucement la buse avec le bord du gobelet.|Le centre du mix doit être blanc.
+880 À deux mains.|Servez le McShake avec un sourire et une paille.
+881 Réussir une glace demande de l'entraînement.|Faites-vous montrer par des équipiers expérimentés, puis exercez-vous.
+882 Désinfectez-vous les mains avec le produit McDonald's.
+883 Prenez un cornet dans le distributeur.
+884 Tenez-le par son papier, sans le toucher à mains nues.
+885 Tenez le cornet du bout des doigts, il tournera plus facilement.
+886 Faites d'abord couler dans un gobelet le mix fondu resté dans la buse.
+887 Déposez la glace le long du bord du cornet.
+888 Versez en cercle, à peu près de la taille du bord du cornet.
+889 Faites environ trois tours à l'horizontale, en baissant peu à peu le cornet, puis finissez en pointe.
+890 Baissez le cornet d'une main et relevez le levier de l'autre : la spirale se forme.
+891 Pour deux cornets ou plus, utilisez le support à cornets.
+892 Réussir un sundae demande de l'entraînement.|Faites-vous montrer par des équipiers expérimentés, puis exercez-vous.
+893 Baissez à fond le levier de la machine.
+894 =886
+895 Tenez fermement le gobelet sans bouger.
+896 Remplissez presque jusqu'en haut, sans excès.|Repère : 80-90 % du gobelet (environ quatre tours et demi).
+897 Trop de glace, et le nappage ne s'étale plus ; le dessus s'écrase sous le couvercle.
+898 Quand le mix arrive en haut, relevez le levier en baissant le gobelet.
+899 Nappez régulièrement avec l'outil prévu, en tournant le gobelet.|Mettez le couvercle.
+900 Versez le long de la paroi en tenant bien le gobelet. Tournez-le pour remplir bords et centre.
+901 Baissez peu à peu le gobelet. Repère : cinq tours et demi, 9/10 du gobelet.
+902 Posez le gobelet à plat et enclenchez le couvercle par le haut.
+903 Tenez le gobelet sous le distributeur d'éclats.
+904 Glissez le levier d'un côté, puis de l'autre, pour verser les éclats.
+905 Enfoncez la cuillère sur l'axe du mixeur McFlurry jusqu'au clic.
+906 Ne touchez pas le bout de la cuillère.
+907 Remontez le gobelet pour que la cuillère soit dans la glace.|Mixez 5 à 8 s.
+908 Tenez le gobelet à deux mains et appuyez sur la pédale 5 à 8 s.|Bougez-le de haut en bas et de gauche à droite.
+909 Arrêtez la machine et détachez la cuillère.|Une main sur le gobelet, l'autre sur la cuillère.
+910 Laissez la cuillère dans le gobelet.|Ne touchez que son manche.|Servez avec le sourire.
+911 La machine doit d'abord glacer le mix avant la première portion.
+912 Elle a besoin de 15 minutes pour démarrer.
+913 Nettoyez et désinfectez les machines avec les brosses et les procédures prévues.
+914 C'est essentiel à l'ouverture : maîtrisez la procédure.
+915 Le mix contient du lait. Au frais ou dans le réservoir, gardez-le entre 1 et 4 °C à cœur.
+916 Si un lave-mains est tout près, vérifiez qu'il n'y a pas d'eau.|Gardez la zone de la machine sèche.
+917 La zone des desserts glacés est très visible des clients.
+918 Gardez-la propre et rangée.|Nettoyez souvent avec un chiffon rose propre.
+919 Essuyez comptoirs, mixeurs McFlurry, pare-éclaboussures et autres surfaces.
+920 Nettoyez et stérilisez le matériel au moins toutes les quatre heures.
+921 Nettoyez le sol, puis lavez-vous toujours les mains.
+922 Essuyez aussitôt ce qui est renversé pour éviter les chutes.
+923 Les stocks suivent la règle 24/2.
+924 Papier et nappages : stock pour 24 heures.|Vérifiez le mix en pointe et à la fermeture.
+925 Demandez au manager comment gérer les stocks.|FIFO : premier entré, premier sorti. Utilisez d'abord le plus ancien.
+926 Soulevez les cartons de produits avec précaution.
+927 Niveau des stocks|Objectifs du drive|Promotions en cours|Produits en promotion|Jouets Happy Meal
+928 De l'arrêt de la voiture à la caisse jusqu'à la remise des produits.
+929 De l'entrée de la voiture dans la file à la remise de la commande : moins de 3 min 30 s.
+930 Le temps TE du client ne doit pas dépasser 3 min 30 s.|La plupart des ventes viennent du drive.
+931 La file du drive doit avancer sans blocage.|Donnez une bonne impression pour augmenter encore les ventes.
+932 Accueillez le client d'une voix joyeuse.|Restez aimable et sincère.|Pas plus de 10 s d'attente.
+933 =797
+934 « Bonjour et merci de votre visite aujourd'hui. »
+935 =799
+936 =800
+937 =803
+938 =805
+939 Si vous avez manqué un mot, dites : « Excusez-moi, je n'ai pas bien entendu. »
+940 =807
+941 =811
+942 -5. Annoncez le prix.
+943 Marquez une pause pour vérifier que la commande est finie.|Annoncez le total, guidez la voiture vers la caisse et appuyez sur la touche Store.
+944 Regardez sur l'écran la boisson à préparer.
+945 Demandez les boissons aux runners.|Posez-les sur la table d'assemblage.
+946 =835
+947 =836
+948 =837
+949 =838
+950 =840
+951 Plus de trois boissons : prenez un porte-gobelets en carton.
+952 Calez bien les gobelets dans le support.|Posez les boissons sur la table d'assemblage.
+953 -Moins de 12-16 s|Du dernier sandwich posé au HLZ jusqu'au service : 12 à 16 s.
+954 Une commande s'assemble en 12 à 16 s.
+955 Rangez bien les produits, comme indiqué.
+956 Vérifiez temps de maintien et dates.|Contrôlez la commande sur l'écran du drive.
+957 Laissez ouverts les sacs non terminés pour pouvoir vérifier.
+958 Vérifiez que les commandes grill sont exactes.
+959 Voyez si le client doit se garer.
+960 Si la commande n'est pas prête 15 s après l'arrivée au guichet, mieux vaut faire garer la voiture.
+961 Faites-la garer le plus tôt possible.
+962 Vous êtes la première personne que le client voit au guichet.
+963 Attitude, honnêteté, motivation, confiance en soi et tenue soignée comptent. Le sourire aussi.
+964 Une voix aimable compense la gêne de commander par un haut-parleur.
+965 De l'arrivée à la caisse jusqu'au paiement : moins de 10-15 s.
+966 =815
+967 =817
+968 =820
+969 =823
+970 De l'arrivée au guichet de retrait à la remise de la commande : 10-15 s.
+971 Vérifiez l'ordre d'assemblage sur l'écran du drive.
+972 Préparez les condiments de la commande et mettez-les dans le sac.
+973 Enfoncez le bouton du couvercle qui indique la boisson.
+974 Trois boissons ou plus : prenez un porte-gobelets en carton.
+975 Tenez les boissons par le milieu du gobelet, pas par le couvercle.
+976 Accueillez le client avec le sourire et remettez la commande.
+977 Avant de donner le sac, pliez le haut comme indiqué.
+978 Donnez d'abord les aliments, puis les boissons quand le client est prêt.
+979 Une fois la commande remise, mettez l'écran à jour.
+980 Rangez votre poste et réapprovisionnez.
+981 Vous trouverez vite ce qu'il vous faut.
+982 Une commande rendue, même fermée, ne peut être ni réutilisée ni revendue.
+983 =865
+984 Remettez la commande.|Remerciez le client et invitez-le à revenir.|Regardez-le et souriez.

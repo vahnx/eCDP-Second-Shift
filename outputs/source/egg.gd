@@ -75,6 +75,7 @@ func now():
 
 func arrive():
 	# The step is done. Play its animation first if it has one.
+	g.noise(now())
 	if not now().get("keep",false):
 		held = false
 		active = false

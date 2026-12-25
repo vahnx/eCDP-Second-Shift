@@ -1,0 +1,174 @@
+What Customers Want|Attentes des clients|お客様の期待
+Customers Want...|Attentes des clients|お客様の期待
+Customer's Expectations|Attentes des clients|お客様の期待
+Customer's Expectation|Attentes des clients|お客様の期待
+The Customer's Expectations|Attentes des clients|お客様の期待
+Frier|Friteuse|フライヤー
+Frier Temperature|Température des friteuses|フライヤーの温度
+Attention!|Attention !|注意！
+Caution!|Attention !|注意！
+Fries Size & Weight|Taille et poids des frites|ポテトのサイズと重量
+Did you wash your hands?|Mains lavées ?|手洗いはしましたか？
+Washed Your Hands?|Mains lavées ?|手洗いはしましたか？
+Arch Fry Dispenser|Distributeur de frites|アーチフライディスペンサー
+Manual Basketing|Remplissage manuel|手作業のバスケッティング
+If using Arch Fry Dispenser...|Avec le distributeur...|ディスペンサーを使う場合
+If using the fry rack...|Avec le rack à frites...|フライラックを使う場合
+Cooking French Fries|Cuisson des frites|ポテトのクッキング
+(For Fry Bags)|(Sachets de frites)|（ポテトバッグの場合）
+(For Fry Boxes)|(Boîtes de frites)|（ポテトボックスの場合）
+Low Volume Sales|Faible affluence|低売上時
+Peak Time|Heure de pointe|ピーク時
+Notes|Remarques|確認事項
+Making Hashbrowns|Cuisson des hashbrowns|ハッシュポテトの調理
+Safety|Sécurité|安全
+To Prevent Burns|Éviter les brûlures|やけどの防止
+Preventing Burns|Éviter les brûlures|やけどの防止
+To Prevent Fires|Éviter les incendies|火災の防止
+Preventing Fires|Éviter les incendies|火災の防止
+The Six Enemies of Oil|Les six ennemis de l'huile|オイルの６つの敵
+Oil Care|Entretien de l'huile|オイルの管理
+Cleanliness|Propreté|清潔さ
+Floor Cleaning|Nettoyage du sol|床の清掃
+Material Checklist|Liste du matériel|資材のチェック
+Materials Checklist|Liste du matériel|資材のチェック
+Checklist|À vérifier|チェックリスト
+Cleaning Procedures|Procédure de nettoyage|清掃の手順
+Cleaning Point|Point de nettoyage|清掃のポイント
+Cleaning the PlayPlace|Nettoyage du PlayPlace|プレイプレイスの清掃
+Food Safety|Sécurité alimentaire|食品の安全
+Bacteria|Bactéries|細菌
+Three Prevention Principles|Trois principes|予防の３原則
+Food Storage Temperature|Température de conservation|食品の保管温度
+Heat Kills Bacteria|La chaleur tue les bactéries|加熱で細菌を殺す
+Refrigeration Slows Growth|Le froid les ralentit|冷蔵で増殖を遅らせる
+Bacteria Don't Grow If Frozen|Le gel stoppe les bactéries|冷凍で増殖を止める
+Five Hygiene Tips: ①|Cinq règles d'hygiène : ①|衛生の５つのポイント①
+Five Hygiene Tips: ②|Cinq règles d'hygiène : ②|衛生の５つのポイント②
+Five Hygiene Tips: ③|Cinq règles d'hygiène : ③|衛生の５つのポイント③
+Five Hygiene Tips: ④|Cinq règles d'hygiène : ④|衛生の５つのポイント④
+Five Hygiene Tips: ⑤|Cinq règles d'hygiène : ⑤|衛生の５つのポイント⑤
+Hand Washing|Lavage des mains|手洗い
+Correct Hand-Washing Method|Bien se laver les mains|正しい手洗いの方法
+Hand Washing Step ①|Lavage des mains ①|手洗いの手順①
+Hand Washing Step ②|Lavage des mains ②|手洗いの手順②
+Hand Washing Step ③|Lavage des mains ③|手洗いの手順③
+Hand Washing Step ④|Lavage des mains ④|手洗いの手順④
+Hand Washing Step ⑤|Lavage des mains ⑤|手洗いの手順⑤
+Hand Washing Step ⑥|Lavage des mains ⑥|手洗いの手順⑥
+Hand Washing Step ⑦|Lavage des mains ⑦|手洗いの手順⑦
+When Do I Wash My Hands?|Quand se laver les mains ?|手洗いのタイミング
+Secondary Contamination|Contamination croisée|二次汚染
+Chemical Contamination|Contamination chimique|化学物質による汚染
+Foreign-Matter Contamination|Corps étrangers|異物混入
+What is Secondary Shelf Life?|La durée secondaire ?|二次シェルフライフとは？
+Prepare Wet Wipes|Préparer les lingettes|ウェットワイパーの準備
+Temperature Settings|Réglage de la température|温度設定
+Cooking Time Settings|Réglage du temps de cuisson|クッキングタイムの設定
+Cooking Times|Temps de cuisson|クッキングタイム
+Stock Checking|Contrôle des stocks|ストックの確認
+Using the Spatula|Utiliser la spatule|スパチュラの使い方
+Hot Holding|Maintien au chaud|ホットホールディング
+Egg Cooker Temp. & Time|Cuiseur : temp. et temps|エッグクッカーの温度と時間
+Cooking|Cuisson|クッキング
+Muffin Toaster Settings|Réglage du toaster|マフィントースターの設定
+Important Point|Point important|重要ポイント
+Grill Temperature|Température du gril|グリルの温度
+Changing Settings|Modifier les réglages|設定の変更
+Grill Settings|Réglages du gril|グリルの設定
+Getting Ready|Préparation|準備
+Grill Cleaning|Nettoyage du gril|グリルの清掃
+Material Stock|Stock de matériel|資材のストック
+Cleaning Spare Blades|Lames de rechange|替え刃の清掃
+Clean The Grill Area|Nettoyer la zone du gril|グリルエリアの清掃
+1/10th Patty|Steak 10:1|10:1パティ
+Batch Cooking|Cuisson par lots|バッチクッキング
+Cooking in Two Runs|Cuisson en deux lots|２ランのクッキング
+Everyone Works Together|Un travail d'équipe|チームワーク
+35-50s Prep Time|Préparation : 35-50 s|35～50秒で提供
+Role of Each Position|Rôle de chaque poste|各ポジションの役割
+The Assembler's Job|Rôle de l'assembleur|アッセンブラーの役割
+Communication|Communication|コミュニケーション
+Holding Time|Temps de maintien|ホールディングタイム
+Use Special Tongs or Spatulas|Pinces et spatules dédiées|専用のトングとスパチュラ
+Rotation|Rotation|ローテーション
+The Prep Table|Table de préparation|プレップテーブル
+Secondary Shelf Life|Durée de vie secondaire|二次シェルフライフ
+Two Hours|Deux heures|２時間
+Three Hours|Trois heures|３時間
+Two Days|Deux jours|２日
+Three Days|Trois jours|３日
+Seven Days|Sept jours|７日
+Tempering Sauces|Tempérage des sauces|ソースのテンパリング
+Shelf Life|Durée de vie|シェルフライフ
+UHC Holding Time|Temps de maintien UHC|UHCホールディングタイム
+Egg McMuffin|Egg McMuffin|エッグマックマフィン
+McGriddle|McGriddle|マックグリドル
+Procedure|Procédure|手順
+Station Maintenance|Entretien du poste|ステーションの管理
+Prep|Préparation|準備
+Toasting Buns: ①|Toaster les pains : ①|バンズのトースト①
+Toasting Buns: ②|Toaster les pains : ②|バンズのトースト②
+Toasting Buns: ③|Toaster les pains : ③|バンズのトースト③
+Toasting Buns: ④|Toaster les pains : ④|バンズのトースト④
+Toasting Buns: ⑤|Toaster les pains : ⑤|バンズのトースト⑤
+Steamed Buns: ①|Pains vapeur : ①|スチームバンズ①
+Steamed Buns: ②|Pains vapeur : ②|スチームバンズ②
+Steamed Buns: ③|Pains vapeur : ③|スチームバンズ③
+Steamed Buns: ④|Pains vapeur : ④|スチームバンズ④
+Hamburgers/Cheeseburgers|Hamburgers/Cheeseburgers|ハンバーガー／チーズバーガー
+Teriyaki Burger|Teriyaki McBurger|てりやきマックバーガー
+Big Mac|Big Mac|ビッグマック
+Filet-O-Fish|Filet-O-Fish|フィレオフィッシュ
+Quarter-Pounder Cheese|Quarter Pounder Cheese|クォーターパウンダー・チーズ
+Double Cheeseburger|Double Cheeseburger|ダブルチーズバーガー
+Bacon-Lettuce Burger|Burger bacon-laitue|ベーコンレタスバーガー
+Chicken Filet|Chicken Filet|チキンフィレオ
+Filet-O-Shrimp|Filet-O-Shrimp|えびフィレオ
+Quality|Qualité|品質
+Within 90s|Moins de 90 s|90秒以内
+Within 60s|Moins de 60 s|60秒以内
+Within 45s|Moins de 45 s|45秒以内
+Within 3m 30s|Moins de 3 min 30 s|3分30秒以内
+Within 10s|Moins de 10 s|10秒以内
+Within 20-25s|Moins de 20-25 s|20～25秒以内
+Within 10-15s|Moins de 10-15 s|10～15秒以内
+Within 12-16s|Moins de 12-16 s|12～16秒以内
+12-16s|12-16 s|12～16秒
+Order Taker & Cashier|Prise de commande et caisse|オーダーテイカー＆キャッシャー
+Order Taker|Prise de commande|オーダーテイカー
+Cashier|Caissier|キャッシャー
+Runner|Runner|ランナー
+Drinker|Préposé aux boissons|ドリンカー
+Presenter|Remise des commandes|プレゼンター
+Temperature|Température|温度
+Weights (Mix & Cup Only)|Poids (mix et gobelet)|重量（ミックスとカップのみ）
+Choose The Right Cup|Choisir le bon gobelet|正しいカップを選ぶ
+Press the Flavour Buttom|Choisir le parfum|フレーバーボタンを押す
+Pull The Handle Forward|Tirer le levier|レバーを手前に引く
+Let Go Of The Handle|Lâcher le levier|レバーをはなす
+Clean The Nozzle|Nettoyer la buse|ノズルをきれいにする
+Cover & Serve|Couvrir et servir|ふたをして提供
+Soft-Serve|Glace à l'italienne|ソフトツイスト
+Disinfect Your Hands|Se désinfecter les mains|手の消毒
+Cone Preparation|Préparer le cornet|コーンの準備
+Bring The Cone Under Spout|Cornet sous la buse|コーンを抽出口の下へ
+Pull Handle Forward All The Way|Tirer le levier à fond|レバーをいっぱいに引く
+Put The Mix In The Cone|Remplir le cornet|ミックスをコーンに入れる
+Turn The Cone|Tourner le cornet|コーンを回す
+Raise The Handle & Serve|Relever le levier et servir|レバーを上げて提供
+Sundaes|Sundaes|サンデー
+Bring The Cup Under Spout|Gobelet sous la buse|カップを抽出口の下へ
+Put The Ice Cream In Cup|Remplir le gobelet|カップにソフトを入れる
+Raise The Handle|Relever le levier|レバーを上げる
+Add The Toppings|Ajouter le nappage|トッピングをかける
+Pour Mix Along Inner Wall|Verser le long de la paroi|カップの内側にそって入れる
+Put On The Lid|Mettre le couvercle|ふたをする
+Add Mix-Ins|Ajouter les éclats|ミックスインを入れる
+Put The Mixing Spoon In|Fixer la cuillère|ミキシングスプーンの取り付け
+Push Up The Cup|Remonter le gobelet|カップを押し上げる
+Serve It|Servir|提供
+Proper Start-Up Time|Temps de démarrage|立ち上げ時間
+Clean & Sterilise|Nettoyer et désinfecter|洗浄と殺菌
+Maintain Temperature|Maintenir la température|温度の維持
+Area Cleaning|Nettoyage de la zone|エリアの清掃

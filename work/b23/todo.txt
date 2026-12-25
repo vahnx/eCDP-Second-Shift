@@ -1,0 +1,962 @@
+#0 What Customers Want|■Fresh & Piping Hot|■Salted Just Right|■A Full Bag
+#1 Frier|■Temperature: 168°C/334°F|■Time: 2m 55s ± 5s with a full vat
+#2 Attention!|■The frier oil is very hot!|■Before filling the basket, set the timer to "French Fries" first!
+#3 Fries Size & Weight|(Including the bag)|■Small: 75g/2.6oz|■Medium: 143g/5oz|■Large: 181g/6.3oz
+#4 ■Use the potato scale to check|weights.|■Be sure you have enough fry bags, boxes and salt.|■Check if oil is up to line.
+#5 Did you wash your hands?|■Use McDonald's hand wipes. Wash hands correctly and dry with a paper towel.
+#6 ■At least once per hour, wash|your hands.
+#7 Arch Fry Dispenser|■Take out the potatoes. Open the top of the bag.
+#8 ■Handle frozen potatoes with|care as they break easily.|■Potatoes are kept in the potato freezer. Only take out the amount you need and only when you need it.
+#9 ■Do not re-freeze thawed|potatoes.|■If there are thawed potatoes left at closing, discard them.|■Potatoes with ice crystals are also waste.
+#10 Arch Fry Dispenser|■Put the potato bag in the hopper and pour it into the dispenser slowly.
+#11 ■Potatoes are fragile. Handle|with care and don't shake the bag while pouring into dispenser.|■To maintain sufficient potato quality, be sure to follow all the proper procedures.
+#12 Arch Fry Dispenser|■Put next potato bag in the other direction. Now cover the hopper.
+#13 ■When putting potatoes into the|hopper, put each bag in from opposite directions.|■Fold up bags with leftover potatoes and put them back in the freezer. Discard empty bags.
+#14 Arch Fry Dispenser|■Set the amount to put in the basket.
+#15 ■Adjust the load select switch|to the required potato amount.
+#16 Arch Fry Dispenser|■Set the basket on the upper guide. The potatoes will be basketed in preset intervals.
+#17 ■Remove extra cooked potatoes|from the basket.|■Do not use baskets which have loose or damaged wires.
+#18 Manual Basketing|■Put the tray on the prep table and line up four baskets.
+#19 Manual Basketing|■Take out the potatoes. Open the top of the bag.
+#20 Manual Basketing|■When basketing the potatoes, do batches of two. Move from left to right.
+#21 ■Divide the potatoes evenly into|all the baskets.|■Potatoes are fragile, so be careful and don't shake the bag.|■When pouring the potatoes, use your hands to gently move them.
+#22 ■During low volume, use six|baskets per one bag.|■During normal and peak times, use four baskets per one bag.|■Potatoes that fall into the special tray go into the basket.
+#23 Manual Basketing|■Hang up baskets on the fry rack in the order shown here.
+#24 ■Follow the proper procedures|when handling potatoes to keep them in the best quality.|■Fold up bags with leftover potatoes and put them back in the freezer. Discard empty bags.
+#25 If using Arch Fry Dispenser...|■From the near side of the fry dispenser, take out the basket.
+#26 If using the fry rack...|■Take out the basket on the near side of the frier from the bottom.
+#27 Cooking French Fries|■If the bagging station is on the right, put in the baskets in the order shown.
+#28 ■Alternate baskets in the vat to|keep the oil temperature at the correct temperature for cooking.|■Wait at least 30s between baskets when putting them into the vat.
+#29 Cooking French Fries|■Put the basket in the vat and set the timer.
+#30 Cooking French Fries|■When the timer rings (after 30s), lift the basket and shake 3-4 times.
+#31 ■By shaking the potatoes, you|will prevent them from sticking together and they will fry more evenly.
+#32 ■Use the flat side of the scoop|to move the fries in the bagging tray to the side of the fry ribbon.
+#33 From setting fries down...|～ ...To shaking the basket
+#34 Cooking French Fries|■When timer rings turn it off. Take the basket from oil and turn off oil for 5-10s.
+#35 ■Shake the basket gently over|the vat. Don't slam it.|■Check the colour. They need to be golden brown.
+#36 Cooking French Fries|■After the oil has drained fully, set the HT-Timer.
+#37 ■Check the appearance of the food|and then press the holding timer.
+#38 Cooking French Fries|■Now transfer the potatoes to the bagging tray.
+#39 ■Don't mix old and new potatoes.
+#40 From removing the basket...|～ ...To transferring the fries
+#41 Cooking French Fries|■Put baskets back on top of vat and let oil drop down.
+#42 ■Put the empty basket on top of|the vat so that the leftover oil will drop in it instead of on the floor.|■Return the drained basket to the rack.
+#43 Cooking French Fries|■Sprinkle salt immediately and mix it all together.
+#44 ■Sprinkle the salt in a triple|arch with the salt shaker.|■If any gets into the vat, the oil will deteriorate. So, keep it separate from the oil.
+#45 ■After sprinkling the salt,|use the bagging scoop to stir the potatoes. Be careful not to break any!
+#46 Cooking French Fries|■In one hand, hold the bagging scoop. In the other hand, hold the fry bag or box.
+#47 ■Bag only when necessary during|low volume times.|■Don't store in fry ribbons, use bagging trays instead.
+#48 ■During normal and peak times,|put L, M and S sizes on the fry ribbons.|■Leave the front two rows of the fry ribbon open.
+#49 Cooking French Fries|■Put the narrow end of the scoop into the bag. Hold the sides of the fry box and push the bottom to open it.
+#50 (For Fry Bags)|■Hold the scoop and bag with one hand.
+#51 ■Grab the handle of the scoop with|your thumb and index finger. Hold the back of the fry bag with your other fingers and support the scoop.
+#52 (For Fry Bags)|■Tilt the scoop from side to side to align the fries vertically and put them into the bag.
+#53 ■Don't force the potatoes|into the bag.
+#54 (For Fry Boxes)|■Hold the scoop and box in separate hands. Be careful not to crush the box.
+#55 Cooking French Fries|■Put the bagged fries onto the fry rack.
+#56 French Fries (M-Size)|Bagging
+#57 Cooking French Fries|■Serve within 7 minutes.
+#58 ■When potatoes have passed|their holding time, throw them out immediately.
+#59 Low Volume Sales|■Put Basket 1 in the cooking oil.
+#60 ■Here, we assume that the|bagging station is on the right.|■Use Low Volume Production when the store is not busy.
+#61 Low Volume Sales|■When the timer rings, pull up the basket to turn off the oil and press the HT timer.
+#62 ■Cut the oil for 5s - 10s.
+#63 Low Volume Sales|■After putting in Basket 2, take Basket 1 to the bagging tray.
+#64 ■During low volume, bag only|as needed.|■Don't store in fry ribbons, use bagging trays.
+#65 Peak Time|■Put in Basket 1. After 30s, lift it up and shake it. Then put in Basket 2.
+#66 ■Use High Volume Production|when the store is busy.
+#67 Peak Time|■Put Basket 3 in 30s after Basket 2 and Basket 4 30s after Basket 3.
+#68 Peak Time|■When the timer rings, pull out the baskets in order from 1.
+#69 ■After pulling out the basket,|turn off the oil for 5s - 10s and press the HT timer.|■Transfer food to a bagging tray, sprinkle the salt, mix, and then put in a bag or box.
+#70 ■Repeat this cycle until peak|time is over.
+#71 Customers Want...|■Hot & Fresh|■Crispy Outside|■Golden Brown
+#72 Frier|■Temperature: 182°C/360°F|■Time: 2m 45s ± 5s
+#73 Notes|■Frying oil is very hot!|■Be sure that you have enough bags.|■Check that the cooking oil is up to the specified line.
+#74 Washed Your Hands?|■Use McDonald's hand soap. Wash properly. Dry with a paper towel.
+#75 Making Hashbrowns|■Put hashbrowns in baskets as shown|(assuming bagging station is to the right).
+#76 ■Basket hashbrowns away from|the oil so that crumbs do not fall in.
+#77 ■Put wire guards on baskets.|■Up to eight hashbrowns can be put into the basket at a time, one for each slot.
+#78 Making Hashbrowns|■Put the basket in the oil and start the timer.
+#79 ■When putting a basket in the|same vat as another, wait at least 30s before putting it in.
+#80 Making Hashbrowns|■When timer rings, remove basket from oil. Turn off oil and wait for 5-10s.
+#81 ■Shake the basket carefully|over the vat. Don't slam it.
+#82 Making Hashbrowns|■After draining the oil, push the HT timer.
+#83 ■Check the product's appearance,|then press the holding timer.
+#84 Making Hashbrowns|■Transfer to the bagging tray. Empty baskets go over the vat.
+#85 ■Tilt the basket sideways and|transfer to the bagging tray.|■Don't mix old and new items.
+#86 ■Use tongs to remove it from|the basket if necessary.|■Put empty baskets on top of the vat so that the leftover oil will drop into it and not get on the floor.
+#87 Setting The Basket Down|～ And Removing It Again
+#88 Making Hashbrowns|■Package the hashbrowns however you need to.
+#89 ■During low volume, package|only as needed.|■Don't store in fry ribbons, use bagging trays.
+#90 ■Use the tongs to open the|bag and put in the hashbrown.|■During peak time, place the packaged hashbrowns from front to back, right to left.
+#91 Bagging Hashbrowns
+#92 Making Hashbrowns|■Serve within 10m.
+#93 ■Obey the first-in first-out|rule.|■If the hashbrowns pass their holding time, throw them out right away.
+#94 Safety|■This station has hot oil. Use your gloves and be very careful.
+#95 To Prevent Burns|■Wear the special gloves, apron, and face shield when handling oil.|■Don't touch hot oil or drop things in it too forcefully.
+#96 To Prevent Fires|■Put the oil in the vat before starting the frier.|■Calibrate the fried and check the high limit switch.
+#97 To Prevent Fires|■Make sure the exhaust fan is on before using the frier.|■Make sure to clean the grease pan in the frier duct.
+#98 The Six Enemies of Oil|1. Carbon Build-Up   2. Air 3. Salt   4. Heat   5. Cleaner 6. Water
+#99 ■The six enemies of oil will|shorten the lifespan of the cooking oil.|■When the oil degrades, it lowers the quality.
+#100 Oil Care|■Practice how to skim the oil and how to replenish it to the levels needed.
+#101 ■If carbon build-up is left in|the vat, the oil will decay and will need to be replaced more often, increasing store costs.
+#102 ■Cover the vat when not using it,|such as during low volume.|■Use a dry wipe to clean the vat area.
+#103 Oil Care|■When oil levels drop below the replenishment line, add more.|■Always keep the oil level at the replenishment line.
+#104 ■If there is too little oil,|the product will not be fully covered and will not be fried correctly.|■If there is too much oil, the product won't be fully cooked.
+#105 Caution!|■When refilling the oil, slide it over the edge of the vat so it doesn't splash and burn you.
+#106 Cleanliness|■Do you know why it's important to keep the frying station clean?
+#107 ■The fry station is the most|visible place in the store, so it's important to keep it clean.
+#108 Cleanliness|■Use a dry wipe to clean mirrors, glass panels, and ribbons.
+#109 ■Don't use cleaning utensils in|the food prep area. If the packaging area is not clean, the food quality will go down.
+#110 Cleanliness|■Use a dry wipe to clean spilled salt or oil from the bagging trays and fry ribbons.
+#111 ■Spilling oil or salt will make|the potatoes too sticky or too salty.
+#112 Floor Cleaning|■If a potato falls on the floor, pick it up with a pair of tongs.
+#113 ■Wash your hands after cleaning.
+#114 Floor Cleaning|■Sweep the floor. Remove your apron when cleaning and wash your hands afterwards.
+#115 ■If oil spills, mop or wipe it|up immediately. This way, you can prevent slipping and fire hazards.
+#116 Material Checklist|■Skimmer|■Dry Wiper|■Replenishment Oil|■Hashbrown Tongs|■Hashbrown Bags
+#117 ■Consult with your manager about|handling stock at your store.
+#118 Material Checklist|■Bagging Scoop|■Salt|■Salt Tin|■Fry Bags & Boxes
+#119 ■During peak time, do not leave|your post. Let production team members know if your stock needs to be replenished.|■Running out of ingredients will hinder food production.
+#120 Material Checklist|■What is the first-in, first- out rule?
+#121 ■Take out the product that you|stocked first.
+#122 Caution!|■Be careful when handling the oil cans!
+#123 ■Use both arms and bend your|knees when lifting.|■When lifting, don't raise your back.
+#124 Checklist|■A Neat Uniform|■Clean Shoes
+#125 ■Wear your name tag|■Wear your cap & visor|■Tie back long hair|■Wear a clean uniform
+#149 Cleaning Procedures|■Clean the bathrooms every 30m.
+#150 ■Clean and sterilise toilets,|urinals and changing tables.|■Use McDonald's restroom cleaner and disposable cloth to clean toilets.
+#151 ■Clean every 15m during peak|time.
+#152 Cleaning Procedures|■Use disposable gloves when cleaning.
+#153 ■Use the special tools to|clean the toilets.|■Use disposable cloth, such as toilet paper.
+#154 Cleaning Procedures|■Clean around the mirrors and sinks.
+#155 Cleaning Procedures|■Clean the walls, partitions, doors and equipment.
+#156 Cleaning Procedures|■Clean the toilets|(big, small and the tanks).
+#157 Cleaning Procedures|■Clean the floors and doors to eliminate odours.
+#158 ■Remove odours with the|McDonald's restroom cleaner.|■For more detailed cleaning procedures, refer to the "C&S Guide".
+#159 Cleaning Point|■Check the trash can in the tray bin and compress or empty it if needed.
+#160 ■Check the tray bin every 30m|and compress if needed.|■Replace pack liners before they overflow.
+#161 ■Wipe off leftovers and spilled|food from the edges of the tray bin lid.
+#162 Cleaning Point|■Pick up any rubbish that you see on the ground. Sweep dust and small debris with a broom and dustpan.
+#163 ■Clean small trash items, such|as straws, cigarette butts or papers with the broom.
+#164 Cleaning Point|■Clean up any food spills.
+#165 ■Use hot water to wash away|any food spills.
+#166 Cleaning Point|■Mop the ledges.
+#167 ■Mop the ledges regularly.
+#168 Cleaning Point|■Put the garbage into the dumpster.
+#169 ■Don't drag the trash bags|when taking it to the dumpster.|■Don't leave the trash bags visible in the car park area.
+#170 ■Keep the gate to the dumpster|area closed and clean. Don't throw bags through the gate.|■Wash your hands after you come back from the dumpster.
+#171 Cleaning Point|■Shovel the snow if there is any.
+#172 ■Use salt and a shovel to|remove ice and snow from the sidewalks when needed.
+#173 Cleaning the PlayPlace|■Inspect the play area.|■Make sure that it is clean.
+#174 ■Inspect the PlayPlace often|throughout the day.|■Check for food spills, trash and overall area cleanliness.
+#175 Cleaning the PlayPlace|■Check the trash can in the tray bin and compress or empty it if needed.
+#176 ■Empty and clean the tray bins|and insert new pack liners.
+#177 Cleaning the PlayPlace|■Close the area while you are cleaning if needed.
+#178 ■In order to troubleshoot, you|can lock entrances if needed.|■PlayPlace may be set up in the store.
+#179 Food Safety|■How you handle the food affects the quality and the safety.
+#180 ■Handling food improperly results|in poor customer satisfaction and therefore hurts sales.
+#181 Food Safety|■McDonald's uses procedures from the HACCP to ensure food safety.|■HACCP is Hazard Analysis and Critical Control Points.
+#182 ■Conducting effective food safety|checks ensures that we serve food that is free from bacteria, viruses or other harmful substances.
+#183 Food Safety|■What causes food safety to be compromised?
+#184 ■Harmful bacteria & viruses|■Chemicals (when cleaning supplies are used improperly)|■Foreign materials like glass or metal
+#185 Bacteria|■Bacteria are micro-organisms that are everywhere in food, water, in the air and even in your own body.
+#186 ■Although not all bacteria are|harmful, some can cause food poisoning.
+#187 Bacteria|■What actions are taken to prevent and remove harmful bacteria from adhering to food?
+#188 ■Wash hands correctly|■Use disinfectants|■Handle raw food properly
+#189 Three Prevention Principles|■Keep area clean|■Keep food cool|■Kill Bacteria
+#190 Food Storage Temperature|■Bacteria breed in raw foods that are not stored at the proper temperature and in foods that have been thrown out.
+#191 ■Make sure to follow the correct|procedures regarding food prep and storage.
+#192 ■Store cold products at low|temperatures and warm products at high temperatures to prevent the growth of bacteria.
+#193 ■The hot holding temperature is|the internal temperature of raw food stored in the UHC or the nugget holding cabinets.
+#194 Heat Kills Bacteria|■Eggs: 74°C/165°F|■1/10th Patty: 69°C/156°F
+#195 ■Properly cooking raw ingredients|such as 1/10th patties and shelled eggs will kill harmful bacteria.
+#196 Heat Kills Bacteria|■Storing raw ingredients, such as meat, eggs or vegetables, at temperatures in the danger zone (4-60°C/39-140°F) can cause rapid bacterial growth.
+#197 ■Holding cabinet temperature is|60°C/140°F.|■Abide by the secondary shelf life of each product.
+#198 Refrigeration Slows Growth|■Keep refrigerated items below 4°C/39°F.
+#199 Bacteria Don't Grow If Frozen|■Keep frozen items at or below -18°C/0°F.
+#200 Five Hygiene Tips: ①|■Call in if you are sick and do not come in. Sickness includes cold, diarrhea, nausea and other symptoms of infectious illness.
+#201 ■The risk of spreading germs to|other people and food is high.
+#202 Five Hygiene Tips: ②|■If you are already at work and you feel unwell, let your manager know.
+#203 ■Inform your manager right away,|as the risk of spreading germs to food or other people is high.
+#204 Five Hygiene Tips: ③|■Do not touch food if your hands have cuts, scratches or open wounds.
+#205 ■Cuts and scratches can foster|the growth of bacteria, which can transfer to food and cause food poisoning.
+#206 Five Hygiene Tips: ④|■Keep your nails trimmed.
+#207 ■If your nails are too long, it|will be difficult to clean them properly when washing your hands.|■Bacteria can get under your nails and between your fingers where it can then transfer itself to food.
+#208 Five Hygiene Tips: ⑤|■Tie back long hair and keep it under your hat/visor.
+#209 ■If you don't tie back long hair,|it could end up in the food.|■An unkempt appearance may lower customer satisfaction.
+#210 Hand Washing|■Wash your hands with McDonald's soap before you start working.
+#211 ■Bacteria and viruses can be|removed effectively by using hand soap and using the proper hand washing procedure.
+#212 Hand Washing|■If harmful bacteria or viruses are attached to your hands, the contamination will transfer to surfaces such as tables that you touch with your hands.
+#213 ■Secondary contamination|(cross contamination)|■Food safety starts with clean hands.
+#214 Hand Washing|■Wash your hands at least once an hour.
+#215 ■Washing your hands frequently|and correctly allows for proper food handling and safe food service.
+#216 Correct Hand-Washing Method|1. Wear a visor/cap & apron 2. Use clean clothes 3. Wash up to your elbows
+#217 Correct Hand-Washing Method|4. Use a moderate amount of soap 5. Scrub your hands 6. Rinse them 7. Dry with a paper towel
+#218 Hand Washing Step ①|■Rub your palms together.
+#219 Hand Washing Step ②|■Interlace your fingers and rub between the fingers of both hands.
+#220 Hand Washing Step ③|■Rub the back of one hand with the palm of the other.
+#221 Hand Washing Step ④|■Rub the backs of your fingers with your palms.
+#222 Hand Washing Step ⑤|■Wash your thumb with the other hand and rub from the base.
+#223 ■The packing hand's thumb rubs|against the other hand's thumb.
+#224 Hand Washing Step ⑥|■Be sure to scrub under your finger- nails.
+#225 ■Using a nail brush here|is effective.
+#226 Hand Washing Step ⑦|■Carefully wash from your wrist to your elbow.
+#227 ■Rinse well with running water|and wipe with paper towels.|■Use an 18oz cup that is at least 80 percent full and wipe for five seconds.
+#228 When Do I Wash My Hands?|■At least once an hour|■After using the restroom and after cleaning|■Before starting work|■Before touching food
+#229 When Do I Wash My Hands?|■After a break|■After touching garbage|■After picking something off of the floor|■After touching your face
+#230 Secondary Contamination|■This happens when harmful micro-organisms move from raw to cooked food.
+#231 ■Uncooked 1/10th patties, shelled|eggs and sausage patties can have bacteria that cause food poisoning.
+#232 Secondary Contamination|■This also occurs when harmful micro-organisms move to food that doesn't need to be cooked.
+#233 ■Bacteria from raw food can be|transferred from your hands, utensils, and the surfaces of equipment to other food.
+#234 Secondary Contamination|■This picture shows how it happens.
+#235 ■This occurs when a crew member|touches raw food, then touches equipment, and then another crew member touches that same equipment and in turn touches other food.
+#236 Secondary Contamination|■Wipe your hands with wet wipes or wash your hands with soap immediately after handling raw food.
+#237 Chemical Contamination|■If food is contaminated by chemicals, it makes it unsafe.
+#238 ■Keep food at least 15cm/6in|away from the floor.|■Follow the directions on the detergent containers.
+#239 Chemical Contamination|■Improper usage and storage of chemicals can cause food contamination.
+#240 ■Store chemicals away from the|food areas in dedicated storage.|■Chemicals must be labeled to prevent accidental misuse.|■Do not use detergents other than the ones provided.
+#241 Chemical Contamination|■Don't use sprays other than the McDonald's alcohol around food,
+#242 Foreign-Matter Contamination|■It is very dangerous if metal or plastic piece get mixed in with food.
+#243 ■If you find broken equipment|(loose screws, broken baskets, cracks in plastic utensils, etc.) then report it to your manager right away.
+#244 Foreign-Matter Contamination|■Don't create a scenario where foreign materials can enter the food.
+#245 ■Wrap food before storing it.|■Food cases do not go directly on the floor.
+#246 ■Don't cut the edges of the|cardboard boxes.|■Cover the patties in the grill-side freezer with vinyl.
+#247 What is Secondary Shelf Life?|■This is the amount of time from when an ingredient is taken out of the freezer or refrigerator to when it is actually used.
+#248 ■Once you open a container of|raw ingredients, they can only be kept fresh for a limited time.
+#249 ■Ingredients that are past|their secondary shelf life are not up to McDonald's safety and quality standards and must be discarded.
+#250 ■At least once an hour,|wash your hands.
+#251 Prepare Wet Wipes|■Raw egg material left on the shell may be contaminated and cause food poisoning. Pay attention to food safety procedures to prevent this.
+#252 ■Put antibacterial wet wipes at|the station and replace them at least once an hour. If they become dry or dirty, replace them.
+#253 Temperature Settings|■Egg Cooker 132°C-138°C/270°F-280°F
+#254 ■If the temperature settings on|the equipment are wrong, the food may be over- or undercooked.|■Therefore, the temperature setting on each device is very important.
+#255 Cooking Time Settings|■Egg Cooker Standard: 2m Extended: 2m 30s
+#256 ■To set the cooking time, refer|to the food safety checklist and use the previous day's time as a guide.
+#257 ■Consult your manager before you|change any time settings. They should be checking cooking temperatures and adjusting the settings accordingly.
+#258 Stock Checking|■Determine how much stock you need by using the UHC chart.
+#259 ■Check the UHC chart for stock|levels of raw ingredients. UHC charts are directly proportional to store sales.
+#260 ■The UHC chart shows the raw|ingredients that need to be prepared for each time period of sales (low, normal, peak).
+#261 ■Failure to follow the UHC|chart guidelines will result in excess or deficient food supplies, affecting the profit of the store.
+#262 Food Safety|■Prevent cross-contamination.
+#263 ■After breaking an egg, throw|the shell away right away. Put it into the pan on the side of the egg cooker and never back into the tray it was in before.
+#264 ■Cross-contamination may happen|if the raw egg on the shell gets stuck to an uncracked egg.
+#265 Using the Spatula|■The yellow Hutzler spatula is only for raw eggs. It has its own square pot to keep it separate.
+#266 ■Use the yellow Hutzler spatula|to beat the eggs.|■Use the egg turner when cooking Canadian bacon and when removing eggs from the pan.
+#267 ■Put the spatula in the special|square pot when done and clean it every four hours.
+#268 ■To help prevent secondary|contamination, press the tip of the spatula against a hot plate to sterilise it.
+#269 Hot Holding|■Store the eggs so that the internal temperature is at least 60°C/140°F.
+#270 ■Harmful bacteria cannot grow|at temperatures above 60°C/ 140°F, which helps to make food safer.
+#271 Customer's Expectations|■Correctly Cooked|■Holds its shape|■Warm & Moist
+#272 Egg Cooker Temp. & Time|■132°C-138°C/ 270°F-280°F|■Standard: 2m|■Extended: 2m 30s
+#273 ■Make sure the eggs are at|room temperature.|■Put lukewarm water in the egg pot.
+#274 Cooking|■Spray the cooking oil onto the egg cooker.
+#275 ■Spray oil 2-3 times on each|egg ring at a height of 10 cm/4 in.
+#276 Cooking|■Crack the eggs one by one into the centre of each ring.
+#277 ■Crack the egg on a flat surface|and break it in the centre ring of the hot plate.|■Discard egg shells in pan by side of egg cooker and don't let any pieces get into eggs.
+#278 ■If there are egg shell pieces,|remove them with the sterilised tweezers.|■If the shelled egg changes colour or is otherwise abnormal, throw it out.
+#279 Cooking|■Wipe your hands with antibacterial wet wipes to prevent cross-contamination.
+#280 Cooking|■Twist the egg yolk with the yellow Hutzler spatula as shown.
+#281 ■Handle eggs with the yellow|Hutzler spatula. Do not use other spatulas to prevent cross-contamination.
+#282 ■Put the tip of the spatula|onto each egg yolk and twist it 180° to even it out.
+#283 Cooking|■Cover the egg rings and set the timer while pouring room temperature water into the funnel.
+#284 ■If the water you use is not|hot enough, there won't be enough steam and the eggs will be poorly cooked.
+#285 Breaking Eggs|～ Add Hot Water
+#286 Cooking|■Prepare a UHC tray with a clean liner.
+#287 ■Always use clean trays and|liners.|■Using liners maintains warm temperatures and prevents secondary contamination.
+#288 Cooking|■Remove the eggs from the egg cooker.
+#289 ■Stop when the buzzer sounds|for the second time. Then, open the cover and egg rings in order right away.
+#290 ■Remove using the egg turner|and place on the UHC tray.|■You can place up to 18 eggs on the UHC tray (3 columns, 6 rows).
+#291 ■Be sure to heat the egg until|the yolk is gel-like and does not flow.|■The eggs will be moist, but you should heat them until there are no soft parts left.
+#292 ■Prepare the eggs so that the|edges don't break and it doesn't move around.
+#293 Open Egg Cooker Lid|～ Removing It
+#294 Cooking|■Put the tray in the UHC and press the timer.
+#295 ■Store the tray in the UHC's|designated slot and press the timer.|■The holding time is 20m.|■UHC temperature is 79°C/174°F.
+#296 Cooking|■Clean and put away the egg cooker.
+#297 ■Clean the egg equipment, UHC|tray and utensils at least once every four hours.
+#298 Customer's Expectations|■Mildly Uneven|■Crispy Texture|■Correctly Baked
+#299 Muffin Toaster Settings|■Cooking Time for 5 Pieces|(Check Them Visually)|■HEMT-12: 50s-55s|■MT12: 85s-90s
+#300 Cooking|■Peel the halves of the muffin apart.
+#301 ■Hold the muffin with both hands|and carefully use your thumb to pry the halves apart.|■Don't twist the muffin halves as that will tear it.
+#302 Cooking|■Arrange on the big spatula.
+#303 ■Place muffins with the cut end|facing up and the crown facing the handle and the heel facing first.
+#304 Cooking|■Put the big spatula into the toaster.
+#305 ■Put the spatula with muffin on|top in the toaster and pull the lever to remove the spatula.|■Store spatulas under the toaster.
+#306 Splitting The Muffins|～ Toasting The Muffins
+#307 Cooking|■Remove the muffins from the toaster.
+#308 ■When the toaster buzzer rings,|pull the lever to stop it.
+#309 ■Put the spatula inside the|toaster to take out muffins.|■Make sure that all of the muffins have been cut into halves and are all there.
+#310 Cooking|■Spray the cooking oil onto the English muffins.
+#311 ■Spray cooking oil three times|onto the toasted side of the crown to give it a buttery flavour.
+#312 Cooking|■Store the muffins in the UHC trays.
+#313 ■From the spatula to the UHC|tray, put it in with the toasted side of the heel up.
+#314 ■Next, place the crown on the heel|with the toasted side facing down|(aligning the cut ends).|■The maximum amount of that can be arranged in the UHC tray is 5|(1 column, 5 rows).
+#315 Out Of The Toaster|～ Arranging On UHC Tray
+#316 Cooking|■Put it in the UHC and press the timer.
+#317 ■Store tray in UHC's designated|slot and press the timer.|■The maximum holding time is 20m.|■The UHC temperature is 79°C/174°F.
+#318 ■Discard any remaining muffins|after the holding time or at the end of the breakfast service.
+#319 Customer's Expectation|■Mildly Uneven|■The outside is elastic and the inside is soft.
+#320 Cooking|■Start pre-Q-ing the griddle cakes while they are frozen.
+#321 ■After Q-ing, wait 8m for it to|cool before assembling it in the McGriddle.|■The McGriddle's pre-Q-ing can be used for up to 3 servings (6 pcs) in the large Q-ing container.
+#322 ■You can run additional|pre-Q-ing during the breakfast service as needed.|■To maintain quality, don't run Q-ing any more than the full run size.
+#323 Cooking|■Take out the amount of cakes that you need from the freezer.
+#324 ■At the end of the breakfast|service, return the bags in the freezer to the walk-in one. Use them first the next day.
+#325 Cooking|■Put a Q-ing bun liner on the large Q-ing container and line up the griddle cake.
+#326 ■Arrange the griddle cakes one|by one with the golden arch logo on the bottom, then cover.|■You can use the same liner for the whole breakfast service, but replace it if it breaks.
+#327 Cooking|■Put the large Q-ing container into the Q-ing oven.
+#328 Cooking|■When the buzzer rings, open the door and remove the griddle cakes from the Q-ing container with the tongs.
+#329 ■When you remove the griddle|cake from the large Q-ing container, handle with care so that the Q-ing bun liner does not stick to the griddle cake.
+#330 ■Replace the Q-ing bun liner if|it gets ripped.
+#331 Cooking|■Transfer them to the de- compression container/aluminium tray.|■Use tongs to move the cakes and do not cover them.
+#332 ■The thawing contain/aluminium|tray is only use for the griddle and must be cleaned before every use.
+#333 ■For Thawing Container|20 servings (40 pieces) 2 columns 20 rows|■For Aluminium Tray 18 servings (36 pieces) 2 columns 18 rows
+#334 ■The thawing containers and|aluminium trays can get hot.
+#335 Cooking|■Fold the UHC liner in half and write the holding time on it. Then, put it on the container with the griddle cakes.
+#336 ■Enter the holding time 8m after|the last griddle cake was moved to the upper row. After three hours, enter the time after 8m in the lower row.
+#337 ■Don't use pencils in the area|to prevent contamination. Use ballpoint pens instead.
+#338 Cooking|■After you write down the holding time, store it on the top shelf of the bunker or the under-shelf of the UHC to cool.
+#339 Cooking|■After the cooling time is done, put the cakes into a square pot with a grid-iron using the tongs and don't cover them.
+#340 ■Maximum servings: 1/2 Pot|24 servings (48 pieces) 6 columns 8 rows|■Maximum servings: 1/3 Pot 12 servings (24 pieces) 6 columns 4 rows
+#341 Important Point|■Move the UHC liner with the holding time on it to the square pot with the cakes.
+#342 Important Point|■If the UHC liner breaks, make a new holding time liner.
+#343 Important Point|■It's no good to work directly from the thawing container/ aluminium tray.|■Keep track of the holding time written in the container/tray.
+#344 Customer's Expectations|■Piping Hot|■Juicy|■Correctly Baked
+#345 Caution!|■Frozen sausage patties could be contaminated with bacteria because they are not completely cooked.
+#346 ■To prevent secondary|contamination, make sure to have proper food safety.
+#347 ■Put antibacterial wet wipes at|the grill-side freezer and replace them at least once an hour. If they become dry or dirty, replace them.
+#348 Grill Temperature|■Platen: 218°C/424°F|■Grill: 177°C/351°F
+#349 ■If temperature settings on the|equipment are wrong, the patties may be over- or undercooked.|■Therefore, the temperature setting on the grill is very important.
+#350 Cooking Time Settings|■Sausage Patty: 82s
+#351 Changing Settings|■You can adjust the settings on the front grill panel.
+#352 ■The auto-gap clamshell grill|automatically sets the platen gap when a product is selected on the control panel.
+#353 Grill Settings|■Platen: 218°C/424°F|■Grill: 177°C/351°F|■Cooking Time: Roughly 82s|(Sausage Patties)
+#354 Getting Ready|■Prepare wet wipes.|■Ask a manager about hygiene procedures.
+#355 Cooking|■Open the platen and take out the sausage patties from the grill- side freezer.
+#356 Cooking|■Put the patties on the grill from front to back, left to right.
+#357 Cooking|■Close the platen and wipe your hands with a wet wipe.
+#358 Cooking|■Remove 4 patties from front to back, left to right, and put them onto the UHC tray.
+#359 ■The maximum time for removal|is 18s.|■The maximum number that can be arranged on the UHC tray is 24 (4 columns and 6 rows).
+#360 ■Insert the spatula under the|patty and hold it down with the grey Hutzler spatula so that it doesn't fall off.|■Remove one layer at a time and stack four of them.
+#361 ■If the blade of the spatula|is not sharp enough, the patties may break when you remove them. They will then dry out during holding.
+#362 ■Tilt the spatula to cut the|meat juices. Press the patties with a grey Hutzler spatula, then tranfser them to a UHC tray lined with a liner.
+#363 ■Do not put freshly baked|sausage patties in the same tray as old sausage patties.
+#364 Cooking|■Put them in the UHC and push the timer.
+#365 ■Store tray in UHC's designated|slot and press the timer.|■The maximum holding time is 60m.|■The temperature of the UHC is 79°C/174°F.
+#366 ■When the UHC timer rings and|"00" is displayed, discard the sausage patties. Don't reset the timer afterwards. This ensures the highest quality product.
+#367 Cooking|■Store the patties so that the temperature is at least 60°C/140°F.
+#368 Cooking|■After you clean the grill and push the standby switch, wipe your hands with a wet wipe.
+#369 ■To prevent cross-contamination,|wipe your hands with a wet wipe after pushing the standby switch.
+#370 Cooking|■Put the patties on the grill from front to back, left to right.
+#371 Assembling Patties|～ Arrange Patties On Grill
+#372 Opening The Platen|～ Removing The Patties
+#373 Cooking|■Egg Cooker 135°C/275°F (4s)|■Grill 177°C/351°F (3s)
+#374 ■Always use clean trays & liners.
+#375 Cooking|■Take the Canadian bacon out of the refrigerator.
+#376 ■Only remove as much Canadian|bacon from the fridge as you can use in 30 minutes.
+#377 Cooking|■Arrange the bacon on the cold area of the egg cooker or grill.
+#378 ■Arrange them within 5-10cm/|2-4in of the front edge of the egg cooker or grill.|■You can arrange up to six.
+#379 Cooking|■Flip the Canadian bacon.
+#380 ■After arranging the six pieces|of bacon, turn them over.|■3-4s after arranging them, turn the pieces in the same order as you put them down with an egg turner or meat spatula.
+#381 Cooking|■Remove the Canadian bacon three pieces at a time.
+#382 ■Remove the bacon after flipping|all six pieces.|■Use the egg turner or meat spatula to remove the eggs in the order in which they were arranged.
+#383 ■Lift one piece of bacon and|stack it on the adjacent bacon, stacking up to three pieces.|■Transfer the Canadian bacon to a UHC tray lined with a liner.
+#384 Canadian Bacon Operations
+#385 Cooking|■Put in the UHC and press the timer.
+#386 ■Store tray in UHC's designated|slot and press the timer.|■The maximum holding time is 30m.|■The temperature of the UHC is 79°C/174°F.
+#387 ■When the UHC timer rings and|"00" is displayed, discard the Canadian bacon. Don't reset the timer afterwards. This ensures the highest quality product.
+#388 Grill Cleaning|■The grill is hot. Be careful.|■If you get burned, pour cold water over it immediately.
+#389 ■Wear gloves to prevent burning|your hands or arms.
+#390 ■For the final grill cleaning,|wear gloves to prevent burns and use the McDonald's High Temp Grill Cleaner.
+#391 Grill Cleaning|■Clean the grill after each run.
+#392 1.Scrape the grill from front|to back. 2.Apply the grill wiper from top to bottom of the release sheet.
+#393 3.Place the grill wiper on the|back of the lower grill to push the oil into the grease trough. 4.Wipe the edges of the release sheet and platen with a grill cloth at least once every 15m.
+#394 5.Wipe the grill tools with a|damp dry wipe and place them back into the grill organiser. 6.Press the standby switch to close the platen.
+#395 Material Stock|■Stocked ingredients follow the 24/2 rule.
+#396 ■Paper products are stocked for|24h and frozen products are stocked for 2h in the grill-side freezer.|■Consult your manager about stock holding at the store.
+#397 ■Don't leave your post during peak|time. Let the production team know if stock needs to be replenished. This keeps the grill station running smoothly.
+#398 ■If there is a shortage of any|ingredients, speedy service will not be possible.
+#399 Cleaning Spare Blades|■Clean replacement blades for the spatula and grill scraper.
+#400 ■If the spatula blade is not sharp|enough, sausage patties can break when being removed from the grill.
+#401 ■Broken sausage patties leak their|juice, which makes it dry out while in holding and reduces its quality.
+#402 Cleaning Spare Blades|■Clean the spatula and grill scraper five times during business hours.
+#403 ■Open|■Before Lunch Time|■After Lunch Time|■Before Dinner Time|■After Dinner Time
+#404 Cleaning Spare Blades|■Clean & sterilise equipment and tools.
+#405 ■Clean and sanitise all UHC|trays, grill & prep table utensils and holders at least once every four hours.
+#406 ■This can break the cycle of|bacterial growth on the equipment.
+#407 Clean The Grill Area|■Mop the floor around the grill area.
+#408 ■Mop the floors at least five|times per day.
+#409 Clean The Grill Area|■Change the grill release sheet on a daily basis.
+#410 ■When the food gets stuck to|the sheet.|■When the cooking sheet gets torn.|■When the black-and-brown coating is worn off.
+#411 ■If there is carbon build-up|on the release sheet, it will cause the heat to be reduced and will affect the taste and appearance of the patties.
+#412 Clean The Grill Area|■Wipe the top and front of the grill frequently.
+#413 ■Use a clean, sterile, cloth|to clean up.|■The surface must be free of grease and fingerprints.
+#414 Clean The Grill Area|■When the grease trough gets to about 3/4 full, dump it into the special bucket.
+#415 ■Ask your trainer to show you|an example before trying it yourself.
+#416 Caution!|■The grease trough gets heavy, so be careful not to spill it or burn yourself.
+#417 ■Clean up grease spills immediately.|■Prevent burns by wearing gloves.
+#418 ■If the equipment temperature|is wrong, the patties will be over- or undercooked.
+#419 ■To ensure food safety, 1/10th|patties should have an internal temperature of 69°C/ 156°F. Correctly setting the temperature for each product on the grill is very important.
+#420 ■Adjust the cooking time as|needed to ensure that the cooked 1/10th patty gets to the right internal temperature.|■Put dedicated antibacterial wet wipes by the grill-side freezer.
+#421 Cooking Time Settings|■1/10th Patty: 38s|■Teriyaki Patty: 80s|■1/4th Patty: Check with your manager
+#422 1/10th Patty|■The 1/10th patties are pink and easily separated into single units.
+#423 ■The following things will|decrease the patty quality: ・When the ingredients are stored in the grill-side freezer for too long. ・When you leave the door to the grill-side freezer open.
+#424 ■The following things will|decrease the patty quality: ・When the temperature is not between -23°C/-9°F and -18°C/0°F
+#425 ■Discard any raw patties|that have turned brown, bright red or white.|■Discard patties that are difficult to separate or that have too many ice crystals on them.
+#426 Grill Settings|■Platen: 218°C/424°F|■Grill: 177°C/351°F|■Cooking Time: Roughly 38s
+#427 ■Have your manager check|the product selection configuration.
+#428 Cooking|■Open the platen and take out the 1/10th patties from the grill- side freezer.
+#429 ■Arrange 1/10th patties from|left to right.|■If the edges of the 1/10th patties are red after cooking, don't use them.
+#430 ■Place UHC tray near the grill.|■Always use clean trays & liners.|■The liners keep the patties warm and prevents secondary contamination.
+#431 Cooking|■When the platen opens, sprinkle seasoning on the patties.
+#432 ■Make sure the seasoning is not|below the refill line in the dispenser.|■If the amount is below the refill line, it may use double the amount it should.
+#433 ■In the front two rows, tilt|the dispenser so that the 1/10th patties are level with the hole surface. In the back, tilt the dispenser and sprinkle the seasoning.
+#434 ■If you move the patties in|the back (even a little), then the seasoning will be uneven across all of the patties.
+#435 Cooking|■Remove patties from front to back, and put them onto the UHC tray.
+#436 ■1/10th patties are removed as|soon as the cooking cycle is finished. Overcooking results in the patties drying out and losing flavour.
+#437 ■Use the meat spatula and the|grey Hutzler spatula for 1/10th patties. Remove one at a time and stack four on top of one another.
+#438 ■Do not cut meat juice.|■Use a wet wipe to get rid of meat juice on the spatula before using it again.
+#439 ■Be sure to remove 1/10th|patties within the time slated for their removal. The removal time starts when the platen opens and ends when the last patty moves to the UHC tray.
+#440 ■The maximum removal time is|18s.|■The maximum number of patties that can go on the UHC tray is 16 (4 columns, 4 rows).
+#441 Cooking|■Do your part to prevent secondary contamination.
+#442 ■Use two spatulas at once to|avoid touching the food with your bare hands.
+#443 ■Store tray in UHC's designated|slot and press the timer.|■The maximum holding time is 15m.|■The temperature of the UHC is 85°C/185°F.
+#444 ■When the UHC timer rings and|"00" is displayed, discard the 1/10th patties. Don't reset the timer afterwards. This ensures the highest quality product.
+#445 ■If the edges of the 1/10th|patties are red after cooking, do not use them.
+#446 Grill Settings|■Platen: 218°C/424°F|■Grill: 177°C/351°F|■Cooking Time: Ask the manager
+#447 Getting Ready|■Prepare wet wipes.|■Ask manager about hygiene procedures.
+#448 Cooking|■Open the platen and take out the 1/4th patties from the grill-side freezer.
+#449 Cooking|■Put the 1/4th patty in the grill from front to back.
+#450 ■Arrange according to the patty|placement.|■The maximum number you can cook at once is six.
+#451 Cooking|■Close the platen and wipe off your hands with wet wipes.
+#452 Cooking|■Place the UHC liner on the 1/3 tray in the UHC and hang it on the grill clip.
+#453 ■Place the UHC tray nearby|the grill.|■Always use clean trays and liners.|■Using liners maintains warm temperatures and prevents secondary contamination.
+#454 Cooking|■When the platen opens, sprinkle seasoning on the 1/4th patties as shown.
+#455 ■Do not touch the platen.|■Apply the grill seasoning from front to back, clockwise.
+#456 Cooking|■Remove the 1/4th patties from front to back and put them on the UHC tray.
+#457 ■Remove patties three at a|time from front to back.|■Don't cut the meat juices when removing.|■Handle the 1/14th patties carefully so they don't break.
+#458 ■Wipe the spatula with a dry|wipe after each use and put it back into the special holder.|■Protect the rotation and put it back in the designated place.
+#459 ■Removal time is 15s (when|cooking six layers).|■The maximum number of patties that can be in the UHC is 12|(3 columns, 4 rows).
+#460 Cooking|■Put the patties in the UHC and press the timer.
+#461 ■When the UHC timer rings and|"00" is displayed, discard the 1/4th patties. Don't reset the timer afterwards. This ensures the highest quality product.
+#462 Cooking|■Store the 1/4th patties so the temperature is at least 60°C/ 140°F.
+#463 Cooking|■After cleaning the grill and pressing the standby switch, wipe your hands with a wet wipe.
+#464 ■Use the scraper and the grill|wiper to clean up the grill.|■Use a grill cloth to clean up the carbon build-up stuck on the grill's surface.
+#465 ■To prevent secondary|contamination, wipe your hands with an antibacterial wet wipe after pressing the standby switch.
+#466 Caution!|■Cut the edge of the patty. Since the 1/4th patties are thick, they may still be red after cooking. Check the inside to be sure they are not raw.
+#467 ■If you are running out of patties|during times of high demands, you can make the next batch of patties before using all the ones in the UHC first.
+#468 ■Do not touch the platen.|■Apply seasoning in a reverse S shape (zigzag) from front to back.
+#469 ■Wipe the spatula with a dry wipe|after each use and put it back into the special holder.|■Protect the rotation and put it back in the designated place.
+#470 Batch Cooking|■Batch cooking is when you cook continuously multiple runs of 1/10th patties.
+#471 ■Batch cooking might be needed|to maintain enough supply in the UHC.|■Consult your manager on when batch cooking is appropriate.
+#472 Cooking in Two Runs|■Check the stock levels.
+#473 Cooking in Two Runs|■Open the platen.
+#474 Cooking in Two Runs|■Arrange Batch A and close the platen.
+#475 ■You have 10s to line up the|1/10th patties.
+#476 Cooking in Two Runs|■Arrange Batch B and close the platen.
+#477 Cooking in Two Runs|■Prepare a UHC tray with a clean liner.
+#478 Cooking in Two Runs|■Remove and season Batch A.
+#479 ■Season the patties, remove|them and stack them on the UHC tray.
+#480 Cooking in Two Runs|■Remove and season Batch B.
+#481 Cooking in Two Runs|■Put the tray into the UHC.
+#482 Cooking in Two Runs|■Press the UHC timer.
+#483 Grill Settings|■Platen: 218°C/424°F|■Grill: 177°C/351°F|■Cooking Time: Roughly 80s
+#484 ■Product Selection Settings|TERIYAKI (for auto-gap grills)
+#485 Cooking|■Open the platen and take out the teriyaki patties from the grill- side freezer.
+#486 ■The maximum number of patties you|can cook at once is 9. They are arranged the same way as the 1/10th patties are.|■Wet wipes are not needed as the teriyaki sauce kills bacteria.
+#487 Cooking|■Close the platen and prepare a UHC tray with a clean liner.
+#488 Cooking|■When the platen opens, remove the patties from front to back and put them on tray.
+#489 ■Use a meat spatula and the|grey Hutzler spatula for the teriyaki patties.|■Remove one at a time and stack four on top of one another.
+#490 ■Use a wet wipe to get rid of|meat juice on the spatula before using it again.|■The maximum number of patties that can go on the UHC tray is 16 (4 columns, 4 rows).
+#491 Cooking|■Put them in the UHC and press the timer.
+#492 ■Store tray in UHC's designated|slot and press the timer.|■The maximum holding time is 60m.|■The temperature of the UHC is 85°C/185°F.
+#493 ■When the UHC timer rings and|"00" is displayed, discard the teriyaki patties. Don't reset timer afterwards. This ensures the highest quality product.
+#494 Cooking|■Clean the grill and press the standby switch to close the platen.
+#495 ■The maximum number of patties you|can cook at once is 8. They are arranged the same way as the 1/10th patties are.|■Wet wipes are not needed as the teriyaki sauce kills bacteria.
+#496 ■If the spatula blade is not sharp|enough, 1/10th patties can break when being removed from the grill.
+#497 ■Broken 1/10th patties leak their|juice, which makes it dry out while in holding and reduces its quality.
+#498 Everyone Works Together|■Everyone's performance all has a big impact on the customer's satisfaction.
+#499 ■The goal of our service is to|give the customers fresh food made with raw ingredients that were stored at the correct temperature.
+#500 ■Speed is important in making|sandwiches, as slow service means the customer waits too long. However, it's not only about speed. The sandwiches must also be made beautifully.
+#501 ■Everyone touches the food, so|everyone plays a critical role in food safety.
+#502 The Customer's Expectations|(Sandwich)|■Warm|■Fresh|■Good-Looking|■Safe
+#503 35-50s Prep Time|■From the time the order is displayed on the KVS, it should take 35-50s to complete the sandwich and put it into the HLZ.
+#504 ■From the moment that the order|appears on the KVS, until the moment the sandwich is finished, every minute and second counts.
+#505 ■As sales volume increases,|the assembly must move faster to keep up with service goals.
+#506 Role of Each Position|■Don't leave your post.|■The initiator's role is to support the KVS.
+#507 ■When the order appears on the|KVS, put the buns in the toaster and steamer. Then prepare the correct wrapper and box.
+#508 ■Wrap the toasted buns, put|them in the box and hand it to the assembler. Then, bump the KVS display to clear it.
+#509 ■If you are the initiator,|continue assembling and don't toast the next bun until the first one reaches the HLZ.
+#510 ■One person can assemble up|to two items at once.|■The initiator toasts while observing the state of the assembly line.
+#511 The Assembler's Job|■The assembler puts the product together and makes hot, fresh sandwiches.
+#512 ■There are two assemblers. One|of them puts on the condiments. The other takes out the buns, puts on the patty and wraps the sandwich.
+#513 Communication|■Communication starts when the order first appears on the KVS.
+#514 ■The order displayed on the KVS|tells the initiator which buns to toast and/or steam.
+#515 Communication|■Special orders|(grill orders) are also shown on the KVS.
+#516 ■The initiator puts a grill|sticker on the wrapper or box to inform the assembler.
+#517 ■Assemblers check the kind of|sandwich by looking at the wrappers and buns on the prep table.
+#518 ■The assembler informs the|crew on the frier/grill area if the UHC stock levels have decreased.
+#519 Getting Ready|■Prepare the antibacterial wet wipes.|■Ask the manager for the procedures on food safety.
+#520 Holding Time|■Are you keeping track of the food products' holding times?
+#521 ■Fresh food is made from high-|quality raw ingredients with a guaranteed holding time.
+#522 Use Special Tongs or Spatulas|■It is necessary to use tongs and spatulas properly to prevent cross-contamination from raw sausage patties and eggs.
+#523 ■By following procedure reliably,|customers with food allergies can eat safely and with peace of mind.
+#524 Caution!|■The yellow Hutzler spatula is only used to twist egg yolks. It is not to be used during assembly.
+#525 Rotation|■Follow rotation procedures when storing raw ingredients.
+#526 ■Food rotation follows the|"first-in, first-out" rule.|(New food is stored behind older food).
+#527 ■When taking out raw food, check|the shelf life and use the ones with the oldest non-expired date first.
+#528 ■Arranging raw food incorrectly|can cause older food to expire before it can be used, wasting it unnecessarily and affecting store costs.
+#529 ■Check the quality of raw food|items and discard any that do not meet quality standards.|■Each store has rules for storing raw food. Therefore, consult with your manager first.
+#530 The Prep Table|■Make sure the prep table is turned on.
+#531 ■Make sure that the prep table|is switched on when you change to the regular menu.
+#532 ■Don't leave raw food out on|the prep table for a long time. Discard after their holding time has passed.
+#533 Secondary Shelf Life|■What is the secondary shelf life of each ingredient?
+#534 Two Hours|Sliced Lettuce Sliced Cheese
+#535 Three Hours|Sliced Bacon Grill Cakes (3h 8m)
+#536 Two Days|Tartar Sauce Three Days Caesar Salad Sauce
+#537 Tempering Sauces|■This means to return hot sauce to room temperature. It is important to temper the sauce correctly to maintain a high quality sandwich.
+#538 ■If tempering is not done in|the right way, the sandwich will get cold.|■Put day-of-the-week stickers on every bottle of sauce.
+#539 ■For proper airflow, leave|space between items.|■Place in the dedicated storage area under the prep table.
+#540 Tempering Sauces|■Put a day-of- the-week sticker inside the dotted line.
+#541 ■Use pieces from the unwrapped|portion.|■After tempering, it can be used for 3+ hours. You should still obey the shelf life indicated on the bottle.
+#542 Shelf Life|■Keep track of secondary shelf lives of food items.
+#543 ■When keeping refrigerated items|on the prep table, keep track of how long they are out with a 8- or 10-run timer.
+#544 Rotation|■How are the prep table ingredients rotated?
+#545 ■Only take out new raw materials|after using up the ones that were put out earlier first.|■Bring the new ingredients over to the prep table in clean, sterilised containers.
+#546 ■Don't mix new and older raw|ingredients on the prep table.
+#547 UHC Holding Time|■Why can I only use the raw ingredients within their holding time?
+#548 ■Check the UHC chart for stock|levels of raw ingredients. Notify the grill attendant if the stock of anything is low.
+#549 ■Fresh food products are made|from high-quality raw material which ensures that they will keep to their shelf life and holding time.
+#550 UHC Holding Time|■What is the holding time in the UHC for each ingredient?
+#551 ■Holding Time|Sausage Patty: 60m Egg: 20m Canadian Bacon: 30m English Muffin: 20m
+#552 ■Holding Time|Nugget Portion: 20m Fish Portion: 30m Premier Chicken Patty: 30m
+#553 UHC Holding Time|■Store meat, fried food, and eggs at temperatures of at least 60°C/140°F.
+#554 Customer's Expectations|(Assembly)|■Fresh Ingredients|■Correct Assembly
+#555 Egg McMuffin|■This shows a correctly made Egg McMuffin.
+#556 Procedure|■Prepare the wrapper first. Put the heel of the English muffin on it.
+#557 ■Place the heel in the centre of|the wrapper with the cut side up. Place the crown behind the heel with the cut side up.
+#558 Procedure|■Put a slice of cheese on top.
+#559 ■Place a slice of cheese on|the heel of the English muffin.
+#560 Procedure|■Now put on a round egg from the UHC.
+#561 ■Use special tongs to put a|round egg on top of the sliced cheese.|■Observe the first-in, first-out rule with the round eggs.
+#562 Procedure|■Next put on a piece of Canadian bacon from the UHC.
+#563 ■Use special tongs to put a|piece of Canadian bacon on top of the round egg.|■Observe the first-in, first-out rule with the Canadian bacon.
+#564 Procedure|■Finally, put on the crown.
+#565 ■Place the crown with the cut|side down on the Canadian bacon.
+#566 Procedure|■Wrap the finished product in the wrapper and slide it down the HLZ.
+#567 Egg McMuffin Assembly
+#568 Procedure|■Put in three pancakes.
+#569 ■Put three thawed frozen|pancakes in the pancake box.|■Stack three pancakes in a straight line and cover with the lid.
+#570 Procedure|■Put the pancakes into the Q-ing oven.
+#571 ■For one order of hotcakes, place|them parallel to the oven door. Two orders can go on top of one another.
+#572 Procedure|■Heat up the pancakes.
+#573 Egg McMuffin|■This shows the fully assembled sandwich.
+#574 McGriddle|■This shows the fully assembled sandwich.
+#575 Station Maintenance|■Why is it especially important for the prep table to be clean and sanitised?
+#576 ■Use antibacterial wet wipes to|keep the prep area clean and sanitary.|■If you keep your area clean, secondary contamination can be prevented.
+#577 Station Maintenance|■Make sure you prepared enough raw ingredients and packaging.
+#578 ■Prepare enough raw ingredients|and packages at their stations so that the assemblers don't have to stop to get more.
+#579 The Customer's Expectations|(Regular Menu)|■Fresh Ingredients|■Correct Assembly
+#580 Use Special Tongs or Spatulas|■It is necessary to use tongs and spatulas properly to prevent cross-contamination from raw 1/10th patties and eggs.
+#581 Two Hours|Sliced Lettuce Sliced Cheese Dried Onions Sliced Onions
+#582 Three Hours|Sliced Bacon Teriyaki Sauce
+#583 Two Days|Tartar Sauce Big Mac Sauce
+#584 Three Days|Sweet Lemon Sauce Caesar Salad Sauce Southern Filling
+#585 Seven Days|Mustard Ketchup Pickles
+#586 ■Holding Time|1/10th Patty: 15m 1/4th Patty: 15m Teriyaki Patty: 60m Nugget Portion: 20m
+#587 ■Holding Time|Fish Portion: 30m Premier Chicken Patty: 30m Shrimp Portion: 30m
+#588 What Customers Want|■Piping Hot|■Evenly Toasted|■Not Squished
+#589 Prep|■Check the device settings.|■Prepare a Bun Trash Box.
+#590 ■Toaster (Crown 3 Heel B)|Max. Toast Time: 15s Main Heater Temperature: 293°C ± 3°C/559°F ± 5°F Auxiliary Heater Temperature: 204°C ± 3°C/399°F ± 5°F
+#591 ■Max. Steam Time: 8s ± 1s|■Steamer Temperature: 130°C-150°C/266°F-302°F
+#592 Toasting Buns: ①|■Choose correct buns, put them in toaster and take out wrapper and box.
+#593 ■Types of Buns: regular,|quarter-pounder, and Big Mac.|■You can put in up to two buns at a time.
+#594 ■Regular, Quarter-Pounder Buns|Put the heel in the front slot and the crown in the back slot.
+#595 ■Big Mac Buns|Put the heel and club in the front slot and the crown in the back slot. Place the cut end against the central platen. Toast only one end of the club.
+#596 Toasting Buns|Regular Buns Big Mac Buns
+#597 Toasting Buns: ②|■Grilled orders get a grill sticker too.
+#598 ■Apply a grill seal to the top|of the box or to the centre of the surface of the plastic wrapper.
+#599 Toasting Buns: ③|■When done, put the buns on the plastic wrapper or in the box.
+#600 ■Regular Buns|Put the crown in the centre of the wrapper and the heel on the HLZ side.
+#601 ■Big Mac Buns|With the toasted side up, put the heel on the bottom of the box and the crown in the top. Then, place the club on top of the crown.
+#602 Toasting Buns: ④|■If the assembler dressed the previous order, the initiator starts dressing the sandwich.
+#603 Toasting Buns: ⑤|■Bump the order when the assembler picks up the sandwich.
+#604 ■If there's only one crew member|at the prep table, bump the order after all the sandwiches are put in the HLZ.
+#605 Steamed Buns: ①|■Choose correct buns and put 1-2 on the steamer tray.
+#606 ■Bun types: regular & quarter-|pounder|■Put the heel on the front handle side and the crown on the other side.|■The heel and crown face with the cut side downwards.
+#607 Steamed Buns: ②|■Put the steamer tray into the steamer and press start button.|■Take out wrapper or box.|■When the timer rings, pull out the steamer tray and remove buns.
+#608 Steaming Regular Buns
+#609 Steamed Buns: ③|■If the assembler dressed the previous order, the initiator starts dressing the sandwich.
+#610 Steamed Buns: ④|■Bump the order when the assembler picks up the sandwich.
+#611 Hamburgers/Cheeseburgers|■The drawing on the right shows how to assemble the completed product.
+#612 Procedure|■Place the toasted buns on the special wrapper.
+#613 ■With the cut end of the bun|facing up, put the crown in the centre of the wrapper and the heel on the HLZ side.
+#614 Procedure|■Put one shot of mustard on the centre of the crown.
+#615 ■From a point 2.5cm/1in away from|the centre of the crown, pull on the lever to strike it forcibly.
+#616 Procedure|■Put one shot of ketchup on the centre of the crown, on top of the mustard.
+#617 Procedure|■Put one reverted onion on top.
+#618 ■Using the onion tool, put 3.5g/|0.1oz of reconstituted onions on top of the ketchup.
+#619 Procedure|■Put one pickle on top of the onion.
+#620 ■Put a pickle on top of the|upside-down onion. If the pickle is small, you can put two small pickles next to each other if they don't overlap.
+#621 Procedure|■If you have a cheeseburger, put a slice of cheese on top of the pickle.
+#622 ■Put a pickle on top of the|slice of cheese.
+#623 Procedure|■Put on one 1/10th patty from the UHC.
+#624 ■Use special tongs to put a|1/10th patty on top of the pickles or cheese.|■Observe the first-in, first-out rule with the patties.
+#625 Procedure|■Put the heel on top to complete the sandwich.
+#626 ■When assembling food, be sure|that it looks delicious and has good presentation.
+#627 Procedure|■Wrap the sandwich up and slide it down the HLZ.
+#628 Assembling Cheeseburgers
+#629 Teriyaki Burger|■This shows a correctly made teriyaki burger.
+#630 Procedure|■Put toasted quarter-pounder buns in a bag-like wrapper.
+#631 ■Put the bun on the HLZ side of|the wrapper so that the cut end faces up. The crown should be in front and the heel should be in the back.
+#632 Procedure|■Hit the crown with a shot of sweet lemon sauce.
+#633 ■Hold the sauce gun with the|black handle 2.5cm/1in away from the centre of the crown and fire one shot.
+#634 Procedure|■Put a slice of lettuce on top.
+#635 ■Put 14g-16g/0.5oz-0.6oz of|sliced lettuce on top of the sweet lemon sauce.
+#636 Procedure|■Now put the marinated teriyaki patty on it.
+#637 ■Use special tongs to pick up a|teriyaki patty, marinate it in teriyaki sauce and use a drip wire to remove less than half the sauce on one side. Now put it on top of the sliced lettuce.
+#638 ■Observe the first-in, first-out|rule with the patties.
+#639 Procedure|■Put the heel on top of the completed burger.
+#640 Procedure|■Wrap the final product up and slide it down the HLZ.
+#641 Big Mac|■This shows the correctly made Big Mac.
+#642 Procedure|■Place the toasted Big Mac buns in the special box.
+#643 ■Place the crown cut-side-up|and the club toasted-side-up on the lid of the box.|■Place the heel cut-side-up facing the HLZ side.
+#644 Procedure|■Hit both the club and heel with a shot of Big Mac sauce.
+#645 ■Hold the sauce gun with the|red handle 2.5cm/1in away from the centre of the club and fire one shot. Fire one shot on at the centre of the heel too.
+#646 Procedure|■Put the onions on top of both heel and club.
+#647 ■Using the onion tool, put 3.5g/|0.1oz of reconstituted onions on top of the Big Mac sauce on the club and heel. There should be 7g/0.2oz total on the whole thing.
+#648 Procedure|■Top each bun with a slice of lettuce.
+#649 ■Put 8g-10g/0.3oz-0.4oz of sliced|lettuce on top of the club and put onions on the heel. There should be 18g/0.6oz in total.
+#650 Procedure|■Put two pickles on top of the heel.
+#651 ■Place the pickles on top of|the lettuce on the club so that they do not overlap.|■If the pickles are small, you can use three instead of two.
+#652 Procedure|■Put a slice of cheese on the club.
+#653 ■Put a slice of cheese on top of|the lettuce on the heel.
+#654 Procedure|■Put a 1/10th patty from the UHC on each bun.
+#655 ■Use special tongs to put a|1/10th patty on top of the heel and another on the club.|■Observe the first-in, first-out rule with the patties.
+#656 Procedure|■Finally, put the assembled club on top of the assembled heel. Put the crown on top of it all.
+#657 Procedure|■Close the lid of the box and slide it down the HLZ.
+#658 Big Mac Assembly
+#659 Filet-O-Fish|■This is a drawing that shows the completed sandwich.
+#660 Procedure|■Place the steamed regular buns on the special wrapper.
+#661 ■Place the crown cut-side-up in|the centre of the wrapper and put the heel cut-side-up on the HLZ side.
+#662 Procedure|■Hit the crown with a shot of tartar sauce.
+#663 Procedure|■Put down a fish portion from the UHC.
+#664 ■Using the special tongs, put|the fish portion on top of the tartar sauce.|■Observe the first-in, first-out rule with the fish portions.
+#665 Procedure|■Put one slice of cheese on top.
+#666 ■Put a half-sized slice of cheese|in the centre of the short side so that the long side is parallel to the long side of the portion.
+#667 Procedure|■Put the heel on the fully assembled crown.
+#668 Procedure|■Wrap the assembled sandwich and slide it down the HLZ.
+#669 Filet-O-Fish Assembly
+#670 Quarter-Pounder Cheese|■This shows the fully assembled sandwich.
+#671 Procedure|■Put toasted quarter-pounder buns in the special box.
+#672 ■Put it in the special box with|the heel facing the HLZ side.
+#673 Procedure|■Put the crown on its toasted side and the heel next to it cut-side-up.
+#674 Procedure|■Hit the crown with a shot of mustard.
+#675 Procedure|■Hit it with a 15mL shot of ketchup.
+#676 ■Slide the lever to the left|and push it all the way.
+#677 Procedure|■Put 7g/0.2oz of onions on the ketchup.
+#678 Procedure|■Put 2 pickles on top of the onions.
+#679 ■Do not overlap when placing.
+#680 Procedure|■Put one slice of cheese on the heel and one on the crown.
+#681 Procedure|■Put a 1/4th patty on top of the cheese on the crown side.
+#682 Procedure|■Put the heel on top of the assembled crown.
+#683 ■Arrange the cheese in a|staggered manner.
+#684 Procedure|■Close the heel side of the box on the assembled burger.
+#685 Procedure|■Turn the box upside down and slide it down the HLZ gently.
+#686 Procedure|■Put 2 pickles on top of the onions so they do not overlap.
+#687 Procedure|■Put one slice of cheese on the heel and one on the pickles.
+#688 Procedure|■Put 2 1/14th patties on top of the cheese on the crown.
+#689 Procedure|■Lift up the top 1/4th patty and put a slice of cheese there.
+#690 Procedure|■Put the 2nd 1/4th patty on the newly- placed cheese.
+#691 Procedure|■Put the heel side on top of the crown side.
+#692 Procedure|■Close the box from the heel side.
+#693 Procedure|■Turn the box upside-down and slide it down the HLZ.
+#694 Double Cheeseburger|■This shows the fully assembled sandwich.
+#695 Bacon-Lettuce Burger|■This shows the fully assembled sandwich.
+#696 Chicken Filet|■This shows the fully assembled sandwich.
+#697 Filet-O-Shrimp|■This shows the fully assembled sandwich.
+#698 Station Maintenance|■Why is it especially important to keep the prep table clean and sanitised?
+#699 Station Maintenance|■Prepare enough raw ingredients and packaging.
+#700 Customer's Expectations|■Piping Hot|■Fresh Flavour|■Crispy Outside|■Soft Inside|■Make Correctly
+#701 Frier Temperature|■Chicken/Pies: 182°C/360°F|■Fish: 166°C/331°F
+#702 ■Check the temperature settings|once per day.|■Incorrect frier settings will make the chicken or fish over- or undercooked.
+#703 ■Therefore, the frier time &|temperature settings are very important for food safety.
+#704 ■Adjust the cooking times as|needed to ensure that the food reaches the correct internal temperature.
+#705 Cooking Times|■Chicken: 3m 30s ± 5s|■Fish/Shrimp: 3m 35s ± 5s
+#706 ■Check the cooking time settings|once per day.|■Check with your manager before changing any display settings.
+#707 Cooking Times|■Apple Pie: 5m 55s ± 7s
+#708 ■If the settings changed since|you last looked at the display, the manager may have changed it when they inspected it last.
+#709 Safety|■Be careful not to get burned while cooking with the frier.|■Avoid hot oil splashing on you or touching your skin.
+#710 Quality|■Cook similar products in the same vat (fish with fish, chicken with chicken, etc.).
+#711 ■Don't cook any product other|than the ones specified. The smell transfers to the oil during cooking.
+#712 Quality|■Check the oil levels often.
+#713 ■Throughout the day, check the|oil level in the frier and refill it to the specified level as you need to.
+#714 ■Always keep the proper level of|oil in the frier. See "Fry Product ⑥ Maintenance" for more.
+#715 Quality|■Protect hot holding.
+#716 ■It is critical to press the|UHC timer after preparing new food and putting it into the UHC.
+#717 ■By following this procedure,|we can provide the customers with fresh and piping hot food.
+#718 ■When the UHC timer rings and "00"|is displayed, discard the product. Do not reset the timer afterwards.
+#719 Quality|■Be careful with handling the batter before cooking it.
+#720 ■Place the basket on a tray with|a mesh to catch anything that falls out of it.|■This keeps raw batter from touching cooked batter and cross- contaminating with bacteria.
+#721 ■By using a tray with a net, you|can prevent the oil from degrading due to batter falling into it.
+#722 Cooking|■Put a portion into the basket.
+#723 ■Put the fillet basket on the|mesh tray. Use both hands to put up to 8 pieces into it with the short sides down.
+#724 ■Up to 8 portions can go into|the 1/2 tray and up to 6 into the 1/3 UHC tray.
+#725 ■Use the wire guard attached to|keep portions from floating up while they are cooking.
+#726 Cooking|■Don't splash the oil! Put the basket into the oil and press the timer.
+#727 ■Don't cook fish products in|the chicken vat.|■Don't cook two baskets in one vat at the same time.
+#728 ■Wait at least 30s in between|putting another basket in the same vat as the first one.
+#729 ■Gently shake the basket or|use tongs to get all of the portions into the oil.|■Throw out any portions which did not completely enter the frying oil.
+#730 Fish Portions Down|～ Until Cooking in Frier
+#731 Cooking|■When the timer rings, pull up the basket and cut the oil.
+#732 ■Tilt the basket over the frier|for 5-10s to drain the oil. Shake the basket 3-4 times gently.|■Don't slam the basket into the frier.
+#733 Cooking|■Move portions from basket to UHC tray with wire rack.
+#734 ■Up to 14 portions can be lined|up in the 1/2 UHC tray.|■Up to 7 portions can be lined up in the 1/3 UHC tray.
+#735 ■To move the portions to the UHC|tray with a wire rack, put the basket sideways and use tongs to remove and place them.
+#736 ■Don't mix new and old portions.|■Put the empty basket on top of the vat to let the remaining oil drop into it instead of getting all over the floor.
+#737 Remove fish portions|～ Until placed on UHC tray
+#738 Cooking|■Put them in UHC and push the timer.
+#739 ■Store the tray in the UHC's|designated slot and press the timer.|■The holding time is 30m.|■UHC temperature is 93°C/199°F.
+#740 Cooking|■Put chicken patties into the basket.
+#741 ■Put the chicken basket on the|mesh tray. Use both hands to put up to 6 pieces into it.
+#742 ■Gently shake the basket or use|tongs to get all of the portions into the oil.|■Throw out any portions which did not completely enter the frying oil.
+#743 ■Up to 12 patties can be lined|up in the 1/2 UHC tray.|■Up to 6 patties can be lined up in the 1/3 UHC tray.
+#744 ■To move the patties to the UHC|tray with a wire rack, put the basket sideways and use tongs to remove and place them.
+#745 ■Don't mix new and old patties.|■Put the empty basket on top of the vat to let the remaining oil drop into it instead of getting all over the floor.
+#746 Cooking|■Put the nugget portions in the basket.
+#747 ■Put the nuggets in the basket|on the mesh tray (one bag is a full run).
+#748 ■You don't have to fill the|basket evenly with nuggets, but be sure that every piece is in the oil when the basket goes into the frier.
+#749 ■When using the 1/2 UHC tray, a|full basket makes a full bag. With the 1/3 UHC tray, use a half-basket to make half-bags.
+#750 ■Shake the basket to make sure|the nuggets are positioned correctly. You may need to do this manually for some.
+#751 Cooking|■When the duty timer rings, pull the basket up and shake it. Put it back in the oil.
+#752 ■Shaking the basket prevents the|portions from sticking together and helps to cook their surfaces more evenly.
+#753 ■Up to 50 nuggets can be lined|up in the 1/2 UHC tray.|■Up to 25 nuggets can be lined up in the 1/3 UHC tray.
+#754 ■Move the nuggets to the UHC|tray with a wire rack. Gently shake the tray to evenly distribute the nuggets.
+#755 ■Don't mix new and old nuggets.|■Put the empty basket on top of the vat to let the remaining oil drop into it instead of getting all over the floor.
+#756 ■Store the tray in the UHC's|designated slot and press the timer.|■The holding time is 20m.|■UHC temperature is 93°C/199°F.
+#757 Cooking|■Put shrimp portions into the basket.
+#758 ■Put the chicken or pie basket|on a mesh tray.|■Using both hands, put up to 8 portions into the basket.
+#759 ■Use the attached wire guard|to prevent the portions from floating up during cooking.
+#760 ■Don't cook chicken products in|the fish vat.|■Don't cook two baskets in one vat at the same time.
+#761 ■Wait at least 30s in between|putting another basket in the same vat as the first one.|■Throw out any portions which did not completely enter the frying oil.
+#762 ■Up to 12 portions can be lined|up in the 1/2 UHC tray.|■Up to 6 portions can be lined up in the 1/3 UHC tray.
+#763 Cooking|■Put the apple pies into the basket.
+#764 ■Put the pie basket on the mesh|tray.|■Using both hands, put up to 8 pies into the basket. If it is a two-tiered basket, you can put in up to 16 pies.
+#765 ■Use the wire guard attached to|keep the pies from floating up while they are cooking.
+#766 ■Don't cook two baskets in one|vat at the same time.|■Wait at least 30s in between putting another basket in the same vat as the first one.
+#767 ■Use tongs to dip all of the|pies in the oil if needed.|■Throw out any portions which did not completely enter the frying oil.
+#768 Cooking|■Set the holding time with the timer.
+#769 ■Pie holding time is 70m, plus|an additional 20m for cooling. This is 90m in total.
+#770 Cooking|■Move the pies from the basket to the tray.
+#771 ■Tilt the basket to remove the|pies one by one by hand and put them onto a clean tray (toasted- side-up).
+#772 ■Put the empty basket on top of|the vat to let the remaining oil drop into it instead of getting all over the floor.
+#773 Cooking|■Package them and put them in the pie merchandiser.
+#774 ■Maximum holding time is 90m.|■Pie merchandiser temperature is 60°C ± 5°C/140°F ± 9°F.
+#775 ■When you put pies in the pie|merchandiser, the open window on the box faces the back. Otherwise, the pie will contact the air and decrease the temperature inside.
+#776 Preventing Burns|■Wear special gloves, an apron, and a face shield when handling the hot oil.|■Do not put your hands in the oil or drop objects forcefully.
+#777 Preventing Fires|■Be sure that there is oil in the vat before turning on the frier.|■Calibrate the frier and check the high limit switch.
+#778 Preventing Fires|■Make sure the exhaust fan is on before operating frier.|■Clean the grease pan of the frier duct regularly.
+#779 ■Properly handle unfinished food.|■Keep stations neatly organised.|■Clean the UHC tray.
+#780 ■Immediately wipe up spills and|use dry or antibacterial wet wipes.
+#781 ■If you area is not kept clean,|it will negatively affect the quality of the food.
+#782 ■Consult with your manager about|handling stock at your store.|■During peak time, do not leave your post. Let production team members know if your stock needs to be replenished.
+#783 ■Running out of ingredients will|hinder food production.|■Keep frozen chicken and fish in the freezer for up to two hours.
+#784 ■Use first the items that were|stocked first.
+#785 ■Bend your knees and lift with|your arms.|■Do not lift items with your back.
+#786 Customer's Expectations|■Speedy|■Accurately Assembled|■Friendly Service
+#787 Material Checklist|■Stock Levels|■On-Going Promotions|■Promotional Products|■Happy Meal Toys|■Well-Stocked Coin Changer
+#788 Within 90s|■From first greeting the customer to handing over the finished order, it should take less than 90s.
+#789 ■Don't wait more than 90s after|saying hello to take their order.
+#790 Within 60s|■From telling the customer the price to handing them the order, it should take less than 60s.
+#791 Within 3m 30s|■From the time the customer enters the line until they get their finished order, it should take less than 3m 30s.
+#792 ■Customers total time spent at|the front counter must not go ove 3m 30s.|■The line at the front counter needs to keep moving without getting stuck on one person.
+#793 ■The cashier/order taker stays|at the counter, ready to welcome the next customer.
+#794 ■Backup personnel must quickly|assembly the orders to keep the line moving forward.|■It is critical for both teams to work together.
+#795 Within 10s|■Customers should be greeted with a smile within 10s of them approaching you.
+#796 ■If you know the customer's|name, use it when greeting.|■Make eye contact.
+#797 Order Taker & Cashier|■Come up with your own unique|(but appropriate) greetings and change up how you greet customers every so often.
+#798 ■"Good day, Mr./Ms. XXX,|how are you doing?"
+#799 Order Taker & Cashier|■Treat the customers in a friendly manner. "May I take your order?" does not count as a greeting.
+#800 ■Don't make unsolicited|recommendations while greeting.
+#801 Within 20-25s|■It should take you under 20-25s for you to complete taking the customer's order.
+#802 ■Take orders within 25s.
+#803 Order Taker & Cashier|1. Don't interrupt the customer while they are speaking.
+#804 ■Listen until all the orders|are finished.|■Wait patiently the orders are all given.
+#805 Order Taker & Cashier|2. Make sure the order is correct.
+#806 ■If you missed an order, say|"I'm sorry, I didn't catch that." to get their attention.|■Enter the order into the POS.
+#807 Order Taker & Cashier|3. Make suggestions.
+#808 ■Making recommendations is used|to help customers. You can suggest missing items, special menus or promotional products.
+#809 ■Make recommendations naturally.|For example, if they did not specify what size drink they wanted, ask, "is a medium drink okay?"
+#810 ■Suggest only one item at a time.
+#811 Order Taker & Cashier|4. Confirm the order again.
+#812 ■Confirm with the customer the|correct size, flavour and kind of food they want. This is very important for taking an accurate order.
+#813 ■If the customer orders a coffee,|ask if they would like cream or sugar.
+#814 Within 10-15s|■If should take you under 10-15s to complete the customer's payment after you give them the amount.
+#815 Order Taker & Cashier|1. Tell the customer the total price of the order.
+#816 ■Pause for a moment to be sure|that the customer's order is finished.|■Now tell them the total price of the order.
+#817 Order Taker & Cashier|2. Say back the amount of money they gave you.
+#818 ■Enter the amount of money|received into the POS.|■Be sure to unfold and examine the banknotes.|■Put bills in the bill holder to prevent people from stealing it.
+#819 ■Put the money into the POS|register and hand over any change. Put the banknotes into the drawer. This more easily prevents mistakes when making change or any misunderstandings by the customers.
+#820 Order Taker & Cashier|3. Tell the customer how much change you will give them back.
+#821 ■Tell the customer their change|and give them bills before coins.|■When taking out change from the drawer, count it yourself first. Then, show it to the customer and count it again to prevent errors.
+#822 ■Customers get receipts whether|or not they eat in the store or get takeaway.
+#823 Order Taker & Cashier|4. Say "thank you" to the customer afterwards.
+#824 ■If necessary, move the tray to|an empty position.|■Place condiments on the tray or the counter.
+#825 ■For higher denomination bills|(over 5,000 yen), ask the manager to confirm it (according to your store's rules about handling high denomination bills).
+#826 ■Learn from the more experienced|crew members about how to enter in coupons, Mac cards and gift cards into the POS.
+#827 ■Treat coupons from other stores|the same way you would McDonald's coupons. Ask your manager which products they apply to.
+#828 Within 12-16s|■From the time the last sandwich is placed on the HLZ, it should be within 12-16s to when they are all served.
+#829 Runner|■The runner should check the order by looking at the monitor.
+#830 ■Prepare a tray with a mat on the|counter. Put the tray mat on so that the customer can read it.
+#831 ■Assemble the remaining items of|the order and compare it with the receipt.
+#832 ■For takeaway orders, make sure|to put a straw in for each drink and a napkin in for each food item.
+#833 Runner|■Assemble the order according to the instructions.|■Assemble drinks first, then assemble the food.
+#834 ■Assembly Order|●Condiments & Cold Drinks ●Shakes & Hot Drinks ●Salads & Sandwiches ●Pies & Fries ●Cold Desserts
+#835 Runner|■When adding ice to a drink, only use the scoop.|■Don't touch ice with your bare hands.
+#836 Runner|■Put ice in the iced-tea cup up to the 2nd line from the bottom.
+#837 Runner|■Put ice in the soda cup up to the 1st line from the bottom.
+#838 Runner|■Cover all the drinks with lids and make sure they are stored safely.
+#839 ■Different kinds of drinks use|different kinds of cups/lids. Check with your trainer.|■If needed, indicate the kind of drink by pressing the matching button on the lid.
+#840 Runner|■Don't use cold drinks who have damp cups, as this means they have been out too long.
+#841 ■If the cup becomes damp and|soft, it means that it's been too long since you put the drink in.
+#842 Runner|■Make sure that the french fries are crispy, salty, golden brown, and served within 7m of being made.
+#843 ■Never serve food that has passed|their shelf life or holding time.
+#844 Runner|■Only assemble orders if all of their components are ready at the same time.
+#845 ■Don't put incomplete orders in|the HLZ or frying area.|■Check with more experienced crew members for condiment locations and policies.
+#846 Runner|■Soft serve is always served with the paper on the cone.
+#847 Runner|■Arrange the items on the tray like so, or choose the right size bag.
+#848 ■Compare orders with the receipt.|■Prepare refrigerated condiments, forks and spoons.|■Be sure that the products you're selling are of adequate quality.
+#849 Runner|■If using bags, fold the top in half life shown before giving it.
+#850 ■Fold the top of the bag twice.|■The M logo mark on the bag should face the customer when being handed over.
+#851 Runner|■For takeaway, arrange like shown.
+#852 ■French fries should stand upright|when being put into the bag.|■Check expiration dates on items with shelf lives, like milk.|■The final responsibility for the order is the counter person.
+#853 Runner|■If there is one sundae, put it in the bag with a spoon. Use a tray for 3+ sundaes.
+#854 Runner|■If the order gets cancelled or a wrong item is set, you can't reuse those items even if they haven't been opened.
+#855 Runner|■Arrange all the items neatly. Put fries between sandwiches and pies. This keeps them hot and prevents them from falling out of the bag.
+#856 ■Don't put hashbrowns or french|fries together with cold drinks or shakes.
+#857 ■When placing weight cards, be|careful to not directly touch the potatoes. Check the weight cards regularly and use only clean ones.
+#858 ■Don't forget to pack the|condiments first.|■Don't forget to hand over the premiums when there are promotions.
+#859 Within 10-15s|■Hand over the order with a smile.
+#860 ■A customer should not receive|their order without a smile.|■Your smile is included in the price.
+#861 Runner|■Slide the tray smoothly over to the customer.
+#862 ■The M logo mark on the bag|should face the customer when being handed over.
+#863 Runner|■When ordering one hot drink, hold the middle of the cup and not the lid.
+#864 ■Make sure that the customer is|ready to take their cup before handing it over to them.
+#865 Runner|■Convey your heartfelt thanks to customers and encourage them to come again.
+#866 ■Thank the customer for coming|and encourage them to come another time.|■Make eye contact with them and smile.
+#867 Customer's Expectations|(Cold Desserts)|■Safe Food|■Creamy But Not Melted|■Good-Looking|■Appropriate Amount
+#868 Temperature|■Mix Tank Temperature: 1°C-4°C/34°F-39°F
+#869 ■The temperature of the shake mix|and soft-serve mix should be between 1-4°C/34-39°F.|■Check the temperature of the mix in the hopper of the shake/soft- serve ice cream machine.
+#870 Weights (Mix & Cup Only)|■Soft-Serve|■McFlurry  Confirm weight with the manager.
+#871 ■It is important to check the|yield of shake/soft-serve machines.|■Regularly check the weight of shakes and cold desserts on the scale.
+#872 Weights (Mix & Cup Only)|■Sundaes  Confirm weight with the manager.
+#873 Choose The Right Cup|■10oz Cold Cup: 190g ± 5g|■14oz Cold Cup: 304g ± 8g
+#874 Press the Flavour Buttom|■Place the cup in the cup holder under the appropriate nozzle and press the button.
+#875 Pull The Handle Forward|■Pull the handle all the way forward, unless this is a model without a handle, such as a model using a button.
+#876 Let Go Of The Handle|■Let go of the handle after pulling it forward (unless the model has a button instead).
+#877 ■When the handle is released,|it automatically returns to the closed position.|■Do not return the handle to the closed position yourself or it will overflow.
+#878 Clean The Nozzle|■Remove any leftover mix from the nozzle. When the McShake is full, the machine will stop autmatically.
+#879 ■Gently wipe off anything left|on the nozzle with the rim of the cup.|■The centre of the mix should be white.
+#880 Cover & Serve|■Use two hands.|■Serve the McShake with a smile and a straw.
+#881 Soft-Serve|■It takes practice to be able to make soft-serve well.|■Have experienced crew members show you how to make a soft- serve and get practice.
+#882 Disinfect Your Hands|■Sterilise your hands with the McDonald's hand sanitiser.
+#883 Cone Preparation|■Remove the cone from the cone dispenser.
+#884 ■Hold the ribbon paper on the|cone and don't touch it directly with your bare hands.
+#885 Bring The Cone Under Spout|■Hold the cone with your fingers only. It makes it easier to turn the cone.
+#886 Pull Handle Forward All The Way|■Idling time is over after the melted mix in the draw gate is removed from the spindle cup.
+#887 Put The Mix In The Cone|■Wrap the ice cream along the edge of the cone.
+#888 Turn The Cone|■Pour the mix into the rim of the cone in a circle that is roughly the same size as the circumference of the cone.
+#889 ■Rotate the cone horizontally|around three times. Continue this to twist the tip of the mix and slowly lower the cone as it rises.
+#890 Raise The Handle & Serve|■While lowering the hand with the cone, raise the handle with your other hand. This create the tall spiral above the cone.
+#891 ■For orders with at least two|cones, use the cone holder to help you handle them.
+#892 Sundaes|■It takes practice to be able to make sundaes well.|■Have experienced crew members show you how to make a sundaes and get practice.
+#893 Bring The Cup Under Spout|■Fully lower the handle of the ice cream machine.
+#894 ■Idling time is over after the|melted mix in the draw gate is removed from the spindle cup.
+#895 Put The Ice Cream In Cup|■Hold the cup firmly in your hands and do not move it.
+#896 ■Pour the soft-serve ice cream|up to the top of the cup, but don't add too much.|■As a guideline, fill the cup to about 80%-90% (about four and a half turns).
+#897 ■If you put too much soft-serve|ice cream in the cup, there won't be enough space for the toppings to spread to the sides and the top will get squished under the lid.
+#898 Raise The Handle|■When the mix reaches the top of the sundae cup, lift the handle while lowering the cup away from the machine.
+#899 Add The Toppings|■Apply the toppings evenly with the special tool while turning the cup under the spout.|■Cover the sundae with a lid.
+#900 Pour Mix Along Inner Wall|■Pour the mix along the inner wall of the cup. Hold it firmly and turn the cup to fill up the sides and centre.
+#901 ■Lower the cup slowly as the mix|rises. The guideline is five and a half turns, filling 9/10th of the cup.
+#902 Put On The Lid|■With the cup on a flat surface, attach the lid to the cup from above and snap it on.
+#903 Add Mix-Ins|■Hold the cup under the mix-in dispenser.
+#904 ■Slide the handle of the|dispenser to one side. Then, slide it to the other side to apply the mix-ins.
+#905 Put The Mixing Spoon In|■Push the mixing spoon into the shaft of the McFlurry blender until it clicks.
+#906 ■Don't touch the spoon's edge.
+#907 Push Up The Cup|■Push the cup so that the mix surrounds the spoon.|■Mix for 5-8s.
+#908 ■Hold the cup with both hands|and step on the foot pedal to mix for 5-8s.|■Rotate the cup up and down, left and right while mixing.
+#909 Serve It|■Stop the machine and remove the spoon.|■Hold the cup with one hand and remove the spoon with the other hand.
+#910 ■Leave the spoon in the cup|for the customer.|■Only touch the handle of the spoon.|■Serve with a mixing spoon and a smile.
+#911 Proper Start-Up Time|■The ice cream machines need time to freeze the mix before they can make the first serving.
+#912 ■The shake/soft-serve machine|needs 15m to start up fully.
+#913 Clean & Sterilise|■The ice cream machines must be cleaned and sanitised with the appropriate brushes and procedures.
+#914 ■Cleaning and sterilisation are|especially important when opening the store, so master the procedure.
+#915 Maintain Temperature|■The mixes have dairy and need to be kept at an internal temperature of 1°C-4°C/34°F- 39°F when stored in the refrigerator or mix tank.
+#916 ■If there is a hand-washing|station near the machine, check for water spills.|■Keep the machine area dry at all times.
+#917 Area Cleaning|■The cold dessert area is one of the most visible area of the store to customers.
+#918 ■Keep things clean and tidy.|■Use a clean, pink counter cloth to clean things regularly.
+#919 ■Wipe on and in front of the|counters, McFlurry blenders, splash guards and other surfaces and equipment.
+#920 ■Equipment should be cleaned|and sterilised at least once every four hours.
+#921 Area Cleaning|■Clean the floor. Always wash your hands after cleaning it.
+#922 ■To prevent slips and falls,|clean up spilled drink/food with wipes or a mop right away.
+#923 Stock Checking|■Stock levels are checked according to the 24/2 rule.
+#924 ■Paper products should last for|24 hours. The sundae toppings should also last for a day.|■Check the mix volume during peak time and during closing.
+#925 ■Check with the manager about|how to manage stock at the store.|■FIFO means "first-in, first-out". Always use the stock you put in first.
+#926 Caution!|■Cases containing raw items must be lifted with special care.
+#927 Materials Checklist|■Stock Levels|■Drive-Thru Goals|■On-Going Promotions|■Promotional Products|■Happy Meal Toys
+#928 Within 45s|■From the time the customer's car stops at the cashing booth until the product is handed over.
+#929 Within 3m 30s|■From the time the customer's car enters the line until they get their finished order, it should take less than 3m 30s.
+#930 ■The customer's TE time must|not exceed 3m 30s.|■Most of McDonald's sales are from the Drive-Thru.
+#931 ■The Drive-Thru line must keep|moving without getting stuck.|■Consider how to make a good impression on the customers to further increase drive-thru sales.
+#932 ■Greet the customer with a|cheery voice.|■Use a friendly and genuine sounding greeting.|■Don't keep them waiting for more than 10s.
+#933 Order Taker|■Come up with your own unique|(but appropriate) greetings and change up how you greet customers every so often.
+#934 ■"Hello, thank you for coming|to our store today."
+#935 Order Taker|■Treat the customers in a friendly manner. "May I take your order?" does not count as a greeting.
+#936 ■Don't make recommendations while|you are greeting customers.
+#937 Order Taker|1. Don't interrupt the customer while they are speaking.
+#938 Order Taker|2. Make sure the order is correct.
+#939 ■If you missed an order, say|"I'm sorry, I didn't catch that." to get their attention.
+#940 Order Taker|3. Make suggestions.
+#941 Order Taker|4. Confirm the order again.
+#942 Order Taker|5. Tell them the price.
+#943 ■Pause for a moment to be sure|that the customer is finished.|■Now tell them the total price of the order, guide the car to the booth and press the store key on the cash register.
+#944 Drinker|■Look at the drink monitor and check for the drink you need.
+#945 ■Ask the runners to prepare|the drinks.|■Put drinks on the assembly table.
+#946 Drinker|■When adding ice to a drink, only use the scoop.|■Don't touch ice with your bare hands.
+#947 Drinker|■Put ice in the iced-tea cup up to the 2nd line from the bottom.
+#948 Drinker|■Put ice in the soda cup up to the 1st line from the bottom.
+#949 Drinker|■Cover all the drinks with lids and make sure they are stored safely.
+#950 Drinker|■Don't use cold drinks who have damp cups, as this means they have been out too long.
+#951 Drinker|■Use paper trays for orders with more than three drinks.
+#952 ■Make sure the cup is firmly|seated in the holder.|■Put the drinks on top of the assembly table.
+#953 12-16s|Within 12-16s|■From the time the last sandwich is placed on the HLZ, it should be within 12-16s to when they are all served.
+#954 ■Orders should take 12-16s to|assemble.
+#955 Runner|■Put the items in neatly as shown here.
+#956 ■Check the holding time and|shelf life of food items.|■While watching the drive-thru monitor, confirm the order is correct.
+#957 ■Leave the unfinished bags open|so that you can check on them.
+#958 Runner|■Review the grill orders to be sure that they are exactly as ordered.
+#959 Runner|■Determine if the customer needs to park their car.
+#960 ■If you cannot hand over the|order within 15s after the car arrives at the booth, it is safer to have it parked.
+#961 ■When parking in the lot, have|the car parked as soon as possible.
+#962 Cashier|■You are the first person that the customer sees when they pull up the the window.
+#963 ■You must have a good attitude,|honesty, motivation, self-confidence and a well-kept appearance. It is also important to have a smile.
+#964 ■Speak in a friendly voice to|compensate for the awkwardness of ordering through a speaker.
+#965 Within 10-15s|■From the time the customer pulls up to the cashing booth to the time you take their payment, it should take under 10-15s.
+#966 Cashier|1. Tell the customer the total price of the order.
+#967 Cashier|2. Say back the amount of money they gave you.
+#968 Cashier|3. Tell the customer how much change you will give them back.
+#969 Cashier|4. Say "thank you" to the customer afterwards.
+#970 Within 10-15s|■From the time the customer arrives at the pick-up booth to the time you hand over the order, it should be 10-15s.
+#971 Presenter|■Check the order of assembly on the drive-thru monitor.
+#972 ■Prepare the condiments that|match with the order and put them into the bag.
+#973 Presenter|■Indicate the type of drink by pressing the right button on the lid.
+#974 ■Use a paper tray for three|or more drinks.
+#975 Presenter|■Hold the drinks in the middle of the cup instead of the lid.
+#976 Presenter|■Greet the customer with a smile and hand over the orders.
+#977 Presenter|■When handing over the bag, fold the top in half as shown.
+#978 Presenter|■Hand the food over to the customer first, then give them the drinks when they are ready.
+#979 Presenter|■When the order is completed, refresh the monitor.
+#980 Presenter|■Organise your station and refill any stock you need.
+#981 ■This allows you to find what|you need quickly.
+#982 Presenter|■If an order is returned, even if it is fully wrapped/unopened, it cannot be reused or resold.
+#983 Presenter|■Convey your heartfelt thanks to the customers and encourage them to come again.
+#984 ■Serve the order.|■Thank the customer for coming and encourage them to come another time.|■Make eye contact with them and smile.

@@ -1,0 +1,866 @@
+[
+ [
+  [
+   "Wohin kommen die ungegarten Pommes?",
+   "Pommes-Gefrierschrank",
+   "Kühlschrank",
+   "Lager",
+   "Fleisch-Gefrierschrank"
+  ],
+  [
+   "Wie wird 1 Beutel Pommes bei hohem Umsatz aufgeteilt?",
+   "In 4 Teile",
+   "In 3 Teile",
+   "In 6 Teile",
+   "In 8 Teile"
+  ],
+  [
+   "Welche Temperatur hat die Fritteuse beim Garen von Pommes?",
+   "168°C/334°F",
+   "166°C/331°F",
+   "178°C/352°F",
+   "182°C/360°F"
+  ],
+  [
+   "Wie lange garen die Pommes bei vollem Becken?",
+   "2 Min. 55 Sek. ± 5 Sek.",
+   "2 Min. 45 Sek. ± 5 Sek.",
+   "3 Min. ± 5 Sek.",
+   "3 Min. 15 Sek. ± 5 Sek."
+  ],
+  [
+   "Wie lange wartest du zwischen zwei Körben, wenn weitere Pommes ins selbe Becken kommen?",
+   "Mehr als 30 s",
+   "Mehr als 10 s",
+   "Mehr als 20 s",
+   "Du musst nicht warten"
+  ],
+  [
+   "Was passt am besten in [ ]? Fällt eine Pommes herunter, heb sie mit [ ] auf.",
+   "großer Zange",
+   "Pommesschaufel",
+   "den Händen",
+   "Pommesbeutel"
+  ],
+  [
+   "Was passt am besten in [ ]? Beim Salzen bildet die Bewegung [ ].",
+   "einen dreifachen Bogen",
+   "das McDonald’s-M",
+   "einen einfachen Bogen",
+   "einen Kreis"
+  ],
+  [
+   "Was erwarten Gäste NICHT von ihren Pommes?",
+   "Kalt beim Essen",
+   "Frisch und heiß",
+   "Genau richtig gesalzen",
+   "Gut gefüllte Tüten"
+  ],
+  [
+   "Was passt am besten in [ ]? Beim Filtern des Öls trägst du Schürze, Handschuhe und [ ].",
+   "Gesichtsschutz",
+   "Stoppuhr",
+   "Schirmmütze",
+   "Pullover"
+  ],
+  [
+   "Was gehört NICHT zu den sechs Feinden des Öls?",
+   "Nährstoffe",
+   "Kohlerückstände",
+   "Hitze",
+   "Salz"
+  ]
+ ],
+ [
+  [
+   "Bei welcher Temperatur garst du Hash Browns?",
+   "182°C/360°F",
+   "166°C/331°F",
+   "168°C/334°F",
+   "178°C/352°F"
+  ],
+  [
+   "Wie lange garen Hash Browns?",
+   "2 Min. 45 Sek. ± 5 Sek.",
+   "2 Min. 55 Sek. ± 5 Sek.",
+   "3 Min. ± 5 Sek.",
+   "3 Min. 15 Sek. ± 5 Sek."
+  ],
+  [
+   "Wie heißt das Entfernen der Rückstände aus dem Becken?",
+   "Abschöpfen",
+   "Kalibrieren",
+   "Filtern",
+   "Backfett"
+  ],
+  [
+   "Wie viele Hash Browns passen höchstens in den Korb?",
+   "8 Hash Browns",
+   "6 Hash Browns",
+   "9 Hash Browns",
+   "12 Hash Browns"
+  ],
+  [
+   "Wie lange lässt du die Hash Browns abtropfen?",
+   "5-10 Sek.",
+   "Gar nicht",
+   "3-5 Sek.",
+   "10-15 Sek."
+  ],
+  [
+   "Womit verpackst du die Hash Browns?",
+   "Mit der Zange",
+   "Pommesschaufel",
+   "Schaumkelle",
+   "Trockenwischer"
+  ],
+  [
+   "Wie wünschen sich Gäste ihre Hash Browns?",
+   "Goldbraun",
+   "Kalt beim Essen",
+   "Fettig",
+   "Klebrig"
+  ],
+  [
+   "Womit reinigst du die Pommes-Station?",
+   "Trockenwischer",
+   "Theken-Tuch (rosa)",
+   "Grilltuch",
+   "M-Beutel"
+  ],
+  [
+   "Wie lange ist die Haltezeit der Hash Browns?",
+   "10 Min.",
+   "7 Min.",
+   "15 Min.",
+   "20 Min."
+  ],
+  [
+   "Was gehört NICHT zu den sechs Feinden des Öls?",
+   "Abschöpfen",
+   "Luft",
+   "Seife",
+   "Wasser"
+  ]
+ ],
+ [
+  [
+   "Ein Gast verschüttet sein Getränk. Wie ersetzen wir es?",
+   "Kostenlos",
+   "Zum vollen Preis",
+   "Zum halben Preis",
+   "Beim nächsten Besuch"
+  ],
+  [
+   "Was entsteht mit Höflichkeit und Rücksicht?",
+   "Preise der Speisen",
+   "Defekte Geräte",
+   "Ölrückstände",
+   "Umsatzsteuer"
+  ],
+  [
+   "Wie oft wechseln wir die Tablettbehälter im Gastraum?",
+   "Alle 30 Min.",
+   "Alle 60 Min.",
+   "Morgens und nachmittags",
+   "Mindestens einmal am Tag"
+  ],
+  [
+   "Was brauchst du beim Wischen des Bodens?",
+   "Schild „Nasser Boden“",
+   "Antibakterielle Feuchttücher",
+   "Gesichtsschutz",
+   "Beuteleinlage"
+  ],
+  [
+   "Welche Farbe hat das Tuch für die Stühle?",
+   "Grün",
+   "Rosa",
+   "Weiß",
+   "Egal"
+  ],
+  [
+   "Wie oft prüfst du zu Stoßzeiten die Toiletten?",
+   "Alle 15 Min.",
+   "Alle 30 Min.",
+   "Alle 60 Min.",
+   "Alle 90 Min."
+  ],
+  [
+   "Worauf achtest du beim Hinausbringen des Mülls?",
+   "Nicht schleifen",
+   "Gesichtsschutz tragen",
+   "Neulinge machen lassen",
+   "Grob damit umgehen"
+  ],
+  [
+   "Was wird in den Toiletten NICHT geprüft?",
+   "Ablagen",
+   "McDonald's-Feuchttücher",
+   "Toilettenpapier",
+   "Geruch"
+  ],
+  [
+   "Was gehört zur Reinigung des Außenbereichs?",
+   "Müll aufheben",
+   "Toiletten putzen",
+   "Handseife auffüllen",
+   "Temperatur einstellen"
+  ],
+  [
+   "Was gilt beim Wischen der Böden?",
+   "Küche und Gastraum trennen",
+   "Morgens und nachmittags trennen",
+   "In Desinfektionsmittel lagern",
+   "Fenster damit putzen"
+  ]
+ ],
+ [
+  [
+   "Sauber halten, Keime abtöten und …? Was beugt noch Lebensmittelvergiftungen vor?",
+   "Lebensmittel kühl halten",
+   "Alles verstecken",
+   "Melden",
+   "Nichts anfassen"
+  ],
+  [
+   "Bei welcher Temperatur lagert Tiefkühlware?",
+   "Unter -18°C/0°F",
+   "Unter -15°C/5°F",
+   "Unter -10°C/14°F",
+   "Unter 0°C/32°F"
+  ],
+  [
+   "Welche Temperatur muss das 10:1-Patty erreichen?",
+   "Mindestens 69°C/156°F",
+   "Mindestens 68°C/154°F",
+   "Mindestens 60°C/140°F",
+   "Mindestens 74°C/165°F"
+  ],
+  [
+   "Welche Temperatur ist für Kühlware richtig?",
+   "Unter 4°C/39°F",
+   "Unter 5°C/41°F",
+   "Unter 10°C/50°F",
+   "Unter 6°C/43°F"
+  ],
+  [
+   "Wie heißt Kreuzkontamination noch?",
+   "Sekundärkontamination",
+   "Anlieferung roher Zutaten",
+   "Betrugsvorwurf",
+   "Geräteeinstellung"
+  ],
+  [
+   "Was ist KEINE Grundregel der Hygiene?",
+   "Bei Verspätung anrufen",
+   "Bei Krankheit anrufen",
+   "Nägel schneiden",
+   "Lange Haare zusammenbinden"
+  ],
+  [
+   "Wie hoch über dem Boden lagern Lebensmittel mindestens?",
+   "Mindestens 15 cm/6 in",
+   "Mindestens 10 cm/4 in",
+   "Mindestens 5 cm/2 in",
+   "Keine Mindesthöhe"
+  ],
+  [
+   "Was kann die Lebensmittelsicherheit gefährden?",
+   "Alles Ausgestellte",
+   "Viren",
+   "Vermischte Metalle",
+   "Falsch benutzte Chemikalien"
+  ],
+  [
+   "Was ist beim Händewaschen NICHT nötig?",
+   "Ganze Arme schrubben",
+   "Zwischen den Fingern schrubben",
+   "Bis zum Ellbogen schrubben",
+   "Unter den Nägeln schrubben"
+  ],
+  [
+   "Was beugt Kreuzkontamination NICHT vor?",
+   "Dienstplan prüfen",
+   "Hände waschen",
+   "Antibakterielle Tücher nutzen",
+   "Nägel schneiden"
+  ]
+ ],
+ [
+  [
+   "Womit reinigst du dir mindestens einmal pro Stunde die Hände?",
+   "McDonald's-Handtücher",
+   "Desinfizierter Tresor",
+   "McDonald's-Reiniger",
+   "Besen und Kehrblech"
+  ],
+  [
+   "Wie weit drehst du den gelben Hutzler-Spatel, um das Eigelb gleichmäßig zu verteilen?",
+   "180°",
+   "90°",
+   "270°",
+   "360°"
+  ],
+  [
+   "Bei welcher Temperatur sind die Eier durchgegart?",
+   "132°C-138°C/270°F-280°F",
+   "130°C-140°C/266°F-284°F",
+   "135°C-145°C/275°F-293°F",
+   "Mindestens 140°C/284°F"
+  ],
+  [
+   "Aus welchem Abstand besprühst du die Ringe des Eierkochers?",
+   "10 cm/4 in",
+   "5 cm/2 in",
+   "15 cm/6 in",
+   "20 cm/8 in"
+  ],
+  [
+   "Was erwarten Gäste NICHT von English Muffins?",
+   "Genau richtig gesalzen",
+   "Etwas uneben",
+   "Knusprig",
+   "Richtig gebacken"
+  ],
+  [
+   "Wie viele English Muffins passen höchstens auf das UHC-Tablett?",
+   "5",
+   "6",
+   "8",
+   "9"
+  ],
+  [
+   "Welche Seite des Muffins besprühst du mit Öl?",
+   "Die Unterseite",
+   "Die Oberseite",
+   "Ober- oder Unterseite",
+   "Überall"
+  ],
+  [
+   "Wie viele Griddle Cakes passen zugleich auf das Q-ing-Tablett?",
+   "4 Stück",
+   "2 Stück",
+   "3 Stück",
+   "6 Stück"
+  ],
+  [
+   "Wie lange kühlen die Griddle Cakes ab?",
+   "8 Min.",
+   "7 Min.",
+   "10 Min.",
+   "5 Min."
+  ],
+  [
+   "Welche Muffinseite liegt am Griff des Spatels?",
+   "Oberseite",
+   "Unterseite",
+   "Egal welche",
+   "Mittelteil"
+  ]
+ ],
+ [
+  [
+   "Womit wischst du dir nach dem Drücken des Plattenschalters bei Wurst-Patties die Hände ab?",
+   "Antibakterielle Feuchttücher",
+   "Theken-Tuch",
+   "Grilltuch",
+   "Papiertücher"
+  ],
+  [
+   "Wie viele Wurst-Patties garen zugleich?",
+   "8",
+   "6",
+   "9",
+   "12"
+  ],
+  [
+   "Wie lange ist die Haltezeit der Wurst-Patties höchstens?",
+   "60 Min.",
+   "15 Min.",
+   "20 Min.",
+   "30 Min."
+  ],
+  [
+   "Wie viele Wurst-Patties passen in den UHC?",
+   "4",
+   "3",
+   "6",
+   "8"
+  ],
+  [
+   "Wie lange gart eine Seite Canadian Bacon im Eierkocher?",
+   "4 Sek.",
+   "3 Sek.",
+   "5 Sek.",
+   "6 Sek."
+  ],
+  [
+   "Wie viele Scheiben Canadian Bacon garen zugleich?",
+   "6 Stück",
+   "4 Stück",
+   "8 Stück",
+   "9 Stück"
+  ],
+  [
+   "Wie lange ist die Haltezeit von Canadian Bacon höchstens?",
+   "30 Min.",
+   "20 Min.",
+   "15 Min.",
+   "60 Min."
+  ],
+  [
+   "Welche Regel gilt für rohe Ware?",
+   "24/2",
+   "2/24",
+   "Mitnehmen",
+   "Sauberkeit"
+  ],
+  [
+   "Welche Temperatur hat das UHC-Fach für Wurst-Patties?",
+   "79°C/174°F",
+   "85°C/200°F",
+   "93°C/216°F",
+   "60°C/150°F"
+  ],
+  [
+   "Wie oft prüfst du am Tag Spatel und Schaber?",
+   "Fünfmal",
+   "Zweimal",
+   "Dreimal",
+   "Viermal"
+  ]
+ ],
+ [
+  [
+   "Was erwarten Gäste NICHT vom 10:1-Patty?",
+   "Etwas ungleichmäßige Farbe",
+   "Schön heiß",
+   "Saftig",
+   "Richtig gegart"
+  ],
+  [
+   "Welche Kerntemperatur braucht das 10:1-Patty?",
+   "Mindestens 69°C/156°F",
+   "Mindestens 60°C/140°F",
+   "-18°C/0°F – -23°C/-9°F",
+   "Mindestens 79°C/174°F"
+  ],
+  [
+   "Womit behältst du den Bestand roher Zutaten im Blick?",
+   "UHC-Bestandstabelle",
+   "KVS-Monitor",
+   "PMC-Kalender",
+   "Crew-Notizen"
+  ],
+  [
+   "Bei welcher Temperatur lagern Teriyaki-Patties vor dem Garen?",
+   "-18°C/0°F – -23°C/-9°F",
+   "1°C/34°F – 4°C/39°F",
+   "-10°C/14°F – -20°C/-4°F",
+   "69°C/156°F"
+  ],
+  [
+   "Wie oft reinigst und desinfizierst du UHC-Tabletts und Grillwerkzeug?",
+   "Alle 4 h",
+   "Alle 1 h",
+   "Alle 2 h",
+   "Alle 6 h"
+  ],
+  [
+   "Wie viele 10:1-Patties grillst du zugleich?",
+   "8 Patties",
+   "9 Patties",
+   "6 Patties",
+   "12 Patties"
+  ],
+  [
+   "In wie vielen Sekunden müssen 10:1-Patties vom Grill?",
+   "18 Sek.",
+   "22 Sek.",
+   "25 Sek.",
+   "28 Sek."
+  ],
+  [
+   "Womit wischst du dir nach dem Plattenschalter bei 4:1-Patties die Hände ab?",
+   "Antibakterielle Feuchttücher",
+   "Papiertücher",
+   "Trockenwischer",
+   "Mit der Schürze"
+  ],
+  [
+   "Bei welcher Temperatur hält der UHC Teriyaki-Patties warm?",
+   "85°C/185°F",
+   "79°C/174°F",
+   "93°C/199°F",
+   "Mindestens 69°C/156°F"
+  ],
+  [
+   "Wie viele 4:1-Patties grillst du zugleich?",
+   "6 Patties",
+   "8 Patties",
+   "9 Patties",
+   "4 Patties"
+  ]
+ ],
+ [
+  [
+   "Wer reagiert auf die Bestellungen am KVS?",
+   "Initiator",
+   "Zubereitung",
+   "Lagerkraft",
+   "Manager"
+  ],
+  [
+   "Womit verschließt du eine Sonderbestellung?",
+   "Grill-Aufkleber",
+   "Temperier-Aufkleber",
+   "Wochentags-Aufkleber",
+   "Kassenbon"
+  ],
+  [
+   "Wem sagt die Zubereitung Bescheid, wenn der UHC-Bestand niedrig ist?",
+   "Den Lagerkräften",
+   "Den Stars",
+   "Der Spülkraft",
+   "Dem Lieferteam"
+  ],
+  [
+   "Wie lange hält Tartarsauce nach dem Öffnen?",
+   "2 Geschäftstage",
+   "2 Stunden",
+   "Weniger als einen Tag",
+   "3 Geschäftstage"
+  ],
+  [
+   "Was ist beim Temperieren von Sauce falsch?",
+   "Gekühlt aufbewahren",
+   "Bei Raumtemperatur halten",
+   "Wochentags-Aufkleber nutzen",
+   "Gut belüften"
+  ],
+  [
+   "Wie lange bleiben Wurst-Patties im UHC?",
+   "60 Min.",
+   "15 Min.",
+   "20 Min.",
+   "30 Min."
+  ],
+  [
+   "Wie lange bleiben Fischportionen im UHC?",
+   "30 Min.",
+   "60 Min.",
+   "15 Min.",
+   "20 Min."
+  ],
+  [
+   "Mit welchem Spatel verrührst du die Eier?",
+   "Gelber Hutzler-Spatel",
+   "Grauer Hutzler-Spatel",
+   "Eierzange",
+   "Schaber"
+  ],
+  [
+   "Was tust du mit rohen Zutaten nach Ablauf der Haltezeit?",
+   "Sofort wegwerfen",
+   "Trotzdem verwenden",
+   "Nur für die nächste Bestellung",
+   "Bei Raumtemperatur lagern"
+  ],
+  [
+   "Welche Temperatur stellst du für Eier im UHC ein?",
+   "79°C/174°F",
+   "85°C/185°F",
+   "93°C/199°F",
+   "Raumtemperatur"
+  ]
+ ],
+ [
+  [
+   "Wie lange dauert die Zubereitung einer Bestellung?",
+   "35 Sek. - 50 Sek.",
+   "Höchstens 60 Sek.",
+   "Mindestens 50 Sek.",
+   "60 Sek. - 90 Sek."
+  ],
+  [
+   "Wie viele Produkte kann eine Person zugleich zubereiten?",
+   "Bis zu 2",
+   "Bis zu 3",
+   "Bis zu 4",
+   "Nur 1"
+  ],
+  [
+   "Wie wollen Gäste ihre Sandwiches NICHT?",
+   "Trocken",
+   "Warm",
+   "Sicher",
+   "Frisch"
+  ],
+  [
+   "Was ist bei der Zubereitung NICHT wichtig?",
+   "Gewalt",
+   "Tempo",
+   "Schönes Aussehen",
+   "Höflichkeit"
+  ],
+  [
+   "Der Initiator legt die Brötchen in den Toaster. Was folgt?",
+   "Papier und Boxen vorbereiten",
+   "Noch ein Brötchen einlegen",
+   "Aufräumen",
+   "Bump-Taste drücken"
+  ],
+  [
+   "Wie soll der Zubereitungstisch immer sein?",
+   "Hygienisch",
+   "Robust",
+   "Gesund",
+   "Stark"
+  ],
+  [
+   "Was ist auf allen Positionen wichtig?",
+   "Nicht ungefragt weggehen",
+   "Jederzeit weggehen",
+   "Höflichkeit ist freiwillig",
+   "Nur Tempo zählt"
+  ],
+  [
+   "Welches Gerät lagert den Vorrat?",
+   "UHC",
+   "Lagerkraft",
+   "KVS",
+   "POS"
+  ],
+  [
+   "Wie lange hält Salat auf dem Zubereitungstisch?",
+   "2 h",
+   "30 Min.",
+   "60 Min.",
+   "90 Min."
+  ],
+  [
+   "Wie lange bleiben 10:1-Patties im UHC?",
+   "15 Min.",
+   "20 Min.",
+   "25 Min.",
+   "10 Min."
+  ]
+ ],
+ [
+  [
+   "Bei welcher Temperatur frittierst du Hähnchen?",
+   "182°C/360°F",
+   "177°C/351°F",
+   "218°C/424°F",
+   "168°C/334°F"
+  ],
+  [
+   "Wie lange gart ein Premier-Hähnchen-Patty?",
+   "3 Min. 30 Sek. ± 5 Sek.",
+   "3 Min. 35 Sek. ± 5 Sek.",
+   "2 Min. 55 Sek. ± 5 Sek.",
+   "5 Min. 55 Sek. ± 7 Sek."
+  ],
+  [
+   "Wie viele gefrorene Hähnchen-Patties passen in den Korb?",
+   "6 Patties",
+   "8 Patties",
+   "9 Patties",
+   "12 Patties"
+  ],
+  [
+   "Wie viele Portionen McNuggets passen höchstens in einen vollen Beutel?",
+   "Eine Portion",
+   "Halbe Portion",
+   "Zwei Portionen",
+   "Keine Regel"
+  ],
+  [
+   "Wie lange bleiben McNuggets im UHC?",
+   "20 Min.",
+   "15 Min.",
+   "30 Min.",
+   "60 Min."
+  ],
+  [
+   "Bei welcher Temperatur hält der UHC Garnelenportionen?",
+   "93°C/199°F",
+   "79°C/174°F",
+   "85°C/185°F",
+   "69°C/156°F"
+  ],
+  [
+   "Wie lange ist die Haltezeit der Apfeltasche höchstens?",
+   "90 Min.",
+   "60 Min.",
+   "30 Min.",
+   "120 Min."
+  ],
+  [
+   "Wie lange kühlt die Apfeltasche ab?",
+   "20 Min.",
+   "30 Min.",
+   "90 Min.",
+   "8 Min."
+  ],
+  [
+   "Was tust du, wenn der Fisch im Korb liegt?",
+   "Drahtgitter auflegen",
+   "Korb schütteln",
+   "Zutaten auffüllen",
+   "Schürze ausziehen"
+  ],
+  [
+   "Wie viele Fischportionen passen auf ein 1/3-Tablett?",
+   "7 Portionen",
+   "8 Portionen",
+   "9 Portionen",
+   "12 Portionen"
+  ]
+ ],
+ [
+  [
+   "Wie lange dauert es am Counter vom Gruß bis zur Übergabe?",
+   "Höchstens 90 Sek.",
+   "Höchstens 120 Sek.",
+   "Höchstens 3 Min.",
+   "Höchstens 3 Min. 30 Sek."
+  ],
+  [
+   "Wie lange dauert es vom Nennen des Preises bis zur Übergabe?",
+   "Höchstens 60 Sek.",
+   "Höchstens 90 Sek.",
+   "Höchstens 120 Sek.",
+   "Höchstens 3 Min."
+  ],
+  [
+   "Was tust du beim Bedienen zuerst?",
+   "Begrüßen",
+   "Bestellung aufnehmen",
+   "Bestellung richten",
+   "Kassieren"
+  ],
+  [
+   "Wie lange dauert es, die Bestellung aufzunehmen und den Preis zu nennen?",
+   "20 Sek. - 25 Sek.",
+   "Höchstens 60 Sek.",
+   "Höchstens 30 Sek.",
+   "Höchstens 45 Sek."
+  ],
+  [
+   "Wie viel Eis kommt in ein Kaltgetränk?",
+   "Bis Linie 1",
+   "Bis Linie 2",
+   "Bis Linie 3",
+   "So viel du willst"
+  ],
+  [
+   "Welcher der sechs Counter-Schritte ist das Kassieren?",
+   "Schritt 3",
+   "Schritt 4",
+   "Schritt 2",
+   "Schritt 5"
+  ],
+  [
+   "Was solltest du beim Bedienen NICHT tun?",
+   "Zu schnell sprechen",
+   "Lächelnd begrüßen",
+   "Freundlich sein",
+   "Blickkontakt halten"
+  ],
+  [
+   "Welcher der sechs Counter-Schritte ist das Richten der Bestellung?",
+   "Schritt 4",
+   "Schritt 3",
+   "Schritt 2",
+   "Schritt 5"
+  ],
+  [
+   "Was erwarten Gäste NICHT von kalten Desserts?",
+   "Kochend heiß",
+   "Sicher",
+   "Cremig, nicht geschmolzen",
+   "Gutes Aussehen"
+  ],
+  [
+   "Wie kommen Pommes zum Mitnehmen in die Tüte?",
+   "Aufrecht",
+   "Seitlich",
+   "Dicht gepackt",
+   "Mit Gewalt"
+  ]
+ ],
+ [
+  [
+   "Wie lange dauert es von der Ankunft des Autos bis zur Übergabe?",
+   "Höchstens 3 Min. 30 Sek.",
+   "Höchstens 7 Min.",
+   "Höchstens 5 Min. 30 Sek.",
+   "Höchstens 10 Min."
+  ],
+  [
+   "Wann begrüßt du den Gast nach der Ankunft?",
+   "Höchstens 10 Sek.",
+   "Höchstens 15 Sek.",
+   "Höchstens 20 Sek.",
+   "Höchstens 30 Sek."
+  ],
+  [
+   "Was ist beim Aufnehmen der Bestellung wichtig?",
+   "Nicht unterbrechen",
+   "Nicht zuhören",
+   "Dich oft wiederholen",
+   "Beliebiger Tonfall"
+  ],
+  [
+   "Wie lange dauert es vom Entnehmen aus der HLZ bis zum Servieren?",
+   "12 Sek. - 16 Sek.",
+   "25 Sek. - 30 Sek.",
+   "Weniger als 60 Sek.",
+   "Weniger als 90 Sek."
+  ],
+  [
+   "Wie alt dürfen Pommes bei der Bestellung höchstens sein?",
+   "Höchstens 7 Min.",
+   "Höchstens 10 Min.",
+   "Höchstens 15 Min.",
+   "Höchstens 20 Min."
+  ],
+  [
+   "Was nimmst du ab drei Getränken zum Mitnehmen?",
+   "Getränkehalter",
+   "Tablettpapier",
+   "Antibakterielle Feuchttücher",
+   "Beuteleinlage"
+  ],
+  [
+   "Wie lange dauert das Bezahlen am Kassenfenster?",
+   "10 Sek. - 15 Sek.",
+   "25 Sek. - 30 Sek.",
+   "15 Sek. - 30 Sek.",
+   "Mindestens 45 Sek."
+  ],
+  [
+   "Womit füllst du Eis in den Becher?",
+   "Eisschaufel",
+   "den Händen",
+   "Mit der Zange",
+   "Mit dem Becher selbst"
+  ],
+  [
+   "Was tust du, wenn der Becher durch Feuchtigkeit weich wird?",
+   "Nicht servieren",
+   "Zum Mitnehmen verkaufen",
+   "Anderen Becher nehmen",
+   "Eis austauschen"
+  ],
+  [
+   "Was machst du mit einem zurückgegebenen Produkt?",
+   "Entsorgen, nicht verkaufen",
+   "Wieder verkaufen",
+   "Rückgabe ablehnen",
+   "In den UHC legen"
+  ]
+ ]
+]
