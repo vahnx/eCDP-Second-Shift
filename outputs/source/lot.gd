@@ -265,8 +265,8 @@ func guide_draw():
 			g.draw_circle(at,8,Color("51413c"))
 			g.draw_circle(at,6,g.pink if i==tip else Color.WHITE)
 	else:
-		g.block(now[0],38,120,24,430,40)
-		g.block(now[1],38,160,24,244 if photo else 440,40)
+		g.block(now[0],38,120,24,430,40,1)
+		g.block(now[1],38,160,24,244 if photo else 440,40,5)
 		if tips>0:
 			g.draw_texture(g.picture("l_mark"),Vector2.ZERO)
 			g.part("l_advice",0,0,102,108,Vector2(410,660))

@@ -241,6 +241,12 @@ func put(name):
 
 func words(s,cx,y,w):
 	# One size for all lines, the block in the middle and its lines starting together.
+	if not g.lang in g.drawn:
+		if g.testing and not g.strings.has(s):
+			g.problems[g.lang+" missing: "+s] = true
+		var found = g.fit(g.translated(s),w,2,30,22,14,g.pixel)
+		g.write(found,cx-w/2.0,y-(found.lines.size()-1)*found.gap/2,w,"c",g.pixel,Color.BLACK)
+		return
 	var size = 22
 	var lines = g.translated(s).split("\n")
 	while size>13 and widest(lines,size)>w:
@@ -277,7 +283,7 @@ func draw():
 		if kind=="drive":
 			put("three")
 		words(READY,136,62,226)
-		g.block(PANEL,338,42,22,150,26)
+		g.block(PANEL,338,42,22,150,26,2)
 		g.text_line(MOTTO,252,20,Color.BLACK,282,220,g.pixel)
 	g.text_line(g.filled(TIME,[left/60,left%60]),362 if talk else 354,22,Color("ff92fb"),130,290,g.pixel)
 	var counter = room()=="counter"
@@ -302,4 +308,4 @@ func questions():
 			card(i,Color(0.62,0.62,0.68) if i==dim and dimmed>0 else Color.WHITE)
 
 func card(i,tint,off=Vector2.ZERO):
-	g.draw_texture(g.picture("v_card%d" % cards[i]),Vector2(SLOTS[i],0)+places.card+off,tint)
+	g.paint("v_card%d" % cards[i],Vector2(SLOTS[i],0)+places.card+off,tint)

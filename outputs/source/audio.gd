@@ -1,8 +1,9 @@
 extends Node
 
-var banks = JSON.parse_string(FileAccess.get_file_as_string("res://events.dat"))
-var raw = FileAccess.open("res://samples.dat",FileAccess.READ)
-var buffers = {}
+# Shared: main.gd has one player for effects and one for the music.
+static var banks = JSON.parse_string(FileAccess.get_file_as_string("res://events.dat"))
+static var raw = FileAccess.open("res://samples.dat",FileAccess.READ)
+static var buffers = {}
 var voices = []
 var queue = []
 var elapsed = 0.0
@@ -12,6 +13,8 @@ var archive = 0
 var category = 0
 var gain = 0.52
 var duration = 0.0
+var span = 0.0 # length of the score itself, without the last notes ringing on
+var song = -1 # the music playing now
 
 func sample(key):
 	var id = str(archive)+":"+key
@@ -30,11 +33,22 @@ func sample(key):
 	return buffers[id]
 
 func halt():
+	song = -1
 	queue = []
 	for voice in voices:
 		voice[0].stop()
 		voice[0].queue_free()
 	voices.clear()
+
+# Music as in the original: the same song carries on, another one starts from the top, -1 is silence.
+func music(n):
+	if n==song:
+		return
+	if n<0:
+		halt()
+	else:
+		play(0,0,n)
+	song = n
 
 func play(bank,kind,n):
 	halt()
@@ -43,16 +57,26 @@ func play(bank,kind,n):
 	var entry = banks[bank].groups[kind][n]
 	queue = entry[3]
 	unit = 1.25 / entry[1]
-	duration = unit*entry[2]
+	span = unit*entry[2]
+	duration = span
 	elapsed = 0.0
 	index = 0
 	_process(0)
 
 func _process(dt):
 	elapsed += dt
+	if song>=0 and elapsed>=span:
+		# Every song of the original loops from its end to its first note.
+		var turns = floorf(elapsed/span)*span
+		elapsed -= turns
+		index = 0
+		for voice in voices:
+			voice[1] -= turns
 	while index < queue.size() and queue[index][0]*unit <= elapsed:
 		var e = queue[index]
 		index += 1
+		if elapsed-e[0]*unit>0.25: # after a stall, skip the notes that were missed
+			continue
 		var v = AudioStreamPlayer.new()
 		add_child(v)
 		v.stream = sample(e[1])

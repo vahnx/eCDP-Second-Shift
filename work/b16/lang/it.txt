@@ -1,0 +1,412 @@
+@1 Freezer patatine
+Friggitrice 1|(patatine)
+Banco confezione
+Avanti
+min
+s
+Premi la freccia destra.
+Trascina il sacco fino ai cestelli
+Versa due volte in ogni cestello
+Porta un manico al gancio rosa
+@11 Fai scorrere il cestello a destra
+Calalo sul lato destro della vasca
+Tocca il timer tutto a destra
+Tocca Avanti
+Solleva il cestello dall’olio
+Scuoti su e giù, poi abbassa
+Avanza fino all’allarme
+Tocca il timer che lampeggia
+Tienilo 5 secondi sopra l’olio
+Avvia il timer di mantenimento
+@21 Rovescia il cestello nella vasca a sinistra
+Fai scorrere il cestello vuoto a sinistra
+Appendi il cestello alla barra
+Tocca il bordo destro o premi Destra
+Passa la saliera sulle patatine
+Muovi la paletta su e giù nelle patatine
+Porta un astuccio alle patatine e scuoti di lato
+Metti l’astuccio pieno nel supporto
+Trascina gli hash brown nel cestello
+Tieni sollevato il cestello per 5-10 s.
+@31 Metti una bustina accanto agli hash brown
+Prendine uno con la pinza e portalo alla bustina
+Tira la pinza verso il basso
+Metti l’hash brown in fondo al supporto
+Scuoti  %d / 3
+Sala   %d / 3
+Mescola   %d / 4
+Riempi  %d / 10
+Scola   %.1f / 5 s
+Astuccio %d / 3
+@41 Scegli Esercizio eCDP
+Scegli Autoapprendimento o Autotest
+Scegli un’area di formazione
+Uova
+Cuociuova|(tavolo uova)
+UHC (tavolo UHC)
+Tocca la manopola per aprire il coperchio
+Spruzza l’olio negli anelli
+Rompi un uovo in un anello
+Tocca il flacone per pulirti le mani
+@51 Metti il raschietto nell’anello
+Sposta il raschietto nell’anello successivo
+Scorri a sinistra per girare il raschietto
+Tocca la manopola per chiudere il coperchio
+Versa l’acqua nel coperchio
+Tocca il pulsante per avviare il timer
+Prendi un vassoio
+Tocca il pulsante per fermare il timer
+Tocca la maniglia per sollevare gli anelli
+Infila la spatola sotto un uovo
+@61 Metti l’uovo nel vassoio
+Infila il vassoio nell’armadio
+Impossibile salvare la cronologia
+Riprova
+Fine
+Si comincia!
+Passiamo alla prossima sfida!
+Mmm, peccato...
+Ripassa l’eCDP e riprova!
+Originale
+@71 Moderno
+Test audio
+Avanti
+Indietro
+Home
+Principale
+Mini
+Musica
+Effetti
+Avvia
+@81 Ferma
+Volume
+Ciclo: sì
+Ciclo: no
+Ordine %d   /   5
+Nel sacchetto
+Svuota
+Servi
+Doppio strato
+Wrap piccante
+@91 Melt vegetale
+Patatine ricce
+Soda al limone
+Frappè ai frutti
+Pratica locale
+Patatine fritte
+Hash brown
+Autotest
+Moderno da asporto
+completati
+@101 Record
+Ordini completati
+Parcheggio e sala
+Tocca le zone da pulire. Imparerai che cosa fare lì.
+Scegli un altro punto.
+Che bello, tutto pulito!||Passiamo a un’altra zona.
+Hai pulito tutto. Grazie!
+Leggi lo schermo superiore.
+6 punti / %d puliti
+Guida SOC
+@111 FUORI
+DENTRO
+Porta d’ingresso||Assicurati che questa zona sia pulita.
+Seggiolone||Pulisci sedile e tavolino con un panno pulito.
+Cartello bagnato||Lava il pavimento sporco e metti il cartello.
+Mobile vassoi||Controllalo e cambia i sacchi se serve.
+Tavolo||Raccogli i vassoi lasciati dai clienti e pulisci il tavolo.
+Il pavimento||Raccogli i rifiuti e spazza la polvere.
+Cestino||Controlla il sacco e cambialo se serve.
+Specchio e lavabo||Togli sporco e schizzi. Rabbocca il sapone.
+@121 Carta igienica||Controllala e riforniscila se serve.
+Cartello bagnato||Metti il cartello quando lavi il pavimento.
+Water||Spruzza il detergente, strofina con lo spazzolone e sciacqua.
+Orinatoio||Usa i guanti per pulirlo.
+Vetri||Spruzza il detergente McDonald’s (diluito 12 volte) e pulisci.
+Cassonetto||Porta i rifiuti al cassonetto. Non trascinare il sacco!
+Bordi||Lavali regolarmente.
+Parcheggio||Spazza lo sporco con una scopa.
+Cortesia verso i clienti
+Pulizia del ristorante
+@131 Pulizia di vetri e porte
+Precedente
+Successiva
+Consiglio
+- FINE -
+pag. %02d/%02d
+■Fai del tuo meglio per capire di che cosa ha bisogno il cliente.
+■I prezzi sono stabiliti pensando al cliente.
+■Per i dettagli sugli attrezzi di pulizia consulta la «Guida C&S».
+■Controlla i rifiuti nel mobile vassoi: comprimili o svuotali se serve.
+@141 ■Quando lavi il pavimento, metti il cartello così i clienti fanno attenzione.
+■Rifornisci tovaglioli e posacenere.
+■Pulisci i posti a sedere.
+■Per i dettagli sulla pulizia di porte e vetri consulta la «Guida C&S».
+■Se un cliente dimentica il tovagliolo, portagliene uno.|■Tieni la porta aperta ai clienti.
+■Le bibite rovesciate si sostituiscono gratis.|■Se un cliente non è soddisfatto, cambia l’ordine e scusati.|■Se ha molto da portare, aiutalo.
+■Controlla il mobile vassoi ogni 30 min, ogni 15 min nelle ore di punta.|■Pulisci cibo e bibite rovesciati sopra e sullo sportello.
+■Pulisci ciò che si rovescia sul mobile vassoi.|■Comprimi i rifiuti quando serve.|■Cambia il sacco prima che trabocchi.
+■Il sacco non deve vedersi dall’esterno.|■Cambia i contenitori ogni giorno e puliscili con panni puliti e sterili.
+■Spazza prima di lavare, senza saltare gli angoli.|■Nelle ore di punta pulisci a zone, a 1,5 m dai clienti.
+@151 ■Riempi un secchio pulito con detergente McDonald’s e acqua calda.|■Lava 15 min prima delle ore di punta, così il pavimento si asciuga.
+■Lava zone di 3 m x 3 m con movimenti a otto.|■Lascia i cartelli finché il pavimento non è ben asciutto.
+■Usa mop diversi per la sala e la cucina. Così il grasso della piastra non arriva in sala.
+■Rifornisci i posacenere.|■Riempi il portatovaglioli.
+■Rimetti a posto i giornali lasciati in sala. Controlla che siano del giorno.
+■Togli vassoi e rifiuti dai tavoli.|■Riporta i vassoi al banco e puliscili con il panno rosa. Lava, sciacqua e igienizza una volta al giorno.
+■Pulisci tavoli e vassoi dei seggioloni con un panno rosa pulito.|■Togli polvere e grasso da foto, divisori e imbottiture.
+■Pulisci sedute e sedie con un panno verde pulito.|■Usa sempre un panno pulito. Prendine uno nuovo se serve.
+■Se c’è un’area fumatori, pulisci la cenere intorno. Controlla anche che dentro ci sia acqua.
+Muffin inglesi
+@161 Medaglione di salsiccia
+Bacon canadese
+Hamburger 10:1
+Hamburger 4:1
+Hamburger teriyaki
+Egg McMuffin
+Cheeseburger
+Big Mac
+Quarter Pounder
+Doppio Quarter Pounder
+@171 McBurger teriyaki
+Filet-O-Fish
+Porzioni di pesce
+Banco
+McDrive
+Tostapane muffin
+Trascina un muffin al tostapane
+Metti il muffin sulla piastra
+Abbassa la maniglia
+Abbassa di nuovo la maniglia
+@181 Spingi la piastra nella fessura in alto
+Spingi la piastra nella fessura in basso
+Rialza la piastra di una fessura
+Solleva la piastra fino in cima
+Tocca la manopola a sinistra
+Spruzza l’olio partendo dal muffin destro
+Fai scorrere i muffin in alto nel vassoio
+Fai scorrere anche le altre metà
+Piastra doppia
+Freezer della piastra
+@191 Tocca il pulsante verde per alzare la piastra
+Tocca il freezer per prendere la carne
+Fai scorrere la carne a sinistra verso la piastra
+Trascina la carne sulla piastra
+Tocca il pulsante verde per abbassare la piastra
+Prendi un vassoio dalla pila
+Metti il vassoio davanti alla piastra, a sinistra
+Metti la spatola sotto la carne e spingi in su
+Spingi la spatola sotto l’hamburger successivo
+Spingi ancora per sollevare la pila
+@201 Porta la pila giù nel vassoio
+Strofina la spatola su e giù sul panno
+Prendi lo spargicondimento
+Scuoti una volta su ogni hamburger, lungo la freccia
+Freezer verticale
+Friggitrice 2|(McNuggets)
+Fai scorrere il cestello a sinistra.
+Prendi un vassoio dal ripiano in basso
+Metti il vassoio davanti al cuociuova
+Tocca la confezione per aprire il bacon
+@211 Metti una fetta sul cuociuova, da destra a sinistra
+Porta la spatola a destra della fetta per girarla
+Raccogli le fette con la spatola, da destra a sinistra
+Porta il bacon nel vassoio
+Prendi una porzione di pesce dalla scatola
+Metti il pesce nel cestello
+Fai scorrere il cestello a sinistra alla friggitrice
+Cala il cestello nell’olio
+Tocca l’interruttore sotto la vasca
+Tocca l’interruttore che lampeggia
+@221 Premi il cestello per sollevarlo e tieni premuto
+Fai scorrere il cestello a destra al freezer
+Appendi il cestello a sinistra
+Prendi una porzione di pesce con la pinza
+Metti il pesce sul vassoio
+Fai scorrere il cestello vuoto alla friggitrice
+Appendi il cestello sopra la vasca
+Carrello del pane
+Tostapane rapido|(vaporiera rapida)
+Banco preparazione
+@231 Premi la freccia sinistra.
+Tocca il bordo sinistro o premi Sinistra
+Prendi i panini dal carrello
+Porta i panini a destra al tostapane
+Metti i panini nel tostapane
+Prendi un foglio d’incarto dal basso
+Prendi una scatola dal ripiano in alto
+Porta i panini tostati al banco
+Metti i panini sul foglio
+Metti i panini nella scatola
+@241 Metti i panini nella vaporiera
+Tocca la maniglia per chiudere la vaporiera
+Tocca il pulsante rosso
+Tocca la maniglia per aprire la vaporiera
+Porta i panini al vapore al banco
+Metti la senape sul pane
+Metti il ketchup sul pane
+Metti la salsa sul pane
+Spargi le cipolle sul pane
+Metti i cetriolini sul pane
+@251 Metti una fetta di formaggio sul pane
+Metti l’insalata sul pane
+Fai scorrere il foglio a destra
+Fai scorrere la scatola a destra
+Fai scorrere il panino a destra verso l’UHC
+Fai scorrere il panino a destra verso la HLZ
+Fai scorrere il panino a destra
+Tocca il vassoio per chiuderlo
+Prendi la carne con la pinza
+Prendi il pesce con la pinza
+@261 Metti la carne sul pane
+Metti il pesce sul pane
+Immergi la carne nella salsa teriyaki
+Togli la carne con l’altra pinza
+Tira la carne a sinistra per farla sgocciolare
+Metti lo strato centrale sul pane di sotto
+Capovolgi l’altro pane sul panino
+Tocca il panino per incartarlo
+Tocca la scatola per chiuderla
+Prendi le cipolle con la pinza
+@271 Metti le cipolle sul pane
+Metti le fette di formaggio sui panini
+Sposta la fetta di formaggio sulla carne
+Metti sopra l’altro hamburger
+Metti un muffin sul foglio d’incarto
+Metti una fetta di formaggio sul muffin
+Prendi un uovo con la spatola
+Metti l’uovo sul formaggio
+Prendi il bacon canadese con la pinza
+Metti il bacon canadese sull’uovo
+@281 Capovolgi la metà superiore sul panino
+Tu
+Cliente
+Salve, benvenuto! Mangia qui?
+Salve, benvenuto!
+Sì.
+Posso prendere l’ordine?
+Un Big Mac, patatine medie e una Coca-Cola media.
+È tutto per oggi?
+Sono XX yen in totale.
+@291 XX yen, perfetto.
+Un attimo, per favore.
+Grazie dell’attesa. Il suo ordine è pronto.
+Grazie mille. Buon appetito!
+Prosegua fino alla finestra.
+Grazie mille. A presto!
+Prepara l’ordine.
+Prima i condimenti
+Scegli il passo successivo
+Tempo obiettivo: %02d:%02d
+@301 Infila il vassoio nel posto vuoto %s
+Tocca il timer %s
+Tocca il vassoio %s per aprirlo
+Programma di sviluppo eCrew
+La mia|cronologia
+Esercizio|eCDP
+Modalità|MGR
+Sfida|McDonald’s
+Studio|autonomo
+Esercitati con l’eCDP.
+@311 Esercitati nei compiti McDonald’s con lo stilo.
+Il tuo punteggio
+Prima di iniziare, ripassiamo la procedura.
+Tocca VIA! Tieni premuto per gli aiuti.
+Tocca la casella per continuare.
+SPUNTA
+Le attese del cliente
+Fresche e caldissime
+Salate al punto giusto
+In sacchetti pieni
+@321 Croccanti
+Ben dorati
+Temperatura dell’olio
+Tempo di cottura
+(vasca piena)
+Formato e peso
+S:75g
+L:181g
+Lavati le mani!
+VIA!
+@331 FINITO!
+Ottimo!
+Riprova...
+pt
+Cotte bene
+Mantengono la forma
+Calde e morbide
+Standard
+Prolungato
+Le uova sono a temperatura ambiente?
+@341 I prezzi sono stabiliti pensando ai clienti.
+Scopri di che cosa ha bisogno il cliente.
+Tocca VIA! per iniziare.
+Un po’ irregolari
+Fragranti
+Tostati bene
+La scadenza è rispettata?
+Ben calda
+Succosa
+Cottura giusta
+@351 Temperatura piastra sup.
+Temperatura della piastra
+(circa)
+Chiedi al tuo responsabile
+Temperatura del cuociuova
+Croccante fuori, morbido dentro
+Caldo
+Fresco
+Bell’aspetto
+Sicuro
+@361 Tempo di preparazione
+I tempi di mantenimento sono rispettati?
+Rapidità
+Ordine corretto
+Gentilezza
+Prendere gli ordini
+Ascolta il cliente fino alla fine senza interrompere.
+Sorridi e mantieni il contatto visivo.
+Se l’ordine non è chiaro, ripetilo.
+Saluto
+@371 Ordine
+Pagamento
+Montaggio
+Bibita
+Panino
+Consegna
+Proposta
+Pulizia
+Lavarsi le mani
+Dove vanno le patatine non ancora cotte?
+@381 Quando si vende molto, in quante parti si divide 1 sacco di patatine?
+A che temperatura è la friggitrice quando si cuociono le patatine?
+Quanto cuociono le patatine con la vasca piena?
+Se metti altre patatine nella stessa vasca, quanto devi aspettare tra un cestello e l’altro?
+Scegli ciò che completa meglio [ ]. Se cade una patatina, usa [ ] per raccoglierla.
+Scegli ciò che completa meglio [ ]. Quando sali, scuoti formando [ ].
+Come NON si aspettano le patatine i clienti?
+Scegli ciò che completa meglio [ ]. Quando filtri l’olio, indossa grembiule, guanti e [ ].
+Quale NON è uno dei sei nemici dell’olio?
+Frigorifero
+@391 Magazzino
+Freezer della carne
+In %s parti
+Più di %s s
+Non serve aspettare
+Pinza grande
+Paletta per patatine
+Le mani
+Sacco di patatine
+Un arco triplo
+@401 La M di McDonald’s
+Un arco singolo
+Un cerchio
+Fredde quando si mangiano
+Visiera protettiva
+Cronometro
+Cappellino
+Maglione
+Sostanze nutritive
+Residui di carbone
+@411 Calore
+Sale

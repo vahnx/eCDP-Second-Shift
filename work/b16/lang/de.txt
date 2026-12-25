@@ -1,0 +1,412 @@
+@1 Pommes-Gefrierschrank
+Fritteuse 1|(Pommes)
+Abfülltisch
+Vorlauf
+Min.
+Sek.
+Drücke rechts auf dem Steuerkreuz.
+Zieh den Beutel zu den Körben hoch
+Fülle jeden Korb zweimal
+Zieh einen Griff zum rosa Haken
+@11 Schieb den Korb nach rechts
+Senke ihn rechts ins Becken
+Tippe auf den Timer ganz rechts
+Tippe auf Vorlauf
+Heb den Korb aus dem Öl
+Auf und ab schütteln, dann senken
+Spule bis zum Alarm vor
+Tippe auf den blinkenden Timer
+Halte ihn 5 Sekunden über das Öl
+Starte den Haltezeit-Timer
+@21 Kippe den Korb in die linke Wanne
+Schieb den leeren Korb nach links
+Häng den Korb an die Stange
+Tippe auf den rechten Rand oder drücke Rechts
+Zieh den Salzstreuer über die Pommes
+Bewege die Schaufel in den Pommes auf und ab
+Zieh eine Tüte zu den Pommes und schüttle seitlich
+Stell die volle Tüte in den Ständer
+Zieh die Hash Browns in den Korb
+Halte den Korb 5 bis 10 s hoch.
+@31 Leg eine Hülle neben die Hash Browns
+Greif eins mit der Zange und bring es zur Hülle
+Zieh die Zange nach unten
+Stell das Hash Brown hinten in den Ständer
+Schütteln  %d / 3
+Salzen   %d / 3
+Mischen   %d / 4
+Füllen  %d / 10
+Abtropfen   %.1f / 5 s
+Tüte %d / 3
+@41 Wähle eCDP-Übung
+Wähle Selbststudium oder Selbsttest
+Wähle einen Trainingsbereich
+Eier
+Eierkocher|(Eiertisch)
+UHC (UHC-Tisch)
+Tippe auf den Knopf, um den Deckel zu öffnen
+Sprühe Öl in die Ringe
+Schlag ein Ei in einen Ring
+Tippe auf die Flasche, um die Hände zu reinigen
+@51 Stell den Schaber in den Ring
+Setz den Schaber in den nächsten Ring
+Wische nach links, um den Schaber zu drehen
+Tippe auf den Knopf, um den Deckel zu schließen
+Gieß Wasser in den Deckel
+Tippe auf den Knopf, um den Timer zu starten
+Nimm ein Tablett heraus
+Tippe auf den Knopf, um den Timer zu stoppen
+Tippe auf den Griff, um die Ringe zu heben
+Schieb den Wender unter ein Ei
+@61 Leg das Ei auf das Tablett
+Schieb das Tablett in den Schrank
+Verlauf konnte nicht gespeichert werden
+Noch einmal
+Beenden
+Los geht’s!
+Auf zur nächsten Stufe!
+Hmm, schade ...
+Sieh dir das eCDP an und versuch es noch mal!
+Original
+@71 Modern
+Soundtest
+Weiter
+Zurück
+Start
+Haupt
+Mini
+Musik
+Effekte
+Abspielen
+@81 Stopp
+Lautstärke
+Schleife an
+Schleife aus
+Bestellung %d   /   5
+In der Tüte
+Leeren
+Servieren
+Doppelstapel
+Scharfer Wrap
+@91 Gemüse-Melt
+Kringelpommes
+Zitronenlimo
+Beerenshake
+Lokales Üben
+Pommes frites
+Hash Browns
+Selbsttest
+Modern zum Mitnehmen
+geschafft
+@101 Rekord
+Bestellungen fertig
+Parkplatz & Gastraum
+Tippe auf Stellen, die geputzt werden müssen. Du lernst, was dort zu tun ist.
+Wähle eine andere Stelle.
+Wie sauber und schön!||Weiter zum nächsten Bereich.
+Alles ist sauber. Danke!
+Lies den oberen Bildschirm.
+6 Stellen / %d sauber
+SOC-Guide
+@111 RAUS
+REIN
+Eingangstür||Achte darauf, dass dieser Bereich sauber ist.
+Hochstuhl||Wisch Sitz und Tisch mit einem sauberen Tuch ab.
+Warnschild||Wisch schmutzige Böden und stell das Schild „Nasser Boden“ auf.
+Tablettwagen||Prüfe ihn und wechsle bei Bedarf die Müllbeutel.
+Tisch||Räum stehen gelassene Tabletts weg und wisch den Tisch ab.
+Der Boden||Heb Müll auf und kehr den Staub mit dem Besen zusammen.
+Mülleimer||Prüfe den Beutel und wechsle ihn bei Bedarf.
+Spiegel & Becken||Wisch Schmutz und Spritzer weg. Füll Seife nach.
+@121 Toilettenpapier||Prüfe es und füll es bei Bedarf nach.
+Warnschild||Stell beim Wischen das Schild „Nasser Boden“ auf.
+Toilette||Reiniger aufsprühen, mit der Bürste schrubben, spülen.
+Urinal||Trag beim Reinigen Handschuhe.
+Fenster||McDonald’s Reiniger (12-fach verdünnt) aufsprühen und putzen.
+Müllcontainer||Trag den Müll zum Container. Den Beutel nicht schleifen!
+Absätze||Wisch sie regelmäßig.
+Parkplatz||Kehr den Schmutz mit dem Besen weg.
+Höflichkeit gegenüber Gästen
+Reinigung des Restaurants
+@131 Fenster und Türen reinigen
+Zurück
+Weiter
+Tipp
+- ENDE -
+Seite %02d/%02d
+■Versuche herauszufinden, was der Gast braucht.
+■Die Preise werden mit Rücksicht auf die Gäste festgelegt.
+■Einzelheiten zu den Putzgeräten stehen im „C&S Guide“.
+■Prüfe den Müll im Tablettwagen. Drück ihn zusammen oder leere ihn bei Bedarf.
+@141 ■Stell beim Wischen das Schild „Nasser Boden“ auf, damit die Gäste aufpassen.
+■Füll Servietten und Aschenbecher auf.
+■Reinige die Sitzplätze.
+■Einzelheiten zur Reinigung von Türen und Fenstern stehen im „C&S Guide“.
+■Vergisst ein Gast die Serviette, bring ihm eine.|■Halte den Gästen die Tür auf.
+■Verschüttete Getränke werden kostenlos ersetzt.|■Ist ein Gast unzufrieden, ersetze die Bestellung und entschuldige dich.|■Hilf Gästen, die viel zu tragen haben.
+■Prüfe den Tablettwagen alle 30 Min., zu Stoßzeiten alle 15 Min.|■Wisch Verschüttetes oben und an der Tür des Wagens ab.
+■Wisch Verschüttetes am Tablettwagen weg.|■Drück den Müll bei Bedarf zusammen.|■Wechsle den Beutel, bevor er überläuft.
+■Der Müllbeutel darf von außen nicht zu sehen sein.|■Wechsle die Behälter täglich und wisch sie mit sauberen, keimfreien Tüchern ab.
+■Erst kehren, dann wischen. Vergiss keine Ecke.|■Putze zu Stoßzeiten abschnittsweise und halte 1,5 m Abstand zu den Gästen.
+@151 ■Füll einen sauberen Eimer mit McDonald’s Bodenreiniger und heißem Wasser.|■Wisch 15 Min. vor der Stoßzeit, damit der Boden trocknen kann.
+■Wisch Abschnitte von 3 m x 3 m in Achterbewegungen.|■Lass die Schilder stehen, bis der Boden ganz trocken ist.
+■Nimm für Gastraum und Küche getrennte Mopps. So gelangt kein Fett vom Grill in den Gastraum.
+■Stell Aschenbecher bereit.|■Füll den Serviettenspender auf.
+■Leg liegen gelassene Zeitungen an ihren Platz zurück. Achte darauf, dass sie aktuell sind.
+■Räum Tabletts und Müll von den Tischen.|■Bring die Tabletts zur Theke und wisch sie mit dem rosa Tuch ab. Einmal täglich waschen, spülen und desinfizieren.
+■Wisch Tische und Hochstuhltabletts mit einem sauberen rosa Tuch ab.|■Entferne Staub und Fett von Bildern, Trennwänden und Polstern.
+■Wisch Polster und Stühle mit einem sauberen grünen Tuch ab.|■Nimm immer ein sauberes Tuch. Hol bei Bedarf ein neues.
+■Gibt es einen Raucherbereich, entferne dort die Asche. Achte darauf, dass Wasser im Ascher ist.
+Englische Muffins
+@161 Wurstpatty
+Kanadischer Speck
+10:1-Patty
+4:1-Patty
+Teriyaki-Patty
+Egg McMuffin
+Cheeseburger
+Big Mac
+Quarter Pounder
+Doppelter Quarter Pounder
+@171 Teriyaki McBurger
+Filet-O-Fish
+Fischportionen
+Theke
+Drive-in
+Muffin-Toaster
+Zieh einen Muffin zum Toaster
+Leg den Muffin auf die Platte
+Zieh den Griff nach unten
+Zieh den Griff noch einmal nach unten
+@181 Schieb die Platte in den oberen Schlitz
+Schieb die Platte in den unteren Schlitz
+Schieb die Platte einen Schlitz höher
+Heb die Platte ganz nach oben
+Tippe auf den linken Knopf
+Sprühe Öl, beginnend beim rechten Muffin
+Wische die Muffins hoch aufs Tablett
+Wische auch die anderen Hälften hoch
+Doppelplattengrill
+Grill-Gefrierschrank
+@191 Tippe auf den grünen Knopf, um die Platte zu heben
+Tippe auf den Gefrierschrank, um Patties zu holen
+Schieb die Patties nach links zum Grill
+Zieh die Patties auf den Grill
+Tippe auf den grünen Knopf, um die Platte zu senken
+Zieh ein Tablett vom Stapel
+Stell das Tablett vorne links an den Grill
+Setz den Wender unter die Patties und schieb hoch
+Schieb den Wender unter das nächste Patty
+Schieb noch einmal, um den Stapel zu heben
+@201 Bring den Stapel nach unten aufs Tablett
+Wisch den Wender am Tuch auf und ab
+Nimm den Gewürzstreuer
+Einmal über jedem Patty schütteln, dem Pfeil nach
+Standgefrierschrank
+Fritteuse 2|(McNuggets)
+Schieb den Korb nach links.
+Nimm ein Tablett aus dem unteren Regal
+Stell das Tablett vor den Eierkocher
+Tippe auf die Packung, um den Speck zu öffnen
+@211 Leg eine Scheibe auf den Kocher, von rechts nach links
+Setz den Wender rechts an die Scheibe, um sie zu wenden
+Nimm die Scheiben mit dem Wender auf, von rechts nach links
+Bring den Speck zum Tablett
+Nimm eine Fischportion aus der Schachtel
+Leg die Fischportion in den Korb
+Schieb den Korb nach links zur Fritteuse
+Senke den Korb ins Öl
+Tippe auf den Schalter unter dem Becken
+Tippe auf den blinkenden Schalter
+@221 Drück auf den Korb, um ihn zu heben, und halte ihn
+Schieb den Korb nach rechts zum Gefrierschrank
+Häng den Korb links auf
+Nimm eine Fischportion mit der Zange
+Leg die Fischportion auf das Tablett
+Schieb den leeren Korb nach links zur Fritteuse
+Häng den Korb über das Becken
+Brotwagen
+Schnelltoaster|(Schnelldämpfer)
+Zubereitungstisch
+@231 Drücke links auf dem Steuerkreuz.
+Tippe auf den linken Rand oder drücke Links
+Nimm die Brötchen vom Brotwagen
+Bring die Brötchen nach rechts zum Toaster
+Leg die Brötchen in den Toaster
+Nimm von unten ein Einwickelpapier
+Nimm eine Schachtel aus dem oberen Regal
+Bring die Brötchen zum Zubereitungstisch
+Leg die Brötchen auf das Papier
+Leg die Brötchen in die Schachtel
+@241 Leg die Brötchen in den Dämpfer
+Tippe auf den Griff, um den Dämpfer zu schließen
+Tippe auf den roten Knopf
+Tippe auf den Griff, um den Dämpfer zu öffnen
+Bring die gedämpften Brötchen zum Tisch
+Gib Senf auf das Brötchen
+Gib Ketchup auf das Brötchen
+Gib Soße auf das Brötchen
+Streu die Zwiebeln auf das Brötchen
+Leg die Gurken auf das Brötchen
+@251 Leg eine Käsescheibe auf das Brötchen
+Leg Salat auf das Brötchen
+Schieb das Papier nach rechts
+Schieb die Schachtel nach rechts
+Schieb den Burger nach rechts zum UHC
+Schieb den Burger nach rechts zur HLZ
+Schieb den Burger nach rechts
+Tippe auf das Tablett, um es zu schließen
+Nimm das Fleisch mit der Zange
+Nimm die Fischportion mit der Zange
+@261 Leg das Patty auf das Brötchen
+Leg die Fischportion auf das Brötchen
+Tauch das Patty in die Teriyaki-Soße
+Heb das Patty mit der anderen Zange heraus
+Zieh das Patty zum Abtropfen nach links
+Leg die mittlere Schicht auf das untere Brötchen
+Klapp das andere Brötchen auf den Burger
+Tippe auf den Burger, um ihn einzuwickeln
+Tippe auf die Schachtel, um sie zu schließen
+Nimm die Zwiebeln mit der Zange
+@271 Leg die Zwiebeln auf das Brötchen
+Leg die Käsescheiben auf die Brötchen
+Leg die Käsescheibe auf das Patty
+Leg das andere Patty obendrauf
+Leg einen Muffin auf das Papier
+Leg eine Käsescheibe auf den Muffin
+Nimm ein Ei mit dem Wender
+Leg das Ei auf den Käse
+Nimm den kanadischen Speck mit der Zange
+Leg den kanadischen Speck auf das Ei
+@281 Klapp die obere Hälfte auf den Burger
+Du
+Gast
+Hallo, willkommen! Möchten Sie hier essen?
+Hallo, willkommen!
+Ja.
+Was darf es sein?
+Einen Big Mac, mittlere Pommes und eine mittlere Coca-Cola.
+Ist das alles für heute?
+Das macht zusammen XX Yen.
+@291 XX Yen, passt genau.
+Einen Moment, bitte.
+Danke fürs Warten. Ihre Bestellung ist fertig.
+Vielen Dank. Guten Appetit!
+Bitte fahren Sie zum Fenster vor.
+Vielen Dank. Bis bald!
+Stell die Bestellung zusammen.
+Soßen und Extras zuerst
+Wähle den nächsten Schritt
+Zielzeit: %02d:%02d
+@301 Schieb das Tablett in das leere Fach %s
+Tippe auf den Timer %s
+Tippe auf das Tablett %s, um es zu öffnen
+eCrew-Schulungsprogramm
+Mein|Verlauf
+eCDP-|Übung
+MGR-|Modus
+McDonald’s|Challenge
+Selbst-|studium
+Übe die Inhalte des eCDP.
+@311 Übe McDonald’s-Aufgaben mit dem Stift.
+Deine Punkte
+Sehen wir uns vorher den Ablauf an.
+Tippe auf START! Gedrückt halten: Hinweise.
+Tippe auf das Kästchen, um fortzufahren.
+ABHAKEN
+Erwartungen der Gäste
+Frisch und heiß
+Genau richtig gesalzen
+Gut gefüllte Tüten
+@321 Knusprig
+Goldbraun
+Öltemperatur
+Garzeit
+(volles Becken)
+Größe und Gewicht
+S:75g
+L:181g
+Hände waschen!
+START!
+@331 FERTIG!
+Sehr gut!
+Noch mal ...
+Pkt.
+Richtig gegart
+Behalten ihre Form
+Warm und saftig
+Standard
+Verlängert
+Haben die Eier Raumtemperatur?
+@341 Die Preise sind im Sinne der Gäste gewählt.
+Finde heraus, was der Gast braucht.
+Tippe auf START!, um zu beginnen.
+Leicht uneben
+Kross
+Richtig getoastet
+Ist die Haltbarkeit eingehalten?
+Schön heiß
+Saftig
+Richtig gegart
+@351 Temperatur der Deckplatte
+Grilltemperatur
+(ca.)
+Frag deine Führungskraft
+Temperatur des Eierkochers
+Außen knusprig, innen zart
+Warm
+Frisch
+Sieht gut aus
+Sicher
+@361 Zubereitungszeit
+Sind die Haltezeiten eingehalten?
+Schnell
+Richtige Bestellung
+Freundlich
+Bestellungen aufnehmen
+Hör dem Gast bis zum Ende zu, ohne zu unterbrechen.
+Lächle und halte Blickkontakt.
+Ist die Bestellung unklar, wiederhole sie.
+Begrüßen
+@371 Aufnehmen
+Kassieren
+Richten
+Getränk
+Sandwich
+Übergeben
+Empfehlen
+Reinigen
+Hände waschen
+Wohin kommen die ungegarten Pommes?
+@381 Wie wird 1 Beutel Pommes bei hohem Umsatz aufgeteilt?
+Welche Temperatur hat die Fritteuse beim Garen von Pommes?
+Wie lange garen die Pommes bei vollem Becken?
+Wie lange wartest du zwischen zwei Körben, wenn weitere Pommes ins selbe Becken kommen?
+Was passt am besten in [ ]? Fällt eine Pommes herunter, heb sie mit [ ] auf.
+Was passt am besten in [ ]? Beim Salzen bildet die Bewegung [ ].
+Was erwarten Gäste NICHT von ihren Pommes?
+Was passt am besten in [ ]? Beim Filtern des Öls trägst du Schürze, Handschuhe und [ ].
+Was gehört NICHT zu den sechs Feinden des Öls?
+Kühlschrank
+@391 Lager
+Fleisch-Gefrierschrank
+In %s Teile
+Mehr als %s s
+Du musst nicht warten
+großer Zange
+Pommesschaufel
+den Händen
+Pommesbeutel
+einen dreifachen Bogen
+@401 das McDonald’s-M
+einen einfachen Bogen
+einen Kreis
+Kalt beim Essen
+Gesichtsschutz
+Stoppuhr
+Schirmmütze
+Pullover
+Nährstoffe
+Kohlerückstände
+@411 Hitze
+Salz

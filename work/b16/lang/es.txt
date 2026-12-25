@@ -1,0 +1,412 @@
+@1 Congelador de papas
+Freidora 1|(papas)
+Mesa de empaque
+Avance
+min
+s
+Pulsa la flecha derecha.
+Arrastra la bolsa hasta las canastas
+Vierte dos veces en cada canasta
+Lleva un asa al gancho rosa
+@11 Desliza la canasta a la derecha
+Bájala al lado derecho de la cuba
+Toca el temporizador de la derecha
+Toca Avance
+Saca la canasta del aceite
+Sacude arriba y abajo, luego baja
+Avanza hasta la alarma
+Toca el temporizador que parpadea
+Sostenla 5 segundos sobre el aceite
+Inicia el temporizador de conservación
+@21 Vuelca la canasta en la bandeja izquierda
+Desliza la canasta vacía a la izquierda
+Cuelga la canasta en la barra
+Toca el borde derecho o pulsa Derecha
+Pasa el salero sobre las papas
+Mueve la pala arriba y abajo en las papas
+Lleva un envase a las papas y agita a los lados
+Coloca el envase lleno en el soporte
+Arrastra las hash browns a la canasta
+Mantén la canasta en alto de 5 a 10 s.
+@31 Pon una funda junto a las hash browns
+Toma una con las pinzas y llévala a la funda
+Tira de las pinzas hacia abajo
+Pon la hash brown al fondo del soporte
+Sacudir  %d / 3
+Salar   %d / 3
+Remover   %d / 4
+Llenar  %d / 10
+Escurrir   %.1f / 5 s
+Envase %d / 3
+@41 Elige Ejercicio eCDP
+Elige Autoestudio o Autoevaluación
+Elige un área de formación
+Huevos
+Cocedor de huevos|(mesa de huevos)
+UHC (mesa UHC)
+Toca la perilla para abrir la tapa
+Rocía aceite en los aros
+Rompe un huevo en un aro
+Toca el frasco para limpiarte las manos
+@51 Coloca la espátula en el aro
+Pasa la espátula al siguiente aro
+Desliza a la izquierda para girar la espátula
+Toca la perilla para cerrar la tapa
+Vierte agua en la tapa
+Toca el botón para iniciar el temporizador
+Saca una bandeja
+Toca el botón para parar el temporizador
+Toca el asa para levantar los aros
+Desliza la pala bajo un huevo
+@61 Pon el huevo en la bandeja
+Desliza la bandeja en el gabinete
+No se pudo guardar el historial
+Reintentar
+Terminar
+¡Allá vamos!
+¡Pasemos a la siguiente etapa!
+Mmm, lo siento...
+¡Repasa el eCDP e inténtalo otra vez!
+Original
+@71 Moderno
+Prueba de sonido
+Siguiente
+Volver
+Inicio
+Principal
+Pequeño
+Música
+Efectos
+Reproducir
+@81 Parar
+Volumen
+Bucle: sí
+Bucle: no
+Pedido %d   /   5
+En la bolsa
+Vaciar
+Servir
+Doble piso
+Wrap picante
+@91 Fundido vegetal
+Papas rizadas
+Soda de limón
+Batido de bayas
+Práctica local
+Papas fritas
+Hash browns
+Autoevaluación
+Moderno para llevar
+completados
+@101 Mejor
+Pedidos completados
+Estacionamiento y salón
+Toca las zonas que debes limpiar. Aprenderás qué hacer allí.
+Elige otro lugar.
+¡Qué limpio y bonito!||Vamos a otra zona.
+Has limpiado todo. ¡Gracias!
+Lee la pantalla superior.
+6 lugares / %d limpios
+Guía SOC
+@111 FUERA
+DENTRO
+Puerta de entrada||Asegúrate de que esta zona esté limpia.
+Silla para bebés||Limpia el asiento y la mesa con un paño limpio.
+Señal de piso mojado||Friega el piso sucio y coloca la señal.
+Mueble de bandejas||Revísalo y cambia las bolsas de basura si hace falta.
+Mesa||Recoge las bandejas que dejen los clientes y limpia la mesa.
+El piso||Recoge la basura que veas y barre el polvo.
+Bote de basura||Revisa la bolsa y cámbiala si hace falta.
+Espejo y lavabo||Limpia la suciedad y las salpicaduras. Rellena el jabón.
+@121 Papel higiénico||Revísalo y repón si hace falta.
+Señal de piso mojado||Coloca la señal cuando friegues el piso.
+Inodoro||Rocía limpiador, frota con el cepillo y enjuaga.
+Urinario||Usa guantes para limpiarlo.
+Ventanas||Rocía limpiador McDonald’s (diluido 12 veces) y limpia.
+Contenedor||Lleva la basura al contenedor. ¡No arrastres la bolsa!
+Repisas||Friégalas con regularidad.
+Estacionamiento||Barre la suciedad con una escoba.
+Cortesía con los clientes
+Limpieza del restaurante
+@131 Limpieza de ventanas y puertas
+Anterior
+Siguiente
+Consejo
+- FIN -
+pág. %02d/%02d
+■Haz lo posible por descubrir qué necesita el cliente.
+■Los precios de la comida se fijan pensando en el cliente.
+■Para más detalles sobre los útiles de limpieza, consulta la «Guía C&S».
+■Revisa el bote del mueble de bandejas y compáctalo o vacíalo si hace falta.
+@141 ■Cuando friegues el piso, coloca la señal de piso mojado para que los clientes tengan cuidado.
+■Repón las servilletas y los ceniceros.
+■Limpia los asientos.
+■Para más detalles sobre cómo limpiar puertas y ventanas, consulta la «Guía C&S».
+■Si un cliente olvida su servilleta, llévale una.|■Sostén la puerta a los clientes.
+■Las bebidas derramadas se reponen gratis.|■Si un cliente no está satisfecho, cambia el pedido y discúlpate.|■Si lleva mucha comida, ayúdalo.
+■Revisa el mueble de bandejas cada 30 min, y cada 15 min en hora punta.|■Limpia la comida o bebida derramada encima y en la puerta.
+■Limpia los derrames del mueble de bandejas.|■Compacta la basura cuando haga falta.|■Cambia la bolsa antes de que se desborde.
+■La bolsa no debe verse desde fuera del mueble.|■Cambia los botes cada día y límpialos con paños limpios y estériles.
+■Barre antes de fregar, sin olvidar ningún rincón.|■En hora punta limpia por partes, a 1,5 m de los clientes.
+@151 ■Llena un cubo limpio con limpiador de pisos McDonald’s y agua caliente.|■Friega 15 min antes de la hora punta para que el piso se seque.
+■Friega por secciones de 3 m x 3 m haciendo ochos.|■Deja las señales alrededor hasta que el piso esté bien seco.
+■Usa fregonas distintas para el salón y la cocina. Así la grasa de la parrilla no llega al salón.
+■Repón los ceniceros.|■Rellena el servilletero.
+■Devuelve a su sitio los periódicos que queden en el salón. Comprueba que sean del día.
+■Retira las bandejas y la basura de las mesas.|■Lleva las bandejas al mostrador y límpialas con el paño rosa. Lava, enjuaga y desinfecta una vez al día.
+■Limpia las mesas y las bandejas de las sillas altas con un paño rosa limpio.|■Quita el polvo y la grasa de fotos, separadores y tapicería.
+■Limpia los asientos y las sillas con un paño verde limpio.|■Usa siempre un paño limpio. Cámbialo si hace falta.
+■Si hay zona de fumadores, limpia la ceniza de alrededor. Comprueba que haya agua dentro.
+Muffins ingleses
+@161 Carne de salchicha
+Tocino canadiense
+Carne 10:1
+Carne 4:1
+Carne teriyaki
+Egg McMuffin
+Hamburguesa con queso
+Big Mac
+Cuarto de libra
+Doble cuarto de libra
+@171 McBurger teriyaki
+Filet-O-Fish
+Porciones de pescado
+Mostrador
+Servicio al auto
+Tostador de muffins
+Arrastra un muffin al tostador
+Pon el muffin en la placa
+Baja la palanca
+Baja la palanca otra vez
+@181 Empuja la placa hacia la ranura de arriba
+Empuja la placa en la ranura de abajo
+Sube la placa una ranura
+Levanta la placa hasta arriba
+Toca la perilla de la izquierda
+Rocía aceite desde el muffin derecho
+Desliza los muffins arriba, a la bandeja
+Desliza también las otras mitades
+Parrilla de doble placa
+Congelador de la parrilla
+@191 Toca el botón verde para subir la placa
+Toca el congelador para tomar las carnes
+Desliza las carnes a la izquierda, a la parrilla
+Arrastra las carnes a la parrilla
+Toca el botón verde para bajar la placa
+Toma una bandeja de la pila
+Pon la bandeja delante de la parrilla, a la izquierda
+Pon la pala bajo las carnes y empuja hacia arriba
+Empuja la pala bajo la siguiente carne
+Empuja una vez más para levantar la pila
+@201 Lleva la pila a la bandeja
+Frota la pala arriba y abajo en el paño
+Toma el salero de condimento
+Sacude una vez sobre cada carne, según la flecha
+Congelador vertical
+Freidora 2|(McNuggets)
+Desliza la canasta a la izquierda.
+Toma una bandeja del estante de abajo
+Pon la bandeja delante del cocedor
+Toca el paquete para abrir el tocino
+@211 Pon una loncha en el cocedor, de derecha a izquierda
+Lleva la pala a la derecha de la loncha para girarla
+Recoge las lonchas con la pala, de derecha a izquierda
+Lleva el tocino a la bandeja
+Toma una porción de pescado de la caja
+Pon el pescado en la canasta
+Desliza la canasta a la izquierda, a la freidora
+Baja la canasta al aceite
+Toca el botón bajo la cuba
+Toca el botón que parpadea
+@221 Pulsa la canasta para subirla y no la sueltes
+Desliza la canasta a la derecha, al congelador
+Cuelga la canasta a la izquierda
+Toma una porción de pescado con las pinzas
+Pon el pescado en la bandeja
+Desliza la canasta vacía a la freidora
+Cuelga la canasta sobre la cuba
+Carro del pan
+Tostador rápido|(vaporera rápida)
+Mesa de preparación
+@231 Pulsa la flecha izquierda.
+Toca el borde izquierdo o pulsa Izquierda
+Toma los panes del carro
+Lleva los panes a la derecha, al tostador
+Pon los panes en el tostador
+Toma una hoja de envolver de abajo
+Toma una caja del estante de arriba
+Lleva los panes tostados a la mesa
+Pon los panes en la hoja
+Pon los panes en la caja
+@241 Pon los panes en la vaporera
+Toca el asa para cerrar la vaporera
+Toca el botón rojo
+Toca el asa para abrir la vaporera
+Lleva los panes al vapor a la mesa
+Pon mostaza en el pan
+Pon kétchup en el pan
+Echa la salsa en el pan
+Reparte la cebolla en el pan
+Pon los pepinillos en el pan
+@251 Pon una loncha de queso en el pan
+Pon lechuga en el pan
+Desliza la hoja a la derecha
+Desliza la caja a la derecha
+Desliza el sándwich a la derecha, al UHC
+Desliza el sándwich a la derecha, a la HLZ
+Desliza el sándwich a la derecha
+Toca la bandeja para cerrarla
+Toma la carne con las pinzas
+Toma el pescado con las pinzas
+@261 Pon la carne en el pan
+Pon el pescado en el pan
+Moja la carne en la salsa teriyaki
+Saca la carne con las otras pinzas
+Lleva la carne a la izquierda para que escurra
+Pon la capa del medio sobre el pan de abajo
+Dale la vuelta al otro pan sobre el sándwich
+Toca el sándwich para envolverlo
+Toca la caja para cerrarla
+Toma la cebolla con las pinzas
+@271 Pon la cebolla en el pan
+Pon las lonchas de queso en los panes
+Mueve la loncha de queso a la carne
+Pon la otra carne encima
+Pon un muffin en la hoja de envolver
+Pon una loncha de queso en el muffin
+Toma un huevo con la pala
+Pon el huevo sobre el queso
+Toma el tocino canadiense con las pinzas
+Pon el tocino canadiense sobre el huevo
+@281 Dale la vuelta a la otra mitad sobre el sándwich
+Tú
+Cliente
+¡Hola, bienvenido! ¿Es para comer aquí?
+¡Hola, bienvenido!
+Sí.
+¿Puedo tomar su pedido?
+Un Big Mac, papas medianas y una Coca-Cola mediana.
+¿Eso sería todo por hoy?
+Son XX yenes en total.
+@291 XX yenes, justo. Perfecto.
+Un momento, por favor.
+Gracias por esperar. Su pedido está listo.
+Muchas gracias. ¡Buen provecho!
+Avance hasta la ventanilla, por favor.
+Muchas gracias. ¡Vuelva pronto!
+Prepara el pedido.
+Primero los condimentos
+Elige el siguiente paso
+Tiempo objetivo: %02d:%02d
+@301 Desliza la bandeja al hueco vacío %s
+Toca el temporizador %s
+Toca la bandeja %s para abrirla
+Programa de desarrollo eCrew
+Mi|historial
+Ejercicio|eCDP
+Modo|MGR
+Desafío|McDonald’s
+Autoestudio
+Practica con el eCDP.
+@311 Practica las tareas de McDonald’s con el lápiz.
+Tu puntuación
+Antes de empezar, repasemos el procedimiento.
+Toca ¡EMPEZAR! Mantén pulsado: pistas.
+Toca la casilla para continuar.
+MARCAR
+Lo que espera el cliente
+Recién hechas y calientes
+Con la sal justa
+En bolsas llenas
+@321 Crujientes
+Bien doradas
+Temperatura del aceite
+Tiempo de cocción
+(cuba llena)
+Tamaño y peso
+CH:75g
+G:181g
+¡Lávate las manos!
+¡EMPEZAR!
+@331 ¡TERMINADO!
+¡Bien hecho!
+Otra vez...
+pts
+Bien cocidos
+Mantienen su forma
+Calientes y tiernos
+Estándar
+Prolongado
+¿Los huevos están a temperatura ambiente?
+@341 Los precios se fijan pensando en los clientes.
+Descubre qué necesita el cliente.
+Toca ¡EMPEZAR! para comenzar.
+Algo irregulares
+Crujientes
+Bien tostados
+¿Se respeta la fecha de caducidad?
+Bien caliente
+Jugosa
+Bien cocido
+@351 Temperatura de la placa
+Temperatura de la parrilla
+(aprox.)
+Pregunta a tu gerente
+Temperatura del cocedor
+Crujiente por fuera, tierno por dentro
+Caliente
+Fresco
+Buena presentación
+Seguro
+@361 Tiempo de preparación
+¿Se respetan los tiempos de conservación?
+Rapidez
+Pedido correcto
+Amabilidad
+Tomar pedidos
+Escucha al cliente hasta el final sin interrumpir.
+Sonríe y mantén el contacto visual.
+Si el pedido no está claro, repítelo.
+Saludo
+@371 Pedido
+Pago
+Montaje
+Bebida
+Sándwich
+Entrega
+Sugerencia
+Limpieza
+Lavarse las manos
+¿Dónde van las papas fritas sin cocinar?
+@381 En horas de muchas ventas, ¿en cuántas partes se divide 1 bolsa de papas?
+¿A qué temperatura está la freidora al cocinar papas?
+¿Cuánto tardan en cocinarse las papas con la cuba llena?
+Al poner más papas en la misma cuba, ¿cuánto hay que esperar entre canastas?
+Elige lo que mejor encaja en [ ]. Si se cae una papa, usa [ ] para recogerla.
+Elige lo que mejor encaja en [ ]. Al echar la sal, agita formando [ ].
+¿Cómo NO esperan los clientes sus papas fritas?
+Elige lo que mejor encaja en [ ]. Al filtrar el aceite, usa delantal, guantes y [ ].
+¿Cuál NO es uno de los seis enemigos del aceite?
+Refrigerador
+@391 Almacén
+Congelador de carne
+En %s partes
+Más de %s s
+No hace falta esperar
+Pinzas grandes
+Pala para papas
+Las manos
+Bolsa de papas
+Un arco triple
+@401 La M de McDonald’s
+Un solo arco
+Un círculo
+Frías al comerlas
+Careta protectora
+Cronómetro
+Visera
+Suéter
+Nutrientes
+Residuos de carbón
+@411 Calor
+Sal

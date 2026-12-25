@@ -1,0 +1,412 @@
+@1 Patates dondurucusu
+Fritöz 1|(patates)
+Paketleme tezgâhı
+İleri
+dk
+sn
+Sağ ok tuşuna bas.
+Torbayı sepetlere doğru sürükle
+Her sepete iki kez dök
+Bir sapı pembe kancaya sürükle
+@11 Sepeti sağa kaydır
+Haznenin sağ tarafına indir
+En sağdaki zamanlayıcıya dokun
+İleri düğmesine dokun
+Sepeti yağdan çıkar
+Yukarı aşağı salla, sonra indir
+Alarma kadar ileri sar
+Yanıp sönen zamanlayıcıya dokun
+Yağın üstünde 5 saniye tut
+Bekletme zamanlayıcısını başlat
+@21 Sepeti sol tepsiye boşalt
+Boş sepeti sola kaydır
+Sepeti çubuğa as
+Sağ kenara dokun veya Sağ tuşuna bas
+Tuzluğu patateslerin üzerinde gezdir
+Küreği patateslerin içinde yukarı aşağı oynat
+Bir kutuyu patateslere götür ve yanlara salla
+Dolu kutuyu standa koy
+Hash brown’ları sepete sürükle
+Sepeti 5-10 sn havada tut.
+@31 Hash brown’ların yanına bir kılıf koy
+Maşayla birini al ve kılıfa götür
+Maşayı aşağı çek
+Hash brown’ı standın arkasına koy
+Salla  %d / 3
+Tuzla   %d / 3
+Karıştır   %d / 4
+Doldur  %d / 10
+Süz   %.1f / 5 sn
+Kutu %d / 3
+@41 eCDP Alıştırması’nı seç
+Öz Çalışma veya Öz Test seç
+Bir eğitim alanı seç
+Yumurta
+Yumurta pişirici|(yumurta tezgâhı)
+UHC (UHC tezgâhı)
+Kapağı açmak için düğmeye dokun
+Halkalara yağ püskürt
+Halkanın içine bir yumurta kır
+Ellerini temizlemek için şişeye dokun
+@51 Kazıyıcıyı halkaya yerleştir
+Kazıyıcıyı sonraki halkaya geçir
+Kazıyıcıyı çevirmek için sola kaydır
+Kapağı kapatmak için düğmeye dokun
+Kapağa su dök
+Zamanlayıcıyı başlatmak için düğmeye dokun
+Bir tepsi çıkar
+Zamanlayıcıyı durdurmak için düğmeye dokun
+Halkaları kaldırmak için sapa dokun
+Spatulayı bir yumurtanın altına kaydır
+@61 Yumurtayı tepsiye koy
+Tepsiyi dolaba sür
+Geçmiş kaydedilemedi
+Tekrar dene
+Bitir
+Haydi başlayalım!
+Sıradaki aşamaya geçelim!
+Hmm, olmadı...
+eCDP’yi gözden geçir ve tekrar dene!
+Orijinal
+@71 Modern
+Ses testi
+Sonraki
+Geri
+Ana ekran
+Ana
+Mini
+Müzik
+Efektler
+Çal
+@81 Durdur
+Ses
+Döngü açık
+Döngü kapalı
+Sipariş %d   /   5
+Pakette
+Boşalt
+Servis et
+Çift katlı
+Acılı dürüm
+@91 Sebzeli melt
+Kıvırcık patates
+Limonlu soda
+Meyveli shake
+Yerel alıştırma
+Patates kızartması
+Hash brown
+Öz test
+Modern paket servis
+tamamlandı
+@101 En iyi
+Siparişler tamam
+Otopark ve salon
+Temizlenmesi gereken yerlere dokun. Orada ne yapacağını öğreneceksin.
+Başka bir yer seç.
+Ne kadar temiz ve güzel!||Başka bir alana geçelim.
+Her yeri temizledin. Teşekkürler!
+Üst ekranı oku.
+6 yer / %d temiz
+SOC Rehberi
+@111 DIŞARI
+İÇERİ
+Giriş kapısı||Bu alanın temiz olduğundan emin ol.
+Mama sandalyesi||Oturağı ve tablayı temiz bir bezle sil.
+Islak zemin levhası||Kirli zemini paspasla ve levhayı koy.
+Tepsi dolabı||Kontrol et, gerekirse çöp torbalarını değiştir.
+Masa||Müşterilerin bıraktığı tepsileri topla ve masayı sil.
+Zemin||Gördüğün çöpü topla ve tozu süpür.
+Çöp kutusu||Torbayı kontrol et, gerekirse değiştir.
+Ayna ve lavabo||Kiri ve su lekelerini sil. Sabunu doldur.
+@121 Tuvalet kâğıdı||Kontrol et, gerekirse yenile.
+Islak zemin levhası||Paspas yaparken levhayı koy.
+Klozet||Temizleyici püskürt, fırçayla ov ve durula.
+Pisuar||Temizlerken eldiven tak.
+Camlar||McDonald’s temizleyicisini (12 kat seyreltilmiş) püskürt ve sil.
+Çöp konteyneri||Çöpü konteynere taşı. Torbayı sürükleme!
+Kenarlar||Düzenli olarak paspasla.
+Otopark||Kiri süpürgeyle süpür.
+Müşterilere nezaket
+Restoranın temizliği
+@131 Cam ve kapı temizliği
+Önceki
+Sonraki
+Öneri
+- SON -
+sayfa %02d/%02d
+■Müşterinin neye ihtiyacı olduğunu bulmak için elinden geleni yap.
+■Yemek fiyatları müşteri düşünülerek belirlenir.
+■Temizlik gereçleri hakkında ayrıntılar için “C&S Rehberi”ne bak.
+■Tepsi dolabındaki çöpü kontrol et; gerekirse sıkıştır veya boşalt.
+@141 ■Zemini paspaslarken müşterilerin dikkat etmesi için ıslak zemin levhasını koy.
+■Peçeteleri ve kül tablalarını tamamla.
+■Oturma yerlerini temizle.
+■Kapı ve cam temizliği hakkında ayrıntılar için “C&S Rehberi”ne bak.
+■Müşteri peçetesini unutursa ona bir tane götür.|■Müşterilere kapıyı tut.
+■Dökülen içecekler ücretsiz yenilenir.|■Müşteri memnun değilse siparişi değiştir ve özür dile.|■Çok yiyeceği varsa taşımasına yardım et.
+■Tepsi dolabını 30 dakikada bir, yoğun saatlerde 15 dakikada bir kontrol et.|■Üstüne ve kapağına dökülenleri sil.
+■Tepsi dolabına dökülenleri temizle.|■Gerekince çöpü sıkıştır.|■Torbayı taşmadan değiştir.
+■Çöp torbası dışarıdan görünmemeli.|■Kutuları her gün değiştir, temiz ve steril bezlerle sil.
+■Paspastan önce süpür, hiçbir köşeyi atlama.|■Yoğun saatlerde bölüm bölüm temizle ve müşterilerden 1,5 m uzak dur.
+@151 ■Temiz bir kovayı McDonald’s zemin temizleyicisi ve sıcak suyla doldur.|■Zemin kurusun diye yoğun saatten 15 dakika önce paspasla.
+■3 m x 3 m’lik bölümleri sekiz çizerek paspasla.|■Zemin tamamen kuruyana kadar levhaları kaldırma.
+■Salon ve mutfak için ayrı paspas kullan. Böylece ızgaranın yağı salona taşınmaz.
+■Kül tablalarını tamamla.|■Peçeteliği doldur.
+■Salonda bırakılan gazeteleri yerine koy. Güncel olduklarından emin ol.
+■Masalardaki tepsileri ve çöpleri topla.|■Tepsileri tezgâha götür ve pembe bezle sil. Günde bir kez lavaboda yıka, durula ve dezenfekte et.
+■Masaları ve mama sandalyesi tablalarını temiz pembe bezle sil.|■Resim, bölme ve döşemelerin tozunu ve yağını al.
+■Koltukları ve sandalyeleri temiz yeşil bezle sil.|■Her zaman temiz bez kullan. Gerekirse yenisini al.
+■Sigara içme alanı varsa çevresindeki külleri temizle. İçinde su olduğundan da emin ol.
+İngiliz muffini
+@161 Sosis köftesi
+Kanada pastırması
+10:1 köfte
+4:1 köfte
+Teriyaki köfte
+Egg McMuffin
+Cheeseburger
+Big Mac
+Quarter Pounder
+Double Quarter Pounder
+@171 Teriyaki McBurger
+Filet-O-Fish
+Balık porsiyonu
+Ön tezgâh
+Arabaya servis
+Muffin kızartıcı
+Bir muffini kızartıcıya sürükle
+Muffini plakaya koy
+Kolu aşağı çek
+Kolu bir kez daha aşağı çek
+@181 Plakayı üstteki yuvaya it
+Plakayı alttaki yuvaya it
+Plakayı bir yuva yukarı it
+Plakayı en üste kaldır
+Soldaki düğmeye dokun
+Sağdaki muffinden başlayarak yağ püskürt
+Muffinleri yukarı, tepsiye kaydır
+Diğer yarımları da yukarı kaydır
+Çift plakalı ızgara
+Izgara dondurucusu
+@191 Plakayı kaldırmak için yeşil düğmeye dokun
+Köfteleri almak için dondurucuya dokun
+Köfteleri sola, ızgaraya kaydır
+Köfteleri ızgaraya sürükle
+Plakayı indirmek için yeşil düğmeye dokun
+Yığından bir tepsi al
+Tepsiyi ızgaranın sol önüne koy
+Spatulayı köftelerin altına getir ve yukarı it
+Spatulayı sonraki köftenin altına it
+Yığını kaldırmak için bir kez daha it
+@201 Yığını aşağıdaki tepsiye taşı
+Spatulayı havluya yukarı aşağı sil
+Baharatlığı al
+Ok yönünde her köftenin üzerinde bir kez salla
+Dikey dondurucu
+Fritöz 2|(McNuggets)
+Sepeti sola kaydır.
+Alttaki raftan bir tepsi al
+Tepsiyi yumurta pişiricinin önüne koy
+Pastırmayı açmak için pakete dokun
+@211 Pişiriciye sağdan sola bir dilim koy
+Çevirmek için spatulayı dilimin sağına getir
+Dilimleri spatulayla sağdan sola topla
+Pastırmayı tepsiye taşı
+Kutudan bir balık porsiyonu al
+Balığı sepete koy
+Sepeti sola, fritöze kaydır
+Sepeti yağa indir
+Haznenin altındaki düğmeye dokun
+Yanıp sönen düğmeye dokun
+@221 Kaldırmak için sepete bas ve basılı tut
+Sepeti sağa, dondurucuya kaydır
+Sepeti sola as
+Maşayla bir balık porsiyonu al
+Balığı tepsiye koy
+Boş sepeti sola, fritöze kaydır
+Sepeti haznenin üstüne as
+Ekmek arabası
+Hızlı kızartıcı|(hızlı buharlayıcı)
+Hazırlık tezgâhı
+@231 Sol ok tuşuna bas.
+Sol kenara dokun veya Sol tuşuna bas
+Ekmek arabasından ekmekleri al
+Ekmekleri sağa, kızartıcıya taşı
+Ekmekleri kızartıcıya koy
+Alttan bir ambalaj kâğıdı al
+Üst raftan bir kutu al
+Kızarmış ekmekleri hazırlık tezgâhına götür
+Ekmekleri ambalaj kâğıdına koy
+Ekmekleri kutuya koy
+@241 Ekmekleri buharlayıcıya koy
+Buharlayıcıyı kapatmak için kola dokun
+Kırmızı düğmeye dokun
+Buharlayıcıyı açmak için kola dokun
+Buharlanan ekmekleri tezgâha götür
+Ekmeğe hardal sür
+Ekmeğe ketçap sür
+Ekmeğe sos sık
+Ekmeğe soğan serp
+Ekmeğe turşu koy
+@251 Ekmeğe bir dilim peynir koy
+Ekmeğe marul koy
+Kâğıdı sağa kaydır
+Kutuyu sağa kaydır
+Sandviçi sağa, UHC’ye kaydır
+Sandviçi sağa, HLZ’ye kaydır
+Sandviçi sağa kaydır
+Kapatmak için tepsiye dokun
+Eti maşayla al
+Balığı maşayla al
+@261 Köfteyi ekmeğe koy
+Balığı ekmeğe koy
+Köfteyi teriyaki sosuna batır
+Köfteyi diğer maşayla çıkar
+Sosun süzülmesi için köfteyi sola çek
+Orta katı alt ekmeğin üzerine koy
+Diğer ekmeği sandviçin üzerine çevir
+Sarmak için sandviçe dokun
+Kapatmak için kutuya dokun
+Soğanı maşayla al
+@271 Soğanı ekmeğe koy
+Peynir dilimlerini ekmeklere koy
+Peynir dilimini köftenin üzerine al
+Diğer köfteyi üstüne koy
+Ambalaj kâğıdına bir muffin koy
+Muffine bir dilim peynir koy
+Spatulayla bir yumurta al
+Yumurtayı peynirin üzerine koy
+Kanada pastırmasını maşayla al
+Kanada pastırmasını yumurtanın üzerine koy
+@281 Üst yarıyı sandviçin üzerine çevir
+Sen
+Müşteri
+Merhaba, hoş geldiniz! Burada mı yiyeceksiniz?
+Merhaba, hoş geldiniz!
+Evet.
+Siparişinizi alabilir miyim?
+Bir Big Mac, orta boy patates ve orta boy Coca-Cola.
+Hepsi bu kadar mı?
+Toplam XX yen.
+@291 XX yen, tam. Teşekkürler.
+Lütfen biraz bekleyin.
+Beklettiğimiz için özür dileriz. Siparişiniz hazır.
+Çok teşekkürler. Afiyet olsun!
+Lütfen öndeki pencereye ilerleyin.
+Çok teşekkürler. Yine bekleriz!
+Siparişi hazırla.
+Önce soslar
+Sonraki adımı seç
+Hedef süre: %02d:%02d
+@301 Tepsiyi boş %s rafına sür
+%s zamanlayıcısına dokun
+Açmak için %s tepsisine dokun
+eCrew Gelişim Programı
+Geçmişim
+eCDP|Alıştırması
+MGR|Modu
+McDonald’s|Mücadelesi
+Öz|Çalışma
+eCDP içeriğini çalış.
+@311 McDonald’s görevlerini kalemle çalış.
+Puanın
+Başlamadan önce yöntemi gözden geçirelim.
+BAŞLA! yazısına dokun. İpucu için basılı tut.
+Devam etmek için kutuya dokun.
+İŞARETLE
+Müşteri beklentileri
+Taze ve sıcacık
+Tam kararında tuzlu
+Dolu paketlerde
+@321 Çıtır
+Altın sarısı
+Yağ sıcaklığı
+Pişirme süresi
+(dolu hazne)
+Boy ve ağırlık
+S:75g
+L:181g
+Ellerini yıka!
+BAŞLA!
+@331 BİTTİ!
+Aferin!
+Tekrar dene...
+puan
+İyi pişmiş
+Şeklini korur
+Sıcak ve nemli
+Standart
+Uzatılmış
+Yumurtalar oda sıcaklığında mı?
+@341 Fiyatlar müşterilerimiz düşünülerek belirlenir.
+Müşterinin neye ihtiyacı olduğunu öğren.
+Başlamak için BAŞLA!’ya dokun.
+Hafif pürüzlü
+Kıtır
+İyi kızarmış
+Raf ömrüne uyuluyor mu?
+Sıcacık
+Sulu
+İyi pişmiş
+@351 Üst plaka sıcaklığı
+Izgara sıcaklığı
+(yaklaşık)
+Müdürüne sor
+Pişirici sıcaklığı
+Dışı çıtır, içi yumuşak
+Sıcak
+Taze
+Güzel görünür
+Güvenli
+@361 Hazırlama süresi
+Bekletme sürelerine uyuluyor mu?
+Hızlı
+Doğru sipariş
+Güler yüzlü
+Sipariş alma
+Müşteriyi sözünü kesmeden sonuna kadar dinle.
+Gülümse ve göz teması kur.
+Sipariş net değilse tekrarla.
+Selamlama
+@371 Sipariş al
+Ödeme
+Hazırlama
+İçecek
+Sandviç
+Teslim
+Öneri
+Temizlik
+El yıkama
+Pişmemiş patatesler nereye konur?
+@381 Satışlar yoğunken 1 torba patates kaça bölünür?
+Patates kızartırken fritözün sıcaklığı kaç derecedir?
+Dolu haznede patatesler ne kadar sürede pişer?
+Aynı hazneye tekrar patates koyarken sepetler arasında ne kadar beklenir?
+[ ] için en uygun olanı seç. Bir patates düşerse almak için [ ] kullan.
+[ ] için en uygun olanı seç. Tuz serperken [ ] çizerek salla.
+Müşteriler patateslerinin nasıl olmasını BEKLEMEZ?
+[ ] için en uygun olanı seç. Yağ süzerken önlük, eldiven ve [ ] tak.
+Hangisi yağın altı düşmanından biri DEĞİLDİR?
+Buzdolabı
+@391 Depo
+Et dondurucusu
+%s parçaya
+%s sn’den fazla
+Beklemek gerekmez
+Büyük maşa
+Patates küreği
+Ellerin
+Patates torbası
+Üçlü kemer
+@401 McDonald’s M’si
+Tek kemer
+Daire
+Yerken soğuk
+Yüz siperi
+Kronometre
+Siperlik
+Kazak
+Besinler
+Karbon birikimi
+@411 Isı
+Tuz

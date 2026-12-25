@@ -1,0 +1,412 @@
+@1 Freezer de batatas
+Fritadeira 1|(batatas)
+Mesa de embalagem
+Avançar
+min
+s
+Aperte a seta para a direita.
+Arraste o saco até os cestos
+Despeje duas vezes em cada cesto
+Leve uma alça até o gancho rosa
+@11 Deslize o cesto para a direita
+Abaixe no lado direito da cuba
+Toque no timer da direita
+Toque em Avançar
+Tire o cesto do óleo
+Sacuda para cima e para baixo, depois abaixe
+Avance até o alarme
+Toque no timer que está piscando
+Segure 5 segundos acima do óleo
+Inicie o timer de conservação
+@21 Vire o cesto na bandeja da esquerda
+Deslize o cesto vazio para a esquerda
+Pendure o cesto na barra
+Toque na borda direita ou aperte Direita
+Passe o saleiro sobre as batatas
+Mova a pá para cima e para baixo nas batatas
+Leve uma embalagem às batatas e agite para os lados
+Coloque a embalagem cheia no suporte
+Arraste os hash browns para o cesto
+Mantenha o cesto erguido por 5 a 10 s.
+@31 Ponha um envelope ao lado dos hash browns
+Pegue um com a pinça e leve até o envelope
+Puxe a pinça para baixo
+Ponha o hash brown no fundo do suporte
+Sacudir  %d / 3
+Salgar   %d / 3
+Mexer   %d / 4
+Encher  %d / 10
+Escorrer   %.1f / 5 s
+Embalagem %d / 3
+@41 Escolha Exercício eCDP
+Escolha Autoestudo ou Autoavaliação
+Escolha uma área de treinamento
+Ovos
+Cozedor de ovos|(mesa de ovos)
+UHC (mesa UHC)
+Toque no botão para abrir a tampa
+Borrife óleo nos aros
+Quebre um ovo dentro de um aro
+Toque no frasco para limpar as mãos
+@51 Coloque a espátula no aro
+Passe a espátula para o próximo aro
+Deslize para a esquerda para girar a espátula
+Toque no botão para fechar a tampa
+Despeje água na tampa
+Toque no botão para iniciar o timer
+Pegue uma bandeja
+Toque no botão para parar o timer
+Toque na alça para levantar os aros
+Deslize a pá por baixo de um ovo
+@61 Ponha o ovo na bandeja
+Deslize a bandeja para dentro do armário
+Não foi possível salvar o histórico
+Tentar de novo
+Concluir
+Vamos lá!
+Vamos encarar a próxima etapa!
+Hmm, que pena...
+Revise o eCDP e tente de novo!
+Original
+@71 Moderno
+Teste de som
+Próximo
+Voltar
+Início
+Principal
+Pequeno
+Música
+Efeitos
+Tocar
+@81 Parar
+Volume
+Repetir: sim
+Repetir: não
+Pedido %d   /   5
+No saco
+Limpar
+Servir
+Duplo em camadas
+Wrap picante
+@91 Melt vegetariano
+Batatas crespas
+Refri de limão
+Shake de frutas
+Prática local
+Batatas fritas
+Hash browns
+Autoavaliação
+Moderno para viagem
+concluídos
+@101 Recorde
+Pedidos concluídos
+Estacionamento e salão
+Toque nos lugares que devem ser limpos. Você vai aprender o que fazer ali.
+Escolha outro lugar.
+Que limpo e bonito!||Vamos para outra área.
+Você limpou tudo. Obrigado!
+Leia a tela de cima.
+6 lugares / %d limpos
+Guia SOC
+@111 FORA
+DENTRO
+Porta de entrada||Confira se esta área está limpa.
+Cadeirinha||Limpe o assento e a mesinha com um pano limpo.
+Placa de piso molhado||Passe o esfregão no piso sujo e coloque a placa.
+Lixeira de bandejas||Confira e troque os sacos de lixo se precisar.
+Mesa||Recolha as bandejas deixadas pelos clientes e limpe a mesa.
+O piso||Recolha o lixo que encontrar e varra o pó.
+Lixeira||Confira o saco e troque se precisar.
+Espelho e pia||Limpe a sujeira e os respingos. Reponha o sabonete.
+@121 Papel higiênico||Confira e reponha se precisar.
+Placa de piso molhado||Coloque a placa quando passar o esfregão.
+Vaso sanitário||Borrife o limpador, esfregue com a escova e enxágue.
+Mictório||Use luvas para limpar.
+Janelas||Borrife o limpador McDonald’s (diluído 12 vezes) e limpe.
+Caçamba||Leve o lixo até a caçamba. Não arraste o saco!
+Beiradas||Passe o esfregão com regularidade.
+Estacionamento||Varra a sujeira com uma vassoura.
+Cortesia com os clientes
+Limpeza do restaurante
+@131 Limpeza de janelas e portas
+Anterior
+Próxima
+Dica
+- FIM -
+pág. %02d/%02d
+■Faça o possível para descobrir do que o cliente precisa.
+■Os preços da comida são definidos pensando no cliente.
+■Para detalhes sobre os utensílios de limpeza, consulte o “Guia C&S”.
+■Confira a lixeira de bandejas e compacte ou esvazie se precisar.
+@141 ■Ao passar o esfregão, coloque a placa de piso molhado para os clientes tomarem cuidado.
+■Reponha os guardanapos e os cinzeiros.
+■Limpe os assentos.
+■Para detalhes sobre a limpeza de portas e janelas, consulte o “Guia C&S”.
+■Se um cliente esquecer o guardanapo, leve um até ele.|■Segure a porta para os clientes.
+■Bebidas derramadas são repostas de graça.|■Se o cliente ficar insatisfeito, troque o pedido e peça desculpas.|■Se ele tiver muita comida, ajude a carregar.
+■Confira a lixeira de bandejas a cada 30 min, e a cada 15 min no horário de pico.|■Limpe comida ou bebida derramada em cima e na porta dela.
+■Limpe o que derramar na lixeira de bandejas.|■Compacte o lixo quando precisar.|■Troque o saco antes que transborde.
+■O saco não deve aparecer do lado de fora da lixeira.|■Troque as lixeiras todo dia e limpe com panos limpos e esterilizados.
+■Varra antes de passar o esfregão, sem esquecer nenhum canto.|■No pico, limpe por partes, a 1,5 m dos clientes.
+@151 ■Encha um balde limpo com o limpador de pisos McDonald’s e água quente.|■Passe o esfregão 15 min antes do pico para o piso secar.
+■Limpe por partes de 3 m x 3 m, fazendo um oito.|■Deixe as placas em volta até o piso secar por completo.
+■Use esfregões diferentes no salão e na cozinha. Assim a gordura da chapa não vai para o salão.
+■Reponha os cinzeiros.|■Reabasteça o porta-guardanapos.
+■Devolva ao lugar os jornais deixados no salão. Confira se são do dia.
+■Retire as bandejas e o lixo das mesas.|■Leve as bandejas ao balcão e limpe com o pano rosa. Lave, enxágue e higienize na pia uma vez por dia.
+■Use um pano rosa limpo nas mesas e nas bandejas das cadeirinhas.|■Tire o pó e a gordura de fotos, divisórias e estofados.
+■Use um pano verde limpo nos assentos e nas cadeiras.|■Use sempre um pano limpo. Pegue outro se precisar.
+■Se houver área de fumantes, limpe as cinzas em volta. Confira também se há água dentro.
+Muffins ingleses
+@161 Carne de linguiça
+Bacon canadense
+Carne 10:1
+Carne 4:1
+Carne teriyaki
+Egg McMuffin
+Cheeseburger
+Big Mac
+Quarteirão
+Quarteirão duplo
+@171 McBurger teriyaki
+Filet-O-Fish
+Porções de peixe
+Balcão
+Drive-Thru
+Tostador de muffins
+Arraste um muffin até o tostador
+Ponha o muffin na placa
+Puxe a alavanca para baixo
+Puxe a alavanca para baixo de novo
+@181 Empurre a placa para a abertura de cima
+Empurre a placa para a abertura de baixo
+Suba a placa uma abertura
+Levante a placa até o topo
+Toque no botão da esquerda
+Borrife óleo a partir do muffin da direita
+Deslize os muffins para cima, na bandeja
+Deslize as outras metades também
+Chapa dupla
+Freezer da chapa
+@191 Toque no botão verde para levantar a placa
+Toque no freezer para pegar as carnes
+Deslize as carnes para a esquerda, até a chapa
+Arraste as carnes para a chapa
+Toque no botão verde para abaixar a placa
+Pegue uma bandeja da pilha
+Ponha a bandeja na frente da chapa, à esquerda
+Ponha a pá abaixo das carnes e empurre para cima
+Empurre a pá por baixo da próxima carne
+Empurre mais uma vez para erguer a pilha
+@201 Leve a pilha até a bandeja
+Limpe a pá no pano, para cima e para baixo
+Pegue o saleiro de tempero
+Sacuda uma vez sobre cada carne, seguindo a seta
+Freezer vertical
+Fritadeira 2|(McNuggets)
+Deslize o cesto para a esquerda.
+Pegue uma bandeja da prateleira de baixo
+Ponha a bandeja na frente do cozedor
+Toque no pacote para abrir o bacon
+@211 Ponha uma fatia no cozedor, da direita para a esquerda
+Leve a pá à direita da fatia para virá-la
+Recolha as fatias com a pá, da direita para a esquerda
+Leve o bacon até a bandeja
+Pegue uma porção de peixe da caixa
+Ponha o peixe no cesto
+Deslize o cesto para a esquerda, até a fritadeira
+Abaixe o cesto no óleo
+Toque no botão embaixo da cuba
+Toque no botão que está piscando
+@221 Aperte o cesto para erguê-lo e continue segurando
+Deslize o cesto para a direita, até o freezer
+Pendure o cesto à esquerda
+Pegue uma porção de peixe com a pinça
+Ponha o peixe na bandeja
+Deslize o cesto vazio até a fritadeira
+Pendure o cesto acima da cuba
+Carrinho de pães
+Tostador rápido|(vaporizador rápido)
+Mesa de preparo
+@231 Aperte a seta para a esquerda.
+Toque na borda esquerda ou aperte Esquerda
+Pegue os pães do carrinho
+Leve os pães para a direita, até o tostador
+Ponha os pães no tostador
+Pegue uma folha de embrulho embaixo
+Pegue uma caixa da prateleira de cima
+Leve os pães tostados à mesa de preparo
+Ponha os pães na folha de embrulho
+Ponha os pães na caixa
+@241 Ponha os pães no vaporizador
+Toque na alça para fechar o vaporizador
+Toque no botão vermelho
+Toque na alça para abrir o vaporizador
+Leve os pães no vapor à mesa de preparo
+Ponha mostarda no pão
+Ponha ketchup no pão
+Aplique o molho no pão
+Espalhe a cebola no pão
+Ponha os picles no pão
+@251 Ponha uma fatia de queijo no pão
+Ponha alface no pão
+Deslize a folha para a direita
+Deslize a caixa para a direita
+Deslize o sanduíche para a direita, até o UHC
+Deslize o sanduíche para a direita, até a HLZ
+Deslize o sanduíche para a direita
+Toque na bandeja para fechá-la
+Pegue a carne com a pinça
+Pegue o peixe com a pinça
+@261 Ponha a carne no pão
+Ponha o peixe no pão
+Mergulhe a carne no molho teriyaki
+Tire a carne com a outra pinça
+Puxe a carne para a esquerda para escorrer
+Ponha a camada do meio sobre o pão de baixo
+Vire o outro pão sobre o sanduíche
+Toque no sanduíche para embrulhar
+Toque na caixa para fechá-la
+Pegue a cebola com a pinça
+@271 Ponha a cebola no pão
+Ponha as fatias de queijo nos pães
+Passe a fatia de queijo para a carne
+Ponha a outra carne em cima
+Ponha um muffin na folha de embrulho
+Ponha uma fatia de queijo no muffin
+Pegue um ovo com a pá
+Ponha o ovo sobre o queijo
+Pegue o bacon canadense com a pinça
+Ponha o bacon canadense sobre o ovo
+@281 Vire a metade de cima sobre o sanduíche
+Você
+Cliente
+Olá, bem-vindo! Vai comer aqui?
+Olá, bem-vindo!
+Sim.
+Posso anotar o seu pedido?
+Quero um Big Mac, batata média e uma Coca-Cola média.
+Seria só isso por hoje?
+O total é de XX ienes.
+@291 XX ienes, certinho.
+Um momento, por favor.
+Obrigado por esperar. Seu pedido está pronto.
+Muito obrigado. Bom apetite!
+Siga até a janela, por favor.
+Muito obrigado. Volte sempre!
+Prepare o pedido.
+Primeiro os condimentos
+Escolha o próximo passo
+Tempo-alvo: %02d:%02d
+@301 Deslize a bandeja para o espaço vazio %s
+Toque no timer %s
+Toque na bandeja %s para abri-la
+Programa de desenvolvimento eCrew
+Meu|histórico
+Exercício|eCDP
+Modo|MGR
+Desafio|McDonald’s
+Autoestudo
+Pratique com o eCDP.
+@311 Pratique as tarefas do McDonald’s com a caneta.
+Sua pontuação
+Antes de começar, vamos rever o procedimento.
+Toque em COMEÇAR! Segure para ver dicas.
+Toque na caixa para continuar.
+MARCAR
+O que o cliente espera
+Fresquinhas e bem quentes
+Com sal na medida
+Em sacos cheios
+@321 Crocantes
+Bem douradas
+Temperatura do óleo
+Tempo de preparo
+(cuba cheia)
+Tamanho e peso
+P:75g
+G:181g
+Lave as mãos!
+COMEÇAR!
+@331 CONCLUÍDO!
+Muito bem!
+De novo...
+pts
+Bem cozidos
+Mantêm a forma
+Quentes e úmidos
+Padrão
+Prolongado
+Os ovos estão em temperatura ambiente?
+@341 Os preços são definidos pensando nos clientes.
+Descubra do que o cliente precisa.
+Toque em COMEÇAR! para iniciar.
+Um pouco irregulares
+Crocantes
+Bem tostados
+A validade está sendo respeitada?
+Bem quente
+Suculenta
+No ponto certo
+@351 Temperatura da placa
+Temperatura da chapa
+(aprox.)
+Pergunte ao seu gerente
+Temperatura do cozedor
+Crocante por fora, macio por dentro
+Quente
+Fresco
+Boa aparência
+Seguro
+@361 Tempo de preparo
+Os tempos de conservação estão em dia?
+Rapidez
+Pedido correto
+Simpatia
+Anotar pedidos
+Ouça o cliente até o fim sem interromper.
+Sorria e mantenha contato visual.
+Se o pedido não estiver claro, repita-o.
+Saudação
+@371 Pedido
+Pagamento
+Montagem
+Bebida
+Sanduíche
+Entrega
+Sugestão
+Limpeza
+Lavar as mãos
+Onde ficam as batatas fritas ainda cruas?
+@381 Em horários de muitas vendas, em quantas partes se divide 1 saco de batatas?
+Qual é a temperatura da fritadeira ao fritar batatas?
+Quanto tempo leva para fritar as batatas com a cuba cheia?
+Ao pôr mais batatas na mesma cuba, quanto se deve esperar entre os cestos?
+Escolha o que melhor completa [ ]. Se uma batata cair, use [ ] para pegá-la.
+Escolha o que melhor completa [ ]. Ao pôr sal, sacuda formando [ ].
+Como os clientes NÃO esperam suas batatas fritas?
+Escolha o que melhor completa [ ]. Ao filtrar o óleo, use avental, luvas e [ ].
+Qual NÃO é um dos seis inimigos do óleo?
+Geladeira
+@391 Depósito
+Freezer de carne
+Em %s partes
+Mais de %s s
+Não precisa esperar
+Pinça grande
+Pá de batatas
+As mãos
+Saco de batatas
+Um arco triplo
+@401 O M do McDonald’s
+Um arco simples
+Um círculo
+Frias na hora de comer
+Protetor facial
+Cronômetro
+Viseira
+Suéter
+Nutrientes
+Resíduos de carbono
+@411 Calor
+Sal

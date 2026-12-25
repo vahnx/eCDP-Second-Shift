@@ -1,10 +1,10 @@
-# Stack Shift · Native practice 14
+# eCDP Remastered · Native practice 16
 
 This personal build uses Godot 4.4.1 and game material from the supplied eCDP with KabanFriends English v1.1.2. Keep the build and source private. No distribution rights to the supplied assets are implied. The historic simulation is for entertainment only.
 
 ## Play
 
-Windows users can open StackShift.exe directly. This is an unsigned x64 application. Android users can sideload StackShift.apk, signed with a local test key. No game image, account, save, network or emulator is needed. For the optional web export, run python -m http.server 8080 --bind 127.0.0.1 --directory web from this directory and open http://127.0.0.1:8080/index.html in a WebGL 2 browser. Opening index.html directly does not load the Godot pack.
+Windows users can open eCDP-Remastered.exe directly. This is an unsigned x64 application. Android users can sideload eCDP-Remastered.apk, signed with a local test key. No game image, account, save, network or emulator is needed. For the optional web export, run python -m http.server 8080 --bind 127.0.0.1 --directory web from this directory and open http://127.0.0.1:8080/index.html in a WebGL 2 browser. Opening index.html directly does not load the Godot pack.
 
 * Tap Original. Select eCDP Exercise, Self Study, then French Fries, Hashbrowns, Lot & Lobby, Eggs, English Muffins, Sausage Patty, Canadian Bacon, 10:1 Patty, 4:1 Patty, Teriyaki Patty, Fish Portions, Cheeseburger, Big Mac, Teriyaki McBurger, Filet-O-Fish, Quarter Pounder, Double Quarter Pounder, Egg McMuffin, Front Counter or Drive-Thru, tapping each twice. Scroll the list with the two arrows or by dragging the round knob. My History opens a local record of practice completions and best scores. Self Check opens a ten-question French Fries quiz. Other tiles are reference artwork.
 * **French Fries.** Check all five cards in their lower right corner and tap START. Drag the bag onto each basket twice. Grab the bag again after every pour. Hang the baskets by their handles on the flashing hooks. Swipe right from the rack.
@@ -31,6 +31,7 @@ Windows users can open StackShift.exe directly. This is an unsigned x64 applicat
 * Hold for hints, or wait five seconds. Putting things in the wrong place is free, but like the original, waiting until a hint appears costs 1 to 10 points depending on the step. Letting go of a filled carton before the rack costs 2, and of a half filled one 5. Letting go while a basket drains costs 4, of the salt on the way to the fries 6, and of the scoop in the fries 5. In Eggs, letting go of anything halfway shows its hint at once and costs the same. In English Muffins that goes for a muffin, the oil, the tray, and the plate between its last three moves. At the grill it goes for everything you drag. In Canadian Bacon it goes for the slices and the last tray, in Fish Portions for the draining basket, hanging the full basket and the last tray; in both, touching beside what you should touch does it too. Touching beside the turner between two pushes does it too, and a hint while rubbing the towel costs 5. In the six burgers and Egg McMuffin letting go is free and things stay where you leave them, but pressing beside what you should touch shows the hint and costs 1 to 6.
 * Escape or Android Back goes back. Local practice history uses Godot user storage. It is independent of your original save. No scores are uploaded.
 * Modern offers a separate five-ticket packing exercise. Select all three items in any order and tap Serve. Duplicates count. Clear resets the current bag.
+* The original music plays on the menus and in the activities that have it. Its volume follows the bar in Sound Test.
 * Sound Test has both supplied archives. Tap the archive or category to switch. Arrows select and play entries. Tap the volume bar to adjust it.
 
 ## Scope and rebuild
@@ -41,11 +42,11 @@ The menus and station use screen captures from the supplied playable reference, 
 
 ## Localization
 
-Tap the language at the bottom of Home to cycle English, Français and 日本語. The game starts in the device language when it is one of these. Menus, all activities, results, the quiz, Modern and Sound Test all follow the choice. The names Stack Shift, eCDP and SOC stay the same. French and Japanese wording is unofficial.
+Tap the language at the bottom of Home to open the language list, then tap one of the 18: English, 中文 (Simplified and Traditional), हिन्दी, Español, العربية, Français, বাংলা, Português, Русский, اردو, Indonesia, Deutsch, 日本語, 한국어, Italiano, Türkçe and Polski. The choice is remembered. Until one is chosen, the game uses the device language when it is one of these, otherwise English. Menus, all activities, results, the quiz, Modern and Sound Test all follow the choice. The names eCDP Remastered, eCDP and SOC stay the same. Every wording other than English is unofficial and has not been checked by native readers.
 
-Pictures with their own words exist once per language in source/en, source/fr and source/ja, with the same names and sizes. Kitchen pictures carry no words and exist only in source/en; the game writes their labels. Anything missing falls back to English. Live text is in strings.dat (English text to translation) and quiz.dat (question, key, three distractors), both UTF-8 JSON. An optional font.ttf in a language folder replaces the default font. To add a language, add its folder and one entry to the languages list in main.gd. Re-export after changes.
+English, French and Japanese have their own pictures in source/en, source/fr and source/ja, with the same names and sizes. The other 15 share one set of pictures without words in source/blank, and the game writes the words on them; blank/art.dat says where each goes. Kitchen pictures carry no words and exist only in source/en. Live text is in each language's strings.dat (English text to translation) and quiz.dat (question, key, three distractors), both UTF-8 JSON. Anything missing falls back to English. To add a language, add a folder with those two files and an entry in languages in main.gd, plus one in scripts if it needs its own font. Re-export after changes.
 
-pixel.ttf is DotGothic16, SIL Open Font License. See DotGothic16-OFL.txt.
+pixel.ttf is DotGothic16, SIL Open Font License. See DotGothic16-OFL.txt. The fonts in source/fonts are under the SIL Open Font License or the Apache License 2.0. See Fonts-LICENSE.txt.
 
 Godot is MIT licensed. See Godot-LICENSE.txt and https://godotengine.org/license/ for engine attribution.
 

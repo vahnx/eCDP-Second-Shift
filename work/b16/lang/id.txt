@@ -1,0 +1,412 @@
+@1 Freezer Kentang
+Penggorengan 1|(kentang)
+Meja Pengemasan
+Percepat
+mnt
+dtk
+Tekan panah kanan.
+Seret kantong ke atas keranjang
+Tuang dua kali ke tiap keranjang
+Seret gagang ke kait merah muda
+@11 Geser keranjang ke kanan
+Turunkan ke sisi kanan bak
+Ketuk timer paling kanan
+Ketuk Percepat
+Angkat keranjang dari minyak
+Goyang naik turun, lalu turunkan
+Percepat sampai alarm berbunyi
+Ketuk timer yang berkedip
+Tahan di atas minyak selama 5 detik
+Mulai timer penyimpanan
+@21 Tuang keranjang ke baki kiri
+Geser keranjang kosong ke kiri
+Gantung keranjang di palang
+Ketuk tepi kanan atau tekan Kanan
+Geser wadah garam di atas kentang
+Gerakkan sekop naik turun di kentang
+Bawa kotak ke kentang dan goyang ke samping
+Taruh kotak penuh di rak
+Seret hash brown ke keranjang
+Tahan keranjang terangkat 5-10 dtk.
+@31 Letakkan bungkus di samping hash brown
+Ambil satu dengan penjepit dan bawa ke bungkus
+Tarik penjepit ke bawah
+Taruh hash brown di bagian belakang rak
+Goyang  %d / 3
+Garami   %d / 3
+Aduk   %d / 4
+Isi  %d / 10
+Tiriskan   %.1f / 5 dtk
+Kotak %d / 3
+@41 Pilih Latihan eCDP
+Pilih Belajar Mandiri atau Tes Mandiri
+Pilih area pelatihan
+Telur
+Pemasak Telur|(Meja Telur)
+UHC (Meja UHC)
+Ketuk kenop untuk membuka tutup
+Semprotkan minyak ke dalam cincin
+Pecahkan telur ke dalam cincin
+Ketuk botol untuk membersihkan tangan
+@51 Taruh pengikis di dalam cincin
+Pindahkan pengikis ke cincin berikutnya
+Geser ke kiri untuk memutar pengikis
+Ketuk kenop untuk menutup tutup
+Tuang air ke dalam tutup
+Ketuk tombol untuk memulai timer
+Keluarkan satu baki
+Ketuk tombol untuk menghentikan timer
+Ketuk gagang untuk mengangkat cincin
+Selipkan spatula di bawah telur
+@61 Taruh telur di baki
+Geser baki ke dalam lemari
+Riwayat tidak dapat disimpan
+Coba Lagi
+Selesai
+Ayo mulai!
+Ayo ke tahap berikutnya!
+Hmm, sayang sekali...
+Pelajari lagi eCDP dan coba lagi!
+Asli
+@71 Modern
+Tes Suara
+Lanjut
+Kembali
+Beranda
+Utama
+Mini
+Musik
+Efek
+Putar
+@81 Berhenti
+Volume
+Ulang: ya
+Ulang: tidak
+Pesanan %d   /   5
+Di dalam kantong
+Kosongkan
+Sajikan
+Tumpuk Ganda
+Wrap Pedas
+@91 Melt Sayur
+Kentang Keriting
+Soda Lemon
+Shake Beri
+Latihan lokal
+Kentang Goreng
+Hash Brown
+Tes Mandiri
+Modern bawa pulang
+selesai
+@101 Terbaik
+Pesanan selesai
+Parkir & Ruang Makan
+Ketuk tempat yang harus dibersihkan. Kamu akan belajar apa yang harus dilakukan.
+Pilih tempat lain.
+Bersih dan indah sekali!||Ayo ke area lain.
+Semua sudah bersih. Terima kasih!
+Baca layar atas.
+6 tempat / %d bersih
+Panduan SOC
+@111 LUAR
+DALAM
+Pintu Masuk||Pastikan area ini bersih.
+Kursi Bayi||Lap dudukan dan meja dengan lap bersih.
+Tanda Lantai Basah||Pel lantai yang kotor dan pasang tandanya.
+Lemari Baki||Periksa dan ganti kantong sampah bila perlu.
+Meja||Ambil baki yang ditinggalkan pelanggan dan lap mejanya.
+Lantai||Pungut sampah yang terlihat dan sapu debunya.
+Tempat Sampah||Periksa kantongnya dan ganti bila perlu.
+Cermin & Wastafel||Lap kotoran dan cipratan air. Isi ulang sabun.
+@121 Tisu Toilet||Periksa dan isi ulang bila perlu.
+Tanda Lantai Basah||Pasang tanda saat mengepel.
+Kloset||Semprot pembersih, sikat, lalu bilas.
+Urinal||Pakai sarung tangan saat membersihkan.
+Jendela||Semprot pembersih McDonald’s (diencerkan 12 kali) dan lap.
+Kontainer Sampah||Bawa sampah ke kontainer. Jangan seret kantongnya!
+Tepian||Pel secara teratur.
+Tempat Parkir||Sapu kotoran dengan sapu.
+Sopan kepada Pelanggan
+Membersihkan Restoran
+@131 Membersihkan Jendela & Pintu
+Sebelumnya
+Berikutnya
+Saran
+- TAMAT -
+hal. %02d/%02d
+■Berusahalah mencari tahu apa yang dibutuhkan pelanggan.
+■Harga makanan ditetapkan dengan memikirkan pelanggan.
+■Untuk rincian alat kebersihan, lihat “Panduan C&S”.
+■Periksa tempat sampah di lemari baki, padatkan atau kosongkan bila perlu.
+@141 ■Saat mengepel, pasang tanda lantai basah agar pelanggan berhati-hati.
+■Isi ulang serbet dan asbak.
+■Bersihkan tempat duduk.
+■Untuk rincian membersihkan pintu dan jendela, lihat “Panduan C&S”.
+■Jika pelanggan lupa serbet, bawakan untuknya.|■Tahan pintu untuk pelanggan.
+■Minuman yang tumpah diganti gratis.|■Jika pelanggan tidak puas, ganti pesanannya dan minta maaf.|■Jika bawaannya banyak, bantu membawanya.
+■Periksa lemari baki tiap 30 menit, dan tiap 15 menit saat jam sibuk.|■Lap tumpahan makanan atau minuman di atas dan di pintunya.
+■Bersihkan tumpahan di lemari baki.|■Padatkan sampah bila perlu.|■Ganti kantong sebelum meluap.
+■Kantong tidak boleh terlihat dari luar.|■Ganti tempat sampah setiap hari dan lap dengan kain bersih dan steril.
+■Sapu sebelum mengepel. Jangan lewatkan sudut mana pun.|■Saat jam sibuk, bersihkan bertahap, 1,5 m dari pelanggan.
+@151 ■Isi ember bersih dengan pembersih lantai McDonald’s dan air panas.|■Pel 15 menit sebelum jam sibuk agar lantai sempat kering.
+■Pel tiap bagian 3 m x 3 m dengan gerakan angka delapan.|■Biarkan tanda terpasang sampai lantai benar-benar kering.
+■Pakai pel yang berbeda untuk ruang makan dan dapur. Dengan begitu lemak panggangan tidak terbawa ke ruang makan.
+■Isi ulang asbak.|■Isi ulang tempat serbet.
+■Kembalikan koran yang tertinggal ke tempatnya. Pastikan korannya terbaru.
+■Ambil semua baki dan sampah dari meja.|■Bawa baki ke konter dan lap dengan lap merah muda. Cuci, bilas, dan sanitasi sekali sehari.
+■Lap meja dan baki kursi bayi dengan lap merah muda yang bersih.|■Bersihkan debu dan lemak dari foto, sekat, dan pelapis kursi.
+■Lap dudukan dan kursi dengan lap hijau yang bersih.|■Selalu pakai lap bersih. Ambil yang baru bila perlu.
+■Jika ada area merokok, bersihkan abu di sekitarnya. Pastikan juga ada air di dalamnya.
+Muffin Inggris
+@161 Patty Sosis
+Bacon Kanada
+Patty 10:1
+Patty 4:1
+Patty Teriyaki
+Egg McMuffin
+Cheeseburger
+Big Mac
+Quarter Pounder
+Double Quarter Pounder
+@171 Teriyaki McBurger
+Filet-O-Fish
+Potongan Ikan
+Konter Depan
+Drive-Thru
+Pemanggang Muffin
+Seret muffin ke pemanggang
+Taruh muffin di pelat
+Tarik gagang ke bawah
+Tarik gagang ke bawah lagi
+@181 Dorong pelat ke celah atas
+Dorong pelat ke celah bawah
+Naikkan pelat satu celah
+Angkat pelat sampai paling atas
+Ketuk kenop di kiri
+Semprotkan minyak mulai dari muffin kanan
+Geser muffin ke atas, ke baki
+Geser juga belahan lainnya
+Panggangan Dua Sisi
+Freezer Panggangan
+@191 Ketuk tombol hijau untuk menaikkan pelat
+Ketuk freezer untuk mengambil patty
+Geser patty ke kiri, ke panggangan
+Seret patty ke atas panggangan
+Ketuk tombol hijau untuk menurunkan pelat
+Ambil baki dari tumpukan
+Taruh baki di kiri depan panggangan
+Taruh spatula di bawah patty, lalu dorong ke atas
+Dorong spatula ke bawah patty berikutnya
+Dorong sekali lagi untuk mengangkat tumpukan
+@201 Bawa tumpukan turun ke baki
+Lap spatula naik turun di handuk
+Ambil wadah bumbu
+Goyang sekali di atas tiap patty, ikuti panah
+Freezer Tegak
+Penggorengan 2|(McNuggets)
+Geser keranjang ke kiri.
+Ambil baki dari rak bawah
+Taruh baki di depan pemasak telur
+Ketuk kemasan untuk membuka bacon
+@211 Taruh irisan di pemasak, dari kanan ke kiri
+Bawa spatula ke kanan irisan untuk membaliknya
+Kumpulkan irisan dengan spatula, dari kanan ke kiri
+Bawa bacon ke baki
+Ambil potongan ikan dari kotak
+Masukkan ikan ke keranjang
+Geser keranjang ke kiri, ke penggorengan
+Turunkan keranjang ke minyak
+Ketuk sakelar di bawah bak
+Ketuk sakelar yang berkedip
+@221 Tekan keranjang untuk mengangkat, dan tahan terus
+Geser keranjang ke kanan, ke freezer
+Gantung keranjang di kiri
+Ambil potongan ikan dengan penjepit
+Taruh ikan di baki
+Geser keranjang kosong ke penggorengan
+Gantung keranjang di atas bak
+Kereta Roti
+Pemanggang Cepat|(Pengukus Cepat)
+Meja Persiapan
+@231 Tekan panah kiri.
+Ketuk tepi kiri atau tekan Kiri
+Ambil roti dari kereta roti
+Bawa roti ke kanan, ke pemanggang
+Masukkan roti ke pemanggang
+Ambil kertas pembungkus dari bawah
+Ambil kotak dari rak atas
+Bawa roti panggang ke meja persiapan
+Taruh roti di kertas pembungkus
+Taruh roti di dalam kotak
+@241 Masukkan roti ke pengukus
+Ketuk gagang untuk menutup pengukus
+Ketuk tombol merah
+Ketuk gagang untuk membuka pengukus
+Bawa roti kukus ke meja persiapan
+Beri mustar pada roti
+Beri saus tomat pada roti
+Tuang saus ke roti
+Taburkan bawang di roti
+Taruh acar di roti
+@251 Taruh irisan keju di roti
+Taruh selada di roti
+Geser kertas ke kanan
+Geser kotak ke kanan
+Geser burger ke kanan, ke UHC
+Geser burger ke kanan, ke HLZ
+Geser burger ke kanan
+Ketuk baki untuk menutupnya
+Ambil daging dengan penjepit
+Ambil ikan dengan penjepit
+@261 Taruh patty di roti
+Taruh ikan di roti
+Celupkan patty ke saus teriyaki
+Angkat patty dengan penjepit yang lain
+Tarik patty ke kiri agar saus menetes
+Taruh lapisan tengah di roti bawah
+Balikkan roti lainnya ke atas burger
+Ketuk burger untuk membungkusnya
+Ketuk kotak untuk menutupnya
+Ambil bawang dengan penjepit
+@271 Taruh bawang di roti
+Taruh irisan keju di roti-roti
+Pindahkan irisan keju ke patty
+Taruh patty lainnya di atas
+Taruh muffin di kertas pembungkus
+Taruh irisan keju di muffin
+Ambil telur dengan spatula
+Taruh telur di atas keju
+Ambil bacon Kanada dengan penjepit
+Taruh bacon Kanada di atas telur
+@281 Balikkan belahan atas ke atas burger
+Kamu
+Pelanggan
+Halo, selamat datang! Makan di sini?
+Halo, selamat datang!
+Ya.
+Boleh saya catat pesanannya?
+Big Mac, kentang sedang, dan Coca-Cola sedang.
+Apakah itu saja?
+Totalnya XX yen.
+@291 XX yen, uangnya pas.
+Mohon tunggu sebentar.
+Maaf menunggu. Pesanan Anda sudah siap.
+Terima kasih banyak. Selamat menikmati!
+Silakan maju ke jendela depan.
+Terima kasih banyak. Datang lagi, ya!
+Siapkan pesanannya.
+Saus dahulu
+Pilih langkah berikutnya
+Target waktu: %02d:%02d
+@301 Geser baki ke rak %s yang kosong
+Ketuk timer %s
+Ketuk baki %s untuk membukanya
+Program Pengembangan eCrew
+Riwayat|Saya
+Latihan|eCDP
+Mode|MGR
+Tantangan|McDonald’s
+Belajar|Mandiri
+Berlatih isi eCDP.
+@311 Berlatih tugas McDonald’s dengan stylus.
+Skor Kamu
+Sebelum mulai, mari tinjau prosedurnya.
+Ketuk MULAI! Tahan untuk petunjuk.
+Sentuh kotak centang untuk lanjut.
+CENTANG
+Harapan pelanggan
+Segar dan panas
+Asinnya pas
+Kantong terisi penuh
+@321 Renyah
+Cokelat keemasan
+Suhu minyak
+Waktu masak
+(bak penuh)
+Ukuran dan berat
+S:75g
+L:181g
+Cuci tanganmu!
+MULAI!
+@331 SELESAI!
+Hebat!
+Coba lagi...
+poin
+Matang sempurna
+Bentuknya terjaga
+Hangat dan lembap
+Standar
+Diperpanjang
+Apakah telur sudah bersuhu ruang?
+@341 Harga ditetapkan dengan memikirkan pelanggan.
+Cari tahu kebutuhan pelanggan.
+Ketuk MULAI! untuk memulai.
+Sedikit tidak rata
+Garing
+Terpanggang pas
+Apakah masa simpan dipatuhi?
+Panas
+Berair
+Matang sempurna
+@351 Suhu pelat atas
+Suhu panggangan
+(kira-kira)
+Tanyakan manajermu
+Suhu pemasak telur
+Renyah di luar, lembut di dalam
+Hangat
+Segar
+Tampilan bagus
+Aman
+@361 Waktu persiapan
+Apakah waktu simpan dipatuhi?
+Cepat
+Pesanan benar
+Ramah
+Menerima pesanan
+Dengarkan pelanggan sampai selesai tanpa menyela.
+Tersenyum dan jaga kontak mata.
+Jika pesanan kurang jelas, ulangi.
+Sapaan
+@371 Pesanan
+Bayar
+Penyiapan
+Minuman
+Burger
+Serahkan
+Tawarkan
+Kebersihan
+Cuci tangan
+Di mana kentang goreng mentah disimpan?
+@381 Saat penjualan tinggi, 1 kantong kentang dibagi menjadi berapa?
+Berapa suhu penggorengan saat memasak kentang?
+Berapa lama memasak kentang dalam bak penuh?
+Saat menambah kentang ke bak yang sama, berapa lama jeda antar keranjang?
+Pilih kata yang paling tepat untuk [ ]. Jika kentang jatuh, ambil dengan [ ].
+Pilih kata yang paling tepat untuk [ ]. Saat memberi garam, goyangkan membentuk [ ].
+Kentang goreng seperti apa yang TIDAK diharapkan pelanggan?
+Pilih kata yang paling tepat untuk [ ]. Saat menyaring minyak, pakai celemek, sarung tangan, dan [ ].
+Mana yang BUKAN salah satu dari enam musuh minyak?
+Kulkas
+@391 Gudang
+Freezer daging
+Menjadi %s
+Lebih dari %s dtk
+Tidak perlu menunggu
+Penjepit besar
+Sekop kentang
+Tanganmu
+Kantong kentang
+Lengkung tiga
+@401 M McDonald’s
+Lengkung tunggal
+Lingkaran
+Dingin saat dimakan
+Pelindung wajah
+Stopwatch
+Topi visor
+Sweter
+Nutrisi
+Kerak karbon
+@411 Panas
+Garam

@@ -44,3 +44,6 @@ node_modules/
 /work/b13/a*.png
 /work/b14/a*.png
 /work/b14/chk*.png
+/work/b16/*.png
+/work/b16/menus/
+/work/*/web2/

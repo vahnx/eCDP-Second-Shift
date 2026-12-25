@@ -1,0 +1,412 @@
+@1 Zamrażarka na frytki
+Frytownica 1|(frytki)
+Stół do pakowania
+Przewiń
+min
+s
+Naciśnij strzałkę w prawo.
+Przeciągnij worek do koszy
+Wsyp dwa razy do każdego kosza
+Przeciągnij uchwyt do różowego haka
+@11 Przesuń kosz w prawo
+Opuść po prawej stronie kadzi
+Dotknij minutnika po prawej
+Dotknij Przewiń
+Wyjmij kosz z oleju
+Potrząśnij w górę i w dół, potem opuść
+Przewiń do alarmu
+Dotknij migającego minutnika
+Trzymaj 5 sekund nad olejem
+Włącz minutnik przechowywania
+@21 Wysyp kosz do lewej tacy
+Przesuń pusty kosz w lewo
+Powieś kosz na drążku
+Dotknij prawej krawędzi lub naciśnij Prawo
+Przesuń solniczkę nad frytkami
+Poruszaj szufelką w górę i w dół we frytkach
+Przysuń kartonik do frytek i potrząsaj na boki
+Wstaw pełny kartonik do stojaka
+Przeciągnij hash browns do kosza
+Przytrzymaj uniesiony kosz 5-10 s.
+@31 Połóż kieszonkę obok hash browns
+Weź jeden szczypcami i przenieś do kieszonki
+Pociągnij szczypce w dół
+Odstaw hash brown na tył stojaka
+Potrząśnij  %d / 3
+Posól   %d / 3
+Mieszaj   %d / 4
+Napełnij  %d / 10
+Odsącz   %.1f / 5 s
+Kartonik %d / 3
+@41 Wybierz Ćwiczenie eCDP
+Wybierz Samokształcenie lub Autotest
+Wybierz obszar szkolenia
+Jajka
+Urządzenie do jajek|(stół do jajek)
+UHC (stół UHC)
+Dotknij gałki, aby otworzyć pokrywę
+Spryskaj pierścienie olejem
+Wbij jajko do pierścienia
+Dotknij butelki, aby oczyścić ręce
+@51 Wstaw skrobak do pierścienia
+Przestaw skrobak do następnego pierścienia
+Przesuń w lewo, aby obrócić skrobak
+Dotknij gałki, aby zamknąć pokrywę
+Wlej wodę do pokrywy
+Dotknij przycisku, aby włączyć minutnik
+Wyjmij tacę
+Dotknij przycisku, aby zatrzymać minutnik
+Dotknij uchwytu, aby unieść pierścienie
+Wsuń łopatkę pod jajko
+@61 Połóż jajko na tacy
+Wsuń tacę do szafki
+Nie udało się zapisać historii
+Jeszcze raz
+Zakończ
+Zaczynamy!
+Czas na następny etap!
+Hmm, szkoda...
+Przejrzyj eCDP i spróbuj ponownie!
+Oryginał
+@71 Nowoczesny
+Test dźwięku
+Dalej
+Wstecz
+Start
+Główny
+Mini
+Muzyka
+Efekty
+Odtwórz
+@81 Stop
+Głośność
+Pętla: tak
+Pętla: nie
+Zamówienie %d   /   5
+W torbie
+Wyczyść
+Podaj
+Podwójny stos
+Ostry wrap
+@91 Warzywny melt
+Kręcone frytki
+Napój cytrynowy
+Shake jagodowy
+Ćwiczenia lokalne
+Frytki
+Hash browns
+Autotest
+Nowoczesny na wynos
+ukończone
+@101 Rekord
+Zamówienia gotowe
+Parking i sala
+Dotknij miejsc do posprzątania. Dowiesz się, co tam zrobić.
+Wybierz inne miejsce.
+Jak czysto i ładnie!||Przejdźmy do innej strefy.
+Wszystko posprzątane. Dziękujemy!
+Przeczytaj górny ekran.
+6 miejsc / czyste: %d
+Przewodnik SOC
+@111 WYJŚCIE
+WEJŚCIE
+Drzwi wejściowe||Zadbaj, aby to miejsce było czyste.
+Krzesełko||Przetrzyj siedzisko i stolik czystą ściereczką.
+Znak ostrzegawczy||Umyj brudną podłogę i postaw znak „Mokra podłoga”.
+Szafka na tace||Sprawdź ją i w razie potrzeby wymień worki na śmieci.
+Stolik||Zabierz pozostawione tace i przetrzyj stolik.
+Podłoga||Podnieś śmieci i zamieć kurz miotłą.
+Kosz na śmieci||Sprawdź worek i w razie potrzeby wymień.
+Lustro i umywalka||Zetrzyj brud i zacieki. Uzupełnij mydło.
+@121 Papier toaletowy||Sprawdź i w razie potrzeby uzupełnij.
+Znak ostrzegawczy||Podczas mycia postaw znak „Mokra podłoga”.
+Muszla||Spryskaj środkiem, wyszoruj szczotką i spłucz.
+Pisuar||Myj go w rękawiczkach.
+Okna||Spryskaj środkiem McDonald’s (rozcieńczonym 12 razy) i umyj.
+Kontener||Zanieś śmieci do kontenera. Nie ciągnij worka!
+Krawędzie||Myj je regularnie.
+Parking||Zamieć brud miotłą.
+Uprzejmość wobec klientów
+Sprzątanie restauracji
+@131 Mycie okien i drzwi
+Poprzednia
+Następna
+Rada
+- KONIEC -
+str. %02d/%02d
+■Postaraj się odkryć, czego potrzebuje klient.
+■Ceny jedzenia ustalane są z myślą o kliencie.
+■Szczegóły o narzędziach do sprzątania znajdziesz w „Przewodniku C&S”.
+■Sprawdź kosz w szafce na tace i w razie potrzeby ugnieć lub opróżnij.
+@141 ■Gdy myjesz podłogę, postaw znak „Mokra podłoga”, aby klienci uważali.
+■Uzupełnij serwetki i popielniczki.
+■Posprzątaj miejsca siedzące.
+■Szczegóły o myciu drzwi i okien znajdziesz w „Przewodniku C&S”.
+■Jeśli klient zapomni serwetki, przynieś mu ją.|■Przytrzymuj klientom drzwi.
+■Rozlane napoje wymieniamy za darmo.|■Jeśli klient jest niezadowolony, wymień zamówienie i przeproś.|■Jeśli ma dużo jedzenia, pomóż mu je zanieść.
+■Sprawdzaj szafkę na tace co 30 min, a w godzinach szczytu co 15 min.|■Zetrzyj to, co rozlano na wierzchu i na drzwiczkach.
+■Zetrzyj to, co rozlano na szafce na tace.|■W razie potrzeby ugnieć śmieci.|■Wymień worek, zanim się przepełni.
+■Worek nie może być widoczny z zewnątrz.|■Codziennie wymieniaj kosze i przecieraj je czystymi, sterylnymi ściereczkami.
+■Najpierw zamieć, potem myj. Nie pomijaj kątów.|■W godzinach szczytu sprzątaj częściami, 1,5 m od klientów.
+@151 ■Napełnij czyste wiadro płynem do podłóg McDonald’s i gorącą wodą.|■Umyj podłogę 15 min przed szczytem, aby zdążyła wyschnąć.
+■Myj odcinki 3 m x 3 m ruchem w kształcie ósemki.|■Zostaw znaki, aż podłoga całkiem wyschnie.
+■Używaj osobnych mopów na sali i w kuchni. Dzięki temu tłuszcz z grilla nie trafi na salę.
+■Uzupełnij popielniczki.|■Napełnij podajnik serwetek.
+■Odłóż na miejsce gazety zostawione na sali. Sprawdź, czy są aktualne.
+■Zbierz tace i śmieci ze stolików.|■Odnieś tace do lady i przetrzyj różową ściereczką. Raz dziennie umyj, spłucz i zdezynfekuj w zlewie.
+■Stoliki i tacki krzesełek przecieraj czystą różową ściereczką.|■Usuwaj kurz i tłuszcz ze zdjęć, przegród i tapicerki.
+■Siedzenia i krzesła przecieraj czystą zieloną ściereczką.|■Zawsze używaj czystej ściereczki. W razie potrzeby weź nową.
+■Jeśli jest strefa dla palących, usuń popiół wokół niej. Sprawdź też, czy w środku jest woda.
+Angielskie muffiny
+@161 Kotlet z kiełbasy
+Bekon kanadyjski
+Kotlet 10:1
+Kotlet 4:1
+Kotlet teriyaki
+Egg McMuffin
+Cheeseburger
+Big Mac
+Ćwierćfunciak
+Podwójny ćwierćfunciak
+@171 McBurger teriyaki
+Filet-O-Fish
+Porcje ryby
+Lada
+McDrive
+Opiekacz do muffinów
+Przeciągnij muffin do opiekacza
+Połóż muffin na płycie
+Pociągnij uchwyt w dół
+Pociągnij uchwyt w dół jeszcze raz
+@181 Wepchnij płytę w górną szczelinę
+Wepchnij płytę w dolną szczelinę
+Podnieś płytę o jedną szczelinę
+Podnieś płytę na samą górę
+Dotknij gałki po lewej
+Spryskaj olejem od prawego muffina
+Przesuń muffiny w górę na tacę
+Przesuń też pozostałe połówki
+Grill dwustronny
+Zamrażarka przy grillu
+@191 Dotknij zielonego przycisku, aby unieść płytę
+Dotknij zamrażarki, aby wziąć kotlety
+Przesuń kotlety w lewo do grilla
+Przeciągnij kotlety na grill
+Dotknij zielonego przycisku, aby opuścić płytę
+Weź tacę ze stosu
+Postaw tacę przed grillem po lewej
+Ustaw łopatkę pod kotletami i pchnij w górę
+Wsuń łopatkę pod następny kotlet
+Pchnij jeszcze raz, aby unieść stos
+@201 Przenieś stos w dół na tacę
+Wytrzyj łopatkę o ręcznik w górę i w dół
+Weź pojemnik z przyprawą
+Potrząśnij raz nad każdym kotletem, zgodnie ze strzałką
+Zamrażarka szafowa
+Frytownica 2|(McNuggets)
+Przesuń kosz w lewo.
+Weź tacę z dolnej półki
+Postaw tacę przed urządzeniem do jajek
+Dotknij paczki, aby otworzyć bekon
+@211 Kładź plastry na urządzeniu od prawej do lewej
+Przysuń łopatkę z prawej strony plastra, aby go odwrócić
+Zbierz plastry łopatką od prawej do lewej
+Przenieś bekon na tacę
+Weź porcję ryby z pudełka
+Włóż porcję ryby do kosza
+Przesuń kosz w lewo do frytownicy
+Opuść kosz do oleju
+Dotknij przełącznika pod kadzią
+Dotknij migającego przełącznika
+@221 Naciśnij kosz, aby go unieść, i trzymaj
+Przesuń kosz w prawo do zamrażarki
+Powieś kosz po lewej
+Weź porcję ryby szczypcami
+Połóż porcję ryby na tacy
+Przesuń pusty kosz w lewo do frytownicy
+Powieś kosz nad kadzią
+Wózek z pieczywem
+Szybki opiekacz|(szybki parownik)
+Stół do przygotowań
+@231 Naciśnij strzałkę w lewo.
+Dotknij lewej krawędzi lub naciśnij Lewo
+Weź bułki z wózka
+Przenieś bułki w prawo do opiekacza
+Włóż bułki do opiekacza
+Weź papier do zawijania z dołu
+Weź pudełko z górnej półki
+Przenieś opieczone bułki na stół
+Połóż bułki na papierze
+Włóż bułki do pudełka
+@241 Włóż bułki do parownika
+Dotknij uchwytu, aby zamknąć parownik
+Dotknij czerwonego przycisku
+Dotknij uchwytu, aby otworzyć parownik
+Przenieś bułki z parownika na stół
+Dodaj musztardę na bułkę
+Dodaj ketchup na bułkę
+Wyciśnij sos na bułkę
+Posyp bułkę cebulą
+Połóż ogórki na bułce
+@251 Połóż plaster sera na bułce
+Połóż sałatę na bułce
+Przesuń papier w prawo
+Przesuń pudełko w prawo
+Przesuń kanapkę w prawo do UHC
+Przesuń kanapkę w prawo do HLZ
+Przesuń kanapkę w prawo
+Dotknij tacy, aby ją zamknąć
+Weź mięso szczypcami
+Weź porcję ryby szczypcami
+@261 Połóż kotlet na bułce
+Połóż rybę na bułce
+Zanurz kotlet w sosie teriyaki
+Wyjmij kotlet drugimi szczypcami
+Odsuń kotlet w lewo, aby sos ściekł
+Połóż środkową warstwę na dolnej bułce
+Odwróć drugą bułkę na kanapkę
+Dotknij kanapki, aby ją zawinąć
+Dotknij pudełka, aby je zamknąć
+Weź cebulę szczypcami
+@271 Połóż cebulę na bułce
+Połóż plastry sera na bułkach
+Przenieś plaster sera na kotlet
+Połóż drugi kotlet na wierzchu
+Połóż muffin na papierze
+Połóż plaster sera na muffinie
+Weź jajko łopatką
+Połóż jajko na serze
+Weź bekon kanadyjski szczypcami
+Połóż bekon kanadyjski na jajku
+@281 Odwróć górną połówkę na kanapkę
+Ty
+Klient
+Dzień dobry, witamy! Na miejscu?
+Dzień dobry, witamy!
+Tak.
+Czy mogę przyjąć zamówienie?
+Big Mac, średnie frytki i średnia Coca-Cola.
+Czy to wszystko na dziś?
+Razem będzie XX jenów.
+@291 XX jenów, idealnie.
+Proszę chwilę zaczekać.
+Dziękuję za cierpliwość. Zamówienie gotowe.
+Dziękujemy bardzo. Smacznego!
+Proszę podjechać do okienka.
+Dziękujemy bardzo. Zapraszamy ponownie!
+Przygotuj zamówienie.
+Najpierw dodatki
+Wybierz następny krok
+Czas docelowy: %02d:%02d
+@301 Wsuń tacę na puste miejsce %s
+Dotknij minutnika %s
+Dotknij tacy %s, aby ją otworzyć
+Program rozwoju eCrew
+Moja|historia
+Ćwiczenie|eCDP
+Tryb|MGR
+Wyzwanie|McDonald’s
+Samo-|kształcenie
+Ćwicz treści z eCDP.
+@311 Ćwicz zadania McDonald’s za pomocą rysika.
+Twój wynik
+Zanim zaczniesz, przejrzyjmy procedurę.
+Dotknij START! Przytrzymaj: wskazówki.
+Dotknij pola, aby kontynuować.
+ZAZNACZ
+Oczekiwania klientów
+Świeże i gorące
+Dobrze posolone
+Pełne torebki
+@321 Chrupiące
+Złociste
+Temperatura oleju
+Czas smażenia
+(pełna kadź)
+Rozmiar i waga
+S:75g
+L:181g
+Umyj ręce!
+START!
+@331 KONIEC!
+Świetnie!
+Jeszcze raz...
+pkt
+Dobrze ścięte
+Zachowują kształt
+Ciepłe i wilgotne
+Standardowy
+Wydłużony
+Czy jajka mają temperaturę pokojową?
+@341 Ceny ustalamy z myślą o klientach.
+Dowiedz się, czego potrzebuje klient.
+Dotknij START!, aby zacząć.
+Lekko nierówne
+Kruche
+Dobrze opieczone
+Czy termin przydatności jest zachowany?
+Gorący
+Soczysty
+Dobrze wysmażony
+@351 Temperatura płyty górnej
+Temperatura grilla
+(około)
+Zapytaj kierownika
+Temperatura urządzenia
+Chrupiąca na zewnątrz, miękka w środku
+Ciepła
+Świeża
+Ładnie wygląda
+Bezpieczna
+@361 Czas przygotowania
+Czy czas przechowywania jest zachowany?
+Szybko
+Bez pomyłek
+Przyjaźnie
+Przyjmowanie zamówień
+Wysłuchaj klienta do końca, nie przerywaj.
+Uśmiechaj się i utrzymuj kontakt wzrokowy.
+Jeśli zamówienie jest niejasne, powtórz je.
+Powitanie
+@371 Zamówienie
+Płatność
+Kompletacja
+Napój
+Kanapka
+Wydanie
+Sugestia
+Sprzątanie
+Mycie rąk
+Gdzie trafiają nieusmażone frytki?
+@381 Na ile części dzieli się 1 worek frytek przy dużej sprzedaży?
+Jaką temperaturę ma frytownica podczas smażenia frytek?
+Jak długo smażą się frytki przy pełnej kadzi?
+Ile trzeba odczekać między koszami, wkładając więcej frytek do tej samej kadzi?
+Wybierz to, co najlepiej pasuje do [ ]. Gdy spadnie frytka, podnieś ją, używając: [ ].
+Wybierz to, co najlepiej pasuje do [ ]. Przy soleniu ruch ma kształt: [ ].
+Jakich frytek klienci NIE oczekują?
+Wybierz to, co najlepiej pasuje do [ ]. Przy filtrowaniu oleju noś fartuch, rękawice i: [ ].
+Co NIE jest jednym z sześciu wrogów oleju?
+Lodówka
+@391 Magazyn
+Zamrażarka na mięso
+Na %s części
+Ponad %s s
+Nie trzeba czekać
+Duże szczypce
+Szufelka do frytek
+Ręce
+Worek na frytki
+Potrójny łuk
+@401 M McDonald’s
+Pojedynczy łuk
+Koło
+Zimnych przy jedzeniu
+Osłona twarzy
+Stoper
+Daszek
+Sweter
+Składniki odżywcze
+Osad węglowy
+@411 Ciepło
+Sól

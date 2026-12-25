@@ -18,3 +18,11 @@ Missing files fall back to English. finish_word is 300 × 80, pass and fail are 
 Same in every language: Stack Shift, eCDP and SOC names, the OK stamp, the toaster names HEMT-12 and MT-12, sound track codes, the arches, the MUFF, SAUS, EGG, 10:1, 4:1, TERI, CBAC and FISH lights on the holding cabinet, the restaurant sign, the tiny words on the wet floor sign and on the SOC Guide book, the temperatures in °C and °F on the sausage and patty cards, and the tiny unreadable ribbon on the hand washing badge. `finish` is an unused leftover from Build 02 and still has English words.
 
 The English pictures no longer contain Japanese. The untouched originals are in `archive/Build03-source-before-languages/en`.
+
+## The other 15 languages
+
+zh, zh-TW, hi, es, ar, bn, pt, ru, ur, id, de, ko, it, tr and pl have no pictures of their own. They share the wordless pictures in `outputs/source/blank/`, and `words_on()` in `main.gd` writes the words where `blank/art.dat` says.
+
+- To change wording, edit `work/b16/lang/<code>.txt` (one phrase per line, in the order of the numbered list in `work/b16/base.py`; `|` is a new line), then run `python work/b16/build_lang.py`, import, test and export.
+- After changing an English picture or phrase that has words on it, also update `base.py` and all 15 files, and run `python work/b16/blank.py`.
+- `sh work/b16/shots.sh de ar` draws every screen in those languages and lists missing or overflowing text. Without codes it does all 18.

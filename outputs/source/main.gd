@@ -56,7 +56,11 @@ const stations = {
 }
 const bars = {"slide":"Please slide basket to right.","fast":"Press Fast Forward.","resume":"Press Fast Forward.","right":"Press right on the D-pad.","s_open":"Press right on the D-pad.","p_4":"Please slide basket to left.","p_5":"Please slide basket to left.","p_14":"Please slide basket to left.","p_15":"Please slide basket to left.","p_back":"Please slide basket to right.","p_ff":"Press Fast Forward.","u_go1":"Press right on the D-pad.","o_go1":"Press right on the D-pad.","c_go2":"Press left on the D-pad.","g_go2":"Press left on the D-pad.","y_go2":"Press left on the D-pad.","o_go2":"Press left on the D-pad.","q_go2":"Press left on the D-pad.","d_go2":"Press left on the D-pad."}
 const skips = {"fast":Color("717171"),"resume":Color("717171"),"h_timer":Color("717171"),"clock":Color("ba1869"),"h_ff":Color("ba1869"),"p_ff":Color("717171"),"p_clock":Color("ba1869")}
-const languages = {"en":"English","fr":"Français","ja":"日本語"}
+const languages = {"en":"English","zh":"简体中文","zh-TW":"繁體中文","hi":"हिन्दी","es":"Español","ar":"العربية","fr":"Français","bn":"বাংলা","pt":"Português","ru":"Русский","ur":"اردو","id":"Indonesia","de":"Deutsch","ja":"日本語","ko":"한국어","it":"Italiano","tr":"Türkçe","pl":"Polski"}
+# These have their own pictures and line breaks. The others share the wordless pictures in blank, and their words
+# are written on top and wrapped by the game (words_on and fit).
+const drawn = ["en","fr","ja"]
+const scripts = {"zh":"cjk","zh-TW":"cjk","ko":"cjk","hi":"devanagari","bn":"bengali","ar":"arabic","ur":"arabic"}
 const ink = Color("152743")
 const pink = Color("e81b76")
 const gold = Color("ffcb48")
@@ -100,6 +104,14 @@ var tex = {}
 var lang = "en"
 var strings = {}
 var sound = preload("res://audio.gd").new()
+var tunes = preload("res://audio.gd").new() # the music, so that effects do not cut it off
+# Song for each screen, from the original (ecdp-rust Docs, "Sound"). -1 is silence. A screen that is
+# not listed keeps what is playing: French Fries keeps the Self Study song, as in the original.
+const songs = {"home":4,"main":4,"exercise":4,"quiz":4,"history":9,"study":9,"review":9,"guide":2,
+	"egg":3,"muf":3,"lot":3,"counter":3,"drive":3,
+	"cheese":10,"big":10,"mcteri":10,"filet":10,"qp":10,"dq":10,"emc":10,
+	"hash":-1,"sau":-1,"ten":-1,"four":-1,"teri":-1,"bacon":-1,"fish":-1,
+	"result":-1,"sound":-1,"modern":-1,"packed":-1}
 var bank = 0
 var kind = 0
 var track = 0
@@ -137,7 +149,12 @@ var packed = []
 var round_no = 0
 var items = ["Double Stack","Spicy Wrap","Veggie Melt","Curly Fries","Lemon Soda","Berry Shake"]
 var font = ThemeDB.fallback_font
-var pixel = preload("res://pixel.ttf") # original style lettering, also covers Japanese
+const DOT = preload("res://pixel.ttf") # original style lettering, also covers Japanese
+var pixel = DOT # lettering of the original screens in this language
+var rounded = DOT # headings on the pictures
+var art = {} # picture: the words on it, for the languages without pictures of their own
+var fits = {}
+var led = preload("res://led.gd").new()
 var labels = {}
 var filled_in = {} # text built from a translated pattern, only kept while testing
 var problems = {} # missing or overflowing text found while testing
@@ -147,35 +164,202 @@ func _ready():
 		for key in stations[title].split(" "):
 			labels[key] = title
 	add_child(sound)
-	set_language(TranslationServer.get_locale().split("_")[0])
+	add_child(tunes)
+	add_child(led)
+	art = JSON.parse_string(FileAccess.get_file_as_string("res://blank/art.dat"))
 	testing = "--test" in OS.get_cmdline_user_args()
 	if not testing and FileAccess.file_exists(STATS):
 		records.load(STATS)
+	set_language(records.get_value("settings","language",match_locale(OS.get_locale())))
 	if testing:
 		run_tests()
+	else:
+		tunes.music(songs.home)
+
+func match_locale(locale):
+	# "pt_BR", "zh_TW_#Hant" or "in_ID" to one of our languages.
+	locale = locale.replace("-","_")
+	var code = locale.get_slice("_",0).to_lower()
+	if code=="zh" and not locale.contains("Hans"):
+		for place in ["Hant","_TW","_HK","_MO"]:
+			if locale.contains(place):
+				return "zh-TW"
+	if code=="in":
+		code = "id" # Android's old name for Indonesian
+	return code if languages.has(code) else "en"
+
+var loaded_fonts = {} # kept, because a font let go before the frame is shown draws solid blocks
+
+func script_font(code):
+	# The font for running text, able to write the whole language.
+	if scripts.has(code):
+		var file = scripts[code]
+		if not loaded_fonts.has(file):
+			loaded_fonts[file] = load("res://fonts/"+file+".woff2")
+			loaded_fonts[file].fallbacks = [load("res://fonts/noto.woff2"),DOT]
+		return loaded_fonts[file]
+	return DOT if code=="ja" else ThemeDB.fallback_font
 
 func set_language(code):
 	lang = code if languages.has(code) else "en"
 	tex.clear()
+	fits.clear()
 	var path = "res://"+lang+"/strings.dat"
 	strings = JSON.parse_string(FileAccess.get_file_as_string(path)) if FileAccess.file_exists(path) else {}
 	path = "res://"+lang+"/quiz.dat"
 	questions = JSON.parse_string(FileAccess.get_file_as_string(path if FileAccess.file_exists(path) else "res://en/quiz.dat"))
+	font = script_font(lang)
+	pixel = DOT
+	rounded = DOT
+	if scripts.has(lang):
+		pixel = font
+		rounded = font
+	elif not lang in drawn:
+		rounded = load("res://fonts/round.ttf")
+		if lang in ["pl","tr","ru"]:
+			pixel = load("res://fonts/noto.woff2") # the dot lettering lacks some of their letters
+			pixel.fallbacks = [DOT]
 	if ResourceLoader.exists("res://"+lang+"/font.ttf"):
 		font = load("res://"+lang+"/font.ttf")
-	else:
-		font = pixel if lang=="ja" else ThemeDB.fallback_font
 	queue_redraw()
+
+func choose_language(code):
+	set_language(code)
+	records.set_value("settings","language",lang)
+	if not testing:
+		records.save(STATS)
 
 func picture(key):
 	if not tex.has(key):
 		var f = "res://"+lang+"/"+key+".png"
-		tex[key] = load(f if ResourceLoader.exists(f) else "res://en/"+key+".png")
+		if not ResourceLoader.exists(f):
+			f = "res://"+("en" if lang in drawn or not art.has(key) else "blank")+"/"+key+".png"
+		tex[key] = load(f)
 	return tex[key]
+
+# --- words of the languages without pictures of their own ----------------------------------------------------
+
+func rtl():
+	return lang in ["ar","ur"]
+
+func pieces(line):
+	# Where a line may break: after a space, and in Chinese between characters but not before closing marks.
+	if not lang in ["zh","zh-TW"]:
+		return Array(line.split(" ",false)).map(func(w): return w+" ")
+	var out = []
+	for i in line.length():
+		var c = line[i]
+		var before = line[i-1] if i>0 else ""
+		var joined = c.unicode_at(0)<0x2e80 and before!="" and before.unicode_at(0)<0x2e80 and before!=" "
+		if i>0 and (joined or c in "，。！？：；、）」》”…～ ■" or before in "（「《“■"):
+			out[-1] += c
+		else:
+			out.append(c)
+	return out
+
+func wrapped(s,w,size,f):
+	# The lines of a text at this size, or nothing if a single word is too wide.
+	var out = []
+	for line in s.split("\n"):
+		if width(line,size,f)<=w:
+			out.append(line)
+			continue
+		var now = ""
+		for piece in pieces(line):
+			if width(piece.strip_edges(),size,f)>w:
+				return []
+			if now!="" and width((now+piece).strip_edges(),size,f)>w:
+				out.append(now.strip_edges())
+				now = ""
+			now += piece
+		out.append(now.strip_edges())
+	return out
+
+func width(line,size,f):
+	return f.get_string_size(line,HORIZONTAL_ALIGNMENT_LEFT,-1,size).x
+
+func fit(s,w,rows,gap,size,least,f):
+	# Largest size at which a text fits rows lines of the given pitch: its lines, that size and its own pitch.
+	# Smaller letters may stand closer, so more lines fit.
+	var id = [s,w,rows,gap,size,f]
+	if not fits.has(id):
+		var tight = 1.45 if scripts.has(lang) else 1.25
+		var found = {}
+		for n in range(size,7,-1):
+			var lines = wrapped(s,w,n,f)
+			if lines.size()>0 and (lines.size()<=rows or lines.size()*n*tight<=rows*gap):
+				found = {"lines":lines,"size":n,"gap":minf(gap,rows*gap/float(lines.size()))}
+				break
+		if testing and (found.is_empty() or found.size<least):
+			problems[lang+" does not fit: "+s] = true
+		fits[id] = found if not found.is_empty() else {"lines":[s],"size":8,"gap":gap}
+	return fits[id]
+
+func write(found,x,y,w,align,f,color,edge=null,outline=0):
+	# Lines from fit(). Right-to-left text keeps its block at the left but lines up at its right side.
+	var widest = 0.0
+	for line in found.lines:
+		widest = maxf(widest,width(line,found.size,f))
+	for i in found.lines.size():
+		var spare = width(found.lines[i],found.size,f)
+		var left = x
+		if align=="c":
+			left = x+(w-spare)/2
+		elif align=="r":
+			left = x+w-spare
+		elif rtl():
+			left = x+widest-spare
+		var at = Vector2(left,y+i*found.gap)
+		if outline>0:
+			draw_string_outline(f,at,found.lines[i],HORIZONTAL_ALIGNMENT_LEFT,-1,found.size,outline,edge)
+		draw_string(f,at,found.lines[i],HORIZONTAL_ALIGNMENT_LEFT,-1,found.size,color)
+
+func words_on(key,at=Vector2.ZERO,region=Rect2(0,0,512,768),tint=Color.WHITE,stretch=1.0):
+	if lang in drawn or not art.has(key):
+		return
+	for e in art[key]:
+		var b = Rect2(e.box[0],e.box[1],e.box[2]-e.box[0],e.box[3]-e.box[1])
+		if not region.encloses(b):
+			continue
+		var s = translated("@"+e.word)
+		if testing and s=="@"+e.word:
+			problems[lang+" missing: "+s] = true
+		var f = rounded if e.font=="round" else pixel
+		var pitch = e.size*(1.4 if scripts.has(lang) else e.gap)
+		var rows = maxi(1,int((b.size.y+e.size*0.3)/pitch))
+		if e.has("title") or e.has("led"):
+			rows = 1
+		var found = fit(s,b.size.x,rows,maxf(pitch,b.size.y/rows) if rows==1 else pitch,int(e.size),mini(int(e.least),10),f)
+		if e.word=="study":
+			# The tile name on one line, when that comes out larger.
+			var one = fit(translated("@t_study"),b.size.x,1,b.size.y,int(e.size),0,f)
+			if one.size>found.size:
+				found = one
+		var n = found.lines.size()
+		var y = b.position.y+b.size.y/2-(n-1)*found.gap/2+found.size*0.36
+		if e.valign=="t":
+			y = b.position.y+found.size*(1.05 if scripts.has(lang) else 0.88)
+		elif e.valign=="b":
+			y = b.end.y-found.size*0.2
+		var place = at-region.position if region.position!=Vector2.ZERO else at
+		var left = place.x+b.position.x
+		if e.has("led"):
+			write({"lines":found.lines,"size":found.size,"gap":found.gap},left,place.y+y,b.size.x,"c",f,Color(e.edge),Color(e.edge),18)
+			led.show_words(found.lines[0],Vector2(left+(b.size.x-width(found.lines[0],found.size,f))/2,place.y+y),f,found.size,Color(e.fill),Vector2(130,574) if key=="finish_word" else Vector2.ZERO,stretch)
+		else:
+			write(found,left,place.y+y,b.size.x,e.align,f,Color(e.fill)*tint,Color(e.edge)*tint,int(e.stroke*2))
+
+func paint(key,at=Vector2.ZERO,tint=Color.WHITE):
+	# A picture that may have words of its own.
+	draw_texture(picture(key),at,tint)
+	words_on(key,at,Rect2(0,0,512,768),tint)
 
 func go(next):
 	if next=="study" and state=="exercise":
 		study_top = 0
+	if next=="quiz" and state!="quiz" or next=="done" and activity=="counter":
+		tunes.music(-1) # Self Check starts its song from the top; Front Counter ends in silence
+	tunes.music(songs.get(next,tunes.song))
 	quiet = 0.0
 	# A hint shown before the first pour, or before sliding the empty basket back, still counts.
 	if not (state=="freezer" and next=="fill" or state=="returning" and next=="hang"):
@@ -250,7 +434,7 @@ func back():
 		page -= 1
 		queue_redraw()
 	else:
-		go({"history":"main","exercise":"main","study":"exercise","review":"study","quiz":"exercise","result":"exercise","main":"home","sound":"home","modern":"home","packed":"home","done":"exercise"}.get(state,"study"))
+		go({"history":"main","exercise":"main","study":"exercise","review":"study","quiz":"exercise","result":"exercise","main":"home","sound":"home","modern":"home","packed":"home","langs":"home","done":"exercise"}.get(state,"study"))
 
 func _notification(what):
 	if what == NOTIFICATION_WM_GO_BACK_REQUEST:
@@ -448,7 +632,17 @@ func release(p):
 			elif p.y>593 and p.y<675:
 				go("sound")
 			elif p.y>690:
-				set_language(languages.keys()[(languages.keys().find(lang)+1)%languages.size()])
+				go("langs")
+		"langs":
+			if p.y>690:
+				if p.x<170:
+					go("home")
+			else:
+				for i in languages.size():
+					if language_box(i).has_point(p):
+						sound.play(0,1,0)
+						choose_language(languages.keys()[i])
+						go("home")
 		"main","exercise","study":
 			if state=="main" and Rect2(14,396,228,151).has_point(p):
 				go("history")
@@ -627,7 +821,7 @@ func study_scroll(rows):
 
 func draw_study():
 	# The pictures hold the upper screen and the Back button. The list below is drawn row by row.
-	draw_texture(picture(choices[activity] if selected else "study"),Vector2.ZERO)
+	paint(choices[activity] if selected else "study")
 	draw_texture(picture("list"),Vector2(0,384))
 	part("study",0,692,80,76,Vector2(0,692))
 	for i in 4:
@@ -688,6 +882,7 @@ func deck_input(p):
 		loop = not loop
 	elif p.y>588:
 		sound.gain = clampf((p.x-50)/412,0,1)
+		tunes.gain = sound.gain
 	elif p.y>490:
 		if p.x<155 or p.x>357:
 			track = posmod(track+(-1 if p.x<155 else 1),entries().size())
@@ -716,7 +911,7 @@ func clock(seconds):
 	text_line("%02d : %02d" % [seconds/60,seconds%60],344,46,Color("ff69af"),190,210)
 
 func draw_score():
-	draw_texture(picture("result"),Vector2.ZERO)
+	paint("result")
 	text_line("Try Again",558,25,Color("5b5b5b"),88,360)
 	text_line("Finish",638,25,Color("5b5b5b"),88,360)
 	if age<0.4:
@@ -730,7 +925,7 @@ func draw_score():
 	var digits = str(n)
 	for i in digits.length():
 		part("digits",36*int(digits[i]),0 if good else 72,36,72,Vector2(276-36*(digits.length()-i),172))
-	draw_texture(picture("pass" if good else "fail"),Vector2(170,172))
+	paint("pass" if good else "fail",Vector2(170,172))
 
 func filled(pattern,values):
 	# Translate the pattern first, then put the numbers in.
@@ -760,7 +955,10 @@ func scene(key,at=Vector2.ZERO):
 	if labels.has(key):
 		if testing and lang!="en" and not strings.has(labels[key]):
 			problems[lang+" missing: "+labels[key]] = true
-		var lines = translated(labels[key]).split("\n")
+		if not lang in drawn:
+			var found = fit(translated(labels[key]),234,2,25,22,13,pixel)
+			write(found,at.x+132,at.y+(55 if found.lines.size()==1 else 42),244,"c",pixel,Color.BLACK)
+		var lines = [] if not lang in drawn else translated(labels[key]).split("\n")
 		for i in lines.size():
 			if testing:
 				filled_in[lines[i]] = true
@@ -773,8 +971,14 @@ func scene(key,at=Vector2.ZERO):
 		text_line("min",at.y+334,20,Color.WHITE,at.x+253,46,pixel)
 		text_line("sec",at.y+334,20,Color.WHITE,at.x+358,52,pixel)
 
-func block(s,x,y,size,w,gap):
+func block(s,x,y,size,w,gap,rows=6):
 	# Several lines from the left, all at one size, in the pixel lettering of the original.
+	if not lang in drawn:
+		if testing and not strings.has(s):
+			problems[lang+" missing: "+s] = true
+		var found = fit(translated(s),w,rows,gap,size,13,pixel)
+		write(found,x+(w-widest_of(found) if rtl() else 0.0),y,w,"l",pixel,Color.BLACK)
+		return
 	var lines = translated(s).split("\n")
 	for line in lines:
 		while size>13 and pixel.get_string_size(line,HORIZONTAL_ALIGNMENT_LEFT,-1,size).x>w:
@@ -785,8 +989,20 @@ func block(s,x,y,size,w,gap):
 			check_text(s,lines[i],size,w+4,pixel)
 		draw_string(pixel,Vector2(x,y+i*gap),lines[i],HORIZONTAL_ALIGNMENT_LEFT,-1,size,Color.BLACK)
 
+func widest_of(found):
+	var most = 0.0
+	for line in found.lines:
+		most = maxf(most,width(line,found.size,pixel))
+	return most
+
 func finish_word(time):
 	var word = Vector2(300,80)*Vector2(1,smoothstep(0.0,0.35,time))
+	if not lang in drawn:
+		var tall = maxf(0.01,word.y/80)
+		draw_set_transform(Vector2(130,574-word.y/2),0,Vector2(1,tall))
+		words_on("finish_word",Vector2.ZERO,Rect2(0,0,512,768),Color.WHITE,tall)
+		draw_set_transform(Vector2.ZERO)
+		return
 	draw_texture_rect(picture("finish_word"),Rect2(Vector2(130,574)-Vector2(0,word.y/2),word),false)
 
 func box(x,y,w,h,color):
@@ -802,6 +1018,7 @@ func button(s,x,y,w,h,accent=false):
 
 func part(key,x,y,w,h,at):
 	draw_texture_rect_region(picture(key),Rect2(at,Vector2(w,h)),Rect2(x,y,w,h))
+	words_on(key,at,Rect2(x,y,w,h))
 
 func pulse(p):
 	var r = 25+5*sin(age*6)
@@ -814,7 +1031,22 @@ func banner(s):
 	draw_rect(Rect2(0,313,512,59),Color("10121b"))
 	text_line(s,351,22,Color("ff9dca"))
 
+func language_box(i):
+	return Rect2(24+236*(i%2),96+65*(i/2),228,57)
+
+func globe(at,r,c):
+	draw_arc(at,r,0,TAU,40,c,2,true)
+	draw_line(at-Vector2(r,0),at+Vector2(r,0),c,2)
+	draw_line(at-Vector2(0,r),at+Vector2(0,r),c,2)
+	for side in [-1,1]:
+		var curve = PackedVector2Array()
+		for i in 21:
+			var a = PI*i/20-PI/2
+			curve.append(at+Vector2(cos(a)*r*0.5*side,sin(a)*r))
+		draw_polyline(curve,c,2,true)
+
 func _draw():
+	led.clear()
 	draw_rect(Rect2(0,0,512,768),ink)
 	if kitchens.has(state):
 		kitchens[state].draw()
@@ -822,22 +1054,32 @@ func _draw():
 		"home":
 			part("main",0,0,512,384,Vector2.ZERO)
 			box(104,320,304,52,ink)
-			filled_in["STACK SHIFT"] = testing # the name stays the same everywhere
-			text_line("STACK SHIFT",356,29,gold)
+			filled_in["eCDP REMASTERED"] = testing # the name stays the same everywhere
+			text_line("eCDP REMASTERED",356,29,gold,104,304)
 			button("Original",43,410,426,76,true)
 			button("Modern",43,502,426,76)
 			button("Sound Test",43,594,426,76)
-			draw_string(pixel if lang=="ja" else font,Vector2(0,733),languages[lang],HORIZONTAL_ALIGNMENT_CENTER,512,21)
+			box(136,694,240,54,Color("273f60"))
+			globe(Vector2(166,721),13,Color.WHITE)
+			draw_string(font,Vector2(190,729),languages[lang],HORIZONTAL_ALIGNMENT_CENTER,156,21)
+		"langs":
+			globe(Vector2(256,48),26,gold)
+			for i in languages.size():
+				var code = languages.keys()[i]
+				var b = language_box(i)
+				box(b.position.x,b.position.y+4,b.size.x,b.size.y,Color("0b182b"))
+				box(b.position.x,b.position.y,b.size.x,b.size.y,gold if code==lang else Color("f3f7ff"))
+				draw_string(script_font(code),b.position+Vector2(0,37),languages[code],HORIZONTAL_ALIGNMENT_CENTER,b.size.x,23,ink)
 		"study":
 			draw_study()
 		"main","exercise":
 			var key = {"main":"pink","exercise":"self"}[state] if selected else state
-			draw_texture(picture(key),Vector2.ZERO)
+			paint(key)
 			if state=="main":
 				box(8,8,66,42,ink)
 				text_line("‹",42,34,Color.WHITE,8,66)
 		"review":
-			draw_texture(picture(reviews[activity][page]),Vector2.ZERO)
+			paint(reviews[activity][page])
 			if page<reviews[activity].size()-1 and age>3:
 				pulse(Vector2(422,667))
 		"guide":
@@ -870,7 +1112,10 @@ func _draw():
 		"quiz":
 			text_line("SELF CHECK   /   FRENCH FRIES",74,22,gold)
 			text_line("%02d   /   10" % (question+1),130,27)
-			draw_multiline_string(font,Vector2(32,210),questions[question][0],HORIZONTAL_ALIGNMENT_CENTER,448,25)
+			if lang in drawn:
+				draw_multiline_string(font,Vector2(32,210),questions[question][0],HORIZONTAL_ALIGNMENT_CENTER,448,25)
+			else:
+				write(fit(questions[question][0],448,5,35,25,16,font),32,200,448,"c",font,Color.WHITE)
 			for i in 4:
 				var id = order[i]
 				filled_in[questions[question][id]] = testing
@@ -924,7 +1169,7 @@ func _draw():
 				text_line(rows[i][1],y+pitch/2+4,18,gold,34,222)
 				var detail = "%d %s" % [records.get_value(k,"runs",0),translated("completed")]
 				if records.has_section_key(k,"best"):
-					detail += "  ·  %s %d / %d" % [translated("Best"),records.get_value(k,"best",0),rows[i][2] if rows[i].size()>2 else 100]
+					detail += ("  ·  %s \u2066%d / %d\u2069" if rtl() else "  ·  %s %d / %d") % [translated("Best"),records.get_value(k,"best",0),rows[i][2] if rows[i].size()>2 else 100]
 				if testing:
 					filled_in[detail] = true
 				text_line(detail,y+pitch/2+4,15,Color.WHITE,254,226)
@@ -933,7 +1178,7 @@ func _draw():
 			text_line({"packed":"Pickup complete","result":"French Fries"}[state],312,32,gold)
 			text_line("%d / %d" % [score,5 if state=="packed" else 10],417,54)
 			button("Home",235,695,253,56,true)
-	if state in ["history","sound","quiz","result","modern","packed"]:
+	if state in ["history","sound","quiz","result","modern","packed","langs"]:
 		button("Back",18,695,136,56)
 	if state in ["tray","hang","salt"] and age<0.23:
 		var previous = {"tray":"transfer","hang":"returning","salt":"right"}[state]
@@ -1072,6 +1317,9 @@ func test_languages():
 	for leaf in lots.book:
 		blocks.append_array([leaf[0],leaf[1]]+leaf[2])
 	for code in languages:
+		if not code in drawn:
+			shared_language(code,words,blocks)
+	for code in drawn:
 		set_language(code)
 		assert(lang==code and questions.size()==10)
 		for word in words:
@@ -1096,7 +1344,48 @@ func test_languages():
 		assert(picture("vat")==load("res://en/vat.png"))
 	set_language("xx")
 	assert(lang=="en")
+	for a in [["pt_BR","pt"],["zh_CN","zh"],["zh_TW_#Hant","zh-TW"],["zh_Hans_HK","zh"],["zh-HK","zh-TW"],["in_ID","id"],["fr_CA","fr"],["nl_NL","en"],["en_US","en"]]:
+		assert(match_locale(a[0])==a[1],a[0])
+	# The language list: every box picks its language, and the choice is kept.
+	for i in languages.size():
+		go("home")
+		tap(256,720)
+		assert(state=="langs")
+		var c = language_box(i).get_center()
+		tap(c.x,c.y)
+		assert(state=="home" and lang==languages.keys()[i] and records.get_value("settings","language")==lang)
+	go("langs")
+	tap(80,720)
+	assert(state=="home")
+	records.erase_section("settings")
+	set_language("en")
 	return true
+
+func shared_language(code,words,blocks):
+	# A language without pictures of its own: no phrase missing, every letter in its font, and every text on a picture fits.
+	set_language(code)
+	assert(lang==code and questions.size()==10)
+	for s in words+blocks:
+		assert(strings.has(s),code+" "+s)
+	var letters = {}
+	for s in strings.values()+questions.reduce(func(a,b): return a+b,[]):
+		for c in s:
+			letters[c] = true
+	for c in letters:
+		for f in ([pixel] if c in "①■" else [font,pixel,rounded]): # headings and menus never use those two
+			assert(c in "\n\u2066\u2069" or f.has_char(c.unicode_at(0)),code+" cannot write "+c)
+	for word in words:
+		if not stations.has(word):
+			assert(width(translated(word).replace("\n"," "),12,font)<=502,word)
+	for q in questions:
+		assert(q.size()==5)
+		fit(q[0],448,5,35,25,16,font)
+	for key in art:
+		assert(load("res://blank/"+key+".png").get_size()==load("res://en/"+key+".png").get_size(),key)
+		assert(picture(key)==load("res://blank/"+key+".png"),key)
+		for e in art[key]:
+			assert(strings.has("@"+e.word),code+" "+e.word)
+	assert(picture("vat")==load("res://en/vat.png"))
 
 func shake_carton(n):
 	press(Vector2(251+carton*34,727))
@@ -2303,6 +2592,34 @@ func test_tables():
 	activity = "fries"
 	return true
 
+func test_music():
+	go("home")
+	assert(tunes.song==4 and tunes.voices.size()>0)
+	tunes._process(5.0)
+	var at = tunes.elapsed
+	sound.play(0,1,0)
+	go("main")
+	go("exercise")
+	assert(tunes.song==4 and tunes.elapsed==at) # carries on through the menus and under effects
+	tunes._process(tunes.span-at+0.1)
+	assert(absf(tunes.elapsed-0.1)<0.001 and tunes.index>0) # loops
+	go("quiz")
+	assert(tunes.song==4 and tunes.elapsed==0)
+	for pair in [["result",-1],["study",9],["review",9],["freezer",9],["fill",9],["study",9],["guide",2],["home",4],["modern",-1],["history",9],["sound",-1]]:
+		go(pair[0])
+		assert(tunes.song==pair[1])
+	for key in kitchens:
+		go("review")
+		go(key)
+		assert(songs.has(key) and tunes.song==songs[key])
+	activity = "counter"
+	go("counter")
+	go("finish")
+	assert(tunes.song==3)
+	go("done")
+	assert(tunes.song==-1)
+	return true
+
 func run_tests():
 	await get_tree().process_frame
 	tap(242,450)
@@ -2399,6 +2716,7 @@ func run_tests():
 	assert(test_tables())
 	assert(test_burgers())
 	assert(test_service())
+	assert(test_music())
 	go("home")
 	tap(230,540)
 	for i in 5:
