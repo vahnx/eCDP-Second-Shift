@@ -1,17 +1,20 @@
-# Stack Shift / eCDP · Continue from Build 08
+# Stack Shift / eCDP · Continue from Build 09
 
 ## Start here
 
+**Read RUST-REFERENCE.md next.** Since 2026-12-24 ecdp-rust is the main reference for steps, points, hint costs, touch areas and timings: look them up there instead of measuring. Take facts only, never code.
+
 Work in D:\Work\CheesyFrog Technologies\Projects\Games\eCDP-PC. The active Godot 4.4.1 project is **outputs\source\project.godot**. Edit it in place. The user was concerned about losing progress. Continue the existing implementation. Keep the working releases, sibling localization work and original material intact. No publishing, external uploads, emulator installation or emulation in the product. The player must never need a ROM or save. The target is an independent native reconstruction for Windows and Android with HTML export. Preserve Original, Modern and Sound Test. Keep all language assets replaceable.
 
-Read outputs\README.md for controls and scope. Read outputs\source\main.gd, audio.gd, project.godot and export_presets.cfg. The source folder is the authority. The old Codex workspace contains Build 01 and tools. The ecdp-rust subdirectory is an unrelated research checkout. The root has no Git history to fall back on.
+Read outputs\README.md for controls and scope. Read outputs\source\main.gd, audio.gd, project.godot and export_presets.cfg. The source folder is the authority. The old Codex workspace contains Build 01 and tools. The ecdp-rust subdirectory is someone else's project, used as reference only. The root became a Git repository during Build 09, made by another session; archive copies are still made for every build.
 
 ## Current state
 
 - Original opens the translated main menu. Tap eCDP Exercise twice, Self Study twice, French Fries twice, then check five cards and start. Other menu entries are mostly still art. Self Check runs a separate 10-question fries quiz. My History shows locally saved completions and best scores. No original crew login, progression or DS save import.
 - French Fries and Hashbrowns are playable from the Self Study list to FINISH!, Your Score, Try Again (procedure cards) and Finish (eCDP Exercise). Fries lives in main.gd. Hashbrowns is a data table of steps in **hash.gd**; new activities can follow that pattern. Fries controls changed from Build 02: stir four times ending at the top, shake each carton ten times, fast-forward runs 60 clock seconds a second.
 - main.gd earn(), fault() and final_score() hold the shared scoring. My History keeps runs and best score for both activities.
-- **Build 08 made the Self Study list scroll and added English Muffins** (muf.gd). study_list in main.gd holds all 20 entries; give an entry a key there, plus choices, reviews, kitchens, stations and My History, to make it playable. The first five are.
+- **Build 09 added Sausage Patty** (sau.gd), the first activity at the grill and freezer. Its table is the start for Teriyaki, 10:1 and 4:1 Patty, see below.
+- **Build 08 made the Self Study list scroll and added English Muffins** (muf.gd). study_list in main.gd holds all 20 entries; give an entry a key there, plus choices, reviews, kitchens, stations and My History, to make it playable. The first six are.
 - **Build 07 added Lot & Lobby** (lot.gd): 18 places to clean in three connected areas, and the SOC Guide chapter ①Cleaning Store with its Advice pages (state "guide"). 
 - **Build 06 added Eggs** (egg.gd, a step table like hash.gd). kitchens in main.gd maps a state to its step table; add the next activity there, in reviews, stations, the study menu and My History.
 - **Build 05 scores hints like the original.** hint_cost and carton_cost in main.gd and cost in hash.gd hold the prices. Misplacing things is free. A perfect fries run needs each carton filled and racked in one stroke.
@@ -34,10 +37,10 @@ $godot = (Get-Item "$old\work\godot\*console.exe").FullName
 $env:NODE_PATH = (Resolve-Path "$ref\work\node_modules").Path
 ~~~
 
-- $old\outputs\Build02 holds the preserved EXE, APK, web folder, source ZIP, README and license. $old\outputs\source is the older Build 01. Do not edit either. Build 08 in the current D: outputs folder is the working copy, archived in archive\Build08. archive\Build07 and archive\Build07-source hold the build before it. archive\Build06-source is the source before Lot & Lobby. Build 03 is in archive\Build03, and its source with the untouched original pictures is in archive\Build03-source-before-languages, which work/b4 reads. Keep both. Archive each new verified build separately before the next export.
+- $old\outputs\Build02 holds the preserved EXE, APK, web folder, source ZIP, README and license. $old\outputs\source is the older Build 01. Do not edit either. Build 09 in the current D: outputs folder is the working copy, archived in archive\Build09. archive\Build08 and archive\Build08-source hold the build before it. archive\Build07 and archive\Build07-source hold the build before it. archive\Build06-source is the source before Lot & Lobby. Build 03 is in archive\Build03, and its source with the untouched original pictures is in archive\Build03-source-before-languages, which work/b4 reads. Keep both. Archive each new verified build separately before the next export.
 - $ref\outputs\Original.html is the playable original reference including the user's snapshot. Use locally only as a comparison tool. $ref\outputs\StackShift.html is the earlier launcher. $ref\outputs\StackShift contains the earlier web prototype, content.json, audio.json and site. $ref\work has parsing and testing scripts. $old\work has Godot portable editor, matching templates, local signing setup and earlier captures. Keep private keys and credentials out of code, logs and deliverables.
 - Supplied game, translation and save are in C:\Users\fishf\Downloads\Kurutore eCDP (Japan) (Not for Resale) (T-En by KabanFriends v1.1.2) (i). Use an explicit trusted path only if needed. No need to open or copy them for normal builds. Rights to game content and translation have not been cleared for redistribution.
-- ecdp-rust is Buck9874/ecdp-rust at reported commit 8550f32861b17b748f8ed83928aa6f380e8683bb. No published license was found. Read documentation for research leads only. Do not run, vendor or copy its code. Docs/SELFSTUDY_RE.md, Docs/RE_NOTES.md, Docs/RESUME.md and tools/selfstudy_scripts/ give leads on gestures, scoring and other activities. Claims of 20 passing games were not independently verified. Prefer direct observations of the supplied game. Avoid automatic ROM discovery or third-party extraction tools.
+- ecdp-rust is Buck9874/ecdp-rust at reported commit 8550f32861b17b748f8ed83928aa6f380e8683bb. It is the main reference for rules, as RUST-REFERENCE.md explains (the user's decision, passed on by another session). No published license was found: do not run, vendor, copy or translate its code. Its claim of 20 passing games was not verified here. Use the supplied game for pictures, and when something looks wrong or disagrees with an earlier measurement. Avoid automatic ROM discovery or third-party extraction tools.
 
 ## Build and verify
 
@@ -45,17 +48,19 @@ $env:NODE_PATH = (Resolve-Path "$ref\work\node_modules").Path
 & $godot --headless --path outputs/source --import
 & $godot --headless --path outputs/source -- --test
 # After changes, update README and Android version code/name, then export from Git Bash:
-# sh work/build8.sh   (all three into work/b8/stage)
-node .\work\b8\web_fries_one.cjs fr   # en, fr or ja; expect 100
-node .\work\b8\web_hash.cjs ja   # expect 100
-node .\work\b8\web_egg.cjs en   # expect 100; add the word drop to expect 94
-node .\work\b8\web_muf.cjs en   # expect 100; add the word drop to expect 90
-node .\work\b8\web_lot.cjs en   # expect 100, takes about 3 minutes; add the word guide for the SOC Guide
+# sh work/b9/test.sh   (the same tests with a time limit; after a failed assert Godot never quits by itself)
+# sh work/build9.sh   (all three into work/b9/stage)
+node .\work\b9\web_fries_one.cjs fr   # en, fr or ja; expect 100
+node .\work\b9\web_hash.cjs ja   # expect 100
+node .\work\b9\web_egg.cjs en   # expect 100; add the word drop to expect 94
+node .\work\b9\web_muf.cjs en   # expect 100; add the word drop to expect 90
+node .\work\b9\web_sau.cjs en   # expect 100; add the word drop to expect 92
+node .\work\b9\web_lot.cjs en   # expect 100, takes about 3 minutes; add the word guide for the SOC Guide
 ~~~
 
 The older work/build.ps1 and work/browser.cjs still match Build 02 controls. That build script writes outputs\StackShift.exe, StackShift.apk, web\index.html and companion files, then StackShift-source.zip. It uses the local portable Godot, Windows x64 and single-thread Web release exports, Android debug export, Microsoft JDK 17 and Android SDK build-tools 35.0.0. It overwrites the working release files. It checks the APK signature and starts the Windows executable headlessly. Check all three exit codes, logs and timestamps because native command failure may not stop PowerShell. Keep the signing setup local. Debug signing is for personal testing. Never install over an existing phone app or clear its data without authorization.
 
-Expected source test output includes "PASS fries, hashbrowns, lot & lobby, eggs and muffins to 100, scrolling list, SOC guide, penalties, score screen, modern, sound, quiz, languages, history round trip". Inspect errors as well as the PASS line. Godot release assertions can be compiled out, so run editor tests too. Build 02 passed editor and packaged headless runs. APK signing verified, no Android runtime test. Web requires HTTP serving. browser.cjs uses locally installed Playwright Core and Edge, binds to loopback, plays touch taps plus mouse drags and saves work\test0.png through test16.png. Inspect the captures, as visual failures may still exit zero. Build 02 ended on test15 completion and test16 My History with one run. There was no full desktop interactive or audio fidelity test.
+Expected source test output includes "PASS fries, hashbrowns, lot & lobby, eggs, muffins and sausage patties to 100, scrolling list, SOC guide, penalties, score screen, modern, sound, quiz, languages, history round trip". Inspect errors as well as the PASS line. Godot release assertions can be compiled out, so run editor tests too. Build 02 passed editor and packaged headless runs. APK signing verified, no Android runtime test. Web requires HTTP serving. browser.cjs uses locally installed Playwright Core and Edge, binds to loopback, plays touch taps plus mouse drags and saves work\test0.png through test16.png. Inspect the captures, as visual failures may still exit zero. Build 02 ended on test15 completion and test16 My History with one run. There was no full desktop interactive or audio fidelity test.
 
 ## What was measured on the supplied game (Build 03)
 
@@ -103,6 +108,28 @@ Letting go shows the hint at once for a muffin on the counter, the oil, the tray
 
 Not measured, taken from the pattern: how the first plate move splits its points and costs between down and up. Approximate in muf.gd: hit areas, animation lengths, and that a half finished pull goes back to its start. The pink success ring of the original is left out. Lighter text and the message for entries that are not playable yet are ours.
 
+## Sausage Patty, measured for Build 09
+
+Counters: points 0x24f75c, mistakes 0x24f760. Points (hint cost): green button 3 (1), Right 0, freezer 4 (1), patties off the left edge 0, onto the grill 4 (3), green button 3 (1), clean hands 4 (4), tray off the stack 4 and down 4 (1 when waiting first, 1 more for letting go), then for each of the two columns: turner under the front row 8 (4), next row 8 (4), next row 8 (4), lift 4 (4), into the tray 4 (4). Towel 4 (2), SAUS shelf 3 (1), SAUS timer 3 (1). Total 100. One run reached 100 points.
+
+- A hint before Right is charged at the freezer, one before or during the slide to the left on the grill.
+- Letting go halfway shows the hint at once and costs the same: patties, tray, turner before or during a push, lifted stack, turner on the way to the towel. Letting go is free only while the turner is still moving after a push.
+- Looked up in ecdp-rust: a hint while carrying the tray down costs 1; touching next to the turner between pushes, or next to the lifted stack, shows the hint; a hint while already rubbing the towel costs 5 instead of 2. Also the lengths of laying (1.67 s), cleaning hands (2 s), cooking (3 s) and a push (0.9 s).
+- **ecdp-rust differs for the cabinet.** For Sausage it puts the SAUS slot around x 352, y 532 and the timer at x 316, y 448. The supplied game ignored a drop there and took it near x 146 to 180, y 560, and the timer at x 128 to 138, y 454 to 458. grill.rs says it uses the default cabinet layout, so check the cabinet positions of every activity on the supplied game.
+- The front row needs the turner below the patties and about 20 pixels up. The towel needs three rubs. The grill lifts by itself when the tray is down; there is no clock and no fast-forward.
+
+Approximate in sau.gd: hit areas, the grill plate taking 1.9 s, 30 pixels for the later pushes (ecdp-rust: about 44), and the tray turning in three pictures. The pink success ring is left out.
+
+### Entries that share this station
+
+Played with the sausage gestures up to the second push, same counter cells:
+
+- **Teriyaki Patty**: same grill, freezer and steps as far as played, including the turner. Points differ, see grill.rs.
+- **10:1 Patty and 4:1 Patty**: same up to the tray. Then a seasoning shaker and a napkin come before the turner. 4:1 has six patties, 10:1 eight. Points differ (10:1: green button 2, freezer 4, grill 2, button 3, hands 4, tray 8; 4:1: 4, 4, 4, 4, 4, 8).
+- **Canadian Bacon** is different: it uses the Egg Cooker station.
+
+These three can be built together on top of sau.gd. Captures of their first cards and steps are work/b9/cap/O_ten*, O_four*, O_teri* and O_bacon*.
+
 ## Build 03 tools
 
 - work/b3/ref.cjs starts the reference in Edge on 127.0.0.1 and takes JS over POST through work/b3/run.sh; pre.js has frame-timed gestures (g, t), checkpoints (save, ld) and score probes (mark for fries, hm for Hashbrowns). Needs NODE_PATH as above. Each instance needs about 1 GB of memory. Some checkpoints fail in a freshly started instance; replay instead. A fresh instance stays paused until its first click.
@@ -144,12 +171,26 @@ Not measured, taken from the pattern: how the first plate move splits its points
 - Two reference drivers fit in memory. Set NODE_PATH before boot.sh, and click a fresh one once (p.mouse.click(514,190)) or it stays paused and every wait hangs.
 - Verified: editor and packaged Windows tests; in the staged web build English Muffins 100 (en) and 90 when letting go of the plate (fr), Eggs 100 (en), fries 100 (ja), Hashbrowns 100 (en), Lot & Lobby 100 (ja); 1092 screens with no text problems; APK signature. Not verified: an Android device, or playing the Windows build by hand.
 
+## Build 09
+
+- work/b9: assets.py (art from work/b9/cap), translate_sau.py (menu picture and cards, plus strings.dat; wording is in work/b4/words.py), shots.gd (471 screens per language), web_*.cjs, test.sh, wall.py (contact sheets) and work/build9.sh. patch_main.py, add_words.py and docs.py were one time changes and are already applied. Use these, not the b8 ones.
+- work/b9/q.sh, lib.js and steps.js replay Sausage Patty in the reference. S holds each step, Q measures a hint, P and E report where points change, film() takes pictures, other() tries the gestures on another entry. Checkpoints are work/b3/sau*.state.gz; keep them private.
+- docs2.py is also already applied.
+- Verified: editor and packaged Windows tests; in the staged web build Sausage Patty 100 (en) and 92 when letting go of the two stacks (fr), English Muffins 100 (en), Eggs 100 (en), fries 100 (ja), Hashbrowns 100 (fr), Lot & Lobby 100 (ja); 1413 screens with no text problems; APK signature. Not verified: an Android device, or playing the Windows build by hand.
+
 ## Next milestones, suggested
 
-Do one activity per chat, one at a time, because they all edit main.gd.
+Do one batch per chat, one at a time, because they all edit main.gd. The batches are from RUST-REFERENCE.md:
 
-1. Next activity: Sausage Patty, the entry below English Muffins.
-2. Wire more of the supplied sound effects into all five activities (FINISH!, misses, timers). Only menu taps have sound now.
+1. Remaining activities:
+   - 10:1, 4:1 and Teriyaki Patty, on top of sau.gd
+   - Canadian Bacon and Fish Portions
+   - Cheeseburger, Big Mac, Teriyaki McBurger and Filet-O-Fish
+   - Quarter Pounder, Double Quarter Pounder and Egg McMuffin
+   - Front Counter and Drive-Thru
+
+   Before them, Build 10 takes the four fries and hashbrowns corrections listed in that file. Another session has them.
+2. Wire more of the supplied sound effects into all six activities (FINISH!, misses, timers). Only menu taps have sound now.
 3. Have a native reader check the French and Japanese in work/b4/words.py.
 4. Try the APK on a real Android device. No device has been connected for any build so far.
 

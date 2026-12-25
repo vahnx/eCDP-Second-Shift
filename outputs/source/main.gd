@@ -1,10 +1,10 @@
 extends Node2D
 
 const hooks = [Vector2(418,498),Vector2(418,416),Vector2(322,498),Vector2(322,416)]
-const reviews = {"fries":["fries","p1","p2","p3","p4","p5"],"hash":["hc0","hc1","hc2","hc3","hc4"],"egg":["ec0","ec1","ec2","ec3","ec4"],"lot":["lc0","lc1","lc2"],"muf":["mc0","mc1","mc2","mc3","mc4"]}
+const reviews = {"fries":["fries","p1","p2","p3","p4","p5"],"hash":["hc0","hc1","hc2","hc3","hc4"],"egg":["ec0","ec1","ec2","ec3","ec4"],"lot":["lc0","lc1","lc2"],"muf":["mc0","mc1","mc2","mc3","mc4"],"sau":["sc0","sc1","sc2","sc3","sc4","sc5"]}
 # The Self Study list, in the order of the supplied game. Entries without a key are not playable yet.
-const study_list = [["fries","French Fries"],["hash","Hashbrowns"],["lot","Lot & Lobby"],["egg","Eggs"],["muf","English Muffins"],["","Sausage Patty"],["","Canadian Bacon"],["","10:1 Patty"],["","4:1 Patty"],["","Teriyaki Patty"],["","Egg McMuffin"],["","Cheeseburger"],["","Big Mac"],["","Quarter Pounder"],["","Double Quarter Pounder"],["","Teriyaki McBurger"],["","Filet-O-Fish"],["","Fish Portions"],["","Front Counter"],["","Drive-Thru"]]
-const choices = {"fries":"choice","hash":"choice_hash","egg":"choice_egg","lot":"choice_lot","muf":"choice_muf"}
+const study_list = [["fries","French Fries"],["hash","Hashbrowns"],["lot","Lot & Lobby"],["egg","Eggs"],["muf","English Muffins"],["sau","Sausage Patty"],["","Canadian Bacon"],["","10:1 Patty"],["","4:1 Patty"],["","Teriyaki Patty"],["","Egg McMuffin"],["","Cheeseburger"],["","Big Mac"],["","Quarter Pounder"],["","Double Quarter Pounder"],["","Teriyaki McBurger"],["","Filet-O-Fish"],["","Fish Portions"],["","Front Counter"],["","Drive-Thru"]]
+const choices = {"fries":"choice","hash":"choice_hash","egg":"choice_egg","lot":"choice_lot","muf":"choice_muf","sau":"choice_sau"}
 const KNOB = 13.25 # the scroll knob moves this far for one row
 const PASS = 90 # 89 shows Try Again, 90 shows GoodJob in the supplied game
 const targets = {"slide":Vector2(488,496),"vat":Vector2(402,644),"lower":Vector2(438,730),"fast":Vector2(470,426),"shake":Vector2(402,554),"lift":Vector2(401,625),"resume":Vector2(470,426),
@@ -42,10 +42,12 @@ const stations = {
  "Frier-1\n(Potatoes)":"vat dip lower fast clock shake lift resume alarm drain transfer hang right h_vat h_oil h_timer h_ff h_alarm h_hung",
  "Bagging Table":"tray tip dump returning arches salt scoop mix loaded fries_end h_table0 h_table h_pile h_s1 h_s2 h_s3 h_end",
  "Egg Cooker\n(Egg Table)":"e_closed e_open e_1 e_2 e_3 e_4 e_5 e_6 e_shut e_timer e_tray e_stop e_cooked e_rings e_p1 e_p2 e_p3 e_p4 e_p5 e_p6",
- "UHC (UHC Table)":"e_cab e_end m_uhc m_uhc2 m_end",
+ "UHC (UHC Table)":"e_cab e_end m_uhc m_uhc2 m_end s_uhc s_uhc2 s_end",
+ "Clamshell Grill":"s_shut s_open s_grill s_raw s_shut2 s_c0 s_c1 s_c2 s_c3 s_c4 s_d0 s_d1 s_d2 s_d3 s_d4 s_e0",
+ "Grillside Freezer":"s_frz",
  "Muffin Toaster":"m_0 m_1 m_2 m_3 m_shut m_knob m_low m_tray m_tray2 m_mid m_toast m_oiled m_crown m_heel m_in m_in2 m_a0 m_a1 m_a2 m_a3 m_a4 m_a5 m_a6 m_b1 m_b2 m_b3 m_b4 m_b5 m_b6 m_c1 m_c2 m_c3 m_c4 m_c5 m_c6 m_d0 m_d1 m_d2 m_d3 m_d4 m_d5 m_d6 m_d7 m_f1 m_f2 m_f3 m_f4 m_f5 m_f6 m_f7"
 }
-const bars = {"slide":"Please slide basket to right.","fast":"Press Fast Forward.","resume":"Press Fast Forward.","right":"Press right on the D-pad."}
+const bars = {"slide":"Please slide basket to right.","fast":"Press Fast Forward.","resume":"Press Fast Forward.","right":"Press right on the D-pad.","s_open":"Press right on the D-pad."}
 const skips = {"fast":Color("717171"),"resume":Color("717171"),"h_timer":Color("717171"),"clock":Color("ba1869"),"h_ff":Color("ba1869")}
 const languages = {"en":"English","fr":"Français","ja":"日本語"}
 const ink = Color("152743")
@@ -66,7 +68,8 @@ var browns = preload("res://hash.gd").new(self)
 var eggs = preload("res://egg.gd").new(self)
 var lots = preload("res://lot.gd").new(self)
 var muffins = preload("res://muf.gd").new(self)
-var kitchens = {"hash":browns,"egg":eggs,"lot":lots,"muf":muffins} # activities that run from their own step table
+var sausages = preload("res://sau.gd").new(self)
+var kitchens = {"hash":browns,"egg":eggs,"lot":lots,"muf":muffins,"sau":sausages} # activities that run from their own step table
 var selected = false
 var study_top = 0 # first visible row of the Self Study list
 var page = 0
@@ -376,7 +379,7 @@ func release(p):
 		back()
 		return
 	match state:
-		"hash","egg","lot","muf":
+		"hash","egg","lot","muf","sau":
 			kitchens[state].release(p)
 		"guide":
 			lots.guide_release(p)
@@ -783,7 +786,7 @@ func _draw():
 			draw_texture(picture(reviews[activity][page]),Vector2.ZERO)
 			if page<reviews[activity].size()-1 and age>3:
 				pulse(Vector2(422,667))
-		"hash","egg","lot","muf":
+		"hash","egg","lot","muf","sau":
 			kitchens[state].draw()
 		"guide":
 			lots.guide_draw()
@@ -791,7 +794,7 @@ func _draw():
 			if activity=="lot":
 				lots.draw()
 			else:
-				scene({"fries":"fries_end","hash":"h_end","egg":"e_end","muf":"m_end"}[activity])
+				scene({"fries":"fries_end","hash":"h_end","egg":"e_end","muf":"m_end","sau":"s_end"}[activity])
 			finish_word(age)
 		"done":
 			draw_score()
@@ -859,17 +862,17 @@ func _draw():
 		"history":
 			text_line("MY HISTORY",92,31,gold)
 			text_line("Local practice",145,23)
-			for i in 7:
-				var k = ["fries","hash","lot","egg","muf","quiz","pickup"][i]
-				var y = 160+75*i
-				box(28,y,456,68,Color("273f60"))
-				text_line(["French Fries","Hashbrowns","Lot & Lobby","Eggs","English Muffins","Self Check","Modern pickup"][i],y+28,24,gold)
+			for i in 8:
+				var k = ["fries","hash","lot","egg","muf","sau","quiz","pickup"][i]
+				var y = 158+66*i
+				box(28,y,456,60,Color("273f60"))
+				text_line(["French Fries","Hashbrowns","Lot & Lobby","Eggs","English Muffins","Sausage Patty","Self Check","Modern pickup"][i],y+26,23,gold)
 				var detail = "%d %s" % [records.get_value(k,"runs",0),translated("completed")]
 				if records.has_section_key(k,"best"):
-					detail += "    ·    %s %d / %d" % [translated("Best"),records.get_value(k,"best",0),[100,100,100,100,100,10,5][i]]
+					detail += "    ·    %s %d / %d" % [translated("Best"),records.get_value(k,"best",0),[100,100,100,100,100,100,10,5][i]]
 				if testing:
 					filled_in[detail] = true
-				text_line(detail,y+56,20)
+				text_line(detail,y+50,19)
 		"result","packed":
 			part("fries",351,136,90,90,Vector2(211,124))
 			text_line({"packed":"Pickup complete","result":"French Fries"}[state],312,32,gold)
@@ -999,7 +1002,7 @@ func test_languages():
 	for entry in study_list:
 		words.append(entry[1])
 	words.append("This training is not ready yet")
-	for s in browns.steps+eggs.steps+muffins.steps:
+	for s in browns.steps+eggs.steps+muffins.steps+sausages.steps:
 		if s.has("hint"):
 			words.append(s.hint)
 	var blocks = [lots.FIRST,lots.ANOTHER,lots.AREA_DONE,lots.ALL_DONE,lots.CHAPTER,lots.READ,"SOC Guide"]
@@ -1026,7 +1029,7 @@ func test_languages():
 		for q in questions:
 			assert(q.size()==5)
 			assert(font.get_multiline_string_size(q[0],HORIZONTAL_ALIGNMENT_CENTER,448,25).y<=175,q[0])
-		for key in ["main","pink","exercise","self","study","choice","choice_hash","choice_egg","choice_lot","choice_muf","mc0","mc1","mc2","mc3","mc4","lc0","lc1","lc2","fries","p1","p2","p3","p4","p5","hc0","hc1","hc2","hc3","hc4","ec0","ec1","ec2","ec3","ec4","finish_word","result","pass","fail"]:
+		for key in ["main","pink","exercise","self","study","choice","choice_hash","choice_egg","choice_lot","choice_muf","choice_sau","sc0","sc1","sc2","sc3","sc4","sc5","mc0","mc1","mc2","mc3","mc4","lc0","lc1","lc2","fries","p1","p2","p3","p4","p5","hc0","hc1","hc2","hc3","hc4","ec0","ec1","ec2","ec3","ec4","finish_word","result","pass","fail"]:
 			assert(ResourceLoader.exists("res://"+code+"/"+key+".png"),key)
 			assert(picture(key).get_size()==load("res://en/"+key+".png").get_size(),key)
 		# Pictures without words are shared, so they come from the English folder.
@@ -1542,6 +1545,182 @@ func test_muf():
 	activity = "fries"
 	return true
 
+func sausage_run(clean):
+	# One full run. clean=false lets go of every item once on the way.
+	go("sau")
+	var m = sausages
+	tap(222,748)
+	assert(points==0) # the plate is still rising
+	_process(2.0)
+	assert(points==3)
+	tap(260,600) # only the right edge leads to the freezer
+	assert(m.now().kind=="side" and faults==0)
+	tap(484,576)
+	tap(256,624)
+	assert(points==7 and faults==0)
+	press(Vector2(256,624))
+	if not clean:
+		release(Vector2(200,624))
+		press(Vector2(200,624))
+	move_pointer(Vector2(16,624))
+	release(Vector2(16,624))
+	assert(m.now().img=="s_grill" and points==7 and faults==0)
+	press(Vector2(430,624))
+	if not clean:
+		release(Vector2(380,640))
+		press(Vector2(380,640))
+	move_pointer(Vector2(204,544))
+	release(Vector2(204,544))
+	_process(1.8)
+	assert(points==11 and faults==(0 if clean else 3))
+	tap(222,748)
+	_process(2.0)
+	tap(464,544)
+	_process(2.1)
+	assert(points==18)
+	press(Vector2(368,416))
+	assert(points==22)
+	if not clean:
+		release(Vector2(300,500))
+		press(Vector2(300,500))
+	move_pointer(Vector2(200,544))
+	move_pointer(Vector2(40,688))
+	release(Vector2(40,688))
+	_process(3.1)
+	assert(points==26 and faults==(0 if clean else 4))
+	for c in 2:
+		var x = 74*(1-c)
+		press([Vector2(320,604),Vector2(44,730)][c])
+		move_pointer(Vector2(188+x,684))
+		if not clean:
+			release(Vector2(188+x,684))
+			press(Vector2(188+x,684))
+		move_pointer(Vector2(188+x,640))
+		assert(m.playing>=0)
+		var through = clean and c==0 # the whole column in one stroke
+		if not through:
+			release(Vector2(188+x,640)) # free while the turner still moves
+		_process(1.0)
+		assert(points==34+32*c)
+		if through:
+			move_pointer(Vector2(256,604))
+			_process(1.0)
+			move_pointer(Vector2(250,560))
+			_process(1.0)
+			assert(points==50)
+			move_pointer(Vector2(244,512))
+		else:
+			for y in [662,624]:
+				press(Vector2(182+x,y))
+				if not clean:
+					release(Vector2(182+x,y-14))
+					press(Vector2(182+x,y-14))
+				move_pointer(Vector2(182+x,y-74))
+				release(Vector2(182+x,y-74))
+				_process(1.0)
+			assert(points==50+32*c)
+			press(Vector2(174+x,586))
+			move_pointer(Vector2(174+x,540))
+		assert(points==54+32*c)
+		if not clean:
+			release(Vector2(174+x,520))
+			press(Vector2(174+x,520))
+		move_pointer(Vector2(120,610))
+		assert(m.now().spr=="s_load")
+		move_pointer(Vector2(80,678))
+		release(Vector2(80,678))
+		assert(points==58+32*c)
+	assert(points==90 and faults==(0 if clean else 36))
+	press(Vector2(110,730))
+	if not clean:
+		release(Vector2(260,700))
+		press(Vector2(260,700))
+	for y in [648,624,664]:
+		move_pointer(Vector2(396,y))
+	assert(m.playing<0) # two rubs are not enough
+	move_pointer(Vector2(396,628))
+	release(Vector2(396,628))
+	_process(0.5)
+	assert(points==94 and faults==(0 if clean else 38))
+	press(Vector2(128,640))
+	move_pointer(Vector2(300,560))
+	assert(points==94)
+	if not clean:
+		release(Vector2(300,560))
+		press(Vector2(300,560))
+	move_pointer(Vector2(176,540))
+	release(Vector2(176,540))
+	assert(points==97)
+	tap(300,458)
+	assert(state=="sau")
+	tap(138,458)
+	assert(state=="finish" and points==100 and faults==(0 if clean else 39))
+	return true
+
+func test_sau():
+	go("exercise")
+	go("study")
+	selected = false
+	tap(482,722)
+	tap(482,722)
+	tap(260,710)
+	assert(selected and activity=="sau")
+	tap(260,710)
+	assert(state=="review")
+	for i in 5:
+		tap(420,666)
+	tap(256,575)
+	assert(state=="sau")
+	assert(sausage_run(true))
+	_process(3.1)
+	assert(state=="done" and final_score()==100 and records.get_value("sau","best")==100)
+	assert(sausage_run(false))
+	# Every step charges its own hint once, as measured.
+	var costs = [1,0,1,0,3,1,4,1,1,4,4,4,4,4,4,4,4,4,4,2,1,1]
+	var total = 0
+	assert(costs.size()==sausages.steps.size())
+	for i in costs.size():
+		assert(sausages.steps[i].get("cost",0)==costs[i])
+		total += sausages.steps[i].pts
+	assert(total==100)
+	go("sau")
+	sausages.step = 1 # a hint before pressing Right is charged at the freezer
+	sausages.begin()
+	_process(5.1)
+	sausages.right_key()
+	assert(sausages.now().img=="s_frz" and faults==0)
+	tap(256,624)
+	assert(points==4 and faults==1)
+	# Touching next to the turner between two pushes shows the hint. Before the first push it does not.
+	for i in [9,10,12,13]:
+		go("sau")
+		sausages.step = i
+		sausages.begin()
+		tap(480,500)
+		assert(sausages.hinted==(i>9))
+	# On the towel a hint costs 5 while rubbing, and 2 before that or after letting go.
+	for i in 3:
+		go("sau")
+		sausages.step = 19
+		sausages.begin()
+		press(Vector2(110,730))
+		if i==0:
+			_process(5.1)
+		move_pointer(Vector2(396,648))
+		if i>0:
+			_process(5.1)
+		if i==2:
+			release(Vector2(396,648))
+			press(Vector2(396,648))
+		for y in [648,624,664,628]:
+			move_pointer(Vector2(396,y))
+		_process(0.5)
+		assert(points==4 and faults==[2,5,2][i])
+	back()
+	assert(state=="study")
+	activity = "fries"
+	return true
+
 func run_tests():
 	await get_tree().process_frame
 	tap(242,450)
@@ -1632,6 +1811,7 @@ func run_tests():
 	assert(test_lot())
 	assert(test_list())
 	assert(test_muf())
+	assert(test_sau())
 	go("home")
 	tap(230,540)
 	for i in 5:
@@ -1666,7 +1846,7 @@ func run_tests():
 	for problem in problems:
 		push_error(problem)
 	assert(problems.is_empty())
-	print("PASS fries, hashbrowns, lot & lobby, eggs and muffins to 100, scrolling list, SOC guide, penalties, score screen, modern, sound, quiz, languages, history round trip")
+	print("PASS fries, hashbrowns, lot & lobby, eggs, muffins and sausage patties to 100, scrolling list, SOC guide, penalties, score screen, modern, sound, quiz, languages, history round trip")
 	get_tree().quit()
 
 

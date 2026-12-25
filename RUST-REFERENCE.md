@@ -47,6 +47,10 @@ Code is in `ecdp-rust/src/scenes/selfstudy/`. Sample gestures for a perfect run 
 - `c.hint(...)` returns true when a hint appears after 300 idle frames. `c.wrong()` makes the hint appear at once, which is how letting go costs points.
 - Final score is points minus misses, limited to 40-100 (common.rs, game.rs).
 
+## Known exception: the holding cabinet
+
+Build 09 found that grill.rs has the wrong cabinet positions for Sausage Patty (it uses a default layout). It says the SAUS slot is at x 352, y 532 and its timer at x 316, y 448. The original took the tray near x 146-180, y 560, with the timer near x 138, y 458. Check cabinet positions on the original for each activity.
+
 ## Batches for the remaining activities
 
 1. 10:1, 4:1 and Teriyaki Patty (same code as Sausage Patty)

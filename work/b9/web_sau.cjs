@@ -31,12 +31,12 @@ server.listen(0,'127.0.0.1',async()=>{
  await tap(482,722);await tap(482,722);await tap(260,710);await snap(N+'0');await tap(260,710)
  for(let i=0;i<5;i++)await tap(420,666);await tap(256,575);await snap(N+'1')
  await tap(222,748);await wait(2100);await tap(484,576);await wait(400);await tap(256,624);await snap(N+'2')
- await drag(256,624,16,624);await wait(450);await path(430,624,[[320,584],[204,544]]);await snap(N+'3');await wait(1000)
- await tap(222,748);await wait(2100);await tap(464,544);await wait(1300)
- await m.move(368,416);await m.down();await m.move(200,544,{steps:5});await snap(N+'4');await m.move(40,688,{steps:5});await m.up();await wait(2800)
+ await drag(256,624,16,624);await wait(450);await path(430,624,[[320,584],[204,544]]);await snap(N+'3');await wait(1700)
+ await tap(222,748);await wait(2100);await tap(464,544);await wait(2200)
+ await m.move(368,416);await m.down();await m.move(200,544,{steps:5});await snap(N+'4');await m.move(40,688,{steps:5});await m.up();await wait(3400)
  for(let c=0;c<2;c++){const x=74*(1-c)
-  await m.move([320,44][c],[604,730][c]);await m.down();await m.move(188+x,690,{steps:4});await m.move(188+x,640,{steps:4});await wait(850);await m.up()
-  for(const y of [662,624]){await m.move(182+x,y);await m.down();await m.move(182+x,y-74,{steps:5});await wait(850);await m.up()}
+  await m.move([320,44][c],[604,730][c]);await m.down();await m.move(188+x,690,{steps:4});await m.move(188+x,640,{steps:4});await m.up();await wait(1150)
+  for(const y of [662,624]){await m.move(182+x,y);await m.down();await m.move(182+x,y-74,{steps:5});await m.up();await wait(1150)}
   await snap(N+'5'+c);await m.move(174+x,586);await m.down();await m.move(174+x,512,{steps:5});await up(174+x,512);await m.move(126,610,{steps:4});await snap(N+'6'+c);await m.move(80,678,{steps:4});await m.up();await wait(200)}
  await m.move(110,730);await m.down();await m.move(260,700,{steps:3});for(const y of [648,624,664,628])await m.move(396,y,{steps:4});await m.up();await wait(1000);await snap(N+'7')
  await path(128,640,[[180,560]]);await snap(N+'8');await tap(138,458);await wait(700);await snap(N+'9')
