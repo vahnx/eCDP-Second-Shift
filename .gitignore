@@ -1,0 +1,37 @@
+# Built games: too large for GitHub, kept locally in archive/
+*.exe
+*.apk
+*.idsig
+*.zip
+*.pck
+*.wasm
+/archive/
+/outputs/web/
+/work/**/stage/
+/work/**/copies/
+
+# The user's game snapshots and any game files or saves: never upload
+*.gz
+*.nds
+*.sav
+*.state
+
+# Someone else's project, with no licence. Get it from github.com/Buck9874/ecdp-rust
+/ecdp-rust/
+
+# Signing keys and local settings
+*.keystore
+*.jks
+*.p12
+*.pem
+.env*
+
+# Generated
+.godot/
+__pycache__/
+node_modules/
+*.log
+
+# Generated test screenshots and test exports
+/work/*/shots/
+/work/*/web/

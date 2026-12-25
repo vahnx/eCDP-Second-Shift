@@ -1,0 +1,39 @@
+# Stack Shift · Native practice 08
+
+This personal build uses Godot 4.4.1 and game material from the supplied eCDP with KabanFriends English v1.1.2. Keep the build and source private. No distribution rights to the supplied assets are implied. The historic simulation is for entertainment only.
+
+## Play
+
+Windows users can open StackShift.exe directly. This is an unsigned x64 application. Android users can sideload StackShift.apk, signed with a local test key. No game image, account, save, network or emulator is needed. For the optional web export, run python -m http.server 8080 --bind 127.0.0.1 --directory web from this directory and open http://127.0.0.1:8080/index.html in a WebGL 2 browser. Opening index.html directly does not load the Godot pack.
+
+* Tap Original. Select eCDP Exercise, Self Study, then French Fries, Hashbrowns, Lot & Lobby, Eggs or English Muffins, tapping each twice. Scroll the list with the two arrows or by dragging the round knob; grey entries are not playable yet. My History opens a local record of practice completions and best scores. Self Check opens a ten-question French Fries quiz. Other tiles are reference artwork.
+* **French Fries.** Check all five cards in their lower right corner and tap START. Drag the bag onto each basket twice. Grab the bag again after every pour. Hang the baskets by their handles on the flashing hooks. Swipe right from the rack.
+* Drag the hanging basket into the far right of the vat. Tap the right timer and fast-forward. At 2:25 lift the basket, then move the handle up and down three times and lower it again. Tap fast-forward again, then the flashing timer. Lift and hold for five seconds. Slide the basket to the right edge.
+* Tap the holding timer above the bagging table. Drag the basket into the left tray. After it empties, slide the basket off the left edge, hang it on the bar above the vat and tap the right edge or press Right.
+* Drag the salt shaker across the three arches. Stir by dragging the scoop up and down four times in the fries and let go at the top. Drag the indicated carton over the fries and shake it left and right ten times. Without letting go, carry the filled carton to the rack. Repeat for three cartons.
+* **Hashbrowns.** Check four cards and tap START. Drag from the bag to the basket, slide the basket right, lower it into the right vat, tap the timer and fast-forward. Tap the alarm, lift and hold five seconds, slide right, start the holding timer, tip the basket on the left tray, slide it off the left edge, hang it and press Right. For each of three hashbrowns: put a sleeve left of the pile, drag the tongs across the pile to the sleeve, pull the tongs down, then place the sleeve at the back of the rack.
+* **Eggs.** Check four cards and tap START. Tap the lid knob, drag the oil spray to the rings, then drag each egg to the rings. Tap the bottle to clean your hands. Drag the yellow scraper into the right ring, let go and swipe left to turn it. Move it to the middle and left rings and turn it there too. Tap the knob to close the lid, drag the jug onto the mesh and tap the white timer button. Tap the yellow trays, stop the timer, open the lid and tap the ring handle. Slide the turner under the right egg, lower it to the tray, and do the same for the other two without letting go. Slide the tray up into the cabinet and tap the EGG timer.
+* **Lot & Lobby.** Check two cards and tap START. Tap each of the six places to clean in the lobby, read the explanation, then do the same in the restroom (WC) and outside (OUT). Tapping nothing, or waiting five seconds, shows a hint, and the next place you tap costs 3 points. The pink SOC Guide book ends the training without a score and opens eight pages to read; pages with an exclamation mark have extra Advice.
+* **English Muffins.** Scroll the list down once. Check four cards and tap START. Drag three muffins from the rack onto the plate, filling it from the right. Pull the handle down and push it up a little so the plate slides into the slot. Tap the left knob, pull the plate out and push it into the lower slot. Tap the yellow trays, then the left knob. Now keep your finger down: pull the plate out, push it up one slot, pull it out again and lift it to the top. Drag the oil spray to the right muffin. Swipe the muffins up into the tray, then swipe the other halves up. Slide the tray into the empty MUFF shelf and tap the MUFF timer there.
+* All five end on FINISH! and Your Score. 90 or more passes. Try Again returns to the procedure cards and Finish to eCDP Exercise.
+* Hold for hints, or wait five seconds. Putting things in the wrong place is free, but like the original, waiting until a hint appears costs 1 to 10 points depending on the step. Letting go of a filled carton before the rack costs 2. In Eggs, letting go of anything halfway shows its hint at once and costs the same. In English Muffins that goes for a muffin, the oil, the tray, and the plate between its last three moves.
+* Escape or Android Back goes back. Local practice history uses Godot user storage. It is independent of your original save. No scores are uploaded.
+* Modern offers a separate five-ticket packing exercise. Select all three items in any order and tap Serve. Duplicates count. Clear resets the current bag.
+* Sound Test has both supplied archives. Tap the archive or category to switch. Arrows select and play entries. Tap the volume bar to adjust it.
+
+## Scope and rebuild
+
+Open source/project.godot in Godot 4.4.1. Install matching export templates for builds and configure Android SDK and JDK 17 in the editor for Android. Export Windows and Web in release mode and Android in debug mode. Keep signing keys separate. Run godot --headless --path source -- --test for the logic checks. The optional ZIP contains the editable project without the generated editor cache.
+
+The menus and station use screen captures from the supplied playable reference, with regions drawn separately for interactive elements. State transitions, hit tests, drag handling, hints and timer are implemented in main.gd. Gestures, fills, shake threshold, timing, animation and extra prompts are approximations. The original startup, login, crew progression and other training areas are absent. Step points, the 40 to 100 range, the pass mark of 90 and the cost of each hint were measured on the supplied game. The three cartons use separate reference captures. Local statistics are custom. Modern and the quiz are independent adaptations. The quiz uses the first supplied option as its answer key before shuffling. Sound Test plays supplied decoded sample data and event lists via audio.gd. Audio mixing, envelope, timing and loop behavior differ from the original. Only selected UI sounds are wired in the practice flow.
+
+## Localization
+
+Tap the language at the bottom of Home to cycle English, Français and 日本語. The game starts in the device language when it is one of these. Menus, all activities, results, the quiz, Modern and Sound Test all follow the choice. The names Stack Shift, eCDP and SOC stay the same. French and Japanese wording is unofficial.
+
+Pictures with their own words exist once per language in source/en, source/fr and source/ja, with the same names and sizes. Kitchen pictures carry no words and exist only in source/en; the game writes their labels. Anything missing falls back to English. Live text is in strings.dat (English text to translation) and quiz.dat (question, key, three distractors), both UTF-8 JSON. An optional font.ttf in a language folder replaces the default font. To add a language, add its folder and one entry to the languages list in main.gd. Re-export after changes.
+
+pixel.ttf is DotGothic16, SIL Open Font License. See DotGothic16-OFL.txt.
+
+Godot is MIT licensed. See Godot-LICENSE.txt and https://godotengine.org/license/ for engine attribution.
+

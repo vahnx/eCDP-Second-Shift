@@ -1,0 +1,15 @@
+await ld('hash0');const c=async n=>{await shot('H_'+n);await hm(n)}
+await c('bag')
+await g(N(184,124,130,110,80,102),20,190);await c('loaded')
+await g([[170,540],[320,560],[505,560]],14,120);await c('vat')
+await g([[82,585],[250,540],[400,620]],16,70);await c('oil')
+await t(438,730,30);await c('timer');await t(468,421,20);await c('ff');await wf(190,1);await c('alarm')
+await t(438,730,60);await c('done')
+await p.mouse.move(264+405,642);await p.mouse.down();await wf(6);await p.mouse.move(264+403,545,{steps:6});await wf(60,1);await c('held');await wf(280,1);await p.mouse.up();await wf(40);await c('drained')
+await g([[403,542],[462,516],[507,505]],14,110);await c('table')
+await t(256,416,40);await c('table2')
+await g([[84,500],[182,621]],16,12);await c('tipA');await wf(30);await c('tipB');await wf(70);await c('tipped')
+await g([[180,590],[190,540],[60,540],[6,540]],14,100);await c('back')
+await g([[420,570],[403,497]],14,60);await c('hung')
+await t(499,573,90);await c('s1');await save('hbag2')
+return log

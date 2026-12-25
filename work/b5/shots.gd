@@ -1,0 +1,119 @@
+extends SceneTree
+# Draws every screen in every language, saves work/b5/shots/<language>_<nn>_<name>.png and lists text problems.
+# Run: godot --path outputs/source --script <full path>/work/b5/shots.gd -- <full path>/work/b5/shots
+var g
+var out
+var n = 0
+var checked = 0
+func _initialize():
+	out = OS.get_cmdline_user_args()[0]
+	g = load("res://main.tscn").instantiate()
+	root.add_child(g)
+	await process_frame
+	g.testing = true
+	g.set_process(false)
+	g.records = ConfigFile.new()
+	g.records.set_value("fries","runs",12)
+	g.records.set_value("fries","best",100)
+	var only = OS.get_cmdline_user_args()[1] if OS.get_cmdline_user_args().size()>1 else ""
+	for code in g.languages:
+		if only!="" and code!=only: continue
+		g.set_language(code)
+		n = 0
+		await tour()
+	for p in g.problems: print("PROBLEM ",p)
+	print("DONE ",checked," screens, ",g.problems.size()," problems")
+	quit()
+func snap(title,age=0.5):
+	g.age = age
+	g.quiet = age
+	g.queue_redraw()
+	await process_frame
+	await process_frame
+	root.get_texture().get_image().save_png("%s/%s_%02d_%s.png" % [out,g.lang,n,title])
+	n += 1
+	checked += 1
+func tour():
+	for s in ["home","main","exercise","study"]:
+		g.go(s)
+		g.selected = false
+		await snap(s)
+		if s!="home":
+			g.selected = true
+			await snap(s+"_sel")
+	g.activity = "hash"
+	await snap("study_hash")
+	for a in ["fries","hash"]:
+		g.activity = a
+		g.go("review")
+		for i in g.reviews[a].size():
+			g.page = i
+			await snap("card_%s%d" % [a,i])
+	g.page = 0
+	g.activity = "fries"
+	for s in ["freezer","fill","rack","slide","vat","lower","fast","clock","shake","lift","resume","finish_clock","alarm","drain","transfer","tray","tip","dump","returning","hang","right","salt","mix","bag","filled"]:
+		g.go(s)
+		await snap(s)
+		if g.hints.has(s): await snap(s+"_hint",5.5)
+	for s in [["lift",5],["drain",5],["salt",6],["mix",7],["bag",8]]:
+		g.go(s[0])
+		g.grab = s[1]
+		g.held = true
+		g.pos = Vector2(200,560)
+		g.origin = Vector2(200,640)
+		await snap(s[0]+"_held")
+	g.go("tray")
+	await snap("slide_transition",0.1)
+	g.go("finish")
+	await snap("finish",1.0)
+	for score in [100,60]:
+		g.points = score
+		g.faults = 0
+		g.state = "done"
+		await snap("score%d" % score,1.0)
+	g.activity = "hash"
+	g.go("hash")
+	for i in g.browns.steps.size():
+		g.browns.step = i
+		g.browns.begin()
+		g.browns.time = 5.5
+		g.browns.quiet = 5.5
+		await snap("hash%02d" % i)
+	g.browns.step = 8
+	g.browns.begin()
+	g.browns.held = true
+	g.browns.origin = Vector2(400,640)
+	g.browns.pos = Vector2(400,550)
+	await snap("hash_drain")
+	g.go("finish")
+	await snap("finish_hash",1.0)
+	for m in [["main","Choose eCDP Exercise"],["exercise","Choose Self Study or Self Check"],["study","Choose French Fries or Hashbrowns"],["study","Could not save practice history"]]:
+		g.go(m[0])
+		g.message(m[1])
+		await snap("message")
+	g.ttl = 0
+	for i in 10:
+		g.question = i
+		g.order = [1,2,3,4]
+		g.go("quiz")
+		g.picked = 1
+		await snap("quiz%d" % i)
+	g.go("result")
+	await snap("result")
+	for i in 3:
+		g.ticket = [i%3,i,4+i%2]
+		g.packed = [i,3,4+i%2]
+		g.go("modern")
+		await snap("modern%d" % i)
+	g.go("packed")
+	await snap("packed")
+	g.go("sound")
+	for i in 2:
+		g.bank = i
+		g.kind = i
+		g.loop = i==1
+		g.playing = i==1
+		await snap("sound%d" % i)
+	g.playing = false
+	g.go("history")
+	await snap("history")

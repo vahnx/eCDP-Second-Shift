@@ -1,0 +1,1 @@
+await ld('eggD');const Q=[[112,630]];for(const x of [183,247,312])for(let i=0;i<3;i++)Q.push([x,395],[x,440]);await X('eg',Q,15);await em('breaker');await save('eggE');await hint('eg',260);await shot('eg_i')

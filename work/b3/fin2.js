@@ -1,0 +1,2 @@
+const cart=async(o={})=>{for(let i=1;i<=3;i++)await g([[252+i*34,726],[202,678],[116,624],...rep([[109,636],[154,636]],o.n||10),[268,628],[i==3?360:416,i==1?634:620]],o.seg||8,i==3?40:(o.settle||120))}
+const X=async(name,start,stir,o)=>{await ld(start);if(stir)await stir();const a=await sc();await cart(o);const b=await sc();log.push(name+': '+a.join('/')+' -> '+b.join('/')+'  added '+(b[1]-a[1]))}

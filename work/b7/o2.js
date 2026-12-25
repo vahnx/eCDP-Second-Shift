@@ -1,0 +1,1 @@
+for(const [n,c] of [[4,'c'],[5,'cd'],[7,'cd']]){await ld('lotG');await wf(200,1);for(let i=1;i<n;i++)await t(410,520,45);await t(470,735,70);await t(410,520,60);for(const k of c){await t(410,520,60);await shot('y_'+n+k)}}

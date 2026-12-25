@@ -1,0 +1,1 @@
+await ld('lotM');for(let i=0;i<6;i++)await t(36,576,5);await see(...L.lobby[3].slice(1));await save('lotY1');for(let i=0;i<6;i++)await t(36,576,5);await see(...L.lobby[4].slice(1));await save('lotY2')

@@ -1,0 +1,2 @@
+// cartons only from qbag (clean, stirred). W: idle before carton i; seg/settle: speed
+const C=async(name,W={},seg=5,settle=45)=>{await ld('qbag');const a=await sc(),T=[];for(let i=1;i<=3;i++){const f=await fr();if(W[i])await wf(W[i],1);await g([[252+i*34,726],[202,678],[116,624],...rep([[109,636],[154,636]],11),[268,628],[i==3?360:416,i==1?634:620]],seg,i==3?40:settle);T.push(await fr()-f)}const b=await sc();log.push(name+' '+a.join('/')+' -> '+b.join('/')+' frames '+T.join(','))}

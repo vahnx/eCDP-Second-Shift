@@ -1,0 +1,1 @@
+await ld('lotM');for(let i=0;i<12;i++)await t(36,576,15);for(const [n,x,y] of L.lobby.slice(3))await see(x,y);await t(60,440,120);for(const [n,x,y] of L.wc)await see(x,y);await wf(260,1);await shot('x_wrong');await save('lotAW')

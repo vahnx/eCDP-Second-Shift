@@ -1,0 +1,1826 @@
+extends Node2D
+
+const hooks = [Vector2(418,498),Vector2(418,416),Vector2(322,498),Vector2(322,416)]
+const reviews = {"fries":["fries","p1","p2","p3","p4","p5"],"hash":["hc0","hc1","hc2","hc3","hc4"],"egg":["ec0","ec1","ec2","ec3","ec4"],"lot":["lc0","lc1","lc2"],"muf":["mc0","mc1","mc2","mc3","mc4"],"sau":["sc0","sc1","sc2","sc3","sc4","sc5"]}
+# The Self Study list, in the order of the supplied game. Entries without a key are not playable yet.
+const study_list = [["fries","French Fries"],["hash","Hashbrowns"],["lot","Lot & Lobby"],["egg","Eggs"],["muf","English Muffins"],["sau","Sausage Patty"],["","Canadian Bacon"],["","10:1 Patty"],["","4:1 Patty"],["","Teriyaki Patty"],["","Egg McMuffin"],["","Cheeseburger"],["","Big Mac"],["","Quarter Pounder"],["","Double Quarter Pounder"],["","Teriyaki McBurger"],["","Filet-O-Fish"],["","Fish Portions"],["","Front Counter"],["","Drive-Thru"]]
+const choices = {"fries":"choice","hash":"choice_hash","egg":"choice_egg","lot":"choice_lot","muf":"choice_muf","sau":"choice_sau"}
+const KNOB = 13.25 # the scroll knob moves this far for one row
+const PASS = 90 # 89 shows Try Again, 90 shows GoodJob in the supplied game
+const targets = {"slide":Vector2(488,496),"vat":Vector2(402,644),"lower":Vector2(438,730),"fast":Vector2(470,426),"shake":Vector2(402,554),"lift":Vector2(401,625),"resume":Vector2(470,426),
+ "alarm":Vector2(424,720),"drain":Vector2(404,638),"transfer":Vector2(492,516),
+ "tray":Vector2(254,415),"tip":Vector2(133,644),"returning":Vector2(30,530),
+ "hang":Vector2(402,490),"right":Vector2(470,570),"salt":Vector2(416,725),
+ "mix":Vector2(230,720),"filled":Vector2(388,625)}
+const hints = {
+ "freezer":"Drag the bag up to the baskets",
+ "fill":"Pour twice into each basket",
+ "rack":"Drag a handle to the pink hook",
+ "slide":"Slide the basket to the right",
+ "vat":"Lower into the right side of the vat",
+ "lower":"Tap the far right timer",
+ "fast":"Tap Fast Forward",
+ "shake":"Lift the basket out of the oil",
+ "lift":"Shake up and down, then lower",
+ "resume":"Fast-forward to the alarm",
+ "alarm":"Tap the flashing timer",
+ "drain":"Lift and hold above the oil for 5 seconds",
+ "transfer":"Slide the basket right",
+ "tray":"Start the holding timer",
+ "tip":"Tip the basket into the left tray",
+ "returning":"Slide the empty basket left",
+ "hang":"Hang the basket on the bar",
+ "right":"Tap the right edge or press Right",
+ "salt":"Drag the shaker over the fries",
+ "mix":"Move the scoop up and down in the fries",
+ "bag":"Drag a carton to the fries and shake sideways",
+ "filled":"Place the full carton in the rack"
+}
+# Station pictures carry no words. scene() writes these on top through strings.dat.
+const stations = {
+ "Potato Freezer":"freezer three four full rack slide h_bag h_freezer",
+ "Frier-1\n(Potatoes)":"vat dip lower fast clock shake lift resume alarm drain transfer hang right h_vat h_oil h_timer h_ff h_alarm h_hung",
+ "Bagging Table":"tray tip dump returning arches salt scoop mix loaded fries_end h_table0 h_table h_pile h_s1 h_s2 h_s3 h_end",
+ "Egg Cooker\n(Egg Table)":"e_closed e_open e_1 e_2 e_3 e_4 e_5 e_6 e_shut e_timer e_tray e_stop e_cooked e_rings e_p1 e_p2 e_p3 e_p4 e_p5 e_p6",
+ "UHC (UHC Table)":"e_cab e_end m_uhc m_uhc2 m_end s_uhc s_uhc2 s_end",
+ "Clamshell Grill":"s_shut s_open s_grill s_raw s_shut2 s_c0 s_c1 s_c2 s_c3 s_c4 s_d0 s_d1 s_d2 s_d3 s_d4 s_e0",
+ "Grillside Freezer":"s_frz",
+ "Muffin Toaster":"m_0 m_1 m_2 m_3 m_shut m_knob m_low m_tray m_tray2 m_mid m_toast m_oiled m_crown m_heel m_in m_in2 m_a0 m_a1 m_a2 m_a3 m_a4 m_a5 m_a6 m_b1 m_b2 m_b3 m_b4 m_b5 m_b6 m_c1 m_c2 m_c3 m_c4 m_c5 m_c6 m_d0 m_d1 m_d2 m_d3 m_d4 m_d5 m_d6 m_d7 m_f1 m_f2 m_f3 m_f4 m_f5 m_f6 m_f7"
+}
+const bars = {"slide":"Please slide basket to right.","fast":"Press Fast Forward.","resume":"Press Fast Forward.","right":"Press right on the D-pad.","s_open":"Press right on the D-pad."}
+const skips = {"fast":Color("717171"),"resume":Color("717171"),"h_timer":Color("717171"),"clock":Color("ba1869"),"h_ff":Color("ba1869")}
+const languages = {"en":"English","fr":"Français","ja":"日本語"}
+const ink = Color("152743")
+const pink = Color("e81b76")
+const gold = Color("ffcb48")
+var state = "home"
+var activity = "fries"
+var points = 0
+var faults = 0
+# The original never charges for a misplaced item. It charges when it has to show a hint, after
+# five idle seconds, and takes the points when that step is finished.
+const HINT_AFTER = 5.0
+const hint_cost = {"fill":1,"rack":1,"slide":1,"vat":1,"lower":1,"alarm":1,"drain":1,"tray":2,"tip":2,"hang":2,"salt":3,"mix":5}
+var quiet = 0.0
+var hinted = false
+var carton_cost = {} # each charged once, when the third carton is racked
+var browns = preload("res://hash.gd").new(self)
+var eggs = preload("res://egg.gd").new(self)
+var lots = preload("res://lot.gd").new(self)
+var muffins = preload("res://muf.gd").new(self)
+var sausages = preload("res://sau.gd").new(self)
+var kitchens = {"hash":browns,"egg":eggs,"lot":lots,"muf":muffins,"sau":sausages} # activities that run from their own step table
+var selected = false
+var study_top = 0 # first visible row of the Self Study list
+var page = 0
+var tex = {}
+var lang = "en"
+var strings = {}
+var sound = preload("res://audio.gd").new()
+var bank = 0
+var kind = 0
+var track = 0
+var loop = false
+var playing = false
+var pos = Vector2.ZERO
+var origin = Vector2.ZERO
+var held = false
+var hold = 0.0
+var age = 0.0
+var note = ""
+var ttl = 0.0
+var fills = [0,0,0,0]
+var hung = []
+var bag = Vector2(275,480)
+var grab = -1
+var poured = -1
+var pour_time = 0.0
+var carton = 1
+var last_x = 0.0
+var crossed = 0
+var last_y = 0.0
+var strokes = 0
+var drain_time = 0.0
+var records = ConfigFile.new()
+var testing = false
+const STATS = "user://practice.cfg"
+var questions
+var question = 0
+var order = []
+var picked = -1
+var score = 0
+var ticket = []
+var packed = []
+var round_no = 0
+var items = ["Double Stack","Spicy Wrap","Veggie Melt","Curly Fries","Lemon Soda","Berry Shake"]
+var font = ThemeDB.fallback_font
+var pixel = preload("res://pixel.ttf") # original style lettering, also covers Japanese
+var labels = {}
+var filled_in = {} # text built from a translated pattern, only kept while testing
+var problems = {} # missing or overflowing text found while testing
+
+func _ready():
+	for title in stations:
+		for key in stations[title].split(" "):
+			labels[key] = title
+	add_child(sound)
+	set_language(TranslationServer.get_locale().split("_")[0])
+	testing = "--test" in OS.get_cmdline_user_args()
+	if not testing and FileAccess.file_exists(STATS):
+		records.load(STATS)
+	if testing:
+		run_tests()
+
+func set_language(code):
+	lang = code if languages.has(code) else "en"
+	tex.clear()
+	var path = "res://"+lang+"/strings.dat"
+	strings = JSON.parse_string(FileAccess.get_file_as_string(path)) if FileAccess.file_exists(path) else {}
+	path = "res://"+lang+"/quiz.dat"
+	questions = JSON.parse_string(FileAccess.get_file_as_string(path if FileAccess.file_exists(path) else "res://en/quiz.dat"))
+	if ResourceLoader.exists("res://"+lang+"/font.ttf"):
+		font = load("res://"+lang+"/font.ttf")
+	else:
+		font = pixel if lang=="ja" else ThemeDB.fallback_font
+	queue_redraw()
+
+func picture(key):
+	if not tex.has(key):
+		var f = "res://"+lang+"/"+key+".png"
+		tex[key] = load(f if ResourceLoader.exists(f) else "res://en/"+key+".png")
+	return tex[key]
+
+func go(next):
+	if next=="study" and state=="exercise":
+		study_top = 0
+	quiet = 0.0
+	# A hint shown before the first pour, or before sliding the empty basket back, still counts.
+	if not (state=="freezer" and next=="fill" or state=="returning" and next=="hang"):
+		hinted = false
+	state = next
+	if next in ["packed","result","done"]:
+		var key = {"packed":"pickup","result":"quiz","done":activity}[next]
+		records.set_value(key,"runs",records.get_value(key,"runs",0)+1)
+		records.set_value(key,"best",maxi(final_score() if next=="done" else score,records.get_value(key,"best",0)))
+		if not testing and records.save(STATS)!=OK:
+			message("Could not save practice history")
+	if next in ["lift","shake"]:
+		strokes = 0
+	if next=="tray":
+		carton = 1
+	if next in ["bag","mix"]:
+		strokes = 0
+		crossed = 0
+	if next=="drain":
+		drain_time = 0.0
+	selected = false
+	age = 0
+	ttl = 0
+	grab = -1
+	held = false
+	if next=="freezer" or kitchens.has(next):
+		points = 0
+		faults = 0
+		carton_cost.clear()
+	if kitchens.has(next):
+		kitchens[next].start()
+	if next == "freezer":
+		fills.fill(0)
+		hung.clear()
+		strokes = 0
+		bag = Vector2(275,480)
+	queue_redraw()
+
+func earn(n):
+	if hinted:
+		fault(hint_cost.get(state,0))
+	hinted = false
+	points += n
+
+func fault(n):
+	faults += n
+
+func final_score():
+	return clampi(points-faults,40,100)
+
+func message(s):
+	note = s
+	ttl = 1.8
+	queue_redraw()
+
+func back():
+	sound.halt()
+	playing = false
+	if state == "home":
+		get_tree().quit()
+	elif state == "guide":
+		lots.guide_back()
+	elif state == "review" and page > 0:
+		page -= 1
+		queue_redraw()
+	else:
+		go({"history":"main","exercise":"main","study":"exercise","review":"study","quiz":"exercise","result":"exercise","main":"home","sound":"home","modern":"home","packed":"home","done":"exercise"}.get(state,"study"))
+
+func _notification(what):
+	if what == NOTIFICATION_WM_GO_BACK_REQUEST:
+		back()
+
+func _input(e):
+	if state=="right" and e.is_action_pressed("ui_right"):
+		go("salt")
+	elif kitchens.has(state) and e.is_action_pressed("ui_right"):
+		kitchens[state].right_key()
+	elif e.is_action_pressed("ui_cancel"):
+		back()
+	elif e is InputEventMouseButton and e.button_index == MOUSE_BUTTON_LEFT:
+		if e.pressed:
+			press(e.position)
+		elif held:
+			release(e.position)
+	elif e is InputEventMouseMotion and held:
+		move_pointer(e.position)
+
+func _process(dt):
+	if not (state=="drain" and held and grab==5 and pos.y<594):
+		quiet += dt
+		if quiet>HINT_AFTER:
+			hinted = true
+	age += dt
+	if pour_time>0:
+		pour_time -= dt
+	if ttl > 0:
+		ttl -= dt
+		queue_redraw()
+	if held:
+		hold += dt
+		queue_redraw()
+	if kitchens.has(state):
+		kitchens[state].process(dt)
+		queue_redraw()
+	if state=="finish":
+		if age>=3:
+			go("done")
+		queue_redraw()
+	if state=="done" and age<1:
+		queue_redraw()
+	if state=="dump" and age>0.7:
+		go("returning")
+	if state=="finish_clock":
+		if age >= 145/60.0+0.25:
+			go("alarm")
+		queue_redraw()
+	if state == "drain" and held and grab==5 and pos.y<594:
+		drain_time += dt
+		if drain_time>=5:
+			earn(8)
+			go("transfer")
+	if state == "clock":
+		if age >= 0.75:
+			earn(3)
+			go("shake")
+		queue_redraw()
+	if state == "sound" and playing:
+		if sound.elapsed > sound.duration+0.1:
+			if loop:
+				sound.play(bank,kind,track)
+			else:
+				playing = false
+		queue_redraw()
+	if state in hints or state == "review":
+		queue_redraw()
+
+func press(p):
+	origin = p
+	last_y = p.y
+	pos = p
+	hold = 0
+	held = true
+	grab = -1
+	if kitchens.has(state):
+		kitchens[state].press(p)
+	elif state=="study" and p.x>452 and absf(p.y-474-study_top*KNOB)<30:
+		grab = 9
+	elif state=="salt" and p.distance_to(Vector2(415,725))<60:
+		grab = 6
+		crossed = 0
+	elif state=="mix" and p.distance_to(Vector2(215,715))<70:
+		grab = 7
+	elif state=="bag" and p.distance_to(Vector2(251+carton*34,730))<48:
+		grab = 8
+		if strokes==0:
+			if hinted:
+				carton_cost["idle"] = 10
+			hinted = false
+			quiet = 0.0
+		last_x = 0
+	elif state == "rack":
+		for i in 4:
+			if not hung.has(i) and absf(p.x-146-i*78)<39 and p.y>504 and p.y<625:
+				grab = i
+	elif state == "freezer" and p.y>620 and absf(p.x-316)<85:
+		grab = 4
+	elif state == "fill" and p.distance_to(bag)<115:
+		grab = 4
+	elif state == "vat" and p.x<130 and p.y>440 and p.y<595:
+		grab = 5
+	elif state in ["shake","lift","drain","transfer"] and p.x>325 and p.y>509 and p.y<681:
+		grab = 5
+	queue_redraw()
+
+func move_pointer(p):
+	var before = strokes
+	if kitchens.has(state):
+		kitchens[state].move(p)
+	if grab==9:
+		study_top = clampi(roundi((p.y-474)/KNOB),0,study_list.size()-4)
+	if grab==6 and p.x<248 and p.y>558:
+		# Track alternating crests and troughs in either direction.
+		if crossed%2==0 and p.y<644 or crossed%2==1 and p.y>656:
+			crossed += 1
+	if grab==8 and p.x<234 and p.y>560:
+		if last_x==0:
+			last_x = p.x
+		elif strokes%2==0 and p.x<last_x-24 or strokes%2==1 and p.x>last_x+24:
+			strokes += 1
+			last_x = p.x
+		elif strokes%2==0:
+			last_x = maxf(last_x,p.x)
+		else:
+			last_x = minf(last_x,p.x)
+	if (state in ["shake","lift"] and grab==5) or (grab==7 and p.x<220 and p.y>545):
+		if strokes%2==0 and p.y<=last_y-36 or strokes%2==1 and p.y>=last_y+36:
+			strokes += 1
+			last_y = p.y
+		elif strokes%2==0:
+			last_y = maxf(p.y,last_y)
+		else:
+			last_y = minf(p.y,last_y)
+	if grab==8 and before<20 and strokes>=20:
+		if hinted:
+			carton_cost["slow"] = 5
+		hinted = false
+		quiet = 0.0
+	pos = p
+	queue_redraw()
+
+func release(p):
+	move_pointer(p)
+	held = false
+	var drag = grab
+	grab = -1
+	queue_redraw()
+	if state in ["exercise","study","review"] and p.x<76 and p.y>687:
+		back()
+		return
+	if (state in hints or kitchens.has(state)) and p.y<90 and p.x<85 and origin.y<90:
+		back()
+		return
+	if state in ["history","quiz","sound","modern","packed","result"] and p.y>690 and p.x<156:
+		back()
+		return
+	match state:
+		"hash","egg","lot","muf","sau":
+			kitchens[state].release(p)
+		"guide":
+			lots.guide_release(p)
+		"done":
+			if age>0.5 and Rect2(80,514,376,68).has_point(p):
+				sound.play(0,1,0)
+				page = 0
+				go("review")
+			elif age>0.5 and Rect2(80,594,376,68).has_point(p):
+				sound.play(0,1,0)
+				go("exercise")
+		"home":
+			if p.y>409 and p.y<491:
+				go("main")
+			elif p.y>501 and p.y<583:
+				score = 0
+				round_no = 0
+				new_ticket()
+			elif p.y>593 and p.y<675:
+				go("sound")
+			elif p.y>690:
+				set_language(languages.keys()[(languages.keys().find(lang)+1)%languages.size()])
+		"main","exercise","study":
+			if state=="main" and Rect2(14,396,228,151).has_point(p):
+				go("history")
+				return
+			if state=="main" and p.y<100 and p.x<90:
+				go("home")
+				return
+			var hit = {"main":Rect2(258,393,242,172),"exercise":Rect2(265,425,217,178),"study":Rect2(78,415,380,80)}[state]
+			if state=="study":
+				if drag==9:
+					return
+				if p.x>=458 and p.y>415:
+					study_scroll(-1 if p.y<472 else 1 if p.y>696 else 0)
+					return
+				hit = Rect2(78,415,380,336)
+				var other = study_list[study_top+clampi(int((p.y-415)/84),0,3)][0]
+				if hit.has_point(p) and other=="":
+					selected = false
+					message("This training is not ready yet")
+					return
+				if other!=activity:
+					selected = false
+					if hit.has_point(p):
+						activity = other
+			if hit.has_point(p):
+				sound.play(0,1,0 if not selected else 1)
+				if selected:
+					page = 0
+					go({"main":"exercise","exercise":"study","study":"review"}[state])
+				else:
+					selected = true
+			elif state=="exercise" and Rect2(138,610,221,144).has_point(p):
+				score = 0
+				question = 0
+				new_question()
+			else:
+				selected = false
+				message({"main":"Choose eCDP Exercise","exercise":"Choose Self Study or Self Check","study":"Choose a training area"}[state])
+		"review":
+			var last = reviews[activity].size()-1
+			if page<last and Rect2(380,618,84,86).has_point(p):
+				page += 1
+				sound.play(0,1,0)
+			elif page==last and Rect2(112,483,290,150).has_point(p):
+				go("freezer" if activity=="fries" else activity)
+		"freezer":
+			if drag==4 and p.y<615:
+				go("fill")
+				pour(p)
+			else:
+				message(hints[state])
+		"fill":
+			if drag==4:
+				pour(p)
+			else:
+				message(hints[state])
+		"rack":
+			if drag>=0 and p.distance_to(hooks[hung.size()])<56:
+				hung.append(drag)
+				quiet = 0.0
+				if hung.size()==4:
+					earn(6)
+					go("slide")
+			else:
+				message(hints[state])
+		"slide","vat","lower","fast","shake","lift":
+			if state=="shake" and drag==5 and strokes>=6 and p.y>592:
+				earn(9)
+				go("resume")
+				return
+			var ok = false
+			match state:
+				"slide": ok = origin.y>384 and origin.x>265 and p.x-origin.x>64
+				"vat": ok = drag==5 and p.distance_to(targets.vat)<72
+				"lower","fast": ok = p.distance_to(targets[state])<56
+				"shake": ok = drag==5 and origin.y-p.y>48
+				"lift": ok = drag==5 and strokes>=4 and p.y>592
+			if ok:
+				earn({"slide":3,"vat":3,"lower":3,"shake":3,"lift":6}.get(state,0))
+				go({"slide":"vat","vat":"lower","lower":"fast","fast":"clock","shake":"lift","lift":"resume"}[state])
+			else:
+				message(hints[state])
+		"resume":
+			if p.distance_to(Vector2(466,426))<58:
+				go("finish_clock")
+		"alarm":
+			if p.distance_to(Vector2(438,731))<55:
+				earn(3)
+				go("drain")
+		"drain":
+			drain_time = 0
+			message(hints[state])
+		"transfer":
+			if drag==5 and p.x>469:
+				go("tray")
+			else:
+				message(hints[state])
+		"tray","tip","returning","hang","right","salt","mix","bag","filled":
+			var next = ""
+			match state:
+				"tray":
+					if p.distance_to(targets.tray)<62: next="tip"
+				"tip":
+					if origin.distance_to(Vector2(75,531))<78 and p.x<250 and p.y>570: next="dump"
+				"returning":
+					if origin.distance_to(Vector2(128,607))<78 and p.x<60: next="hang"
+				"hang":
+					if origin.distance_to(Vector2(440,547))<79 and p.distance_to(targets.hang)<66: next="right"
+				"right":
+					if p.x>400 and p.y>384: next="salt"
+				"salt":
+					if drag==6 and crossed>=5:
+						next="mix"
+				"mix":
+					if drag==7 and strokes>=7 and p.y<656: next="bag"
+				"bag":
+					if drag==8 and strokes>=20:
+						if on_rack(p):
+							next = rack_carton()
+						else:
+							carton_cost["let go"] = 2
+							next = "filled"
+				"filled":
+					if origin.distance_to(Vector2(143,629))<94 and on_rack(p):
+						next = rack_carton()
+			if next!="":
+				earn({"tray":3,"tip":3,"hang":4,"salt":13,"mix":12}.get(state,0))
+				if next=="finish":
+					earn(21)
+					for cost in carton_cost.values():
+						fault(cost)
+				go(next)
+			else:
+				message(hints[state])
+		"sound": deck_input(p)
+		"quiz":
+			if picked>=0 and p.y>690 and p.x>260:
+				question += 1
+				if question==questions.size():
+					go("result")
+				else:
+					new_question()
+			elif picked<0 and p.y>=390 and p.y<678:
+				picked = order[int((p.y-390)/72)]
+				if picked==1:
+					score += 1
+		"modern":
+			if p.y>=390 and p.y<660 and packed.size()<3:
+				packed.append(int((p.y-390)/90)*2+int(p.x>=256))
+			elif p.y>685 and p.x>340 and packed.size()==3:
+				packed.sort()
+				ticket.sort()
+				if packed==ticket:
+					score += 1
+				round_no += 1
+				if round_no==5:
+					go("packed")
+				else:
+					new_ticket()
+			elif p.y>685 and p.x>=156:
+				packed.clear()
+		"result","packed":
+			if p.y>690 and p.x>225:
+				go("home")
+
+func study_scroll(rows):
+	var to = clampi(study_top+rows,0,study_list.size()-4)
+	if to!=study_top:
+		study_top = to
+		sound.play(0,1,0)
+
+func draw_study():
+	# The pictures hold the upper screen and the Back button. The list below is drawn row by row.
+	draw_texture(picture(choices[activity] if selected else "study"),Vector2.ZERO)
+	draw_texture(picture("list"),Vector2(0,384))
+	part("study",0,692,80,76,Vector2(0,692))
+	for i in 4:
+		if selected and study_list[study_top+i][0]==activity:
+			part("list_sel",0,128*i,392,128,Vector2(76,384+84*i))
+	for i in 4:
+		var entry = study_list[study_top+i]
+		var chosen = selected and entry[0]==activity
+		text_line(entry[1],467+84*i,24,Color("595959") if entry[0]!="" else Color("a6a6a6"),138 if chosen else 98,260 if chosen else 340,pixel)
+	if study_top==0:
+		draw_texture(picture("list_top"),Vector2(462,424))
+	if study_top==study_list.size()-4:
+		draw_texture(picture("list_end"),Vector2(462,704))
+	draw_texture(picture("list_knob"),Vector2(465,458+study_top*KNOB))
+
+func on_rack(p):
+	return p.x>=272 and p.y>=562 and p.y<710
+
+func rack_carton():
+	if carton==3:
+		return "finish"
+	carton += 1
+	return "bag"
+
+func pour(p):
+	var i = roundi((p.x-146)/78.0)
+	if i>=0 and i<4 and p.y>503 and p.y<640 and fills[i]<2:
+		var before = fills.min()
+		fills[i] += 1
+		quiet = 0.0
+		poured = i
+		pour_time = 0.42
+		bag = Vector2(minf(427,238+i*78),470)
+		if fills.min()>before:
+			earn(3)
+		if fills.min()==2:
+			go("rack")
+	else:
+		bag = Vector2(clampf(p.x,90,427),clampf(p.y,470,540))
+		message(hints["fill"])
+
+func new_question():
+	order = [1,2,3,4]
+	order.shuffle()
+	picked = -1
+	go("quiz")
+
+func new_ticket():
+	ticket = [randi_range(0,2),randi_range(0,3),randi_range(4,5)]
+	packed = []
+	go("modern")
+
+func entries():
+	return sound.banks[bank].groups[kind]
+
+func deck_input(p):
+	if p.y>690:
+		loop = not loop
+	elif p.y>588:
+		sound.gain = clampf((p.x-50)/412,0,1)
+	elif p.y>490:
+		if p.x<155 or p.x>357:
+			track = posmod(track+(-1 if p.x<155 else 1),entries().size())
+			playing = true
+		else:
+			playing = not playing
+		if playing:
+			sound.play(bank,kind,track)
+		else:
+			sound.halt()
+	elif p.y>380:
+		if p.x<256:
+			bank = 1-bank
+		else:
+			kind = 1-kind
+		sound.halt()
+		playing = false
+		track = 0
+
+func translated(s):
+	return strings.get(s,s)
+
+func clock(seconds):
+	part("clock",98,276,316,104,Vector2(98,276))
+	draw_rect(Rect2(190,285,210,78),Color.BLACK)
+	text_line("%02d : %02d" % [seconds/60,seconds%60],344,46,Color("ff69af"),190,210)
+
+func draw_score():
+	draw_texture(picture("result"),Vector2.ZERO)
+	text_line("Try Again",558,25,Color("5b5b5b"),88,360)
+	text_line("Finish",638,25,Color("5b5b5b"),88,360)
+	if age<0.4:
+		return
+	var n = final_score()
+	var good = n>=PASS
+	var lines = ["Here we go!","Let's challenge the next stage!"] if good else ["Hmmm, sorry...","Review the eCDP and try again!"]
+	for i in 2:
+		text_line(lines[i],108+i*27,24,Color.BLACK,2,512)
+		text_line(lines[i],106+i*27,24)
+	var digits = str(n)
+	for i in digits.length():
+		part("digits",36*int(digits[i]),0 if good else 72,36,72,Vector2(276-36*(digits.length()-i),172))
+	draw_texture(picture("pass" if good else "fail"),Vector2(170,172))
+
+func filled(pattern,values):
+	# Translate the pattern first, then put the numbers in.
+	var value = translated(pattern)%values
+	if testing:
+		filled_in[value] = true
+		if lang!="en" and not strings.has(pattern):
+			problems[lang+" missing: "+pattern] = true
+	return value
+
+func text_line(s,y,size=24,c=Color.WHITE,x=0,w=512,f=font):
+	var value = translated(s)
+	while size>12 and f.get_string_size(value,HORIZONTAL_ALIGNMENT_LEFT,-1,size).x>w-10:
+		size -= 1
+	if testing:
+		check_text(s,value,size,w,f)
+	draw_string(f,Vector2(x,y),value,HORIZONTAL_ALIGNMENT_CENTER,w,size,c)
+
+func check_text(s,value,size,w,f):
+	if f.get_string_size(value,HORIZONTAL_ALIGNMENT_LEFT,-1,size).x>w-4:
+		problems[lang+" too wide: "+value] = true
+	if lang!="en" and not strings.has(s) and not filled_in.has(s) and RegEx.create_from_string("[A-Za-z]{2}").search(s):
+		problems[lang+" missing: "+s] = true
+
+func scene(key,at=Vector2.ZERO):
+	draw_texture(picture(key),at)
+	if labels.has(key):
+		if testing and lang!="en" and not strings.has(labels[key]):
+			problems[lang+" missing: "+labels[key]] = true
+		var lines = translated(labels[key]).split("\n")
+		for i in lines.size():
+			if testing:
+				filled_in[lines[i]] = true
+			text_line(lines[i],at.y+(55 if lines.size()==1 else 42+i*25),22,Color.BLACK,at.x+132,244,pixel)
+	if bars.has(key):
+		text_line(bars[key],at.y+350,22,Color("fba2cb"),at.x,512,pixel)
+	if skips.has(key):
+		text_line("Fast Fwd",at.y+447,16,skips[key],at.x+437,68,pixel)
+	if key in ["shake","lift"]:
+		text_line("min",at.y+334,20,Color.WHITE,at.x+253,46,pixel)
+		text_line("sec",at.y+334,20,Color.WHITE,at.x+358,52,pixel)
+
+func block(s,x,y,size,w,gap):
+	# Several lines from the left, all at one size, in the pixel lettering of the original.
+	var lines = translated(s).split("\n")
+	for line in lines:
+		while size>13 and pixel.get_string_size(line,HORIZONTAL_ALIGNMENT_LEFT,-1,size).x>w:
+			size -= 1
+	for i in lines.size():
+		if testing:
+			filled_in[lines[i]] = strings.has(s)
+			check_text(s,lines[i],size,w+4,pixel)
+		draw_string(pixel,Vector2(x,y+i*gap),lines[i],HORIZONTAL_ALIGNMENT_LEFT,-1,size,Color.BLACK)
+
+func finish_word(time):
+	var word = Vector2(300,80)*Vector2(1,smoothstep(0.0,0.35,time))
+	draw_texture_rect(picture("finish_word"),Rect2(Vector2(130,574)-Vector2(0,word.y/2),word),false)
+
+func box(x,y,w,h,color):
+	var style = StyleBoxFlat.new()
+	style.bg_color = color
+	style.set_corner_radius_all(14)
+	draw_style_box(style,Rect2(x,y,w,h))
+
+func button(s,x,y,w,h,accent=false):
+	box(x,y+4,w,h,Color("0b182b"))
+	box(x,y,w,h,gold if accent else Color("f3f7ff"))
+	text_line(s,y+h/2+8,23,ink,x,w)
+
+func part(key,x,y,w,h,at):
+	draw_texture_rect_region(picture(key),Rect2(at,Vector2(w,h)),Rect2(x,y,w,h))
+
+func pulse(p):
+	var r = 25+5*sin(age*6)
+	draw_arc(p,r,0,TAU,40,pink,4)
+	for i in 8:
+		var d = Vector2.RIGHT.rotated(i*PI/4)
+		draw_line(p+d*(r+5),p+d*(r+13),pink,4)
+
+func banner(s):
+	draw_rect(Rect2(0,313,512,59),Color("10121b"))
+	text_line(s,351,22,Color("ff9dca"))
+
+func _draw():
+	draw_rect(Rect2(0,0,512,768),ink)
+	match state:
+		"home":
+			part("main",0,0,512,384,Vector2.ZERO)
+			box(104,320,304,52,ink)
+			filled_in["STACK SHIFT"] = testing # the name stays the same everywhere
+			text_line("STACK SHIFT",356,29,gold)
+			button("Original",43,410,426,76,true)
+			button("Modern",43,502,426,76)
+			button("Sound Test",43,594,426,76)
+			draw_string(pixel if lang=="ja" else font,Vector2(0,733),languages[lang],HORIZONTAL_ALIGNMENT_CENTER,512,21)
+		"study":
+			draw_study()
+		"main","exercise":
+			var key = {"main":"pink","exercise":"self"}[state] if selected else state
+			draw_texture(picture(key),Vector2.ZERO)
+			if state=="main":
+				box(8,8,66,42,ink)
+				text_line("‹",42,34,Color.WHITE,8,66)
+		"review":
+			draw_texture(picture(reviews[activity][page]),Vector2.ZERO)
+			if page<reviews[activity].size()-1 and age>3:
+				pulse(Vector2(422,667))
+		"hash","egg","lot","muf","sau":
+			kitchens[state].draw()
+		"guide":
+			lots.guide_draw()
+		"finish":
+			if activity=="lot":
+				lots.draw()
+			else:
+				scene({"fries":"fries_end","hash":"h_end","egg":"e_end","muf":"m_end","sau":"s_end"}[activity])
+			finish_word(age)
+		"done":
+			draw_score()
+		"freezer","fill","rack":
+			draw_station()
+		"resume","alarm","drain","transfer","tray","tip","dump","returning","hang","right","salt","mix","bag","filled":
+			draw_finish()
+		"slide","vat","lower","fast","shake","lift","clock","finish_clock":
+			scene("clock" if state=="finish_clock" else state)
+			if state in ["clock","finish_clock"]:
+				var t = maxi(0,145-int(age*60)) if state=="finish_clock" else maxi(145,175-int(age*60))
+				draw_rect(Rect2(190,285,210,78),Color.BLACK)
+				text_line("%02d : %02d" % [t/60,t%60],344,46,Color("ff69af"),190,210)
+			elif grab==5:
+				if state in ["lift","shake"]:
+					part("drain",340,530,110,138,Vector2(340,530))
+					part("lift",352,552,76,107,Vector2(352,clampf(pos.y-14,506,555)))
+					banner(filled("Shake  %d / 3",mini(3,strokes/2)))
+				draw_arc(pos,28,0,TAU,32,gold,6)
+				draw_line(origin,pos,gold,3)
+		"quiz":
+			text_line("SELF CHECK   /   FRENCH FRIES",74,22,gold)
+			text_line("%02d   /   10" % (question+1),130,27)
+			draw_multiline_string(font,Vector2(32,210),questions[question][0],HORIZONTAL_ALIGNMENT_CENTER,448,25)
+			for i in 4:
+				var id = order[i]
+				filled_in[questions[question][id]] = testing
+				button(questions[question][id],24,390+i*72,464,61,picked>=0 and id==1)
+				if id==picked and picked!=1:
+					draw_circle(Vector2(44,421+i*72),9,pink)
+			if picked>=0:
+				button("Next",265,695,223,56,true)
+		"sound":
+			text_line("SOUND TEST",92,27,gold)
+			draw_string(font,Vector2(0,205),entries()[track][0],HORIZONTAL_ALIGNMENT_CENTER,512,48)
+			text_line("%03d   /   %03d" % [track+1,entries().size()],264,22)
+			draw_rect(Rect2(50,330,412,6),Color("405672"))
+			if playing:
+				draw_rect(Rect2(50,330,412*minf(1,sound.elapsed/maxf(0.1,sound.duration)),6),gold)
+			button(["Main","Mini"][bank],24,394,222,67)
+			button(["Music","Effects"][kind],266,394,222,67)
+			button("‹",24,502,116,66)
+			button("Stop" if playing else "Play",155,502,202,66,true)
+			button("›",372,502,116,66)
+			text_line("Volume",618,18)
+			draw_line(Vector2(50,645),Vector2(462,645),Color.WHITE,4)
+			draw_circle(Vector2(50+412*sound.gain,645),14,gold)
+			button("Loop on" if loop else "Loop off",266,695,222,56,loop)
+		"modern":
+			text_line("MODERN   /   PICKUP",52,24,gold)
+			text_line(filled("Order %d   /   5",round_no+1),100,21)
+			for i in 3:
+				text_line(items[ticket[i]],154+i*43,28)
+			text_line("In the bag",303,19,gold)
+			var names = PackedStringArray()
+			for id in packed:
+				names.append(strings.get(items[id],items[id]))
+			var packed_names = "  ·  ".join(names) if names.size() else "—"
+			filled_in[packed_names] = testing
+			text_line(packed_names,350,22)
+			for i in 6:
+				button(items[i],16+244*(i%2),390+90*(i/2),236,78)
+			button("Clear",166,695,162,56)
+			button("Serve",342,695,150,56,packed.size()==3)
+		"history":
+			text_line("MY HISTORY",92,31,gold)
+			text_line("Local practice",145,23)
+			for i in 8:
+				var k = ["fries","hash","lot","egg","muf","sau","quiz","pickup"][i]
+				var y = 158+66*i
+				box(28,y,456,60,Color("273f60"))
+				text_line(["French Fries","Hashbrowns","Lot & Lobby","Eggs","English Muffins","Sausage Patty","Self Check","Modern pickup"][i],y+26,23,gold)
+				var detail = "%d %s" % [records.get_value(k,"runs",0),translated("completed")]
+				if records.has_section_key(k,"best"):
+					detail += "    ·    %s %d / %d" % [translated("Best"),records.get_value(k,"best",0),[100,100,100,100,100,100,10,5][i]]
+				if testing:
+					filled_in[detail] = true
+				text_line(detail,y+50,19)
+		"result","packed":
+			part("fries",351,136,90,90,Vector2(211,124))
+			text_line({"packed":"Pickup complete","result":"French Fries"}[state],312,32,gold)
+			text_line("%d / %d" % [score,5 if state=="packed" else 10],417,54)
+			button("Home",235,695,253,56,true)
+	if state in ["history","sound","quiz","result","modern","packed"]:
+		button("Back",18,695,136,56)
+	if state in ["tray","hang","salt"] and age<0.23:
+		var previous = {"tray":"transfer","hang":"returning","salt":"right"}[state]
+		var direction = -1 if state=="hang" else 1
+		var shift = int(512*smoothstep(0.0,0.23,age))
+		scene(previous,Vector2(-shift*direction,0))
+		scene("arches" if state=="salt" else state,Vector2((512-shift)*direction,0))
+	if state=="vat" and age<0.27:
+		var offset = int(512*smoothstep(0.0,0.27,age))
+		scene("slide",Vector2(-offset,0))
+		scene("vat",Vector2(512-offset,0))
+	if state in hints or kitchens.has(state):
+		box(8,8,62,42,ink)
+		text_line("‹",41,32,Color.WHITE,8,62)
+	if state in hints:
+		if (quiet>HINT_AFTER or held and hold>0.55 or ttl>0) and not (held and state in ["lift","shake","drain","salt","bag","mix"]):
+			banner(hints[state])
+			if state in targets:
+				pulse(targets[state])
+	if ttl>0:
+		banner(note)
+
+func draw_finish():
+	var key = state
+	if state in ["bag","filled"]:
+		key = state+str(carton)
+	elif state=="salt":
+		key = "arches"
+	elif state=="drain" and grab==5 and pos.y<594:
+		key = "transfer"
+	scene(key)
+	if state in ["bag","filled"]:
+		if state=="bag":
+			var center = Vector2(251+carton*34,729)
+			if grab==8:
+				part("filled1",116,580,66,90,pos-Vector2(33,45))
+				if strokes<20:
+					banner(filled("Fill  %d / 10",mini(10,strokes/2)))
+				else:
+					banner(hints["filled"])
+			else:
+				pulse(center)
+		elif held:
+			part("filled1",116,580,66,90,pos-Vector2(33,45))
+	if state in ["bag","filled"]:
+		box(168,16,176,47,ink)
+		text_line(filled("Carton %d / 3",carton),48,22,gold,168,176)
+	if state=="drain" and grab==5:
+		banner(filled("Drain   %.1f / 5 s",drain_time))
+		draw_rect(Rect2(0,365,512*drain_time/5,6),gold)
+	elif grab==6:
+		part("salt",395,697,40,60,pos-Vector2(20,30))
+		banner(filled("Salt   %d / 3",mini(3,(crossed+1)/2)))
+		for j in 9:
+			draw_circle(pos+Vector2(sin(j*2.0)*15,30+fmod(age*110+j*9,40)),2,Color.WHITE)
+	elif grab==7:
+		part("scoop",103,587,96,67,pos-Vector2(48,30))
+		banner(filled("Stir   %d / 4",mini(4,(strokes+1)/2)))
+	elif state=="right":
+		button("›",433,535,65,67,true)
+	elif held and state in ["transfer","tip","returning","hang"]:
+		draw_line(origin,pos,gold,4)
+		draw_arc(pos,22,0,TAU,36,pink,4)
+
+func draw_station():
+	scene("freezer")
+	if state=="freezer" and grab<0:
+		if age>2:
+			pulse(Vector2(317,700))
+		return
+	# The full rack has a clear counter where the bag was.
+	part("full",250,632,134,136,Vector2(250,632))
+	for i in 4:
+		var x = [111,191,267,337][i]
+		var w = [80,76,70,76][i]
+		if hung.has(i) or grab==i:
+			draw_texture_rect_region(picture("slide"),Rect2(x,514,w,112),Rect2(100,514,8,112))
+		elif fills[i]>0:
+			part("four" if fills[i]==1 else "full",x,543,w,82,Vector2(x,543))
+	if state=="rack":
+		for i in hung.size():
+			var a = hooks[i]
+			var x = 362 if i<2 else 280
+			var y = 510 if i%2==0 else 398
+			part("slide",x,y,86,82 if i%2==0 else 112,Vector2(x,y))
+			if i%2==0:
+				part("slide",x+42,480,32,30,Vector2(x+42,480))
+		pulse(hooks[hung.size()])
+		if grab>=0:
+			part("full",191,516,74,110,pos-Vector2(33,14))
+	else:
+		var center = pos if grab==4 else bag
+		if state=="freezer":
+			part("freezer",254,638,124,130,center-Vector2(62,65))
+		else:
+			draw_set_transform(center,-0.25 if grab==4 or pour_time>0 else 0.22)
+			draw_texture_rect_region(picture("freezer"),Rect2(-70,-32,140,64),Rect2(260,646,110,110))
+			draw_set_transform(Vector2.ZERO)
+			if grab<0 and pour_time>0:
+				var mouth = center+Vector2(-61,8)
+				var dest = Vector2(146+poured*78,587)
+				for k in 14:
+					var f = fposmod((0.42-pour_time)*3+k*0.071,1.0)
+					var point = mouth.lerp(dest, f*f) + Vector2(sin(k*7.0)*12*f,0)
+					draw_line(point,point+Vector2(4,11).rotated(k),gold if k%2 else Color("fff29a"),4)
+			elif grab<0:
+				pulse(center)
+
+func tap(x,y):
+	press(Vector2(x,y))
+	release(Vector2(x,y))
+
+func drag_test(a,b):
+	press(a)
+	move_pointer(b)
+	release(b)
+
+func test_languages():
+	# Every live word exists in every language and fits; every translated picture matches the English size.
+	var words = stations.keys()+bars.values()+hints.values()+items
+	for entry in study_list:
+		words.append(entry[1])
+	words.append("This training is not ready yet")
+	for s in browns.steps+eggs.steps+muffins.steps+sausages.steps:
+		if s.has("hint"):
+			words.append(s.hint)
+	var blocks = [lots.FIRST,lots.ANOTHER,lots.AREA_DONE,lots.ALL_DONE,lots.CHAPTER,lots.READ,"SOC Guide"]
+	for a in lots.areas.values():
+		for s in a:
+			blocks.append(s.text)
+	for leaf in lots.book:
+		blocks.append_array([leaf[0],leaf[1]]+leaf[2])
+	for code in languages:
+		set_language(code)
+		assert(lang==code and questions.size()==10)
+		for word in words:
+			assert(code=="en" or strings.has(word),word)
+			for line in translated(word).split("\n"):
+				assert(font.get_string_size(line,HORIZONTAL_ALIGNMENT_LEFT,-1,12).x<=502,line)
+				for i in line.length():
+					assert(font.has_char(line.unicode_at(i)) or code!="ja",line)
+		for s in blocks:
+			assert(code=="en" or strings.has(s),s)
+			assert(translated(s).split("\n").size()<=6,s)
+		for title in stations:
+			for line in translated(title).split("\n"):
+				assert(pixel.get_string_size(line,HORIZONTAL_ALIGNMENT_LEFT,-1,16).x<=234,line)
+		for q in questions:
+			assert(q.size()==5)
+			assert(font.get_multiline_string_size(q[0],HORIZONTAL_ALIGNMENT_CENTER,448,25).y<=175,q[0])
+		for key in ["main","pink","exercise","self","study","choice","choice_hash","choice_egg","choice_lot","choice_muf","choice_sau","sc0","sc1","sc2","sc3","sc4","sc5","mc0","mc1","mc2","mc3","mc4","lc0","lc1","lc2","fries","p1","p2","p3","p4","p5","hc0","hc1","hc2","hc3","hc4","ec0","ec1","ec2","ec3","ec4","finish_word","result","pass","fail"]:
+			assert(ResourceLoader.exists("res://"+code+"/"+key+".png"),key)
+			assert(picture(key).get_size()==load("res://en/"+key+".png").get_size(),key)
+		# Pictures without words are shared, so they come from the English folder.
+		assert(picture("vat")==load("res://en/vat.png"))
+	set_language("xx")
+	assert(lang=="en")
+	return true
+
+func shake_carton(n):
+	press(Vector2(251+carton*34,727))
+	move_pointer(Vector2(160,630))
+	for j in n:
+		move_pointer(Vector2(110,630))
+		move_pointer(Vector2(160,630))
+
+func test_faults():
+	# Dropping things in the wrong place is free. Waiting for a hint is not.
+	go("freezer")
+	drag_test(Vector2(316,691),Vector2(275,470))
+	assert(state=="fill" and faults==0 and points==0)
+	_process(5.1)
+	for n in 4:
+		drag_test(bag,Vector2(145+n*78,560))
+	assert(points==3 and faults==1)
+	go("alarm")
+	_process(4.5)
+	tap(438,733)
+	assert(state=="drain" and faults==1)
+	go("alarm")
+	_process(5.2)
+	tap(438,733)
+	assert(faults==2)
+	press(Vector2(405,640))
+	move_pointer(Vector2(404,546))
+	_process(5.1)
+	release(Vector2(404,546))
+	assert(state=="transfer" and faults==2)
+	go("salt")
+	drag_test(Vector2(415,725),Vector2(120,560))
+	assert(state=="salt" and faults==2)
+	# The reference run predicted at 19: fast cartons 0, idle 10, slow filling 5, letting go 2.
+	for want in [0,10,5,2,17]:
+		go("freezer")
+		go("tray")
+		go("bag")
+		for i in 3:
+			if want in [10,17] and i==1:
+				_process(5.2)
+			shake_carton(9)
+			if want in [5,17]:
+				_process(5.2)
+			move_pointer(Vector2(110,630))
+			move_pointer(Vector2(160,630))
+			if want in [2,17]:
+				release(Vector2(158,630))
+				assert(state=="filled")
+				drag_test(Vector2(155,635),Vector2(388,632))
+			else:
+				release(Vector2(388,632))
+		assert(state=="finish" and faults==want)
+	for pair in [[100,17,83],[100,10,90],[47,17,40],[117,17,100]]:
+		points = pair[0]
+		faults = pair[1]
+		assert(final_score()==pair[2])
+	return true
+
+func sleeve_test(n):
+	drag_test(Vector2(286+n*30,726),Vector2(92,650))
+	press(Vector2(208,736))
+	move_pointer(Vector2(170,650))
+	release(Vector2(112,640))
+	drag_test(Vector2(112,650),Vector2(84,720))
+
+func test_hash():
+	go("study")
+	selected = false
+	tap(260,540)
+	assert(selected and activity=="hash")
+	tap(260,455)
+	assert(selected and activity=="fries" and state=="study")
+	tap(260,540)
+	tap(260,540)
+	assert(state=="review" and activity=="hash")
+	for i in 4:
+		tap(420,666)
+	tap(256,575)
+	assert(state=="hash" and points==0)
+	drag_test(Vector2(368,632),Vector2(160,588))
+	_process(1.2)
+	assert(points==10)
+	drag_test(Vector2(170,540),Vector2(505,560))
+	drag_test(Vector2(82,585),Vector2(400,620))
+	tap(438,730)
+	assert(points==20)
+	tap(468,421)
+	_process(1.0)
+	assert(browns.now().kind=="clock")
+	_process(2.1)
+	tap(438,730)
+	assert(points==25)
+	press(Vector2(405,642))
+	move_pointer(Vector2(403,545))
+	_process(4.9)
+	release(Vector2(403,545))
+	assert(points==25 and browns.now().kind=="drain")
+	press(Vector2(405,642))
+	move_pointer(Vector2(403,545))
+	_process(5.1)
+	release(Vector2(403,545))
+	assert(points==35 and browns.now().kind=="slide")
+	drag_test(Vector2(403,542),Vector2(507,505))
+	tap(256,416)
+	drag_test(Vector2(84,500),Vector2(182,621))
+	_process(0.8)
+	assert(points==45)
+	drag_test(Vector2(180,590),Vector2(6,540))
+	drag_test(Vector2(420,570),Vector2(403,497))
+	tap(499,573)
+	assert(points==49 and faults==0)
+	for i in 3:
+		sleeve_test(i)
+		drag_test(Vector2(92,680),Vector2(412,632))
+	assert(state=="finish" and points==100 and faults==0)
+	_process(3.1)
+	assert(state=="done" and records.get_value("hash","best")==100)
+	_process(0.6)
+	tap(256,630)
+	assert(state=="exercise")
+	# Misses are free here too. Each hint has its own price.
+	go("hash")
+	browns.step = 16
+	browns.begin()
+	sleeve_test(0)
+	drag_test(Vector2(92,680),Vector2(356,632))
+	assert(faults==0 and state=="hash")
+	browns.process(5.1)
+	drag_test(Vector2(92,680),Vector2(412,632))
+	assert(faults==3 and browns.step==20)
+	browns.step = 13
+	browns.begin()
+	browns.process(5.1)
+	drag_test(Vector2(180,590),Vector2(6,540))
+	drag_test(Vector2(420,570),Vector2(403,497))
+	assert(faults==4 and browns.step==15)
+	back()
+	assert(state=="study")
+	activity = "fries"
+	return true
+
+func egg_run(clean):
+	# One full run. clean=false lets go of the turner after every egg.
+	go("egg")
+	tap(340,545)
+	drag_test(Vector2(453,560),Vector2(250,500))
+	assert(points==4 and eggs.playing>=0)
+	tap(340,545) # nothing reacts while the oil is spraying
+	_process(3.7)
+	assert(points==7)
+	for i in 3:
+		drag_test(Vector2(320+i*38,742),Vector2(250,500))
+		_process(1.0)
+	tap(457,652)
+	_process(1.3)
+	assert(points==20 and faults==0)
+	for i in 3:
+		var x = 312-64*i
+		press(Vector2(112,630) if i==0 else Vector2(x+64,430))
+		move_pointer(Vector2(x,400))
+		move_pointer(Vector2(x,446))
+		release(Vector2(x,446))
+		assert(eggs.now().kind=="turn")
+		drag_test(Vector2(x+44,400),Vector2(x+20,404))
+		assert(eggs.now().kind=="turn") # not far enough
+		drag_test(Vector2(x+44,400),Vector2(x-44,400))
+		_process(0.5)
+	assert(points==36 and faults==0)
+	tap(340,398)
+	drag_test(Vector2(492,490),Vector2(250,490))
+	_process(1.2)
+	assert(points==44)
+	tap(282,602)
+	tap(96,742)
+	assert(points==56)
+	tap(282,602)
+	tap(340,545)
+	tap(366,514)
+	assert(points==68 and faults==0)
+	press(Vector2(115,568))
+	for i in 3:
+		var x = 312-64*i
+		move_pointer(Vector2(x,620))
+		move_pointer(Vector2(x,545))
+		move_pointer(Vector2(x,680))
+		if not clean:
+			release(Vector2(x,680))
+			if i<2:
+				press(Vector2(x,684))
+	if clean:
+		release(Vector2(184,680))
+	_process(0.7)
+	assert(points==92)
+	drag_test(Vector2(254,670),Vector2(262,540))
+	_process(0.4)
+	tap(282,496)
+	assert(state=="finish" and points==100)
+
+func test_egg():
+	go("study")
+	selected = false
+	tap(260,710)
+	assert(selected and activity=="egg")
+	tap(260,710)
+	assert(state=="review")
+	for i in 4:
+		tap(420,666)
+	tap(256,575)
+	assert(state=="egg")
+	egg_run(true)
+	assert(faults==0)
+	_process(3.1)
+	assert(state=="done" and records.get_value("egg","best")==100)
+	# Letting go of the turner between eggs was 6 points in the reference.
+	egg_run(false)
+	assert(faults==6)
+	# Every step charges its own hint once.
+	var costs = [1,2,2,2,2,4,3,3,0,3,0,3,2,2,2,1,0,2,2,3,3,3,3,3,3,2,2]
+	assert(costs.size()==eggs.steps.size())
+	for i in costs.size():
+		assert(eggs.steps[i].get("cost",0)==costs[i])
+	go("egg")
+	eggs.process(5.1)
+	tap(340,545)
+	assert(faults==1)
+	drag_test(Vector2(453,560),Vector2(430,700)) # dropped on the way: the hint appears at once
+	drag_test(Vector2(430,700),Vector2(250,500))
+	_process(3.7)
+	assert(faults==3 and points==7)
+	eggs.step = 8
+	eggs.begin()
+	eggs.process(5.1)
+	drag_test(Vector2(312,430),Vector2(248,446))
+	assert(faults==3)
+	drag_test(Vector2(292,400),Vector2(200,400))
+	_process(0.5)
+	assert(faults==6)
+	back()
+	assert(state=="study")
+	activity = "fries"
+	return true
+
+func clean_area(skip=[]):
+	for i in lots.areas[lots.area].size():
+		if not skip.has(i):
+			var p = lots.center(i)
+			assert(lots.find(p)==i)
+			tap(p.x,p.y)
+			assert(lots.spot==i)
+			tap(p.x,p.y) # reading cannot be skipped
+			_process(8.0)
+
+func test_lot():
+	go("study")
+	selected = false
+	tap(260,626)
+	assert(selected and activity=="lot")
+	tap(260,626)
+	assert(state=="review")
+	for i in 2:
+		tap(420,666)
+	tap(256,575)
+	assert(state=="lot" and points==100 and lots.area=="lobby")
+	# These spots answered, or did not, in the supplied game.
+	for t in [["lobby",[277,491,0],[357,537,1],[129,483,2],[160,561,3],[207,611,4],[424,611,4],[143,711,5],[233,490,-1],[443,526,-1],[86,526,-1],[36,576,-1],[71,669,-1],[271,420,-1]],
+	 ["wc",[63,583,0],[113,457,1],[141,526,1],[331,607,2],[189,683,3],[374,640,4],[274,526,5],[24,469,-1],[32,533,-1],[89,726,-1],[346,411,-1]],
+	 ["out",[321,627,0],[401,597,1],[177,603,2],[70,469,3],[234,683,4],[220,726,5],[234,511,-1],[356,440,-1],[163,554,-1],[149,619,-1],[34,697,-1]]]:
+		lots.area = t[0]
+		for p in t.slice(1):
+			assert(lots.find(Vector2(p[0],p[1]))==p[2],str(p))
+	lots.area = "lobby"
+	clean_area()
+	assert(lots.complete("lobby") and lots.bubble()==lots.AREA_DONE)
+	_process(6.0) # waiting in a clean area is free
+	tap(207,611)
+	tap(53,441)
+	assert(lots.area=="wc")
+	clean_area()
+	tap(461,441)
+	assert(lots.area=="lobby")
+	tap(461,441)
+	assert(lots.area=="out")
+	clean_area()
+	assert(state=="finish" and final_score()==100 and lots.bubble()==lots.ALL_DONE)
+	_process(3.1)
+	assert(state=="done" and records.get_value("lot","best")==100)
+	# Reference: three waits gave 91, one stray tap costs 3, five more cost nothing extra.
+	go("lot")
+	for i in 3:
+		_process(5.2)
+		var p = lots.center(i)
+		tap(p.x,p.y)
+		_process(8.0)
+	assert(final_score()==91)
+	for i in 6:
+		tap(36,576)
+	assert(final_score()==91)
+	tap(277,491) # already clean: charged, and the hint is gone
+	assert(final_score()==88 and lots.spot<0)
+	tap(277,491)
+	assert(final_score()==88)
+	tap(36,576)
+	tap(53,441)
+	tap(63,583)
+	assert(lots.spot==0 and final_score()==85)
+	# The SOC Guide ends the run without a score.
+	var runs = records.get_value("lot","runs")
+	_process(8.0)
+	tap(450,710)
+	tap(189,683)
+	assert(lots.spot<0)
+	_process(3.1)
+	assert(state=="guide" and records.get_value("lot","runs")==runs)
+	tap(130,500)
+	assert(lots.leaf==0)
+	tap(460,730)
+	assert(lots.tip==0)
+	tap(376,500)
+	tap(376,500)
+	assert(lots.tip==1)
+	tap(36,740)
+	assert(state=="guide" and lots.tip==-1)
+	for i in 9:
+		tap(376,500)
+	assert(lots.leaf==7)
+	tap(460,730)
+	assert(lots.tip==-1)
+	back()
+	assert(state=="review" and page==2)
+	tap(256,575)
+	assert(state=="lot" and points==100 and lots.done.wc.is_empty())
+	back()
+	assert(state=="study")
+	activity = "fries"
+	return true
+
+func test_list():
+	# The list scrolls one row at a time like the supplied game and stops at both ends.
+	assert(study_list.size()==20)
+	go("exercise")
+	go("study")
+	selected = false
+	tap(482,444)
+	assert(study_top==0)
+	tap(260,710)
+	assert(selected and activity=="egg")
+	for i in 3:
+		tap(482,722)
+	assert(study_top==3 and selected and activity=="egg") # the choice scrolls along
+	tap(260,458)
+	assert(state=="review" and activity=="egg")
+	back()
+	assert(state=="study" and study_top==3)
+	tap(482,600)
+	assert(study_top==3) # the bar itself does nothing
+	drag_test(Vector2(482,474+3*KNOB),Vector2(482,560))
+	assert(study_top==6 and state=="study")
+	drag_test(Vector2(482,474+6*KNOB),Vector2(482,760))
+	assert(study_top==16)
+	tap(482,722)
+	assert(study_top==16)
+	tap(260,710)
+	assert(not selected and state=="study" and note=="This training is not ready yet")
+	tap(260,710)
+	assert(state=="study")
+	tap(482,444)
+	assert(study_top==15)
+	back()
+	go("study")
+	assert(study_top==0)
+	for i in study_list.size():
+		if study_list[i][0]!="":
+			assert(reviews.has(study_list[i][0]) and choices.has(study_list[i][0]))
+	activity = "fries"
+	return true
+
+func muffin_run(clean):
+	# One full run. clean=false lets go of the plate between its moves and drops every muffin on the counter.
+	go("muf")
+	for i in 3:
+		press(Vector2(410,510))
+		move_pointer(Vector2(390,512))
+		assert(muffins.now().kind=="take")
+		move_pointer(Vector2(320,470))
+		assert(muffins.now().kind=="carry")
+		if not clean:
+			release(Vector2(320,470))
+			press(Vector2(322,474))
+		move_pointer(Vector2(236-56*i,516))
+		release(Vector2(236-56*i,516))
+		tap(410,510) # nothing reacts while the muffin is opened
+		_process(1.0)
+	assert(points==29 and faults==(0 if clean else 9))
+	faults = 0
+	drag_test(Vector2(184,588),Vector2(184,648)) # not far enough, and free
+	assert(points==29 and faults==0 and muffins.now().kind=="pull")
+	press(Vector2(184,588))
+	move_pointer(Vector2(184,684))
+	assert(points==33)
+	if not clean:
+		release(Vector2(184,684))
+		press(Vector2(184,684))
+	move_pointer(Vector2(184,656))
+	release(Vector2(184,656))
+	_process(0.2)
+	assert(points==37 and faults==(0 if clean else 2))
+	faults = 0
+	tap(68,600)
+	press(Vector2(178,634))
+	move_pointer(Vector2(178,674))
+	release(Vector2(178,674)) # letting go here is free
+	drag_test(Vector2(184,680),Vector2(184,640))
+	assert(points==45 and faults==0)
+	tap(102,748)
+	tap(68,620)
+	assert(points==60 and faults==0)
+	press(Vector2(178,674))
+	move_pointer(Vector2(178,714))
+	if not clean:
+		release(Vector2(178,714))
+		press(Vector2(184,720))
+	move_pointer(Vector2(184,664))
+	_process(0.2)
+	assert(points==65 and faults==(0 if clean else 3))
+	if not clean:
+		release(Vector2(184,664))
+		press(Vector2(178,658))
+	move_pointer(Vector2(178,718))
+	assert(points==70 and faults==(0 if clean else 6))
+	if not clean:
+		release(Vector2(178,718))
+		press(Vector2(184,716))
+	move_pointer(Vector2(184,604))
+	release(Vector2(184,604))
+	assert(points==75 and faults==(0 if clean else 10))
+	faults = 0
+	press(Vector2(56,448))
+	move_pointer(Vector2(184,562)) # the original wants the right muffin first
+	assert(muffins.playing<0)
+	move_pointer(Vector2(236,540))
+	release(Vector2(236,540))
+	_process(3.3)
+	assert(points==80)
+	drag_test(Vector2(184,512),Vector2(180,480))
+	assert(points==85)
+	drag_test(Vector2(184,536),Vector2(184,520))
+	assert(points==85)
+	drag_test(Vector2(184,536),Vector2(180,480))
+	_process(1.4)
+	assert(points==90 and muffins.now().img=="m_uhc")
+	press(Vector2(256,664))
+	move_pointer(Vector2(160,524))
+	assert(muffins.playing<0)
+	release(Vector2(72,540))
+	_process(0.3)
+	tap(56,508)
+	assert(state=="finish" and points==100 and faults==0)
+	return true
+
+func test_muf():
+	go("exercise")
+	go("study")
+	selected = false
+	tap(482,722)
+	tap(260,710)
+	assert(selected and activity=="muf")
+	tap(260,710)
+	assert(state=="review")
+	for i in 4:
+		tap(420,666)
+	tap(256,575)
+	assert(state=="muf")
+	assert(muffin_run(true))
+	_process(3.1)
+	assert(state=="done" and final_score()==100 and records.get_value("muf","best")==100)
+	assert(muffin_run(false))
+	# Every step charges its own hint once, as measured.
+	var costs = [1,3,1,3,1,3,2,2,1,0,2,1,2,0,3,3,4,4,3,3,2,2]
+	var total = 0
+	assert(costs.size()==muffins.steps.size())
+	for i in costs.size():
+		assert(muffins.steps[i].get("cost",0)==costs[i])
+		total += muffins.steps[i].pts
+	assert(total==100)
+	go("muf")
+	_process(5.1)
+	press(Vector2(410,510))
+	move_pointer(Vector2(320,470))
+	assert(points==5 and faults==1)
+	move_pointer(Vector2(236,516))
+	release(Vector2(236,516))
+	_process(1.0)
+	assert(points==9 and faults==1)
+	muffins.step = 13 # a hint before the pull is charged once the plate is back in
+	muffins.begin()
+	_process(5.1)
+	press(Vector2(178,674))
+	move_pointer(Vector2(178,714))
+	assert(faults==1)
+	move_pointer(Vector2(184,664))
+	_process(0.2)
+	assert(faults==4)
+	back()
+	assert(state=="study")
+	activity = "fries"
+	return true
+
+func sausage_run(clean):
+	# One full run. clean=false lets go of every item once on the way.
+	go("sau")
+	var m = sausages
+	tap(222,748)
+	assert(points==0) # the plate is still rising
+	_process(2.0)
+	assert(points==3)
+	tap(260,600) # only the right edge leads to the freezer
+	assert(m.now().kind=="side" and faults==0)
+	tap(484,576)
+	tap(256,624)
+	assert(points==7 and faults==0)
+	press(Vector2(256,624))
+	if not clean:
+		release(Vector2(200,624))
+		press(Vector2(200,624))
+	move_pointer(Vector2(16,624))
+	release(Vector2(16,624))
+	assert(m.now().img=="s_grill" and points==7 and faults==0)
+	press(Vector2(430,624))
+	if not clean:
+		release(Vector2(380,640))
+		press(Vector2(380,640))
+	move_pointer(Vector2(204,544))
+	release(Vector2(204,544))
+	_process(1.1)
+	assert(points==11 and faults==(0 if clean else 3))
+	tap(222,748)
+	_process(2.0)
+	tap(464,544)
+	_process(1.3)
+	assert(points==18)
+	press(Vector2(368,416))
+	assert(points==22)
+	if not clean:
+		release(Vector2(300,500))
+		press(Vector2(300,500))
+	move_pointer(Vector2(200,544))
+	move_pointer(Vector2(40,688))
+	release(Vector2(40,688))
+	_process(2.6)
+	assert(points==26 and faults==(0 if clean else 4))
+	for c in 2:
+		var x = 74*(1-c)
+		press([Vector2(320,604),Vector2(44,730)][c])
+		move_pointer(Vector2(188+x,684))
+		if not clean:
+			release(Vector2(188+x,684))
+			press(Vector2(188+x,684))
+		move_pointer(Vector2(188+x,640))
+		assert(m.playing>=0)
+		_process(0.7)
+		assert(points==34+32*c)
+		if clean and c==0: # the whole column in one stroke
+			move_pointer(Vector2(256,604))
+			_process(0.7)
+			move_pointer(Vector2(250,560))
+			_process(0.7)
+			assert(points==50)
+			move_pointer(Vector2(244,512))
+		else:
+			release(Vector2(188+x,640))
+			for y in [662,624]:
+				press(Vector2(182+x,y))
+				if not clean:
+					release(Vector2(182+x,y-14))
+					press(Vector2(182+x,y-14))
+				move_pointer(Vector2(182+x,y-74))
+				release(Vector2(182+x,y-74))
+				_process(0.7)
+			assert(points==50+32*c)
+			press(Vector2(174+x,586))
+			move_pointer(Vector2(174+x,540))
+		assert(points==54+32*c)
+		if not clean:
+			release(Vector2(174+x,520))
+			press(Vector2(174+x,520))
+		move_pointer(Vector2(120,610))
+		assert(m.now().spr=="s_load")
+		move_pointer(Vector2(80,678))
+		release(Vector2(80,678))
+		assert(points==58+32*c)
+	assert(points==90 and faults==(0 if clean else 36))
+	press(Vector2(110,730))
+	if not clean:
+		release(Vector2(260,700))
+		press(Vector2(260,700))
+	for y in [648,624,664]:
+		move_pointer(Vector2(396,y))
+	assert(m.playing<0) # two rubs are not enough
+	move_pointer(Vector2(396,628))
+	release(Vector2(396,628))
+	_process(0.5)
+	assert(points==94 and faults==(0 if clean else 38))
+	press(Vector2(128,640))
+	move_pointer(Vector2(300,560))
+	assert(points==94)
+	if not clean:
+		release(Vector2(300,560))
+		press(Vector2(300,560))
+	move_pointer(Vector2(176,540))
+	release(Vector2(176,540))
+	assert(points==97)
+	tap(300,458)
+	assert(state=="sau")
+	tap(138,458)
+	assert(state=="finish" and points==100 and faults==(0 if clean else 39))
+	return true
+
+func test_sau():
+	go("exercise")
+	go("study")
+	selected = false
+	tap(482,722)
+	tap(482,722)
+	tap(260,710)
+	assert(selected and activity=="sau")
+	tap(260,710)
+	assert(state=="review")
+	for i in 5:
+		tap(420,666)
+	tap(256,575)
+	assert(state=="sau")
+	assert(sausage_run(true))
+	_process(3.1)
+	assert(state=="done" and final_score()==100 and records.get_value("sau","best")==100)
+	assert(sausage_run(false))
+	# Every step charges its own hint once, as measured.
+	var costs = [1,0,1,0,3,1,4,1,1,4,4,4,4,4,4,4,4,4,4,2,1,1]
+	var total = 0
+	assert(costs.size()==sausages.steps.size())
+	for i in costs.size():
+		assert(sausages.steps[i].get("cost",0)==costs[i])
+		total += sausages.steps[i].pts
+	assert(total==100)
+	go("sau")
+	sausages.step = 1 # a hint before pressing Right is charged at the freezer
+	sausages.begin()
+	_process(5.1)
+	sausages.right_key()
+	assert(sausages.now().img=="s_frz" and faults==0)
+	tap(256,624)
+	assert(points==4 and faults==1)
+	back()
+	assert(state=="study")
+	activity = "fries"
+	return true
+
+func run_tests():
+	await get_tree().process_frame
+	tap(242,450)
+	for p in [Vector2(380,460),Vector2(370,490),Vector2(260,462)]:
+		tap(p.x,p.y)
+		assert(selected)
+		tap(p.x,p.y)
+	for i in 5:
+		tap(420,666)
+	tap(256,520)
+	assert(state=="freezer")
+	# Straight onto the first basket: no penalty.
+	drag_test(Vector2(316,691),Vector2(145,560))
+	assert(state=="fill" and fills==[1,0,0,0] and faults==0)
+	for n in range(1,8):
+		drag_test(bag,Vector2(145+(n%4)*78,560))
+	assert(state=="rack" and points==6 and faults==0)
+	for i in 4:
+		drag_test(Vector2(145+i*78,530),hooks[i])
+	assert(state=="slide")
+	drag_test(Vector2(390,495),Vector2(500,500))
+	drag_test(Vector2(80,496),Vector2(400,636))
+	tap(440,731)
+	tap(466,420)
+	assert(state=="clock")
+	_process(3.1)
+	drag_test(Vector2(404,646),Vector2(403,550))
+	press(Vector2(403,555))
+	move_pointer(Vector2(296,555))
+	release(Vector2(409,630))
+	assert(state=="lift")
+	press(Vector2(402,563))
+	for i in 3:
+		move_pointer(Vector2(402,622))
+		move_pointer(Vector2(402,550))
+	release(Vector2(402,640))
+	assert(state=="resume")
+	tap(470,420)
+	_process(6.0)
+	assert(state=="alarm")
+	tap(438,733)
+	drag_test(Vector2(400,640),Vector2(401,555))
+	assert(state=="drain" and drain_time==0)
+	press(Vector2(405,640))
+	move_pointer(Vector2(404,546))
+	_process(4.9)
+	assert(state=="drain")
+	_process(0.2)
+	assert(state=="transfer")
+	drag_test(Vector2(405,544),Vector2(505,509))
+	tap(254,415)
+	drag_test(Vector2(84,500),Vector2(151,633))
+	_process(0.8)
+	drag_test(Vector2(126,579),Vector2(15,501))
+	drag_test(Vector2(420,522),Vector2(405,486))
+	tap(480,556)
+	assert(state=="salt")
+	press(Vector2(415,728))
+	for i in 3:
+		move_pointer(Vector2(84+i*52,618))
+		move_pointer(Vector2(106+i*52,673))
+	release(Vector2(219,676))
+	assert(state=="mix")
+	press(Vector2(227,722))
+	for i in 4:
+		move_pointer(Vector2(150,606))
+		move_pointer(Vector2(150,680))
+	release(Vector2(150,610))
+	for i in 3:
+		assert(state=="bag" and carton==i+1)
+		press(Vector2(285+i*34,727))
+		move_pointer(Vector2(160,630))
+		for j in 10:
+			move_pointer(Vector2(110,630))
+			move_pointer(Vector2(160,630))
+		release(Vector2(388,632)) # one stroke: letting go first costs 2
+	assert(state=="finish" and points==100 and faults==0)
+	_process(3.1)
+	assert(state=="done" and final_score()==100)
+	assert(records.get_value("fries","runs")==1 and records.get_value("fries","best")==100)
+	_process(0.6)
+	tap(256,550)
+	assert(state=="review" and page==0 and activity=="fries")
+	assert(test_faults())
+	assert(test_languages())
+	assert(test_hash())
+	assert(test_egg())
+	assert(test_lot())
+	assert(test_list())
+	assert(test_muf())
+	assert(test_sau())
+	go("home")
+	tap(230,540)
+	for i in 5:
+		for id in ticket:
+			tap(110+256*(id%2),415+90*(id/2))
+		tap(419,720)
+	assert(state=="packed" and score==5)
+	tap(340,720)
+	tap(200,630)
+	tap(250,530)
+	assert(playing and sound.voices.size()>0)
+	tap(50,724)
+	go("exercise")
+	tap(231,676)
+	for i in 10:
+		tap(260,420+72*order.find(1))
+		tap(370,720)
+	assert(state=="result" and score==10)
+	for b in 2:
+		for k in 2:
+			for entry in sound.banks[b].groups[k]:
+				for clip in entry[3]:
+					assert(sound.banks[b].waves.has(clip[1]))
+	await get_tree().create_timer(0.7).timeout
+	var temp = "user://test-roundtrip-%d.cfg" % Time.get_ticks_usec()
+	var saved = records.save(temp)
+	assert(saved==OK)
+	var check = ConfigFile.new()
+	var loaded = check.load(temp)
+	assert(loaded==OK and check.get_value("quiz","best")==10 and check.get_value("pickup","best")==5)
+	DirAccess.remove_absolute(ProjectSettings.globalize_path(temp))
+	for problem in problems:
+		push_error(problem)
+	assert(problems.is_empty())
+	print("PASS fries, hashbrowns, lot & lobby, eggs, muffins and sausage patties to 100, scrolling list, SOC guide, penalties, score screen, modern, sound, quiz, languages, history round trip")
+	get_tree().quit()
+
+
+

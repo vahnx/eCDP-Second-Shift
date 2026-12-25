@@ -1,0 +1,1 @@
+await ld('lotG');await wf(200,1);await shot('v_01');for(let i=2;i<=8;i++){await t(410,520,60);await shot('v_0'+i)}await t(410,520,60);await shot('v_09');await t(490,740,90);await shot('v_adv');await ld('lotG');await wf(200,1);await t(36,740,150);await shot('v_back')

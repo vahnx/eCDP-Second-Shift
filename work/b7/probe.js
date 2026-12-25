@@ -1,0 +1,2 @@
+const pr=async(st,list)=>{for(const [n,x,y] of list){await ld(st);await p.mouse.move(264+x,y);await p.mouse.down();await wf(8);await p.mouse.up();await wf(110,1);await p.screenshot({path:'work/b3/o_'+st+'_'+n+'.png',clip:{x:264,y:0,width:512,height:768}})}}
+const ls=async s=>log.push(s+' '+await p.evaluate(()=>{const a=EJS_emulator.gameManager.getState();return new DataView(a.buffer,a.byteOffset).getUint32(0x24def8,true)}))

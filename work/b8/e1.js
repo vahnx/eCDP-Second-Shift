@@ -1,0 +1,1 @@
+await ld('mufB');await X('n8_za',[[178,658],[178,674],[178,714]],20,[20]);await mm('pull');await X('n8_zb',[[184,724],[184,684],[184,644],[184,604]],20,[20,90]);await mm('up');await save('mufC');await hint('n8_zh')

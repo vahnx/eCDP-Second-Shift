@@ -1,0 +1,5 @@
+await ld('eggD');await em('D');await g([[112,630],[200,480]],15,10);await g([[200,480],[312,400],[312,445]],15,30);await em('scraper dropped then placed')
+await ld('eggH');await g([[492,490],[420,440]],15,10);await g([[420,440],[350,440],[250,490]],15,170);await em('jug dropped then poured (40/5 start)')
+await ld('eggA');await g([[453,550],[400,600]],15,10);await g([[400,600],[310,500]],15,420);await em('oil dropped (4/0 start)')
+await ld('eggB');await g([[320,742],[300,620]],15,20);await shot('fb_e');await g([[300,620],[250,500]],15,150);await em('egg dropped (7/0)');await shot('fb_e2')
+await ld('eggQ');await em('Q');await g([[254,690],[200,680]],15,10);await g([[200,680],[262,540]],15,60);await em('tray dropped');await shot('fb_t')

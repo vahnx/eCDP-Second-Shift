@@ -1,0 +1,5 @@
+await ld('eggH');await wf(1)
+await p.mouse.move(264+492,490);await p.mouse.down();await wf(6);await p.mouse.move(264+400,450,{steps:4});await wf(6)
+for(let x=400;x>240;x-=8){await p.mouse.move(264+x,490);await wf(4);if((await esc())[0]>40){log.push('x trigger '+x);break}}await p.mouse.up()
+await ld('eggD');await p.mouse.move(264+112,630);await p.mouse.down();await wf(6);await p.mouse.move(264+312,395,{steps:4});await wf(6)
+for(let y=395;y<520;y+=5){await p.mouse.move(264+312,y);await wf(4);if((await esc())[0]>20){log.push('scraper y trigger '+y);break}}await p.mouse.up()

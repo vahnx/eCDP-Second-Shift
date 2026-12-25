@@ -1,0 +1,178 @@
+extends SceneTree
+# Draws every screen in every language, saves work/b7/shots/<language>_<nn>_<name>.png and lists text problems.
+# Run: godot --path outputs/source --script <full path>/work/b7/shots.gd -- <full path>/work/b7/shots
+var g
+var out
+var n = 0
+var checked = 0
+func _initialize():
+	out = OS.get_cmdline_user_args()[0]
+	g = load("res://main.tscn").instantiate()
+	root.add_child(g)
+	await process_frame
+	g.testing = true
+	g.set_process(false)
+	g.records = ConfigFile.new()
+	g.records.set_value("fries","runs",12)
+	g.records.set_value("fries","best",100)
+	var only = OS.get_cmdline_user_args()[1] if OS.get_cmdline_user_args().size()>1 else ""
+	for code in g.languages:
+		if only!="" and code!=only: continue
+		g.set_language(code)
+		n = 0
+		await tour()
+	for p in g.problems: print("PROBLEM ",p)
+	print("DONE ",checked," screens, ",g.problems.size()," problems")
+	quit()
+func snap(title,age=0.5):
+	g.age = age
+	g.quiet = age
+	g.queue_redraw()
+	await process_frame
+	await process_frame
+	root.get_texture().get_image().save_png("%s/%s_%02d_%s.png" % [out,g.lang,n,title])
+	n += 1
+	checked += 1
+func tour():
+	for s in ["home","main","exercise","study"]:
+		g.go(s)
+		g.selected = false
+		await snap(s)
+		if s!="home":
+			g.selected = true
+			await snap(s+"_sel")
+	g.activity = "hash"
+	await snap("study_hash")
+	g.activity = "lot"
+	await snap("study_lot")
+	for a in ["fries","hash","lot","egg"]:
+		g.activity = a
+		g.go("review")
+		for i in g.reviews[a].size():
+			g.page = i
+			await snap("card_%s%d" % [a,i])
+	g.page = 0
+	g.activity = "fries"
+	for s in ["freezer","fill","rack","slide","vat","lower","fast","clock","shake","lift","resume","finish_clock","alarm","drain","transfer","tray","tip","dump","returning","hang","right","salt","mix","bag","filled"]:
+		g.go(s)
+		await snap(s)
+		if g.hints.has(s): await snap(s+"_hint",5.5)
+	for s in [["lift",5],["drain",5],["salt",6],["mix",7],["bag",8]]:
+		g.go(s[0])
+		g.grab = s[1]
+		g.held = true
+		g.pos = Vector2(200,560)
+		g.origin = Vector2(200,640)
+		await snap(s[0]+"_held")
+	g.go("tray")
+	await snap("slide_transition",0.1)
+	g.go("finish")
+	await snap("finish",1.0)
+	for score in [100,60]:
+		g.points = score
+		g.faults = 0
+		g.state = "done"
+		await snap("score%d" % score,1.0)
+	g.activity = "hash"
+	g.go("hash")
+	for i in g.browns.steps.size():
+		g.browns.step = i
+		g.browns.begin()
+		g.browns.time = 5.5
+		g.browns.quiet = 5.5
+		await snap("hash%02d" % i)
+	g.browns.step = 8
+	g.browns.begin()
+	g.browns.held = true
+	g.browns.origin = Vector2(400,640)
+	g.browns.pos = Vector2(400,550)
+	await snap("hash_drain")
+	g.go("finish")
+	await snap("finish_hash",1.0)
+	g.activity = "egg"
+	g.go("egg")
+	for i in g.eggs.steps.size():
+		g.eggs.step = i
+		g.eggs.rest = null
+		g.eggs.begin()
+		g.eggs.time = 5.5
+		g.eggs.quiet = 5.5
+		await snap("egg%02d" % i)
+		var s = g.eggs.now()
+		if s.kind!="tap":
+			g.eggs.quiet = 0
+			g.eggs.held = true
+			g.eggs.pos = Vector2(400,560)
+			g.eggs.swept = 40 if s.kind=="turn" else 0
+			await snap("egg%02d_held" % i)
+			g.eggs.held = false
+		if s.has("play"):
+			for f in [0.1,0.5,0.8]:
+				g.eggs.playing = f*s.play
+				await snap("egg%02d_play%d" % [i,f*10])
+			g.eggs.playing = -1.0
+	g.go("finish")
+	await snap("finish_egg",1.0)
+	g.activity = "lot"
+	g.go("lot")
+	await snap("lot_first")
+	for a in g.lots.areas:
+		g.lots.area = a
+		g.lots.fresh = false
+		g.lots.done = {"lobby":[],"wc":[],"out":[]}
+		g.lots.hinted = true
+		await snap("lot_"+a)
+		g.lots.hinted = false
+		for i in 6:
+			g.lots.spot = i
+			g.lots.clock = 0.3
+			if i==0: await snap("lot_%s_ring" % a)
+			g.lots.clock = 2.0
+			await snap("lot_%s%d" % [a,i])
+		g.lots.spot = -1
+		g.lots.done[a] = [0,1,2,3,4,5]
+		await snap("lot_%s_done" % a)
+	g.lots.leaving = 1.0
+	await snap("lot_leaving")
+	g.lots.leaving = -1.0
+	g.lots.done = {"lobby":[0,1,2,3,4,5],"wc":[0,1,2,3,4,5],"out":[0,1,2,3,4,5]}
+	g.go("finish")
+	await snap("finish_lot",1.0)
+	g.go("guide")
+	for i in g.lots.book.size():
+		g.lots.leaf = i
+		g.lots.tip = -1
+		await snap("guide%d" % i)
+		for j in g.lots.book[i][2].size():
+			g.lots.tip = j
+			await snap("guide%d_%d" % [i,j])
+	for m in [["main","Choose eCDP Exercise"],["exercise","Choose Self Study or Self Check"],["study","Choose a training area"],["study","Could not save practice history"]]:
+		g.go(m[0])
+		g.message(m[1])
+		await snap("message")
+	g.ttl = 0
+	for i in 10:
+		g.question = i
+		g.order = [1,2,3,4]
+		g.go("quiz")
+		g.picked = 1
+		await snap("quiz%d" % i)
+	g.go("result")
+	await snap("result")
+	for i in 3:
+		g.ticket = [i%3,i,4+i%2]
+		g.packed = [i,3,4+i%2]
+		g.go("modern")
+		await snap("modern%d" % i)
+	g.go("packed")
+	await snap("packed")
+	g.go("sound")
+	for i in 2:
+		g.bank = i
+		g.kind = i
+		g.loop = i==1
+		g.playing = i==1
+		await snap("sound%d" % i)
+	g.playing = false
+	g.go("history")
+	await snap("history")
