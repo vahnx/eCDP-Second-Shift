@@ -1,0 +1,706 @@
+[
+[
+[
+"Keju apa yang dipakai McDonald's?",
+-1,
+"Keju khusus McDonald's",
+"Keju dari toko",
+"Keju buatan peternakan"
+],
+[
+"Bagaimana pabrik McDonald's memeriksa mutu telur?",
+-1,
+"Disinari cahaya",
+"Diapungkan di air",
+"Disiram air panas"
+],
+[
+"Seberapa sering setelan panggangan dicek agar daging matang dengan benar?",
+-1,
+"Setiap hari",
+"Setiap tiga hari",
+"Seminggu sekali"
+],
+[
+"Burger mana yang berisi selada?",
+-1,
+"Big Mac",
+"Burger Keju Dobel",
+"Filet-O-Fish"
+],
+[
+"Berapa persen daging sapi dalam patty?",
+-1,
+"100%",
+"80%",
+"Tidak tentu"
+],
+[
+"Di mana kentang untuk kentang goreng Jepang terutama ditanam?",
+-1,
+"Washington/Oregon",
+"Idaho/Minnesota",
+"Hokkaido/Miyazaki"
+],
+[
+"Dari mana selada McDonald's di Jepang?",
+-1,
+"Dari Jepang",
+"Dari AS",
+"Dari Tiongkok"
+],
+[
+"Dari mana patty sapi McDonald's?",
+-1,
+"Australia/Selandia Baru",
+"AS/Kanada",
+"Matsuzaka/Iwate"
+],
+[
+"Bagaimana duri kecil pada ikan Filet-O-Fish dibuang?",
+-1,
+"Dengan pinset",
+"Dengan tangan",
+"Dilarutkan"
+],
+[
+"Apa khasiat lain sabun tangan ini?",
+0,
+"Tangan jadi halus",
+"Melancarkan darah",
+"Kulit jadi cerah"
+],
+[
+"Bagaimana sikat kuku ini digilir?",
+1,
+"Tanggal ganjil/genap",
+"Pagi dan sore",
+"Sesuka hati"
+],
+[
+"Bagaimana memakai pel ini secara higienis?",
+2,
+"Satu untuk tiap area",
+"Tanggal ganjil/genap",
+"Menurut warna"
+],
+[
+"McDonald's mengadakan lomba. Lomba apa?",
+3,
+"Keterampilan",
+"Pelajaran",
+"Olahraga"
+],
+[
+"McDonald's punya sekolah. Apa namanya?",
+4,
+"Universitas Hamburger",
+"Universitas Big Mac",
+"Universitas Donald"
+],
+[
+"Apa nama sistem untuk menyajikan burger yang baru dibuat?",
+-1,
+"Made For You",
+"Present For You",
+"Make A Chance"
+],
+[
+"Bagaimana roti Filet-O-Fish disiapkan?",
+-1,
+"Dikukus",
+"Dipanggang",
+"Digoreng"
+],
+[
+"Kaki Ronald setinggi berapa burger?",
+5,
+"Empat",
+"Dua",
+"Enam"
+],
+[
+"Aku Ronald McDonald. Apa namaku di Jepang?",
+6,
+"Donald",
+"Mac",
+"McDonald's"
+],
+[
+"Di mana McDonald's pertama di Jepang?",
+-1,
+"Tokyo",
+"Osaka",
+"Fukuoka"
+],
+[
+"Berapa lama McDonald's pertama di Jepang dibangun?",
+-1,
+"39 jam",
+"Tiga hari",
+"Satu minggu"
+],
+[
+"Di mana McDonald's ke-5.000 di Jepang dibangun?",
+-1,
+"Enoshima, Kanagawa",
+"Shinjuku, Tokyo",
+"Nagoya, Aichi"
+],
+[
+"Burger mana yang rotinya berwijen?",
+-1,
+"Burger teriyaki",
+"Burger Keju Dobel",
+"Egg McMuffin"
+],
+[
+"Benarkah acar Jepang menjadi standar dunia McDonald's?",
+-1,
+"Ya, benar",
+"Bukan, acar Amerika",
+"Tidak ada standar"
+],
+[
+"Di mana label riwayat ternak dipasang pada sapi?",
+7,
+"Di telinga",
+"Di hidung",
+"Di ekor"
+],
+[
+"Apa yang diukur dengan alat ini di McDonald's?",
+8,
+"Ukuran kentang",
+"Suhu milkshake",
+"Kelembutan roti"
+],
+[
+"Apa yang dibersihkan sikat ini?",
+9,
+"Mesin milkshake",
+"Toilet",
+"Seragam"
+],
+[
+"Berapa lama roti McDonald's dipanggang?",
+-1,
+"Kurang dari 15 dtk",
+"Sekitar 30 dtk",
+"Sekitar 1 mnt"
+],
+[
+"Setinggi apa patty sapi boleh ditumpuk di freezer?",
+-1,
+"Sembilan dus",
+"Enam dus",
+"Sampai jatuh"
+],
+[
+"Saat kiriman tiba, bahan mana yang dibawa masuk dulu?",
+-1,
+"Sayuran",
+"Patty sapi",
+"Kentang"
+],
+[
+"Berapa lama roti Filet-O-Fish dikukus?",
+-1,
+"Sekitar 8 dtk",
+"Sekitar 30 dtk",
+"Sekitar 1 mnt"
+],
+[
+"Mengapa kru McDonald's berlengan pendek sepanjang tahun?",
+-1,
+"Agar siku tetap bersih",
+"Karena lebih murah",
+"Karena gerah"
+],
+[
+"Mengapa ada dua jenis spatula untuk telur?",
+10,
+"Demi keamanan pangan",
+"Agar spatula awet",
+"Karena keren"
+],
+[
+"Di mana Drive-Thru McDonald's pertama di Jepang?",
+-1,
+"Suginami, Tokyo",
+"Omiya, Saitama",
+"Yokohama, Kanagawa"
+],
+[
+"Apa langkah pertama melayani tamu?",
+-1,
+"Menyapa tamu",
+"Menyiapkan pesanan",
+"Membersihkan area"
+],
+[
+"Di mana patty sapi disimpan?",
+-1,
+"Di freezer",
+"Di kulkas",
+"Di suhu ruang"
+],
+[
+"Pada cheeseburger, mana yang di atas: keju atau patty?",
+-1,
+"Keju",
+"Patty",
+"Sama saja"
+],
+[
+"Di mana McDonald's pertama di dunia?",
+-1,
+"Amerika",
+"Jepang",
+"Inggris"
+],
+[
+"Di mana ikan untuk Filet-O-Fish di Jepang ditangkap?",
+-1,
+"Laut Bering",
+"Laut Okhotsk",
+"Samudra Hindia"
+],
+[
+"Apa sebutan penyelidik rahasia restoran McDonald's?",
+-1,
+"Pembeli misterius",
+"Lingkaran misterius",
+"Tur misterius"
+],
+[
+"Ada berapa patty sapi dalam Big Mac?",
+-1,
+"Dua",
+"Tiga",
+"Empat"
+],
+[
+"Ada berapa acar dalam burger keju dobel?",
+-1,
+"Dua",
+"Satu",
+"Tiga"
+],
+[
+"Mana yang kalorinya sama dengan semangkuk nasi 150 g?",
+-1,
+"Hamburger (250 kkal)",
+"Panekuk (300 kkal)",
+"Es krim (150 kkal)"
+],
+[
+"Apa yang paling banyak dalam susu?",
+-1,
+"Kalsium",
+"Zat besi",
+"Vitamin A"
+],
+[
+"Apa yang paling banyak dalam tomat?",
+-1,
+"Vitamin A",
+"Vitamin C",
+"Lemak"
+],
+[
+"Mana yang lebih besar, hamburger Jepang atau Amerika?",
+-1,
+"Sama besar",
+"Amerika",
+"Jepang"
+],
+[
+"Kapan McDonald's pertama di Jepang dibuka?",
+-1,
+"Tahun 1971",
+"Tahun 1965",
+"Tahun 1976"
+],
+[
+"Mana yang benar tentang burger keju dobel?",
+-1,
+"2 patty, 2 keju",
+"2 patty, 0 keju",
+"0 patty, 2 keju"
+],
+[
+"Apa sebutan pekerja paruh waktu McDonald's?",
+-1,
+"Kru",
+"Tamu",
+"Staf"
+],
+[
+"Apa nama paket khusus untuk anak?",
+-1,
+"Happy Meal",
+"Lucky Meal",
+"Kids Meal"
+],
+[
+"Di mana membeli makanan McDonald's dari mobil?",
+-1,
+"Drive-Thru",
+"Drive-In",
+"Bungkus"
+]
+],
+[
+[
+"Apa sebutan langkah pencegahan saat menangani makanan?",
+-1,
+"Kebersihan",
+"Keselamatan",
+"Keracunan makanan"
+],
+[
+"Apa yang mewajibkan adanya petugas higiene pangan?",
+-1,
+"Peraturan daerah",
+"Perintah pemerintah",
+"Undang-undang dasar"
+],
+[
+"Apa tugas petugas higiene pangan?",
+-1,
+"Melatih kebersihan",
+"Merekrut karyawan",
+"Mengelola perusahaan"
+],
+[
+"Apa tugas pengawas higiene pangan?",
+-1,
+"Memeriksa makanan",
+"Meneliti pasar",
+"Menilai kinerja"
+],
+[
+"Apa itu UU PL?",
+-1,
+"Tanggung jawab produk",
+"Cara memasak",
+"UU keamanan pangan"
+],
+[
+"Apa yang paling penting untuk mencuci tangan dengan baik?",
+-1,
+"Caranya",
+"Waktunya",
+"Suhu air"
+],
+[
+"Bagian mana yang paling sering terlupa saat mencuci tangan?",
+-1,
+"Jempol",
+"Jari dan pergelangan",
+"Jari tengah/kelingking"
+],
+[
+"Hama mana yang membawa penyakit?",
+-1,
+"Lalat rumah",
+"Lalat kerbau",
+"Kepik busuk"
+],
+[
+"Apa yang dicek soal kesehatan saat masuk restoran?",
+-1,
+"Penyakit",
+"Komunikasi",
+"Olahraga ringan"
+],
+[
+"Mana yang SALAH tentang keracunan makanan?",
+-1,
+"Tidak ada di musim dingin",
+"Lebih banyak di musim panas",
+"Norovirus di musim dingin"
+],
+[
+"Makanan mana yang paling mungkin mengandung salmonela?",
+-1,
+"Daging dan telur",
+"Ikan segar",
+"Sayur dan buah"
+],
+[
+"Apa penyebab keracunan Campylobacter?",
+-1,
+"Ayam kurang matang",
+"Inkubasi singkat",
+"Saraf lumpuh"
+],
+[
+"Apa penyebab keracunan Staphylococcus aureus?",
+-1,
+"Tangan tidak dicuci",
+"Makanan tak dipanaskan",
+"Bakteri ini tak berbahaya"
+],
+[
+"Seberapa sering termometer digital dikalibrasi ke 0°C/32°F?",
+-1,
+"Seminggu sekali",
+"Setiap hari",
+"Sebulan sekali"
+],
+[
+"Apa yang paling sering menyebabkan keracunan makanan?",
+-1,
+"Bakteri dan virus",
+"Nyamuk dan lalat",
+"Tungau dan parasit"
+],
+[
+"Apa yang paling penting untuk mencegah penyakit dari makanan?",
+-1,
+"Tangan dan alat bersih",
+"Tempat yang bersih",
+"Penampilan rapi"
+],
+[
+"Mana yang BUKAN salah satu dari tiga prinsip pencegahan?",
+-1,
+"Buang kelembapan",
+"Simpan dingin",
+"Bunuh bakteri"
+],
+[
+"Berapa lama “Catatan Kesehatan dan Cuci Tangan” disimpan?",
+-1,
+"3 bulan",
+"6 bulan",
+"12 bulan"
+],
+[
+"Apa yang diperlukan untuk membunuh kuman?",
+-1,
+"Suhu tinggi",
+"Air",
+"Kelembapan"
+],
+[
+"Bagaimana cara yang benar menyimpan barang di kulkas?",
+-1,
+"Isi hanya 70%",
+"Isi sampai sesak",
+"Matikan di malam hari"
+],
+[
+"Bagaimana susu disterilkan?",
+-1,
+"Suhu tinggi",
+"Sinar UV",
+"Radiasi"
+],
+[
+"Adakah bakteri berbahaya dalam makanan beku?",
+-1,
+"Ada kemungkinan",
+"Tidak bisa hidup",
+"Tidak pernah ada"
+],
+[
+"Seberapa sering es batu di mesin es dicek?",
+-1,
+"Setiap 30 menit",
+"Setiap jam",
+"Setiap 2 jam"
+],
+[
+"Pada suhu berapa bakteri mulai hampir berhenti tumbuh?",
+-1,
+"8°C/46°F",
+"10°C/50°F",
+"15°C/59°F"
+],
+[
+"Apa yang harus ada di tempat cuci tangan?",
+-1,
+"Sabun McDonald's",
+"Pembersih panggangan",
+"Kalender"
+],
+[
+"Berapa bakteri yang membuat makanan busuk?",
+-1,
+"Minimal 1.000",
+"Minimal 1.000.000",
+"Minimal 10"
+],
+[
+"Mana yang SALAH tentang makanan busuk?",
+-1,
+"Tak terkait bakteri",
+"Disebabkan bakteri",
+"Tergantung bakteri"
+],
+[
+"Bagaimana memakai sapu dan pengki dengan benar?",
+-1,
+"Cuci tangan sesudahnya",
+"Tidak cuci tangan",
+"Terserah kamu"
+],
+[
+"Berapa mikroba per gram yang aman untuk burger daging McDonald's?",
+-1,
+"300",
+"3.000",
+"30.000"
+],
+[
+"Berapa kali sabun tangan McDonald's diencerkan?",
+-1,
+"Tidak diencerkan",
+"Dua kali",
+"Lima kali"
+],
+[
+"Apa yang paling penting agar pembersihan efektif?",
+-1,
+"Hindari kesalahan manusia",
+"Sterilisasi",
+"Alat yang efektif"
+],
+[
+"Apa itu disinfeksi?",
+-1,
+"Membunuh mikroba jahat",
+"Membunuh semua mikroba",
+"Mengurangi mikroba"
+],
+[
+"Bagaimana cara disinfeksi dengan alkohol?",
+-1,
+"Cuci→Keringkan→Disinfeksi",
+"Keringkan→Cuci→Disinfeksi",
+"Cuci→Disinfeksi→Keringkan"
+],
+[
+"Berapa suhu yang benar untuk patty sapi?",
+-1,
+"69-74°C/156-165°F",
+"69-72°C/156-162°F",
+"68-74°C/154-165°F"
+],
+[
+"Mana yang benar tentang membersihkan perangkap lemak?",
+-1,
+"Seminggu sekali",
+"Sebulan sekali",
+"Tidak di restoran"
+],
+[
+"Seberapa sering sisa klorin air keran diuji?",
+-1,
+"Setiap hari",
+"Setiap bulan",
+"Setiap enam bulan"
+],
+[
+"Saat cuci tangan, gelas diisi 80%. Gelas yang mana?",
+-1,
+"Gelas 18 oz",
+"Gelas 14 oz",
+"Gelas 10 oz"
+],
+[
+"Ada berapa jenis sikat untuk nosel soda?",
+-1,
+"Tiga jenis",
+"Empat jenis",
+"Lima jenis"
+],
+[
+"Istilah mana yang menunjukkan kapan makanan rusak?",
+-1,
+"Tanggal kedaluwarsa",
+"Umur simpan",
+"Batas mutu"
+],
+[
+"Tempat cuci tangan sebaiknya TIDAK seperti apa?",
+-1,
+"Wastafel dipakai bersama",
+"Dengan keran otomatis",
+"Hanya di dapur"
+],
+[
+"Apa dasar ilmiah untuk memperkirakan bahaya (HA)?",
+-1,
+"Mikroba",
+"Kebersihan",
+"Mental"
+],
+[
+"Mana titik kendali kritis (CCP) dalam membuat hamburger?",
+-1,
+"Suhu patty sapi",
+"Cuci dan disinfeksi",
+"Menyimpan bahan mentah"
+],
+[
+"Mana yang BUKAN syarat bakteri tumbuh?",
+-1,
+"Oksigen",
+"Suhu",
+"Nutrisi"
+],
+[
+"UU mana yang mengatur label produk tani dan ikan?",
+-1,
+"UU JAS",
+"UU PL",
+"UU Memasak"
+],
+[
+"Apa sebutan masa mutu terbaik makanan yang disimpan benar?",
+-1,
+"Baik digunakan sebelum",
+"Tanggal kedaluwarsa",
+"Batas penjualan"
+],
+[
+"Apa sebutan gejala seperti biduran akibat protein?",
+-1,
+"Alergi makanan",
+"Debu rumah",
+"Alergi logam"
+],
+[
+"Mana yang BUKAN salah satu dari tujuh alergen?",
+-1,
+"Kedelai",
+"Soba (gandum kuda)",
+"Produk susu"
+],
+[
+"Keracunan mana yang berasal dari makanan laut?",
+-1,
+"V. parahaemolyticus",
+"Salmonela",
+"Bacillus cereus"
+],
+[
+"Setelan mana yang TIDAK berlaku untuk lemari disinfeksi?",
+-1,
+"80 menit pada 80°C/176°F",
+"90 menit pada 90°C/194°F",
+"120 menit pada 80°C/176°F"
+],
+[
+"Berapa suhu standar kulkas di McDonald's?",
+-1,
+"1-4°C/34-39°F",
+"0-4°C/32-39°F",
+"1-5°C/34-41°F"
+]
+]
+]

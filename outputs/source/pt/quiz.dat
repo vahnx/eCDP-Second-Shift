@@ -1,0 +1,706 @@
+[
+[
+[
+"Que tipo de queijo o McDonald's usa?",
+-1,
+"Queijo próprio do McDonald's",
+"Queijo de supermercado",
+"Queijo de fazenda"
+],
+[
+"Como a fábrica do McDonald's verifica a qualidade dos ovos?",
+-1,
+"Com uma luz",
+"Colocando na água",
+"Com água quente"
+],
+[
+"De quanto em quanto tempo se verificam os ajustes da chapa para a carne ficar no ponto?",
+-1,
+"Todo dia",
+"A cada três dias",
+"Uma vez por semana"
+],
+[
+"Qual sanduíche leva alface?",
+-1,
+"Big Mac",
+"Cheeseburger duplo",
+"Filet-O-Fish"
+],
+[
+"Qual é a porcentagem de carne bovina nos hambúrgueres?",
+-1,
+"100%",
+"80%",
+"Varia"
+],
+[
+"Onde são cultivadas as batatas para fritar do Japão?",
+-1,
+"Washington/Oregon",
+"Idaho/Minnesota",
+"Hokkaido/Miyazaki"
+],
+[
+"De onde vem a alface do McDonald's japonês?",
+-1,
+"Do Japão",
+"Dos EUA",
+"Da China"
+],
+[
+"De onde vem a carne bovina do McDonald's?",
+-1,
+"Austrália/N. Zelândia",
+"EUA/Canadá",
+"Matsuzaka/Iwate"
+],
+[
+"Como são tiradas as espinhas pequenas do peixe do Filet-O-Fish?",
+-1,
+"Com pinça",
+"Com os dedos",
+"São dissolvidas"
+],
+[
+"Que outro efeito tem este sabonete?",
+0,
+"Deixa as mãos macias",
+"Ativa a circulação",
+"Clareia a pele"
+],
+[
+"Como se alternam estas escovas de unhas?",
+1,
+"Dias pares e ímpares",
+"Manhã e tarde",
+"À vontade"
+],
+[
+"Como usar estes esfregões com higiene?",
+2,
+"Um para cada área",
+"Dias pares e ímpares",
+"Pela cor"
+],
+[
+"O McDonald's faz um concurso. De quê?",
+3,
+"De habilidades",
+"De estudos",
+"De esportes"
+],
+[
+"O McDonald's tem uma escola. Qual é o nome?",
+4,
+"Universidade do Hambúrguer",
+"Universidade Big Mac",
+"Universidade Donald"
+],
+[
+"Como se chama o sistema que serve hambúrgueres feitos na hora?",
+-1,
+"Made For You",
+"Present For You",
+"Make A Chance"
+],
+[
+"Como se prepara o pão do Filet-O-Fish?",
+-1,
+"No vapor",
+"No forno",
+"Frito"
+],
+[
+"As pernas do Ronald têm a altura de quantos hambúrgueres?",
+5,
+"Quatro",
+"Dois",
+"Seis"
+],
+[
+"Sou o Ronald McDonald. Como me chamam no Japão?",
+6,
+"Donald",
+"Mac",
+"McDonald's"
+],
+[
+"Onde abriu o primeiro McDonald's do Japão?",
+-1,
+"Tóquio",
+"Osaka",
+"Fukuoka"
+],
+[
+"Quanto tempo levou a construção do primeiro McDonald's do Japão?",
+-1,
+"39 horas",
+"Três dias",
+"Uma semana"
+],
+[
+"Onde abriu o McDonald's número 5.000 do Japão?",
+-1,
+"Enoshima, Kanagawa",
+"Shinjuku, Tóquio",
+"Nagoya, Aichi"
+],
+[
+"Qual sanduíche tem gergelim no pão?",
+-1,
+"Hambúrguer teriyaki",
+"Cheeseburger duplo",
+"Egg McMuffin"
+],
+[
+"É verdade que o picles japonês é o padrão mundial do McDonald's?",
+-1,
+"Sim, é verdade",
+"Não, é o americano",
+"Não há padrão"
+],
+[
+"Onde fica no boi o brinco com o histórico de criação?",
+7,
+"Na orelha",
+"No focinho",
+"No rabo"
+],
+[
+"O que se mede com isto no McDonald's?",
+8,
+"O tamanho das batatas",
+"A temperatura do shake",
+"A maciez do pão"
+],
+[
+"O que estas escovas limpam?",
+9,
+"A máquina de shakes",
+"O banheiro",
+"Os uniformes"
+],
+[
+"Quanto tempo leva para tostar os pães do McDonald's?",
+-1,
+"Menos de 15 s",
+"Cerca de 30 s",
+"Cerca de 1 min"
+],
+[
+"Até que altura se pode empilhar a carne no freezer?",
+-1,
+"Nove caixas",
+"Seis caixas",
+"Até cair"
+],
+[
+"Na entrega, qual ingrediente se guarda primeiro?",
+-1,
+"Os vegetais",
+"A carne",
+"As batatas"
+],
+[
+"Quanto tempo o pão do Filet-O-Fish fica no vapor?",
+-1,
+"Cerca de 8 s",
+"Cerca de 30 s",
+"Cerca de 1 min"
+],
+[
+"Por que a equipe do McDonald's usa manga curta o ano todo?",
+-1,
+"Para manter o cotovelo limpo",
+"Porque é mais barato",
+"Por causa do calor"
+],
+[
+"Por que há dois tipos de espátula para os ovos?",
+10,
+"Por segurança alimentar",
+"Para não gastá-las",
+"Porque é estiloso"
+],
+[
+"Onde abriu o primeiro Drive-Thru do McDonald's no Japão?",
+-1,
+"Suginami, Tóquio",
+"Omiya, Saitama",
+"Yokohama, Kanagawa"
+],
+[
+"Qual é o primeiro passo ao atender o cliente?",
+-1,
+"Cumprimentar",
+"Preparar o pedido",
+"Limpar a área"
+],
+[
+"Onde se guarda a carne bovina?",
+-1,
+"No freezer",
+"Na geladeira",
+"Em temperatura ambiente"
+],
+[
+"No cheeseburger, o que fica em cima: o queijo ou a carne?",
+-1,
+"O queijo",
+"A carne",
+"Tanto faz"
+],
+[
+"Onde ficava o primeiro McDonald's do mundo?",
+-1,
+"Nos Estados Unidos",
+"No Japão",
+"Na Inglaterra"
+],
+[
+"Onde é pescado o peixe do Filet-O-Fish do Japão?",
+-1,
+"Mar de Bering",
+"Mar de Okhotsk",
+"Oceano Índico"
+],
+[
+"Como se chama o investigador secreto das lojas do McDonald's?",
+-1,
+"Cliente misterioso",
+"Círculo misterioso",
+"Viagem misteriosa"
+],
+[
+"Quantas carnes tem um Big Mac?",
+-1,
+"Duas",
+"Três",
+"Quatro"
+],
+[
+"Quantas fatias de picles tem um cheeseburger duplo?",
+-1,
+"Duas",
+"Uma",
+"Três"
+],
+[
+"Qual tem as mesmas calorias que uma tigela de arroz de 150 g?",
+-1,
+"Hambúrguer (250 cal)",
+"Panqueca (300 cal)",
+"Casquinha (150 cal)"
+],
+[
+"O que há em maior quantidade no leite?",
+-1,
+"Cálcio",
+"Ferro",
+"Vitamina A"
+],
+[
+"O que há em maior quantidade no tomate?",
+-1,
+"Vitamina A",
+"Vitamina C",
+"Lipídios"
+],
+[
+"Quais hambúrgueres são maiores, os japoneses ou os americanos?",
+-1,
+"São iguais",
+"Os americanos",
+"Os japoneses"
+],
+[
+"Quando abriu o primeiro McDonald's do Japão?",
+-1,
+"Em 1971",
+"Em 1965",
+"Em 1976"
+],
+[
+"O que leva um cheeseburger duplo?",
+-1,
+"2 carnes, 2 queijos",
+"2 carnes, 0 queijo",
+"0 carne, 2 queijos"
+],
+[
+"Como se chamam os funcionários de meio período do McDonald's?",
+-1,
+"Equipe (crew)",
+"Convidados",
+"Pessoal"
+],
+[
+"Como se chama o lanche especial para crianças?",
+-1,
+"McLanche Feliz",
+"McLanche da Sorte",
+"Menu Kids"
+],
+[
+"Onde se compra no McDonald's sem sair do carro?",
+-1,
+"No Drive-Thru",
+"No Drive-In",
+"Na retirada"
+]
+],
+[
+[
+"Como se chamam os cuidados ao lidar com alimentos?",
+-1,
+"Higiene",
+"Segurança",
+"Intoxicação"
+],
+[
+"O que obriga a nomear um responsável pela higiene dos alimentos?",
+-1,
+"As normas locais",
+"Os decretos do governo",
+"A Constituição"
+],
+[
+"O que faz o responsável pela higiene dos alimentos?",
+-1,
+"Orienta sobre higiene",
+"Contrata pessoal",
+"Administra a empresa"
+],
+[
+"O que faz o inspetor de higiene dos alimentos?",
+-1,
+"Inspeciona os alimentos",
+"Pesquisa o mercado",
+"Avalia os resultados"
+],
+[
+"O que é a lei PL?",
+-1,
+"Lei de responsabilidade",
+"Método de cozimento",
+"Lei de segurança alimentar"
+],
+[
+"O que mais importa para lavar bem as mãos?",
+-1,
+"O método",
+"O tempo",
+"A temperatura da água"
+],
+[
+"Que parte mais se esquece ao lavar as mãos?",
+-1,
+"O polegar",
+"Dedos e pulsos",
+"Dedos médio e mínimo"
+],
+[
+"Qual destas pragas transmite doenças?",
+-1,
+"Mosca doméstica",
+"Mutuca",
+"Percevejo"
+],
+[
+"O que se verifica sobre a saúde ao entrar na loja?",
+-1,
+"Doenças",
+"Comunicação",
+"Exercício moderado"
+],
+[
+"O que é falso sobre intoxicações alimentares?",
+-1,
+"Não há no inverno",
+"Há mais no verão",
+"Norovírus no inverno"
+],
+[
+"Quais alimentos têm mais chance de conter salmonela?",
+-1,
+"Carne e ovos",
+"Peixe fresco",
+"Legumes e frutas"
+],
+[
+"O que causa a intoxicação por Campylobacter?",
+-1,
+"Frango malpassado",
+"Incubação curta",
+"Nervos paralisados"
+],
+[
+"O que causa a intoxicação por estafilococo dourado?",
+-1,
+"Mãos sem lavar",
+"Comida não aquecida",
+"Ele não faz mal"
+],
+[
+"De quanto em quanto tempo se calibra o termômetro digital a 0°C/32°F?",
+-1,
+"Uma vez por semana",
+"Todo dia",
+"Uma vez por mês"
+],
+[
+"O que mais causa intoxicação alimentar?",
+-1,
+"Bactérias e vírus",
+"Mosquitos e moscas",
+"Ácaros e parasitas"
+],
+[
+"O que mais importa para evitar doenças causadas por alimentos?",
+-1,
+"Mãos e utensílios limpos",
+"Loja limpa",
+"Boa apresentação"
+],
+[
+"Qual NÃO é um dos três princípios de prevenção?",
+-1,
+"Tirar a umidade",
+"Manter resfriado",
+"Matar as bactérias"
+],
+[
+"Por quanto tempo se guarda o “Registro de saúde e lavagem das mãos”?",
+-1,
+"3 meses",
+"6 meses",
+"12 meses"
+],
+[
+"O que é preciso para matar os germes?",
+-1,
+"Altas temperaturas",
+"Hidratação",
+"Umidade"
+],
+[
+"Qual é a forma certa de guardar itens na geladeira?",
+-1,
+"Encher até 70%",
+"Encher ao máximo",
+"Desligar à noite"
+],
+[
+"Como se esteriliza o leite?",
+-1,
+"Alta temperatura",
+"Raios ultravioleta",
+"Radiação"
+],
+[
+"Há bactérias nocivas nos congelados?",
+-1,
+"Sim, pode haver",
+"Não, elas não sobrevivem",
+"Não, nunca há"
+],
+[
+"De quanto em quanto tempo se verifica o gelo da máquina?",
+-1,
+"A cada 30 min",
+"A cada hora",
+"A cada 2 horas"
+],
+[
+"A que temperatura as bactérias quase param de crescer?",
+-1,
+"8°C/46°F",
+"10°C/50°F",
+"15°C/59°F"
+],
+[
+"O que deve haver na área de lavar as mãos?",
+-1,
+"Sabonete do McDonald's",
+"Limpador de chapa",
+"Calendário"
+],
+[
+"Quantas bactérias são precisas para estragar um alimento?",
+-1,
+"Pelo menos 1.000",
+"Pelo menos 1.000.000",
+"Pelo menos 10"
+],
+[
+"O que é falso sobre alimentos estragados?",
+-1,
+"Bactérias não influem",
+"São as bactérias",
+"Depende das bactérias"
+],
+[
+"Como se usam corretamente a vassoura e a pá?",
+-1,
+"Lavar as mãos depois",
+"Não lavar as mãos",
+"Como quiser"
+],
+[
+"Quantos micróbios por grama são seguros num sanduíche com carne?",
+-1,
+"300",
+"3.000",
+"30.000"
+],
+[
+"Quantas vezes se dilui o sabonete do McDonald's?",
+-1,
+"Não se dilui",
+"Duas vezes",
+"Cinco vezes"
+],
+[
+"O que mais importa para uma limpeza eficaz?",
+-1,
+"Evitar erro humano",
+"Esterilização",
+"Boas ferramentas"
+],
+[
+"O que é a desinfecção?",
+-1,
+"Matar micróbios nocivos",
+"Matar todos os micróbios",
+"Reduzir os micróbios"
+],
+[
+"Como se desinfeta com álcool?",
+-1,
+"Lavar→Secar→Desinfetar",
+"Secar→Lavar→Desinfetar",
+"Lavar→Desinfetar→Secar"
+],
+[
+"Qual é a temperatura certa da carne bovina?",
+-1,
+"69-74°C/156-165°F",
+"69-72°C/156-162°F",
+"68-74°C/154-165°F"
+],
+[
+"O que é verdade sobre a limpeza da caixa de gordura?",
+-1,
+"Limpar uma vez por semana",
+"Limpar uma vez por mês",
+"Não limpar na loja"
+],
+[
+"De quanto em quanto tempo se mede o cloro residual da água da torneira?",
+-1,
+"Todo dia",
+"Todo mês",
+"A cada seis meses"
+],
+[
+"Para lavar as mãos, enchemos um copo até 80%. Qual copo?",
+-1,
+"Copo de 18 oz",
+"Copo de 14 oz",
+"Copo de 10 oz"
+],
+[
+"Quantas escovas diferentes se usam nos bicos de refrigerante?",
+-1,
+"Três tipos",
+"Quatro tipos",
+"Cinco tipos"
+],
+[
+"Que termo indica quando o alimento estraga?",
+-1,
+"Data de validade",
+"Vida útil",
+"Limite de qualidade"
+],
+[
+"Como NÃO deve ser a área de lavar as mãos?",
+-1,
+"Com pia compartilhada",
+"Com torneira automática",
+"Só na cozinha"
+],
+[
+"Qual é a base científica para prever a análise de perigos (HA)?",
+-1,
+"Microbiana",
+"Higiênica",
+"Mental"
+],
+[
+"Qual é o ponto crítico (CCP) no preparo de hambúrgueres?",
+-1,
+"Temperatura da carne",
+"Lavar e desinfetar",
+"Guardar itens crus"
+],
+[
+"Qual NÃO é uma condição para as bactérias crescerem?",
+-1,
+"Oxigênio",
+"Temperatura",
+"Nutrientes"
+],
+[
+"Que lei trata da rotulagem de produtos agrícolas e pesqueiros?",
+-1,
+"Lei JAS",
+"Lei PL",
+"Lei do cozimento"
+],
+[
+"Como se chama o prazo em que o alimento bem guardado mantém a melhor qualidade?",
+-1,
+"Consumo preferencial",
+"Data de validade",
+"Data limite de venda"
+],
+[
+"Como se chamam sintomas como a urticária causados por proteínas?",
+-1,
+"Alergia alimentar",
+"Poeira doméstica",
+"Alergia a metal"
+],
+[
+"Qual NÃO é um dos sete alérgenos?",
+-1,
+"Soja",
+"Trigo-sarraceno",
+"Laticínios"
+],
+[
+"Que intoxicação vem dos frutos do mar?",
+-1,
+"V. parahaemolyticus",
+"Salmonela",
+"Bacillus cereus"
+],
+[
+"Qual ajuste NÃO é válido para o armário de desinfecção?",
+-1,
+"80 min a 80°C/176°F",
+"90 min a 90°C/194°F",
+"120 min a 80°C/176°F"
+],
+[
+"Qual é a temperatura padrão da geladeira do McDonald's?",
+-1,
+"1-4°C/34-39°F",
+"0-4°C/32-39°F",
+"1-5°C/34-41°F"
+]
+]
+]

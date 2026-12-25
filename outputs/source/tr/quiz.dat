@@ -1,0 +1,706 @@
+[
+[
+[
+"McDonald's hangi peyniri kullanır?",
+-1,
+"McDonald's'a özel peynir",
+"Marketten alınan peynir",
+"Çiftlik peyniri"
+],
+[
+"McDonald's fabrikası yumurtaların kalitesini nasıl kontrol eder?",
+-1,
+"Işık tutarak",
+"Suda yüzdürerek",
+"Sıcak su dökerek"
+],
+[
+"Köftelerin doğru pişmesi için ızgara ayarları ne sıklıkla kontrol edilir?",
+-1,
+"Her gün",
+"Üç günde bir",
+"Haftada bir"
+],
+[
+"Hangi sandviçte marul vardır?",
+-1,
+"Big Mac",
+"Double Cheeseburger",
+"Filet-O-Fish"
+],
+[
+"Köftelerin yüzde kaçı sığır etidir?",
+-1,
+"%100",
+"%80",
+"Değişir"
+],
+[
+"Japonya'daki patates kızartmasının patatesleri en çok nerede yetişir?",
+-1,
+"Washington/Oregon",
+"Idaho/Minnesota",
+"Hokkaido/Miyazaki"
+],
+[
+"Japonya'daki McDonald's'ın marulu nereden gelir?",
+-1,
+"Japonya'dan",
+"ABD'den",
+"Çin'den"
+],
+[
+"McDonald's'ın sığır köfteleri nereden gelir?",
+-1,
+"Avustralya/Y. Zelanda",
+"ABD/Kanada",
+"Matsuzaka/Iwate"
+],
+[
+"Filet-O-Fish balığındaki küçük kılçıklar nasıl çıkarılır?",
+-1,
+"Cımbızla",
+"Elle",
+"Eritilerek"
+],
+[
+"Bu sabunun başka ne etkisi var?",
+0,
+"Elleri yumuşatır",
+"Kan dolaşımını artırır",
+"Cildi açar"
+],
+[
+"Bu tırnak fırçaları nasıl değiştirilir?",
+1,
+"Tek/çift günlerde",
+"Sabah ve öğleden sonra",
+"İsteğe göre"
+],
+[
+"Bu paspaslar hijyenik nasıl kullanılır?",
+2,
+"Her alana ayrı paspas",
+"Tek/çift günlerde",
+"Rengine göre"
+],
+[
+"McDonald's bir yarışma düzenler. Konusu ne?",
+3,
+"Beceri",
+"Dersler",
+"Spor"
+],
+[
+"McDonald's'ın bir okulu var. Adı ne?",
+4,
+"Hamburger Üniversitesi",
+"Big Mac Üniversitesi",
+"Donald Üniversitesi"
+],
+[
+"Taze yapılmış burger sunan üretim sisteminin adı nedir?",
+-1,
+"Made For You",
+"Present For You",
+"Make A Chance"
+],
+[
+"Filet-O-Fish ekmeği nasıl hazırlanır?",
+-1,
+"Buharda",
+"Fırında",
+"Kızartılarak"
+],
+[
+"Ronald'ın bacakları kaç burger boyunda?",
+5,
+"Dört",
+"İki",
+"Altı"
+],
+[
+"Ben Ronald McDonald. Japonya'da bana ne derler?",
+6,
+"Donald",
+"Mac",
+"McDonald's"
+],
+[
+"Japonya'daki ilk McDonald's nerede açıldı?",
+-1,
+"Tokyo",
+"Osaka",
+"Fukuoka"
+],
+[
+"Japonya'daki ilk McDonald's ne kadar sürede yapıldı?",
+-1,
+"39 saatte",
+"Üç günde",
+"Bir haftada"
+],
+[
+"Japonya'daki 5.000. McDonald's nerede açıldı?",
+-1,
+"Enoshima, Kanagawa",
+"Shinjuku, Tokyo",
+"Nagoya, Aichi"
+],
+[
+"Hangi sandviçin ekmeğinde susam vardır?",
+-1,
+"Teriyaki burger",
+"Double Cheeseburger",
+"Egg McMuffin"
+],
+[
+"McDonald's turşusunun dünya standardı Japon turşusu mu?",
+-1,
+"Evet, doğru",
+"Hayır, Amerikan turşusu",
+"Standart yok"
+],
+[
+"İneğin yetiştirme geçmişini gösteren etiket nerede?",
+7,
+"Kulağında",
+"Burnunda",
+"Kuyruğunda"
+],
+[
+"McDonald's'ta bununla ne ölçülür?",
+8,
+"Patateslerin boyu",
+"Shake sıcaklığı",
+"Ekmeğin yumuşaklığı"
+],
+[
+"Bu fırçalar neyi temizler?",
+9,
+"Shake makinesini",
+"Tuvaleti",
+"Üniformaları"
+],
+[
+"McDonald's ekmekleri ne kadar kızartılır?",
+-1,
+"15 sn'den az",
+"Yaklaşık 30 sn",
+"Yaklaşık 1 dk"
+],
+[
+"Köfteler dondurucuda ne kadar yükseğe istiflenebilir?",
+-1,
+"Dokuz koli",
+"Altı koli",
+"Düşene kadar"
+],
+[
+"Teslimatta hangi malzeme önce içeri alınır?",
+-1,
+"Sebzeler",
+"Sığır köfteleri",
+"Patatesler"
+],
+[
+"Filet-O-Fish ekmeği ne kadar buharda tutulur?",
+-1,
+"Yaklaşık 8 sn",
+"Yaklaşık 30 sn",
+"Yaklaşık 1 dk"
+],
+[
+"McDonald's ekibi neden yıl boyu kısa kollu giyer?",
+-1,
+"Dirsekler temiz kalsın diye",
+"Daha ucuz diye",
+"Sıcak olduğu için"
+],
+[
+"Yumurta için neden iki tür spatula var?",
+10,
+"Gıda güvenliği için",
+"Spatula israf olmasın diye",
+"Havalı göründüğü için"
+],
+[
+"Japonya'daki ilk McDonald's arabaya servisi nerede açıldı?",
+-1,
+"Suginami, Tokyo",
+"Omiya, Saitama",
+"Yokohama, Kanagawa"
+],
+[
+"Müşteri hizmetinin ilk adımı nedir?",
+-1,
+"Selamlamak",
+"Siparişi hazırlamak",
+"Alanı temizlemek"
+],
+[
+"Sığır köfteleri nerede saklanır?",
+-1,
+"Dondurucuda",
+"Buzdolabında",
+"Oda sıcaklığında"
+],
+[
+"Cheeseburger'da hangisi üsttedir: peynir mi, köfte mi?",
+-1,
+"Peynir",
+"Köfte",
+"Fark etmez"
+],
+[
+"Dünyadaki ilk McDonald's neredeydi?",
+-1,
+"Amerika'da",
+"Japonya'da",
+"İngiltere'de"
+],
+[
+"Japonya'daki Filet-O-Fish balığı nerede avlanır?",
+-1,
+"Bering Denizi",
+"Ohotsk Denizi",
+"Hint Okyanusu"
+],
+[
+"McDonald's restoranlarını gizlice denetleyen kişiye ne denir?",
+-1,
+"Gizli müşteri",
+"Gizli çember",
+"Gizli tur"
+],
+[
+"Big Mac'te kaç köfte vardır?",
+-1,
+"İki",
+"Üç",
+"Dört"
+],
+[
+"Double Cheeseburger'da kaç dilim turşu vardır?",
+-1,
+"İki",
+"Bir",
+"Üç"
+],
+[
+"Hangisinin kalorisi 150 g'lık bir kâse pilavla aynıdır?",
+-1,
+"Hamburger (250 kcal)",
+"Pankek (300 kcal)",
+"Külahta dondurma (150 kcal)"
+],
+[
+"Sütte en çok hangisi bulunur?",
+-1,
+"Kalsiyum",
+"Demir",
+"A vitamini"
+],
+[
+"Domateste en çok hangisi bulunur?",
+-1,
+"A vitamini",
+"C vitamini",
+"Yağ"
+],
+[
+"Hangi hamburger daha büyük, Japon mu Amerikan mı?",
+-1,
+"Aynı boyda",
+"Amerikan",
+"Japon"
+],
+[
+"Japonya'daki ilk McDonald's ne zaman açıldı?",
+-1,
+"1971'de",
+"1965'te",
+"1976'da"
+],
+[
+"Double Cheeseburger için hangisi doğrudur?",
+-1,
+"2 köfte, 2 peynir",
+"2 köfte, 0 peynir",
+"0 köfte, 2 peynir"
+],
+[
+"McDonald's'ın yarı zamanlı çalışanlarına ne denir?",
+-1,
+"Ekip (crew)",
+"Misafir",
+"Personel"
+],
+[
+"Çocuklara özel menünün adı nedir?",
+-1,
+"Happy Meal",
+"Lucky Meal",
+"Kids Meal"
+],
+[
+"McDonald's'ta arabadan inmeden nereden yemek alınır?",
+-1,
+"Arabaya servisten",
+"Arabalı sinemadan",
+"Paket servisten"
+]
+],
+[
+[
+"Gıdayla çalışırken alınan önlemlere ne denir?",
+-1,
+"Hijyen",
+"Güvenlik",
+"Gıda zehirlenmesi"
+],
+[
+"Gıda hijyeni sorumlusu atamayı ne zorunlu kılar?",
+-1,
+"Yerel yönetmelikler",
+"Hükümet kararnameleri",
+"Anayasa"
+],
+[
+"Gıda hijyeni sorumlusu ne yapar?",
+-1,
+"Hijyen eğitimi verir",
+"İşe alım yapar",
+"Şirketi yönetir"
+],
+[
+"Gıda denetçisi ne yapar?",
+-1,
+"Gıdaları denetler",
+"Piyasayı araştırır",
+"Performansı ölçer"
+],
+[
+"PL yasası nedir?",
+-1,
+"Ürün sorumluluğu yasası",
+"Pişirme yöntemi",
+"Gıda güvenliği yasası"
+],
+[
+"Elleri iyi yıkamak için en önemlisi nedir?",
+-1,
+"Yöntem",
+"Süre",
+"Su sıcaklığı"
+],
+[
+"El yıkarken en çok neresi unutulur?",
+-1,
+"Başparmak",
+"Parmaklar ve bilekler",
+"Orta ve serçe parmak"
+],
+[
+"Hangisi hastalık taşıyan bir zararlıdır?",
+-1,
+"Karasinek",
+"At sineği",
+"Kokarca böceği"
+],
+[
+"Restorana girerken sağlık için ne kontrol edilir?",
+-1,
+"Hastalıklar",
+"İletişim",
+"Ölçülü egzersiz"
+],
+[
+"Gıda zehirlenmesi için hangisi YANLIŞTIR?",
+-1,
+"Kışın görülmez",
+"Yazın daha çoktur",
+"Norovirüs kışın görülür"
+],
+[
+"Hangi gıdada salmonella olma ihtimali en yüksektir?",
+-1,
+"Et ve yumurta",
+"Taze balık",
+"Sebze ve meyve"
+],
+[
+"Campylobacter zehirlenmesine ne yol açar?",
+-1,
+"Az pişmiş tavuk",
+"Kısa kuluçka süresi",
+"Sinir felci"
+],
+[
+"Staphylococcus aureus zehirlenmesine ne yol açar?",
+-1,
+"Yıkanmamış eller",
+"Isıtılmamış yemek",
+"Bu bakteri zararsızdır"
+],
+[
+"Dijital termometre 0°C/32°F'ye ne sıklıkla kalibre edilir?",
+-1,
+"Haftada bir",
+"Her gün",
+"Ayda bir"
+],
+[
+"Gıda zehirlenmesine en çok ne yol açar?",
+-1,
+"Bakteriler ve virüsler",
+"Sivrisinek ve sinekler",
+"Akarlar ve parazitler"
+],
+[
+"Gıda kaynaklı hastalıkları önlemede en önemlisi hangisidir?",
+-1,
+"Temiz el ve aletler",
+"Temiz bir restoran",
+"Bakımlı görünüm"
+],
+[
+"Hangisi üç önleme ilkesinden biri DEĞİLDİR?",
+-1,
+"Nemi gidermek",
+"Soğukta tutmak",
+"Bakterileri öldürmek"
+],
+[
+"“Sağlık ve El Yıkama Kaydı” ne kadar saklanır?",
+-1,
+"3 ay",
+"6 ay",
+"12 ay"
+],
+[
+"Mikropları öldürmek için ne gerekir?",
+-1,
+"Yüksek sıcaklık",
+"Su",
+"Nem"
+],
+[
+"Buzdolabında doğru saklama yolu hangisidir?",
+-1,
+"%70 doldurmak",
+"Tıka basa doldurmak",
+"Gece kapatmak"
+],
+[
+"Süt nasıl sterilize edilir?",
+-1,
+"Yüksek sıcaklıkla",
+"UV ışınıyla",
+"Radyasyonla"
+],
+[
+"Donmuş gıdada zararlı bakteri olur mu?",
+-1,
+"Evet, olabilir",
+"Hayır, yaşayamaz",
+"Hayır, asla olmaz"
+],
+[
+"Buz makinesindeki buzlar ne sıklıkla kontrol edilir?",
+-1,
+"30 dakikada bir",
+"Saatte bir",
+"2 saatte bir"
+],
+[
+"Bakteriler hangi sıcaklıkta neredeyse çoğalmaz olur?",
+-1,
+"8°C/46°F",
+"10°C/50°F",
+"15°C/59°F"
+],
+[
+"El yıkama yerinde ne bulunmalıdır?",
+-1,
+"McDonald's el sabunu",
+"Izgara temizleyici",
+"Takvim"
+],
+[
+"Gıdanın bozulması için kaç bakteri gerekir?",
+-1,
+"En az 1.000",
+"En az 1.000.000",
+"En az 10"
+],
+[
+"Gıdanın bozulması için hangisi YANLIŞTIR?",
+-1,
+"Bakteriyle ilgisi yoktur",
+"Nedeni bakterilerdir",
+"Bakterilere bağlıdır"
+],
+[
+"Süpürge ve faraş doğru nasıl kullanılır?",
+-1,
+"Sonra eller yıkanır",
+"Eller yıkanmaz",
+"Nasıl istersen"
+],
+[
+"Etli McDonald's sandviçinde gram başına kaç mikrop güvenlidir?",
+-1,
+"300",
+"3.000",
+"30.000"
+],
+[
+"McDonald's el sabunu kaç kat seyreltilir?",
+-1,
+"Seyreltilmez",
+"İki kat",
+"Beş kat"
+],
+[
+"Temizliğin etkili olması için en önemlisi nedir?",
+-1,
+"İnsan hatasını önlemek",
+"Sterilizasyon",
+"Etkili aletler"
+],
+[
+"Dezenfeksiyon nedir?",
+-1,
+"Zararlı mikropları öldürmek",
+"Tüm mikropları öldürmek",
+"Mikropları azaltmak"
+],
+[
+"Alkolle nasıl dezenfekte edilir?",
+-1,
+"Yıka→Kurut→Dezenfekte et",
+"Kurut→Yıka→Dezenfekte et",
+"Yıka→Dezenfekte et→Kurut"
+],
+[
+"Sığır köftesi için doğru sıcaklık hangisidir?",
+-1,
+"69-74°C/156-165°F",
+"69-72°C/156-162°F",
+"68-74°C/154-165°F"
+],
+[
+"Yağ tutucunun temizliği için hangisi doğrudur?",
+-1,
+"Haftada bir temizlenir",
+"Ayda bir temizlenir",
+"Restoranda temizlenmez"
+],
+[
+"Musluk suyundaki kalıntı klor ne sıklıkla ölçülür?",
+-1,
+"Her gün",
+"Her ay",
+"Altı ayda bir"
+],
+[
+"El yıkarken bardak %80 doldurulur. Hangi bardak?",
+-1,
+"18 oz bardak",
+"14 oz bardak",
+"10 oz bardak"
+],
+[
+"Gazoz memeleri için kaç tür fırça kullanılır?",
+-1,
+"Üç tür",
+"Dört tür",
+"Beş tür"
+],
+[
+"Gıdanın ne zaman bozulacağını hangi terim gösterir?",
+-1,
+"Son kullanma tarihi",
+"Raf ömrü",
+"Kalite sınırı"
+],
+[
+"El yıkama yeri nasıl OLMAMALIDIR?",
+-1,
+"Ortak lavabolu",
+"Otomatik musluklu",
+"Sadece mutfakta"
+],
+[
+"Tehlike analizi (HA) hangi bilimsel temele dayanır?",
+-1,
+"Mikrobiyal",
+"Hijyenik",
+"Zihinsel"
+],
+[
+"Hamburger yaparken kritik kontrol noktası (CCP) hangisidir?",
+-1,
+"Köftenin sıcaklığı",
+"Yıkama ve dezenfeksiyon",
+"Çiğ gıdayı saklama"
+],
+[
+"Hangisi bakterilerin çoğalma koşulu DEĞİLDİR?",
+-1,
+"Oksijen",
+"Sıcaklık",
+"Besin"
+],
+[
+"Tarım ve balık ürünlerinin etiketini hangi yasa düzenler?",
+-1,
+"JAS yasası",
+"PL yasası",
+"Pişirme yasası"
+],
+[
+"İyi saklanan gıdanın en iyi kalitede kaldığı süreye ne denir?",
+-1,
+"Tavsiye edilen tüketim",
+"Son kullanma tarihi",
+"Son satış tarihi"
+],
+[
+"Proteinin yol açtığı kurdeşen gibi belirtilere ne denir?",
+-1,
+"Gıda alerjisi",
+"Ev tozu",
+"Metal alerjisi"
+],
+[
+"Hangisi yedi alerjenden biri DEĞİLDİR?",
+-1,
+"Soya",
+"Karabuğday (soba)",
+"Süt ürünleri"
+],
+[
+"Deniz ürünlerinden hangi zehirlenme gelir?",
+-1,
+"V. parahaemolyticus",
+"Salmonella",
+"Bacillus cereus"
+],
+[
+"Hangisi dezenfeksiyon dolabı için geçerli DEĞİLDİR?",
+-1,
+"80°C/176°F'de 80 dk",
+"90°C/194°F'de 90 dk",
+"80°C/176°F'de 120 dk"
+],
+[
+"McDonald's buzdolabının standart sıcaklığı nedir?",
+-1,
+"1-4°C/34-39°F",
+"0-4°C/32-39°F",
+"1-5°C/34-41°F"
+]
+]
+]

@@ -414,15 +414,24 @@ Order: try the current portrait APK on the user's phone (are small drag targets 
 - Tools: work/build27.sh, work/b27/test.sh, node work/web.cjs b27 en work/b27/web_steps.cjs (a round of the Challenge, past the opening film; the b22 steps are older than that film). Three exports at once can log "Cannot remove packtmp" at the end: harmless, the files were checked.
 - Verified: editor and packaged Windows tests, the corrected texts inside all three builds, a round of the Challenge in the browser build in English, APK signed with the same key as Build 26. Not checked: a real Android device, playing the Windows build by hand.
 
+## After Build 27, not exported yet: Challenge questions and film titles in 15 languages
+
+- Only wording: all 100 questions of Challenge the McDonald's (work/b22/lang/<code>.txt, then build_quiz.py) and the titles of the 24 films (W in work/b23/film_titles.py) in zh, zh-TW, hi, es, ar, bn, pt, ru, ur, id, de, ko, it, tr and pl. No game code changed. Written by Claude, not checked by native readers.
+- The four word scripts were run in this order: build_quiz.py, build_film.py, film_titles.py, work/b25/words.py. strings.dat came out unchanged.
+- Arabic and Urdu: temperatures, percentages and ounces stand between invisible signs (U+2066, U+2069), and a Latin word or such a number has U+200F before it. Without that, a line that begins with one runs in the wrong direction. Do the same in new texts.
+- work/b28/check.py compares every language with the English: nothing left in English, three different answers, the same numbers. It lists answers spelled as in English (names, Happy Meal, Made For You and the like); the five NUMBERS lines it prints are right.
+- work/b28/shots.sh draws all 100 questions and all film titles of each language as contact sheets into work/b28/shots and prints what does not fit and the smallest lettering (none under 23 of 24). About 40 seconds for 15 languages.
+- Verified: editor tests; all questions and titles measured in the 15 languages; looked at: the photo questions and titles in all 15, and all 100 questions in Arabic, Urdu, Hindi and Bengali. Not checked: exported builds, a browser round.
+
 ## To do: translate EVERYTHING (asked for by the user, 2026-12-25)
 
-**No English may be left in any of the 18 languages, quiz questions included.** English, French and Japanese are complete. These 15 are not: zh, zh-TW, hi, es, ar, bn, pt, ru, ur, id, de, ko, it, tr, pl. They fall back to English because only French and Japanese were written so far; nothing technical stands in the way. Missing in each of the 15:
+**No English may be left in any of the 18 languages.** English, French and Japanese are complete. In the other 15 (zh, zh-TW, hi, es, ar, bn, pt, ru, ur, id, de, ko, it, tr, pl) one part is left:
 
-1. **Challenge the McDonald's: all 100 questions and their answers.** Write work/b22/lang/<code>.txt like fr.txt (100 lines, question|right|wrong|wrong, in the order of questions.txt, whose English has the old misspellings: use en/quiz.dat for the wording), then run build_quiz.py. Self Check is already translated.
-2. **SOC Guide: 942 page and Advice texts.** Only titles, lists, buttons and the chapter Cleaning Store are translated. See "Build 26" for how to add a language.
-3. **The titles of the 24 films.** See work/b23/film_titles.py.
+1. ~~Challenge the McDonald's: all 100 questions and their answers.~~ Done, see above.
+2. **SOC Guide: 942 page and Advice texts.** Only titles, lists, buttons, film titles and the chapter Cleaning Store are translated. See "Build 26" for how to add a language. A few languages per chat.
+3. ~~The titles of the 24 films.~~ Done, see above.
 
-Then look for anything else in English: the PROBLEM lines of the shots.sh scripts list missing texts of the screens, but not quizzes, pages or film titles that fall back to English, so compare those with the English files. Names that stay the same everywhere are listed in IMAGE-TEXT.md.
+Then look for anything else in English: the PROBLEM lines of the shots.sh scripts list missing texts of the screens, but not pages that fall back to English, so compare those with the English files. Names that stay the same everywhere are listed in IMAGE-TEXT.md.
 
 ## What the replica still lacks
 
@@ -439,7 +448,7 @@ Also open: native readers for the wording (work/b4/words.py, work/b16/lang, work
 
 ## Small fixes to do
 
-None open.
+- Older Urdu texts (52 lines, and 3 in Arabic) begin with Latin letters without U+200F and probably run in the wrong direction, for example "M بیگ". Found 2026-12-25 by counting, not looked at on screen. See "After Build 27" for the cure; the sources are in work/b16, b18, b20 and later lang or words files.
 
 - ~~Quiz typos in Challenge the McDonald's and Self Check~~ (reported and fixed 2026-12-25, in Build 27). The game's own English text cuts lines in the middle of words and has misspellings. All 220 English questions were proofread. The corrections are in work/b22/slips.py, which work/b22/assets.py and work/b18/build_check.py also apply; add new ones there. Full-width digits in Self Check became normal ones, and "1/10 patty" became 10:1. French and Japanese were read and needed nothing.
 - Seen, not changed: Self Check, Breakfast Meat question 9 has wrong °F values in the wrong answers (85°C is 185°F, 93°C is 199°F, 60°C is 140°F).

@@ -1,0 +1,706 @@
+[
+[
+[
+"Welchen Käse verwendet McDonald's?",
+-1,
+"Eigenen McDonald's-Käse",
+"Käse aus dem Supermarkt",
+"Käse vom Bauernhof"
+],
+[
+"Wie prüft die McDonald's-Fabrik die Qualität der Eier?",
+-1,
+"Mit Licht durchleuchten",
+"In Wasser schwimmen lassen",
+"Heiß übergießen"
+],
+[
+"Wie oft prüfst du die Grilleinstellungen, damit die Patties richtig garen?",
+-1,
+"Jeden Tag",
+"Alle drei Tage",
+"Einmal pro Woche"
+],
+[
+"Welcher Burger enthält Salat?",
+-1,
+"Big Mac",
+"Double Cheeseburger",
+"Filet-O-Fish"
+],
+[
+"Wie hoch ist der Rindfleischanteil der Patties?",
+-1,
+"100 %",
+"80 %",
+"Unterschiedlich"
+],
+[
+"Wo wachsen die meisten Kartoffeln für Japans Pommes?",
+-1,
+"Washington/Oregon",
+"Idaho/Minnesota",
+"Hokkaido/Miyazaki"
+],
+[
+"Woher kommt der Salat bei McDonald's in Japan?",
+-1,
+"Aus Japan",
+"Aus den USA",
+"Aus China"
+],
+[
+"Woher kommen die Rindfleisch-Patties von McDonald's?",
+-1,
+"Australien/Neuseeland",
+"USA/Kanada",
+"Matsuzaka/Iwate"
+],
+[
+"Wie werden die kleinen Gräten im Fisch für Filet-O-Fish entfernt?",
+-1,
+"Mit Pinzetten",
+"Mit den Fingern",
+"Sie werden aufgelöst"
+],
+[
+"Welche Wirkung hat diese Seife noch?",
+0,
+"Macht die Hände glatt",
+"Fördert die Durchblutung",
+"Hellt die Haut auf"
+],
+[
+"Wie wechselst du diese Nagelbürsten?",
+1,
+"Gerade/ungerade Tage",
+"Morgens/nachmittags",
+"Nach Belieben"
+],
+[
+"Wie nutzt du diese Mopps hygienisch?",
+2,
+"Je Bereich ein eigener",
+"Gerade/ungerade Tage",
+"Nach Farbe"
+],
+[
+"McDonald's hat einen Wettbewerb. Worum geht es?",
+3,
+"Fachkönnen",
+"Schulwissen",
+"Sport"
+],
+[
+"McDonald's hat eine Schule. Wie heißt sie?",
+4,
+"Hamburger University",
+"Big Mac University",
+"Donald University"
+],
+[
+"Wie heißt das System für frisch zubereitete Burger?",
+-1,
+"Made For You",
+"Present For You",
+"Make A Chance"
+],
+[
+"Wie werden die Buns für Filet-O-Fish zubereitet?",
+-1,
+"Gedämpft",
+"Gebacken",
+"Frittiert"
+],
+[
+"Wie viele Burger hoch sind Ronalds Beine?",
+5,
+"Vier",
+"Zwei",
+"Sechs"
+],
+[
+"Ich bin Ronald McDonald. Wie heiße ich in Japan?",
+6,
+"Donald",
+"Mac",
+"McDonald's"
+],
+[
+"Wo eröffnete das erste McDonald's in Japan?",
+-1,
+"Tokio",
+"Osaka",
+"Fukuoka"
+],
+[
+"Wie lange dauerte der Bau des ersten McDonald's in Japan?",
+-1,
+"39 Stunden",
+"Drei Tage",
+"Eine Woche"
+],
+[
+"Wo eröffnete das 5.000. McDonald's in Japan?",
+-1,
+"Enoshima, Kanagawa",
+"Shinjuku, Tokio",
+"Nagoya, Aichi"
+],
+[
+"Welcher Burger hat Sesam auf dem Bun?",
+-1,
+"Teriyaki-Burger",
+"Double Cheeseburger",
+"Egg McMuffin"
+],
+[
+"Sind die japanischen Gurken der Weltstandard bei McDonald's?",
+-1,
+"Ja, das stimmt",
+"Nein, die amerikanischen",
+"Es gibt keinen Standard"
+],
+[
+"Wo trägt die Kuh die Marke mit ihrer Herkunft?",
+7,
+"Am Ohr",
+"An der Nase",
+"Am Schwanz"
+],
+[
+"Was wird bei McDonald's damit gemessen?",
+8,
+"Die Pommesgröße",
+"Die Shake-Temperatur",
+"Wie weich das Bun ist"
+],
+[
+"Was reinigen diese Bürsten?",
+9,
+"Die Shake-Maschine",
+"Die Toilette",
+"Die Uniformen"
+],
+[
+"Wie lange werden die Buns bei McDonald's getoastet?",
+-1,
+"Unter 15 Sek.",
+"Etwa 30 Sek.",
+"Etwa 1 Min."
+],
+[
+"Wie hoch dürfen Patties im Gefrierschrank gestapelt werden?",
+-1,
+"Neun Kartons",
+"Sechs Kartons",
+"Bis sie umfallen"
+],
+[
+"Welche Zutat räumst du bei der Lieferung zuerst ein?",
+-1,
+"Gemüse",
+"Rindfleisch-Patties",
+"Kartoffeln"
+],
+[
+"Wie lange werden die Buns für Filet-O-Fish gedämpft?",
+-1,
+"Etwa 8 Sek.",
+"Etwa 30 Sek.",
+"Etwa 1 Min."
+],
+[
+"Warum trägt die McDonald's-Crew das ganze Jahr kurze Ärmel?",
+-1,
+"Für saubere Ellbogen",
+"Weil es billiger ist",
+"Wegen der Hitze"
+],
+[
+"Warum gibt es zwei Arten Spatel für Eier?",
+10,
+"Für die Hygiene",
+"Um Spatel zu sparen",
+"Weil es cool aussieht"
+],
+[
+"Wo eröffnete der erste McDonald's Drive-in in Japan?",
+-1,
+"Suginami, Tokio",
+"Omiya, Saitama",
+"Yokohama, Kanagawa"
+],
+[
+"Was ist der erste Schritt beim Bedienen der Gäste?",
+-1,
+"Begrüßen",
+"Essen zubereiten",
+"Bereich reinigen"
+],
+[
+"Wo lagern die Rindfleisch-Patties?",
+-1,
+"Im Gefrierschrank",
+"Im Kühlschrank",
+"Bei Raumtemperatur"
+],
+[
+"Was liegt beim Cheeseburger oben, der Käse oder das Patty?",
+-1,
+"Der Käse",
+"Das Patty",
+"Das ist egal"
+],
+[
+"Wo stand das allererste McDonald's?",
+-1,
+"In Amerika",
+"In Japan",
+"In England"
+],
+[
+"Wo wird der Fisch für Japans Filet-O-Fish gefangen?",
+-1,
+"Beringmeer",
+"Ochotskisches Meer",
+"Indischer Ozean"
+],
+[
+"Wie heißt die geheime Testperson in McDonald's-Restaurants?",
+-1,
+"Mystery Shopper",
+"Mystery Circle",
+"Mystery Tour"
+],
+[
+"Wie viele Patties hat ein Big Mac?",
+-1,
+"Zwei",
+"Drei",
+"Vier"
+],
+[
+"Wie viele Gurkenscheiben hat ein Double Cheeseburger?",
+-1,
+"Zwei",
+"Eine",
+"Drei"
+],
+[
+"Was hat so viele Kalorien wie eine Schale Reis (150 g)?",
+-1,
+"Hamburger (250 kcal)",
+"Hotcake (300 kcal)",
+"Softeis (150 kcal)"
+],
+[
+"Was steckt am meisten in Milch?",
+-1,
+"Kalzium",
+"Eisen",
+"Vitamin A"
+],
+[
+"Was steckt am meisten in Tomaten?",
+-1,
+"Vitamin A",
+"Vitamin C",
+"Fette"
+],
+[
+"Welche Hamburger sind größer, die japanischen oder die amerikanischen?",
+-1,
+"Gleich groß",
+"Die amerikanischen",
+"Die japanischen"
+],
+[
+"Wann eröffnete das erste McDonald's in Japan?",
+-1,
+"1971",
+"1965",
+"1976"
+],
+[
+"Was stimmt über den Double Cheeseburger?",
+-1,
+"2 Patties, 2 Käse",
+"2 Patties, 0 Käse",
+"0 Patties, 2 Käse"
+],
+[
+"Wie heißen die Teilzeitkräfte bei McDonald's?",
+-1,
+"Crew",
+"Gäste",
+"Personal"
+],
+[
+"Wie heißt das besondere Menü für Kinder?",
+-1,
+"Happy Meal",
+"Lucky Meal",
+"Kids Meal"
+],
+[
+"Wo kaufst du bei McDonald's direkt aus dem Auto?",
+-1,
+"Im Drive-in",
+"Im Autokino",
+"Zum Mitnehmen"
+]
+],
+[
+[
+"Wie heißen die Vorsichtsmaßnahmen beim Umgang mit Lebensmitteln?",
+-1,
+"Hygiene",
+"Sicherheit",
+"Vergiftung"
+],
+[
+"Was schreibt eine verantwortliche Person für Lebensmittelhygiene vor?",
+-1,
+"Örtliche Vorschriften",
+"Regierungserlasse",
+"Die Verfassung"
+],
+[
+"Was machen Verantwortliche für Lebensmittelhygiene?",
+-1,
+"Hygiene schulen",
+"Personal einstellen",
+"Das Geschäft leiten"
+],
+[
+"Was macht die Lebensmittelkontrolle?",
+-1,
+"Lebensmittel prüfen",
+"Den Markt untersuchen",
+"Leistung bewerten"
+],
+[
+"Was ist das PL-Gesetz?",
+-1,
+"Gesetz zur Produkthaftung",
+"Garmethode",
+"Lebensmittelgesetz"
+],
+[
+"Was ist beim Händewaschen am wichtigsten?",
+-1,
+"Die Methode",
+"Die Dauer",
+"Die Wassertemperatur"
+],
+[
+"Welche Stelle wird beim Händewaschen am ehesten vergessen?",
+-1,
+"Der Daumen",
+"Finger und Handgelenke",
+"Mittel- und kleiner Finger"
+],
+[
+"Welcher Schädling überträgt Krankheiten?",
+-1,
+"Stubenfliege",
+"Bremse",
+"Stinkwanze"
+],
+[
+"Was wird beim Betreten des Restaurants zur Gesundheit geprüft?",
+-1,
+"Krankheiten",
+"Kommunikation",
+"Mäßige Bewegung"
+],
+[
+"Was ist FALSCH über Lebensmittelvergiftungen?",
+-1,
+"Im Winter gibt es keine",
+"Im Sommer gibt es mehr",
+"Norovirus im Winter"
+],
+[
+"Welche Lebensmittel enthalten am ehesten Salmonellen?",
+-1,
+"Fleisch und Eier",
+"Frischer Fisch",
+"Gemüse und Obst"
+],
+[
+"Was verursacht eine Campylobacter-Vergiftung?",
+-1,
+"Nicht gares Hähnchen",
+"Kurze Inkubationszeit",
+"Gelähmte Nerven"
+],
+[
+"Was verursacht eine Vergiftung durch Staphylococcus aureus?",
+-1,
+"Ungewaschene Hände",
+"Nicht erhitztes Essen",
+"Er ist harmlos"
+],
+[
+"Wie oft wird das Digitalthermometer auf 0°C/32°F kalibriert?",
+-1,
+"Einmal pro Woche",
+"Jeden Tag",
+"Einmal im Monat"
+],
+[
+"Was verursacht am häufigsten Lebensmittelvergiftungen?",
+-1,
+"Bakterien und Viren",
+"Mücken und Fliegen",
+"Milben und Parasiten"
+],
+[
+"Was beugt Erkrankungen durch Lebensmittel am besten vor?",
+-1,
+"Saubere Hände, Geräte",
+"Saubere Räume",
+"Gepflegtes Aussehen"
+],
+[
+"Was gehört NICHT zu den drei Regeln der Vorbeugung?",
+-1,
+"Feuchtigkeit entfernen",
+"Kühl lagern",
+"Bakterien abtöten"
+],
+[
+"Wie lange wird das Blatt „Gesundheit und Händewaschen“ aufbewahrt?",
+-1,
+"3 Monate",
+"6 Monate",
+"12 Monate"
+],
+[
+"Was braucht es, um Keime abzutöten?",
+-1,
+"Hohe Temperaturen",
+"Flüssigkeit",
+"Luftfeuchtigkeit"
+],
+[
+"Wie lagerst du Waren im Kühlschrank richtig?",
+-1,
+"Nur zu 70 % füllen",
+"Ganz vollstopfen",
+"Nachts ausschalten"
+],
+[
+"Wie wird Milch keimfrei gemacht?",
+-1,
+"Hohe Temperatur",
+"UV-Licht",
+"Strahlung"
+],
+[
+"Gibt es in Tiefkühlkost schädliche Bakterien?",
+-1,
+"Ja, das ist möglich",
+"Nein, sie überleben nicht",
+"Nein, niemals"
+],
+[
+"Wie oft prüfst du die Eiswürfel in der Eismaschine?",
+-1,
+"Alle 30 Min.",
+"Jede Stunde",
+"Alle 2 Stunden"
+],
+[
+"Ab welcher Temperatur wachsen Bakterien kaum noch?",
+-1,
+"8°C/46°F",
+"10°C/50°F",
+"15°C/59°F"
+],
+[
+"Was muss es am Handwaschplatz geben?",
+-1,
+"McDonald's-Handseife",
+"Grillreiniger",
+"Einen Kalender"
+],
+[
+"Wie viele Bakterien lassen Lebensmittel verderben?",
+-1,
+"Mindestens 1.000",
+"Mindestens 1.000.000",
+"Mindestens 10"
+],
+[
+"Was ist FALSCH über verdorbene Lebensmittel?",
+-1,
+"Bakterien sind unwichtig",
+"Bakterien verursachen es",
+"Es hängt von Bakterien ab"
+],
+[
+"Wie benutzt du Besen und Kehrblech richtig?",
+-1,
+"Danach Hände waschen",
+"Hände nicht waschen",
+"Wie du willst"
+],
+[
+"Wie viele Keime pro Gramm sind bei McDonald's-Burgern mit Fleisch zulässig?",
+-1,
+"300",
+"3.000",
+"30.000"
+],
+[
+"Wie stark wird die McDonald's-Handseife verdünnt?",
+-1,
+"Gar nicht",
+"Zweifach",
+"Fünffach"
+],
+[
+"Was ist für eine wirksame Reinigung am wichtigsten?",
+-1,
+"Menschliche Fehler meiden",
+"Sterilisation",
+"Wirksame Geräte"
+],
+[
+"Was bedeutet Desinfektion?",
+-1,
+"Schädliche Keime abtöten",
+"Alle Keime abtöten",
+"Keime verringern"
+],
+[
+"Wie desinfizierst du mit Alkohol?",
+-1,
+"Waschen→Trocknen→Desinfizieren",
+"Trocknen→Waschen→Desinfizieren",
+"Waschen→Desinfizieren→Trocknen"
+],
+[
+"Welche Temperatur ist für Rindfleisch-Patties richtig?",
+-1,
+"69-74°C/156-165°F",
+"69-72°C/156-162°F",
+"68-74°C/154-165°F"
+],
+[
+"Was stimmt über die Reinigung des Fettabscheiders?",
+-1,
+"Einmal pro Woche",
+"Einmal im Monat",
+"Nicht im Restaurant"
+],
+[
+"Wie oft wird das Restchlor im Leitungswasser gemessen?",
+-1,
+"Jeden Tag",
+"Jeden Monat",
+"Alle sechs Monate"
+],
+[
+"Zum Händewaschen füllst du einen Becher zu 80 %. Welchen?",
+-1,
+"18-oz-Becher",
+"14-oz-Becher",
+"10-oz-Becher"
+],
+[
+"Wie viele Bürsten gibt es für die Getränkedüsen?",
+-1,
+"Drei Arten",
+"Vier Arten",
+"Fünf Arten"
+],
+[
+"Welcher Begriff sagt, wann Lebensmittel verderben?",
+-1,
+"Verbrauchsdatum",
+"Lagerfähigkeit",
+"Qualitätsgrenze"
+],
+[
+"Wie soll ein Handwaschplatz NICHT sein?",
+-1,
+"Mit geteiltem Becken",
+"Mit Sensor-Wasserhahn",
+"Nur in der Küche"
+],
+[
+"Auf welcher Grundlage werden Gefahren (HA) vorhergesagt?",
+-1,
+"Mikrobiell",
+"Hygienisch",
+"Psychisch"
+],
+[
+"Was ist der kritische Kontrollpunkt (CCP) bei Hamburgern?",
+-1,
+"Temperatur der Patties",
+"Waschen und Desinfizieren",
+"Lagern roher Ware"
+],
+[
+"Was ist KEINE Bedingung für das Wachstum von Bakterien?",
+-1,
+"Sauerstoff",
+"Temperatur",
+"Nährstoffe"
+],
+[
+"Welches Gesetz regelt die Kennzeichnung von Agrar- und Fischprodukten?",
+-1,
+"JAS-Gesetz",
+"PL-Gesetz",
+"Kochgesetz"
+],
+[
+"Wie heißt die Zeit, in der richtig gelagertes Essen am besten ist?",
+-1,
+"Mindesthaltbarkeit",
+"Verbrauchsdatum",
+"Verkaufsdatum"
+],
+[
+"Wie heißen Symptome wie Nesselsucht durch Eiweiß?",
+-1,
+"Lebensmittelallergie",
+"Hausstaub",
+"Metallallergie"
+],
+[
+"Was gehört NICHT zu den sieben Allergenen?",
+-1,
+"Soja",
+"Buchweizen (Soba)",
+"Milchprodukte"
+],
+[
+"Welche Vergiftung kommt von Meeresfrüchten?",
+-1,
+"V. parahaemolyticus",
+"Salmonellen",
+"Bacillus cereus"
+],
+[
+"Welche Einstellung gilt NICHT für den Desinfektionsschrank?",
+-1,
+"80 Min. bei 80°C/176°F",
+"90 Min. bei 90°C/194°F",
+"120 Min. bei 80°C/176°F"
+],
+[
+"Wie kalt ist der Kühlschrank bei McDonald's normalerweise?",
+-1,
+"1-4°C/34-39°F",
+"0-4°C/32-39°F",
+"1-5°C/34-41°F"
+]
+]
+]
