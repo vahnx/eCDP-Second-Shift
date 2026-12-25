@@ -1,7 +1,11 @@
 extends Node2D
 
 const hooks = [Vector2(418,498),Vector2(418,416),Vector2(322,498),Vector2(322,416)]
-const reviews = {"fries":["fries","p1","p2","p3","p4","p5"],"hash":["hc0","hc1","hc2","hc3","hc4"],"egg":["ec0","ec1","ec2","ec3","ec4"],"lot":["lc0","lc1","lc2"]}
+const reviews = {"fries":["fries","p1","p2","p3","p4","p5"],"hash":["hc0","hc1","hc2","hc3","hc4"],"egg":["ec0","ec1","ec2","ec3","ec4"],"lot":["lc0","lc1","lc2"],"muf":["mc0","mc1","mc2","mc3","mc4"]}
+# The Self Study list, in the order of the supplied game. Entries without a key are not playable yet.
+const study_list = [["fries","French Fries"],["hash","Hashbrowns"],["lot","Lot & Lobby"],["egg","Eggs"],["muf","English Muffins"],["","Sausage Patty"],["","Canadian Bacon"],["","10:1 Patty"],["","4:1 Patty"],["","Teriyaki Patty"],["","Egg McMuffin"],["","Cheeseburger"],["","Big Mac"],["","Quarter Pounder"],["","Double Quarter Pounder"],["","Teriyaki McBurger"],["","Filet-O-Fish"],["","Fish Portions"],["","Front Counter"],["","Drive-Thru"]]
+const choices = {"fries":"choice","hash":"choice_hash","egg":"choice_egg","lot":"choice_lot","muf":"choice_muf"}
+const KNOB = 13.25 # the scroll knob moves this far for one row
 const PASS = 90 # 89 shows Try Again, 90 shows GoodJob in the supplied game
 const targets = {"slide":Vector2(488,496),"vat":Vector2(402,644),"lower":Vector2(438,730),"fast":Vector2(470,426),"shake":Vector2(402,554),"lift":Vector2(401,625),"resume":Vector2(470,426),
  "alarm":Vector2(424,720),"drain":Vector2(404,638),"transfer":Vector2(492,516),
@@ -38,7 +42,8 @@ const stations = {
  "Frier-1\n(Potatoes)":"vat dip lower fast clock shake lift resume alarm drain transfer hang right h_vat h_oil h_timer h_ff h_alarm h_hung",
  "Bagging Table":"tray tip dump returning arches salt scoop mix loaded fries_end h_table0 h_table h_pile h_s1 h_s2 h_s3 h_end",
  "Egg Cooker\n(Egg Table)":"e_closed e_open e_1 e_2 e_3 e_4 e_5 e_6 e_shut e_timer e_tray e_stop e_cooked e_rings e_p1 e_p2 e_p3 e_p4 e_p5 e_p6",
- "UHC (UHC Table)":"e_cab e_end"
+ "UHC (UHC Table)":"e_cab e_end m_uhc m_uhc2 m_end",
+ "Muffin Toaster":"m_0 m_1 m_2 m_3 m_shut m_knob m_low m_tray m_tray2 m_mid m_toast m_oiled m_crown m_heel m_in m_in2 m_a0 m_a1 m_a2 m_a3 m_a4 m_a5 m_a6 m_b1 m_b2 m_b3 m_b4 m_b5 m_b6 m_c1 m_c2 m_c3 m_c4 m_c5 m_c6 m_d0 m_d1 m_d2 m_d3 m_d4 m_d5 m_d6 m_d7 m_f1 m_f2 m_f3 m_f4 m_f5 m_f6 m_f7"
 }
 const bars = {"slide":"Please slide basket to right.","fast":"Press Fast Forward.","resume":"Press Fast Forward.","right":"Press right on the D-pad."}
 const skips = {"fast":Color("717171"),"resume":Color("717171"),"h_timer":Color("717171"),"clock":Color("ba1869"),"h_ff":Color("ba1869")}
@@ -60,8 +65,10 @@ var carton_cost = {} # each charged once, when the third carton is racked
 var browns = preload("res://hash.gd").new(self)
 var eggs = preload("res://egg.gd").new(self)
 var lots = preload("res://lot.gd").new(self)
-var kitchens = {"hash":browns,"egg":eggs,"lot":lots} # activities that run from their own step table
+var muffins = preload("res://muf.gd").new(self)
+var kitchens = {"hash":browns,"egg":eggs,"lot":lots,"muf":muffins} # activities that run from their own step table
 var selected = false
+var study_top = 0 # first visible row of the Self Study list
 var page = 0
 var tex = {}
 var lang = "en"
@@ -141,6 +148,8 @@ func picture(key):
 	return tex[key]
 
 func go(next):
+	if next=="study" and state=="exercise":
+		study_top = 0
 	quiet = 0.0
 	# A hint shown before the first pour, or before sliding the empty basket back, still counts.
 	if not (state=="freezer" and next=="fill" or state=="returning" and next=="hang"):
@@ -286,6 +295,8 @@ func press(p):
 	grab = -1
 	if kitchens.has(state):
 		kitchens[state].press(p)
+	elif state=="study" and p.x>452 and absf(p.y-474-study_top*KNOB)<30:
+		grab = 9
 	elif state=="salt" and p.distance_to(Vector2(415,725))<60:
 		grab = 6
 		crossed = 0
@@ -317,6 +328,8 @@ func move_pointer(p):
 	var before = strokes
 	if kitchens.has(state):
 		kitchens[state].move(p)
+	if grab==9:
+		study_top = clampi(roundi((p.y-474)/KNOB),0,study_list.size()-4)
 	if grab==6 and p.x<248 and p.y>558:
 		# Track alternating crests and troughs in either direction.
 		if crossed%2==0 and p.y<644 or crossed%2==1 and p.y>656:
@@ -363,7 +376,7 @@ func release(p):
 		back()
 		return
 	match state:
-		"hash","egg","lot":
+		"hash","egg","lot","muf":
 			kitchens[state].release(p)
 		"guide":
 			lots.guide_release(p)
@@ -395,8 +408,17 @@ func release(p):
 				return
 			var hit = {"main":Rect2(258,393,242,172),"exercise":Rect2(265,425,217,178),"study":Rect2(78,415,380,80)}[state]
 			if state=="study":
-				var other = ["fries","hash","lot","egg"][clampi(int((p.y-415)/84),0,3)]
+				if drag==9:
+					return
+				if p.x>=458 and p.y>415:
+					study_scroll(-1 if p.y<472 else 1 if p.y>696 else 0)
+					return
 				hit = Rect2(78,415,380,336)
+				var other = study_list[study_top+clampi(int((p.y-415)/84),0,3)][0]
+				if hit.has_point(p) and other=="":
+					selected = false
+					message("This training is not ready yet")
+					return
 				if other!=activity:
 					selected = false
 					if hit.has_point(p):
@@ -541,6 +563,30 @@ func release(p):
 		"result","packed":
 			if p.y>690 and p.x>225:
 				go("home")
+
+func study_scroll(rows):
+	var to = clampi(study_top+rows,0,study_list.size()-4)
+	if to!=study_top:
+		study_top = to
+		sound.play(0,1,0)
+
+func draw_study():
+	# The pictures hold the upper screen and the Back button. The list below is drawn row by row.
+	draw_texture(picture(choices[activity] if selected else "study"),Vector2.ZERO)
+	draw_texture(picture("list"),Vector2(0,384))
+	part("study",0,692,80,76,Vector2(0,692))
+	for i in 4:
+		if selected and study_list[study_top+i][0]==activity:
+			part("list_sel",0,128*i,392,128,Vector2(76,384+84*i))
+	for i in 4:
+		var entry = study_list[study_top+i]
+		var chosen = selected and entry[0]==activity
+		text_line(entry[1],467+84*i,24,Color("595959") if entry[0]!="" else Color("a6a6a6"),138 if chosen else 98,260 if chosen else 340,pixel)
+	if study_top==0:
+		draw_texture(picture("list_top"),Vector2(462,424))
+	if study_top==study_list.size()-4:
+		draw_texture(picture("list_end"),Vector2(462,704))
+	draw_texture(picture("list_knob"),Vector2(465,458+study_top*KNOB))
 
 func on_rack(p):
 	return p.x>=272 and p.y>=562 and p.y<710
@@ -725,8 +771,10 @@ func _draw():
 			button("Modern",43,502,426,76)
 			button("Sound Test",43,594,426,76)
 			draw_string(pixel if lang=="ja" else font,Vector2(0,733),languages[lang],HORIZONTAL_ALIGNMENT_CENTER,512,21)
-		"main","exercise","study":
-			var key = {"main":"pink","exercise":"self","study":{"fries":"choice","hash":"choice_hash","egg":"choice_egg","lot":"choice_lot"}[activity]}[state] if selected else state
+		"study":
+			draw_study()
+		"main","exercise":
+			var key = {"main":"pink","exercise":"self"}[state] if selected else state
 			draw_texture(picture(key),Vector2.ZERO)
 			if state=="main":
 				box(8,8,66,42,ink)
@@ -735,7 +783,7 @@ func _draw():
 			draw_texture(picture(reviews[activity][page]),Vector2.ZERO)
 			if page<reviews[activity].size()-1 and age>3:
 				pulse(Vector2(422,667))
-		"hash","egg","lot":
+		"hash","egg","lot","muf":
 			kitchens[state].draw()
 		"guide":
 			lots.guide_draw()
@@ -743,7 +791,7 @@ func _draw():
 			if activity=="lot":
 				lots.draw()
 			else:
-				scene({"fries":"fries_end","hash":"h_end","egg":"e_end"}[activity])
+				scene({"fries":"fries_end","hash":"h_end","egg":"e_end","muf":"m_end"}[activity])
 			finish_word(age)
 		"done":
 			draw_score()
@@ -811,17 +859,17 @@ func _draw():
 		"history":
 			text_line("MY HISTORY",92,31,gold)
 			text_line("Local practice",145,23)
-			for i in 6:
-				var k = ["fries","hash","lot","egg","quiz","pickup"][i]
-				var y = 164+87*i
-				box(28,y,456,78,Color("273f60"))
-				text_line(["French Fries","Hashbrowns","Lot & Lobby","Eggs","Self Check","Modern pickup"][i],y+31,25,gold)
+			for i in 7:
+				var k = ["fries","hash","lot","egg","muf","quiz","pickup"][i]
+				var y = 160+75*i
+				box(28,y,456,68,Color("273f60"))
+				text_line(["French Fries","Hashbrowns","Lot & Lobby","Eggs","English Muffins","Self Check","Modern pickup"][i],y+28,24,gold)
 				var detail = "%d %s" % [records.get_value(k,"runs",0),translated("completed")]
 				if records.has_section_key(k,"best"):
-					detail += "    ·    %s %d / %d" % [translated("Best"),records.get_value(k,"best",0),[100,100,100,100,10,5][i]]
+					detail += "    ·    %s %d / %d" % [translated("Best"),records.get_value(k,"best",0),[100,100,100,100,100,10,5][i]]
 				if testing:
 					filled_in[detail] = true
-				text_line(detail,y+62,21)
+				text_line(detail,y+56,20)
 		"result","packed":
 			part("fries",351,136,90,90,Vector2(211,124))
 			text_line({"packed":"Pickup complete","result":"French Fries"}[state],312,32,gold)
@@ -948,7 +996,10 @@ func drag_test(a,b):
 func test_languages():
 	# Every live word exists in every language and fits; every translated picture matches the English size.
 	var words = stations.keys()+bars.values()+hints.values()+items
-	for s in browns.steps+eggs.steps:
+	for entry in study_list:
+		words.append(entry[1])
+	words.append("This training is not ready yet")
+	for s in browns.steps+eggs.steps+muffins.steps:
 		if s.has("hint"):
 			words.append(s.hint)
 	var blocks = [lots.FIRST,lots.ANOTHER,lots.AREA_DONE,lots.ALL_DONE,lots.CHAPTER,lots.READ,"SOC Guide"]
@@ -975,7 +1026,7 @@ func test_languages():
 		for q in questions:
 			assert(q.size()==5)
 			assert(font.get_multiline_string_size(q[0],HORIZONTAL_ALIGNMENT_CENTER,448,25).y<=175,q[0])
-		for key in ["main","pink","exercise","self","study","choice","choice_hash","choice_egg","choice_lot","lc0","lc1","lc2","fries","p1","p2","p3","p4","p5","hc0","hc1","hc2","hc3","hc4","ec0","ec1","ec2","ec3","ec4","finish_word","result","pass","fail"]:
+		for key in ["main","pink","exercise","self","study","choice","choice_hash","choice_egg","choice_lot","choice_muf","mc0","mc1","mc2","mc3","mc4","lc0","lc1","lc2","fries","p1","p2","p3","p4","p5","hc0","hc1","hc2","hc3","hc4","ec0","ec1","ec2","ec3","ec4","finish_word","result","pass","fail"]:
 			assert(ResourceLoader.exists("res://"+code+"/"+key+".png"),key)
 			assert(picture(key).get_size()==load("res://en/"+key+".png").get_size(),key)
 		# Pictures without words are shared, so they come from the English folder.
@@ -1320,6 +1371,177 @@ func test_lot():
 	activity = "fries"
 	return true
 
+func test_list():
+	# The list scrolls one row at a time like the supplied game and stops at both ends.
+	assert(study_list.size()==20)
+	go("exercise")
+	go("study")
+	selected = false
+	tap(482,444)
+	assert(study_top==0)
+	tap(260,710)
+	assert(selected and activity=="egg")
+	for i in 3:
+		tap(482,722)
+	assert(study_top==3 and selected and activity=="egg") # the choice scrolls along
+	tap(260,458)
+	assert(state=="review" and activity=="egg")
+	back()
+	assert(state=="study" and study_top==3)
+	tap(482,600)
+	assert(study_top==3) # the bar itself does nothing
+	drag_test(Vector2(482,474+3*KNOB),Vector2(482,560))
+	assert(study_top==6 and state=="study")
+	drag_test(Vector2(482,474+6*KNOB),Vector2(482,760))
+	assert(study_top==16)
+	tap(482,722)
+	assert(study_top==16)
+	tap(260,710)
+	assert(not selected and state=="study" and note=="This training is not ready yet")
+	tap(260,710)
+	assert(state=="study")
+	tap(482,444)
+	assert(study_top==15)
+	back()
+	go("study")
+	assert(study_top==0)
+	for i in study_list.size():
+		if study_list[i][0]!="":
+			assert(reviews.has(study_list[i][0]) and choices.has(study_list[i][0]))
+	activity = "fries"
+	return true
+
+func muffin_run(clean):
+	# One full run. clean=false lets go of the plate between its moves and drops every muffin on the counter.
+	go("muf")
+	for i in 3:
+		press(Vector2(410,510))
+		move_pointer(Vector2(390,512))
+		assert(muffins.now().kind=="take")
+		move_pointer(Vector2(320,470))
+		assert(muffins.now().kind=="carry")
+		if not clean:
+			release(Vector2(320,470))
+			press(Vector2(322,474))
+		move_pointer(Vector2(236-56*i,516))
+		release(Vector2(236-56*i,516))
+		tap(410,510) # nothing reacts while the muffin is opened
+		_process(1.0)
+	assert(points==29 and faults==(0 if clean else 9))
+	faults = 0
+	drag_test(Vector2(184,588),Vector2(184,648)) # not far enough, and free
+	assert(points==29 and faults==0 and muffins.now().kind=="pull")
+	press(Vector2(184,588))
+	move_pointer(Vector2(184,684))
+	assert(points==33)
+	if not clean:
+		release(Vector2(184,684))
+		press(Vector2(184,684))
+	move_pointer(Vector2(184,656))
+	release(Vector2(184,656))
+	_process(0.2)
+	assert(points==37 and faults==(0 if clean else 2))
+	faults = 0
+	tap(68,600)
+	press(Vector2(178,634))
+	move_pointer(Vector2(178,674))
+	release(Vector2(178,674)) # letting go here is free
+	drag_test(Vector2(184,680),Vector2(184,640))
+	assert(points==45 and faults==0)
+	tap(102,748)
+	tap(68,620)
+	assert(points==60 and faults==0)
+	press(Vector2(178,674))
+	move_pointer(Vector2(178,714))
+	if not clean:
+		release(Vector2(178,714))
+		press(Vector2(184,720))
+	move_pointer(Vector2(184,664))
+	_process(0.2)
+	assert(points==65 and faults==(0 if clean else 3))
+	if not clean:
+		release(Vector2(184,664))
+		press(Vector2(178,658))
+	move_pointer(Vector2(178,718))
+	assert(points==70 and faults==(0 if clean else 6))
+	if not clean:
+		release(Vector2(178,718))
+		press(Vector2(184,716))
+	move_pointer(Vector2(184,604))
+	release(Vector2(184,604))
+	assert(points==75 and faults==(0 if clean else 10))
+	faults = 0
+	press(Vector2(56,448))
+	move_pointer(Vector2(184,562)) # the original wants the right muffin first
+	assert(muffins.playing<0)
+	move_pointer(Vector2(236,540))
+	release(Vector2(236,540))
+	_process(3.3)
+	assert(points==80)
+	drag_test(Vector2(184,512),Vector2(180,480))
+	assert(points==85)
+	drag_test(Vector2(184,536),Vector2(184,520))
+	assert(points==85)
+	drag_test(Vector2(184,536),Vector2(180,480))
+	_process(1.4)
+	assert(points==90 and muffins.now().img=="m_uhc")
+	press(Vector2(256,664))
+	move_pointer(Vector2(160,524))
+	assert(muffins.playing<0)
+	release(Vector2(72,540))
+	_process(0.3)
+	tap(56,508)
+	assert(state=="finish" and points==100 and faults==0)
+	return true
+
+func test_muf():
+	go("exercise")
+	go("study")
+	selected = false
+	tap(482,722)
+	tap(260,710)
+	assert(selected and activity=="muf")
+	tap(260,710)
+	assert(state=="review")
+	for i in 4:
+		tap(420,666)
+	tap(256,575)
+	assert(state=="muf")
+	assert(muffin_run(true))
+	_process(3.1)
+	assert(state=="done" and final_score()==100 and records.get_value("muf","best")==100)
+	assert(muffin_run(false))
+	# Every step charges its own hint once, as measured.
+	var costs = [1,3,1,3,1,3,2,2,1,0,2,1,2,0,3,3,4,4,3,3,2,2]
+	var total = 0
+	assert(costs.size()==muffins.steps.size())
+	for i in costs.size():
+		assert(muffins.steps[i].get("cost",0)==costs[i])
+		total += muffins.steps[i].pts
+	assert(total==100)
+	go("muf")
+	_process(5.1)
+	press(Vector2(410,510))
+	move_pointer(Vector2(320,470))
+	assert(points==5 and faults==1)
+	move_pointer(Vector2(236,516))
+	release(Vector2(236,516))
+	_process(1.0)
+	assert(points==9 and faults==1)
+	muffins.step = 13 # a hint before the pull is charged once the plate is back in
+	muffins.begin()
+	_process(5.1)
+	press(Vector2(178,674))
+	move_pointer(Vector2(178,714))
+	assert(faults==1)
+	move_pointer(Vector2(184,664))
+	_process(0.2)
+	assert(faults==4)
+	back()
+	assert(state=="study")
+	activity = "fries"
+	return true
+
 func run_tests():
 	await get_tree().process_frame
 	tap(242,450)
@@ -1408,6 +1630,8 @@ func run_tests():
 	assert(test_hash())
 	assert(test_egg())
 	assert(test_lot())
+	assert(test_list())
+	assert(test_muf())
 	go("home")
 	tap(230,540)
 	for i in 5:
@@ -1442,7 +1666,7 @@ func run_tests():
 	for problem in problems:
 		push_error(problem)
 	assert(problems.is_empty())
-	print("PASS fries, hashbrowns, lot & lobby and eggs to 100, SOC guide, penalties, score screen, modern, sound, quiz, languages, history round trip")
+	print("PASS fries, hashbrowns, lot & lobby, eggs and muffins to 100, scrolling list, SOC guide, penalties, score screen, modern, sound, quiz, languages, history round trip")
 	get_tree().quit()
 
 
