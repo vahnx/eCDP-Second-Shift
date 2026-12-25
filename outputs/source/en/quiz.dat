@@ -3,7 +3,7 @@
 [
 "What kind of cheese does\nMcDonald's use?",
 -1,
-"McDonald's Orignal Cheese",
+"McDonald's Original Cheese",
 "Store-Bought Cheese",
 "Ranch-Made Cheese"
 ],
@@ -15,7 +15,7 @@
 "Pour Hot Water On It"
 ],
 [
-"How often are grill settings\nchecked to ensure proper patt\nycooking temperature?",
+"How often are grill settings\nchecked to ensure proper\npatty cooking temperature?",
 -1,
 "Every Day",
 "Every Three Days",
@@ -43,7 +43,7 @@
 "Hokkaido/Miyazaki"
 ],
 [
-"Where does the lettuce used i\nnJapanese McDonald's come fro\nm?",
+"Where does the lettuce used\nin Japanese McDonald's come\nfrom?",
 -1,
 "Domestic (Japan)",
 "USA",
@@ -57,7 +57,7 @@
 "Matsuzaka/Iwate"
 ],
 [
-"How are the small bones in th\newhitefish used in Filet-O-Fi\nsh removed?",
+"How are the small bones in\nthe whitefish used in\nFilet-O-Fish removed?",
 -1,
 "With Tweezers",
 "Removed Manually",
@@ -78,7 +78,7 @@
 "As You Feel Like It"
 ],
 [
-"What is the\nhygenic way\nto use the\nMcDonald's\nmop?",
+"What is the\nhygienic way\nto use the\nMcDonald's\nmop?",
 2,
 "Use Different Areas",
 "Use Odd/Even Days",
@@ -99,7 +99,7 @@
 "Donald University"
 ],
 [
-"What is the manufacturing\nsystem for providing freshly-\nmade burgers called?",
+"What is the manufacturing\nsystem for providing freshly\nmade burgers called?",
 -1,
 "Made For You",
 "Present For You",
@@ -134,14 +134,14 @@
 "Fukuoka"
 ],
 [
-"How long did it take to build\nthe first McDonald's in Japan\n?",
+"How long did it take to build\nthe first McDonald's in\nJapan?",
 -1,
 "39 Hours",
 "Three Days",
 "One Week"
 ],
 [
-"Where in Japan was the 5,000t\nhMcDonald's store built?",
+"Where in Japan was the\n5,000th McDonald's store\nbuilt?",
 -1,
 "Enoshima, Kanagawa",
 "Shinjuku, Tokyo",
@@ -155,7 +155,7 @@
 "Egg McMuffin"
 ],
 [
-"Is it true that the world\nstandard for McDonald's\npickles are the Japanese ones\n?",
+"Is it true that the world\nstandard for McDonald's\npickles is the Japanese one?",
 -1,
 "Yes, That's True",
 "American Pickles Are",
@@ -225,7 +225,7 @@
 "It's Cool To Have Two"
 ],
 [
-"Where was the first McDonald'\nsDrive-Thru in Japan?",
+"Where was the first\nMcDonald's Drive-Thru in\nJapan?",
 -1,
 "Suginami, Tokyo",
 "Omiya City, Saitama",
@@ -246,21 +246,21 @@
 "Store at Room Temp."
 ],
 [
-"In a cheeseburger, does the\ncheese or the patty go on top\n?",
+"In a cheeseburger, does the\ncheese or the patty go on\ntop?",
 -1,
 "Cheese",
 "Patty",
 "Doesn't Matter"
 ],
 [
-"Where was the first McDonald'\nsstore ever located?",
+"Where was the first\nMcDonald's store ever\nlocated?",
 -1,
 "America",
 "Japan",
 "England"
 ],
 [
-"Where in Japan are the Filet-\nO-Fish fish caught?",
+"Where in Japan are the\nFilet-O-Fish fish caught?",
 -1,
 "Bering Sea",
 "Sea of Okhotsk",
@@ -274,7 +274,7 @@
 "Mystery Tour"
 ],
 [
-"How many beef patties are in\naBig Mac?",
+"How many beef patties are in\na Big Mac?",
 -1,
 "Two",
 "Three",
@@ -295,14 +295,14 @@
 "Soft-Serve (150 cal)"
 ],
 [
-"Which of the following is mos\ntabundant in milk?",
+"Which of the following is\nmost abundant in milk?",
 -1,
 "Calcium",
 "Iron",
 "Vitamin A"
 ],
 [
-"Which of the following is mos\ntabundant in tomatoes?",
+"Which of the following is\nmost abundant in tomatoes?",
 -1,
 "Vitamin A",
 "Vitamin C",
@@ -320,14 +320,14 @@
 -1,
 "In 1971",
 "In 1965",
-"in 1976"
+"In 1976"
 ],
 [
-"Which of these is true about\nadouble cheeseburger?",
+"Which of these is true about\na double cheeseburger?",
 -1,
 "2 Patties, 2 Cheese",
-"2 Patty 0 Cheese",
-"0 Patty, 2 Cheese"
+"2 Patties, 0 Cheese",
+"0 Patties, 2 Cheese"
 ],
 [
 "What are part-time McDonald's\nworkers called?",
@@ -337,14 +337,14 @@
 "Staff"
 ],
 [
-"What are the special meals fo\nr children called?",
+"What are the special meals\nfor children called?",
 -1,
 "Happy Meal",
 "Lucky Meal",
 "Kids Meal"
 ],
 [
-"Where at McDonald's do you bu\nyfood from your car?",
+"Where at McDonald's do you\nbuy food from your car?",
 -1,
 "Drive-Thru",
 "Drive-In",
@@ -360,7 +360,7 @@
 "Food Poisoning"
 ],
 [
-"Which of these is what\nrequires appointing a food\nsanitation office?",
+"Which of these is what\nrequires appointing a food\nsanitation officer?",
 -1,
 "Local Bylaws",
 "Government Orders",
@@ -388,21 +388,21 @@
 "Food Safety Basic Law"
 ],
 [
-"What is the most important\naspect of effective hand-\nwashing?",
+"What is the most important\naspect of effective\nhand-washing?",
 -1,
 "Method",
 "Time",
 "Water Temperature"
 ],
 [
-"Which part are you most likel\nyto forget when washing hands\n?",
+"Which part are you most\nlikely to forget when washing\nhands?",
 -1,
 "Thumb",
 "Fingers & Wrists",
 "Middle/Little Finger"
 ],
 [
-"Which of these is a pest whic\nhcarries diseases?",
+"Which of these is a pest\nwhich carries diseases?",
 -1,
 "House Flies",
 "Horseflies",
@@ -419,8 +419,8 @@
 "Which of these is false\nregarding food poisoning\noutbreaks?",
 -1,
 "None In Winter",
-"More in Summer",
-"Norovirus in Winter"
+"More In Summer",
+"Norovirus In Winter"
 ],
 [
 "Which food is most likely to\ncontain salmonella?",
@@ -437,7 +437,7 @@
 "Paralysed Nerves"
 ],
 [
-"Which of these causes\nStaphylococcus Aureus\nfood poisoning?",
+"Which of these causes\nStaphylococcus aureus food\npoisoning?",
 -1,
 "Unwashed Hands",
 "Unheated Food",
@@ -475,7 +475,7 @@
 "How long do you keep the\n'Health & Handwashing Record'\nsheet?",
 -1,
 "3 Months",
-"6 months",
+"6 Months",
 "12 Months"
 ],
 [
@@ -488,7 +488,7 @@
 [
 "Which of these is the correct\nway to store things in the\nfridge?",
 -1,
-"Keep it 70% Full",
+"Keep It 70% Full",
 "Cram The Materials",
 "Turn Off At Night"
 ],
@@ -514,7 +514,7 @@
 "Once Every 2 Hours"
 ],
 [
-"At what temperature does\nbacteria start to stop\ngrowing?",
+"At what temperature do\nbacteria start to stop\ngrowing?",
 -1,
 "8°C/46°F",
 "10°C/50°F",
@@ -525,12 +525,12 @@
 -1,
 "McDonald's Hand Soap",
 "Grill Cleaner",
-"Calander"
+"Calendar"
 ],
 [
-"How much bacteria does it tak\neto spoil food?",
+"How many bacteria does it\ntake to spoil food?",
 -1,
-"At least 1,000",
+"At Least 1,000",
 "At Least 1,000,000",
 "At Least 10"
 ],
@@ -542,14 +542,14 @@
 "Depends On Bacteria"
 ],
 [
-"What is the correct way to us\nethe broom & dustpan?",
+"What is the correct way to\nuse the broom & dustpan?",
 -1,
 "Wash Hands Afterward",
 "Don't Wash Hands",
 "Do Whatever You Want"
 ],
 [
-"How many microbes-per-gramme\nis safe for meat-based\nMcDonald's sandwiches?",
+"How many microbes per gramme\nis safe for meat-based\nMcDonald's sandwiches?",
 -1,
 "300",
 "3,000",
@@ -563,7 +563,7 @@
 "Five Times"
 ],
 [
-"What is most important for th\neeffectiveness of cleaning?",
+"What is most important for\nthe effectiveness of\ncleaning?",
 -1,
 "Avoiding Human Error",
 "Sterilisation",
@@ -594,7 +594,7 @@
 "Which of these is true about\ngrease trap cleaning?",
 -1,
 "Clean Once A Week",
-"Clean 1-a-month",
+"Clean Once A Month",
 "Don't Clean In Store"
 ],
 [
@@ -605,11 +605,11 @@
 "Every Six Months"
 ],
 [
-"When washing your hands, we\nfill the cup to 80% full. Wha\ntsize cup are we using?",
+"When washing your hands, we\nfill the cup to 80% full.\nWhat size cup are we using?",
 -1,
 "18 oz Cup",
 "14 oz Cup",
-"10 Oz Cup"
+"10 oz Cup"
 ],
 [
 "How many soda nozzle brushes\ndo you use?",
@@ -633,14 +633,14 @@
 "Only In Kitchen"
 ],
 [
-"What is the scientific basis\nfor predicting hazard analysi\ns(HA)?",
+"What is the scientific basis\nfor predicting hazard\nanalysis (HA)?",
 -1,
 "Microbial",
-"Hygenic",
+"Hygienic",
 "Mental"
 ],
 [
-"Which of these is the Critica\nlControl Point (CCP) for maki\nnghamburgers?",
+"Which of these is the\nCritical Control Point (CCP)\nfor making hamburgers?",
 -1,
 "Beef Patty Temp.",
 "Wash & Disinfect",
@@ -654,21 +654,21 @@
 "Nutrients"
 ],
 [
-"What is the law regarding\nproper labeling of agricultur\neand fishing products?",
+"What is the law regarding\nproper labelling of\nagricultural and fishing\nproducts?",
 -1,
 "JAS Method",
 "PL Method",
 "Cooking Method"
 ],
 [
-"What is the term for how long\nfood stays in the best qualit\nywhen stored properly?",
+"What is the term for how long\nfood stays in the best\nquality when stored properly?",
 -1,
 "Best-By Date",
 "Expiration Date",
 "Sell-By Date"
 ],
 [
-"What do you call symptoms suc\nhas hives caused by protein\ncontent?",
+"What do you call symptoms\nsuch as hives caused by\nprotein content?",
 -1,
 "Food Allergy",
 "House Dust",

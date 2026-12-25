@@ -1,13 +1,13 @@
 # Writes check.dat (the 120 questions, right answer first) for all 18 languages and adds the wording of Build 18 to
 # every strings.dat. Safe to rerun; run it after work/b17/words.py:  python work/b18/build_check.py
 # en is the text of the supplied game, fr and ja come from the localization project, the other 15 from work/b18/lang.
-import sys,json,re;sys.path[:0]=['work/b18']
+import sys,json,re;sys.path[:0]=['work/b18','work/b22']
 from pathlib import Path
 from phrases import *
 import frja
+from slips import check as fixed # slips of the English text
 OUT=Path('outputs/source');R=rows();Q,A,T=items()
 UI=['Select a category to test','Test your knowledge with\na 10-question quiz.','Challenge the 10-Question Test!',"Let's study more and then try again!",'Q%d','Time']
-FIX={'temperautre':'temperature'} # slips of the English text
 FRJA={'fr':["Choisissez une catégorie","Testez vos connaissances\nen 10 questions.","Relevez le test de 10 questions !","Révisez encore et réessayez !","Q%d","Temps"],
  'ja':["テストする項目を選択してください","10問のテストで\n学んだことを確認しよう","10問のテストに挑戦！","eCDPを見直して再チャレンジしよう！","第%d問","タイム"]}
 OLD=json.loads(Path('work/b18/quiz_old.json').read_text(encoding='utf8'))
@@ -16,9 +16,6 @@ def save(c,n,v):
  p.write_bytes((raw.replace('\n','\r\n') if n=='strings.dat' else raw).encode('utf8'))
 def strings(c,ui):
  s=json.loads((OUT/c/'strings.dat').read_text(encoding='utf8'));s.update(zip(UI,ui));s['Assembly (Breakfast)']=s['Assembly (BF)'];save(c,'strings.dat',s)
-def fixed(s):
- for a,b in FIX.items():s=s.replace(a,b)
- return s
 def check(c,D):
  for i,k in enumerate(D):
   assert len(k)==10

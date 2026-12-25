@@ -9,13 +9,13 @@
   ],
   [
    "During high sales, how is\n1 bag of potatoes divided?",
-   "Into 4's",
-   "Into 3's",
-   "Into 6's",
-   "Into 8's"
+   "Into 4s",
+   "Into 3s",
+   "Into 6s",
+   "Into 8s"
   ],
   [
-   "What temperature is the\nfrier when cooking potatoes?",
+   "What temperature is the\nfryer when cooking potatoes?",
    "168°C/334°F",
    "166°C/331°F",
    "178°C/352°F",
@@ -159,7 +159,7 @@
    "Sales Taxes"
   ],
   [
-   "Choose the word that best\nfits in the [      ].\n\nWe change out the tray bins\nby the guest seating [　　　].",
+   "Choose the word that best\nfits in the [      ].\n\nWe change out the tray bins\nby the guest seating [     ].",
    "Every 30m",
    "Every 60m",
    "Morning & Afternoon",
@@ -181,10 +181,10 @@
   ],
   [
    "How often do you check the\nbathroom at peak time?",
-   "Every １５m",
-   "Every ３０m",
-   "Every ６０m",
-   "Every ９０m"
+   "Every 15m",
+   "Every 30m",
+   "Every 60m",
+   "Every 90m"
   ],
   [
    "When taking out the trash,\nwhat should you do?",
@@ -231,7 +231,7 @@
    "Less than 0°C/32°F"
   ],
   [
-   "What temperature should the\n1/10 patty be cooked to?",
+   "What temperature should the\n10:1 patty be cooked to?",
    "At least 69°C/156°F",
    "At least 68°C/154°F",
    "At least 60°C/140°F",
@@ -297,10 +297,10 @@
   ],
   [
    "What angle should you twist\nthe yellow Hutzler spatula\nin order to uniformly flatten\nthe egg yolks?",
-   "１８０°",
-   "９０°",
-   "２７０°",
-   "３６０°"
+   "180°",
+   "90°",
+   "270°",
+   "360°"
   ],
   [
    "At what temperature are the\neggs fully cooked?",
@@ -325,10 +325,10 @@
   ],
   [
    "What is the highest number\nof English muffins you can\nput on the UHC tray?",
-   "５",
-   "６",
-   "８",
-   "９"
+   "5",
+   "6",
+   "8",
+   "9"
   ],
   [
    "What part of the English\nmuffin do you spray the\noil on?",
@@ -339,17 +339,17 @@
   ],
   [
    "When assembling griddle\ncakes, how many pieces\ncan you put on the Q-ing\ntray at once?",
-   "４ pieces",
-   "２ pieces",
-   "３ pieces",
-   "６ pieces"
+   "4 pieces",
+   "2 pieces",
+   "3 pieces",
+   "6 pieces"
   ],
   [
    "How long do the griddle\ncakes need to cool off?",
-   "８m",
-   "７m",
-   "１０m",
-   "５m"
+   "8m",
+   "7m",
+   "10m",
+   "5m"
   ],
   [
    "When cooking the English\nmuffins, which side should\nline up with the spatula\nhandle?",
@@ -424,7 +424,7 @@
    "60°C/150°F"
   ],
   [
-   "How many times during \nbusiness should you check\nthe spatula and scraper?",
+   "How many times during\nbusiness should you check\nthe spatula and scraper?",
    "Five times",
    "Two times",
    "Three times",
@@ -749,7 +749,7 @@
    "Within 45s"
   ],
   [
-   "Choose the word that best\nfits in the [      ].\n\nWhen making soft drinks,\nadd the ice [　　　　].",
+   "Choose the word that best\nfits in the [      ].\n\nWhen making soft drinks,\nadd the ice [        ].",
    "From bottom to line 1",
    "From bottom to line 2",
    "From bottom to line 3",
@@ -849,14 +849,14 @@
    "The cup itself"
   ],
   [
-   "What should you do when\nthe drink cup becomes\nsoft from too much \nmoisture?",
+   "What should you do when\nthe drink cup becomes\nsoft from too much\nmoisture?",
    "Don't serve it",
    "Sell takeaway",
    "Use a different cup",
    "Replace the ice"
   ],
   [
-   "How should you properly\nhandle a product that \na customer returned?",
+   "How should you properly\nhandle a product that\na customer returned?",
    "Recycle: Don't resell it",
    "Reuse: You can resell it",
    "Returns aren't accepted",

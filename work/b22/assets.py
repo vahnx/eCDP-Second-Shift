@@ -47,6 +47,7 @@ for q,p,A in(((0x2267660,0x56),(0x226520c,14),((0x226697c,32),(0x226633c,32),(0x
  out.append(c)
 S=lambda i:G(0x2264100+i*0x32,0x32)
 com=['\n'.join(filter(None,(S(i*3),S(i*3+1),S(i*3+2)))) for i in range(8)]
+from slips import quiz;out=quiz(out) # misspellings and cut words of the English text
 open(O+'en/quiz.dat','wb').write(json.dumps(out,ensure_ascii=False,indent=0).encode('utf8'));json.dump(com,open('work/b22/comments.json','w'),indent=0)
 sheet=Image.new('RGB',(448,384))
 for i,n in enumerate(names):

@@ -20,7 +20,7 @@ for c in G:
    ps.append(e)
   its.append({'title':clean(t['title']),'sub':clean(t['sub']),'pages':ps})
  out.append({'name':clean(c['name']),'items':its})
-open(O+'en/soc.dat','w',encoding='utf8',newline='\n').write(json.dumps(out,ensure_ascii=False,indent=0))
+open(O+'en/soc.dat','w',encoding='utf8',newline='\n').write(json.dumps(out,ensure_ascii=False,indent=0).replace('tranfser','transfer').replace('autmatically','automatically'))
 W=13;o=Image.new('RGBA',(W*96,math.ceil(len(pics)/W)*96))
 for i,im in pics.values():o.paste(im,(i%W*96,i//W*96))
 o.save(O+'en/soc_pics.png',optimize=True);print(len(pics),o.size)

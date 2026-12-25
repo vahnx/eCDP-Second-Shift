@@ -337,7 +337,7 @@
 #359 ■The maximum time for removal|is 18s.|■The maximum number that can be arranged on the UHC tray is 24 (4 columns and 6 rows).
 #360 ■Insert the spatula under the|patty and hold it down with the grey Hutzler spatula so that it doesn't fall off.|■Remove one layer at a time and stack four of them.
 #361 ■If the blade of the spatula|is not sharp enough, the patties may break when you remove them. They will then dry out during holding.
-#362 ■Tilt the spatula to cut the|meat juices. Press the patties with a grey Hutzler spatula, then tranfser them to a UHC tray lined with a liner.
+#362 ■Tilt the spatula to cut the|meat juices. Press the patties with a grey Hutzler spatula, then transfer them to a UHC tray lined with a liner.
 #363 ■Do not put freshly baked|sausage patties in the same tray as old sausage patties.
 #364 Cooking|■Put them in the UHC and push the timer.
 #365 ■Store tray in UHC's designated|slot and press the timer.|■The maximum holding time is 60m.|■The temperature of the UHC is 79°C/174°F.
@@ -853,7 +853,7 @@
 #875 Pull The Handle Forward|■Pull the handle all the way forward, unless this is a model without a handle, such as a model using a button.
 #876 Let Go Of The Handle|■Let go of the handle after pulling it forward (unless the model has a button instead).
 #877 ■When the handle is released,|it automatically returns to the closed position.|■Do not return the handle to the closed position yourself or it will overflow.
-#878 Clean The Nozzle|■Remove any leftover mix from the nozzle. When the McShake is full, the machine will stop autmatically.
+#878 Clean The Nozzle|■Remove any leftover mix from the nozzle. When the McShake is full, the machine will stop automatically.
 #879 ■Gently wipe off anything left|on the nozzle with the rim of the cup.|■The centre of the mix should be white.
 #880 Cover & Serve|■Use two hands.|■Serve the McShake with a smile and a straw.
 #881 Soft-Serve|■It takes practice to be able to make soft-serve well.|■Have experienced crew members show you how to make a soft- serve and get practice.

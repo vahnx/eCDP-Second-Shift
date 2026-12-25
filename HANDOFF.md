@@ -1,4 +1,4 @@
-# eCDP Remastered · Continue from Build 26
+# eCDP Remastered · Continue from Build 27
 
 **The goal, confirmed by the user on 2026-12-25: Original is a replica of the DS game, screen for screen.** Our own additions are only the languages, plus Modern and Sound Test on Home. The replica is not finished: see "What the replica still lacks". Do not end a plan or a list of next steps without it, and do not invent replacement screens.
 
@@ -14,6 +14,7 @@ Read outputs\README.md for controls and scope. Read outputs\source\main.gd, audi
 
 ## Current state
 
+- **Build 27 corrects the English of both quizzes and two words in the SOC Guide**: see "Build 27".
 - **Build 26 has the page and Advice texts of the SOC Guide in French and Japanese**: see "Build 26".
 - **Build 25 has the new Sound Test** (deck.gd): see "Sound Test redesign".
 - **Build 24 draws Hashbrowns live with the original's own 3D props** (hash3d.gd): see "Build 24".
@@ -349,7 +350,7 @@ Order: try the current portrait APK on the user's phone (are small drag targets 
 - **soc.gd is the original's SOC Guide**: category list, item lists, 622 pages with 299 pictures, 672 pages of Advice, and the tile on eCDP Exercise. The old chapter in lot.gd is gone; the pink book of Lot & Lobby and the soc rows of the Recognition Chart open the right place and lead back.
 - **ui.gd is the base of all screens made since then**: sprites from one sheet per feature at the DS's size, positions in DS pixels, lettering. work/b20/pack.py packs the sheets from the supplied game's files.
 - Text: en/soc.dat holds chapters, items and pages. The other languages have a soc.dat with English text to translation; anything missing shows English. work/b20/build_soc.py writes them from titles.txt and text/<language>.txt. **Run it after work/b18/build_check.py.**
-- Missing translations: see "Texts still in English".
+- Missing translations: see "To do: translate EVERYTHING".
 - Some page pictures contain Japanese words, as in the original with the English patch.
 - Leaving an item list records the chapter as read for the current crew member.
 - Checks: work/b20/test.sh, shots.sh (18 languages), cmp.py (beside captures of the supplied game), node work/web.cjs b20 en work/b20/web_steps.cjs (plays the staged web build; web.cjs works for every later build). Verified: editor and packaged Windows tests, all 18 languages, the web build in English, French and Japanese, APK signature.
@@ -405,11 +406,23 @@ Order: try the current portrait APK on the user's phone (are small drag targets 
 - work/b26/look.sh measures all pages and Advices (none smaller than 23 of 24) and draws a selection.
 - Verified: editor and packaged Windows tests, the SOC Guide in the browser build in French and Japanese, APK signature. Not checked: a real Android device.
 
-## Texts still in English
+## Build 27
 
-- The SOC Guide's page and Advice texts in the 15 languages other than English, French and Japanese (942 texts). Titles, lists and buttons are translated, and so is the chapter Cleaning Store. To add a language, see "Build 26".
-- The titles of the 24 films in the 15 languages other than English, French and Japanese.
-- The 100 questions of Challenge the McDonald's and their answers in the 15 languages other than English, French and Japanese.
+- Only wording: the English of Challenge the McDonald's and Self Check (words cut in the middle, misspellings), and "tranfser" and "autmatically" in the SOC Guide. No code changed.
+- The corrections are in work/b22/slips.py (both quizzes; used by work/b22/assets.py and work/b18/build_check.py) and at the end of work/b20/assets.py (SOC Guide). Add new ones there. The SOC Guide's English texts are the keys of the other languages' soc.dat: change them there too.
+- All 220 quiz questions were proofread in English, French and Japanese and drawn in English.
+- Tools: work/build27.sh, work/b27/test.sh, node work/web.cjs b27 en work/b27/web_steps.cjs (a round of the Challenge, past the opening film; the b22 steps are older than that film). Three exports at once can log "Cannot remove packtmp" at the end: harmless, the files were checked.
+- Verified: editor and packaged Windows tests, the corrected texts inside all three builds, a round of the Challenge in the browser build in English, APK signed with the same key as Build 26. Not checked: a real Android device, playing the Windows build by hand.
+
+## To do: translate EVERYTHING (asked for by the user, 2026-12-25)
+
+**No English may be left in any of the 18 languages, quiz questions included.** English, French and Japanese are complete. These 15 are not: zh, zh-TW, hi, es, ar, bn, pt, ru, ur, id, de, ko, it, tr, pl. They fall back to English because only French and Japanese were written so far; nothing technical stands in the way. Missing in each of the 15:
+
+1. **Challenge the McDonald's: all 100 questions and their answers.** Write work/b22/lang/<code>.txt like fr.txt (100 lines, question|right|wrong|wrong, in the order of questions.txt, whose English has the old misspellings: use en/quiz.dat for the wording), then run build_quiz.py. Self Check is already translated.
+2. **SOC Guide: 942 page and Advice texts.** Only titles, lists, buttons and the chapter Cleaning Store are translated. See "Build 26" for how to add a language.
+3. **The titles of the 24 films.** See work/b23/film_titles.py.
+
+Then look for anything else in English: the PROBLEM lines of the shots.sh scripts list missing texts of the screens, but not quizzes, pages or film titles that fall back to English, so compare those with the English files. Names that stay the same everywhere are listed in IMAGE-TEXT.md.
 
 ## What the replica still lacks
 
@@ -426,10 +439,10 @@ Also open: native readers for the wording (work/b4/words.py, work/b16/lang, work
 
 ## Small fixes to do
 
-Reported by the user, not started.
+None open.
 
-- **Quiz typo in Challenge the McDonald's (reported 2026-12-25).** The English question "Where was the first McDonald's store ever located?" shows as "McDonald'" / "sstore": the line breaks before the s and the space after it is lost. Screenshot: screenshots/quiz-typo-01.png. Cause not checked (text data or line wrapping in quiz.gd); check the other questions for the same break.
-- **Lots of typos during the quizzes (reported 2026-12-25).** The user sees many, not only the one above. Proofread every question and answer in all quizzes as shown on screen, both the wording and the line breaks, instead of fixing only the screenshot.
+- ~~Quiz typos in Challenge the McDonald's and Self Check~~ (reported and fixed 2026-12-25, in Build 27). The game's own English text cuts lines in the middle of words and has misspellings. All 220 English questions were proofread. The corrections are in work/b22/slips.py, which work/b22/assets.py and work/b18/build_check.py also apply; add new ones there. Full-width digits in Self Check became normal ones, and "1/10 patty" became 10:1. French and Japanese were read and needed nothing.
+- Seen, not changed: Self Check, Breakfast Meat question 9 has wrong °F values in the wrong answers (85°C is 185°F, 93°C is 199°F, 60°C is 140°F).
 
 ## Ideas for the remastered / remake variant (user's notes, 2026-12-24)
 
