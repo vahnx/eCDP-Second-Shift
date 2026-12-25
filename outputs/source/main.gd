@@ -1,7 +1,8 @@
 extends Node2D
 
 const hooks = [Vector2(418,498),Vector2(418,416),Vector2(322,498),Vector2(322,416)]
-const reviews = ["fries","p1","p2","p3","p4","p5"]
+const reviews = {"fries":["fries","p1","p2","p3","p4","p5"],"hash":["hc0","hc1","hc2","hc3","hc4"]}
+const PASS = 90 # 89 shows Try Again, 90 shows GoodJob in the supplied game
 const targets = {"slide":Vector2(488,496),"vat":Vector2(402,644),"lower":Vector2(438,730),"fast":Vector2(470,426),"shake":Vector2(402,554),"lift":Vector2(401,625),"resume":Vector2(470,426),
  "alarm":Vector2(424,720),"drain":Vector2(404,638),"transfer":Vector2(492,516),
  "tray":Vector2(254,415),"tip":Vector2(133,644),"returning":Vector2(30,530),
@@ -35,6 +36,10 @@ const ink = Color("152743")
 const pink = Color("e81b76")
 const gold = Color("ffcb48")
 var state = "home"
+var activity = "fries"
+var points = 0
+var faults = 0
+var browns = preload("res://hash.gd").new(self)
 var selected = false
 var page = 0
 var tex = {}
@@ -110,10 +115,9 @@ func picture(key):
 func go(next):
 	state = next
 	if next in ["packed","result","done"]:
-		var key = {"packed":"pickup","result":"quiz","done":"fries"}[next]
+		var key = {"packed":"pickup","result":"quiz","done":activity}[next]
 		records.set_value(key,"runs",records.get_value(key,"runs",0)+1)
-		if next!="done":
-			records.set_value(key,"best",maxi(score,records.get_value(key,"best",0)))
+		records.set_value(key,"best",maxi(final_score() if next=="done" else score,records.get_value(key,"best",0)))
 		if not testing and records.save(STATS)!=OK:
 			message("Could not save practice history")
 	if next in ["lift","shake"]:
@@ -130,12 +134,26 @@ func go(next):
 	ttl = 0
 	grab = -1
 	held = false
+	if next in ["freezer","hash"]:
+		points = 0
+		faults = 0
+	if next=="hash":
+		browns.start()
 	if next == "freezer":
 		fills.fill(0)
 		hung.clear()
 		strokes = 0
 		bag = Vector2(275,480)
 	queue_redraw()
+
+func earn(n):
+	points += n
+
+func fault(n):
+	faults += n
+
+func final_score():
+	return clampi(points-faults,40,100)
 
 func message(s):
 	note = s
@@ -151,7 +169,7 @@ func back():
 		page -= 1
 		queue_redraw()
 	else:
-		go({"history":"main","exercise":"main","study":"exercise","review":"study","quiz":"exercise","result":"exercise","main":"home","sound":"home","modern":"home","packed":"home"}.get(state,"study"))
+		go({"history":"main","exercise":"main","study":"exercise","review":"study","quiz":"exercise","result":"exercise","main":"home","sound":"home","modern":"home","packed":"home","done":"exercise"}.get(state,"study"))
 
 func _notification(what):
 	if what == NOTIFICATION_WM_GO_BACK_REQUEST:
@@ -160,6 +178,8 @@ func _notification(what):
 func _input(e):
 	if state=="right" and e.is_action_pressed("ui_right"):
 		go("salt")
+	elif state=="hash" and e.is_action_pressed("ui_right"):
+		browns.right_key()
 	elif e.is_action_pressed("ui_cancel"):
 		back()
 	elif e is InputEventMouseButton and e.button_index == MOUSE_BUTTON_LEFT:
@@ -180,18 +200,29 @@ func _process(dt):
 	if held:
 		hold += dt
 		queue_redraw()
+	if state=="hash":
+		browns.process(dt)
+		queue_redraw()
+	if state=="finish":
+		if age>=3:
+			go("done")
+		queue_redraw()
+	if state=="done" and age<1:
+		queue_redraw()
 	if state=="dump" and age>0.7:
 		go("returning")
 	if state=="finish_clock":
-		if age >= 5.8:
+		if age >= 145/60.0+0.25:
 			go("alarm")
 		queue_redraw()
 	if state == "drain" and held and grab==5 and pos.y<594:
 		drain_time += dt
 		if drain_time>=5:
+			earn(8)
 			go("transfer")
 	if state == "clock":
-		if age >= 3:
+		if age >= 0.75:
+			earn(3)
 			go("shake")
 		queue_redraw()
 	if state == "sound" and playing:
@@ -211,7 +242,9 @@ func press(p):
 	hold = 0
 	held = true
 	grab = -1
-	if state=="salt" and p.distance_to(Vector2(415,725))<60:
+	if state=="hash":
+		browns.press(p)
+	elif state=="salt" and p.distance_to(Vector2(415,725))<60:
 		grab = 6
 		crossed = 0
 	elif state=="mix" and p.distance_to(Vector2(215,715))<70:
@@ -234,6 +267,8 @@ func press(p):
 	queue_redraw()
 
 func move_pointer(p):
+	if state=="hash":
+		browns.move(p)
 	if grab==6 and p.x<248 and p.y>558:
 		# Track alternating crests and troughs in either direction.
 		if crossed%2==0 and p.y<644 or crossed%2==1 and p.y>656:
@@ -268,13 +303,23 @@ func release(p):
 	if state in ["exercise","study","review"] and p.x<76 and p.y>687:
 		back()
 		return
-	if state in hints and p.y<90 and p.x<85:
+	if (state in hints or state=="hash") and p.y<90 and p.x<85 and origin.y<90:
 		back()
 		return
-	if state in ["history","quiz","sound","modern","packed","result","done"] and p.y>690 and p.x<156:
+	if state in ["history","quiz","sound","modern","packed","result"] and p.y>690 and p.x<156:
 		back()
 		return
 	match state:
+		"hash":
+			browns.release(p)
+		"done":
+			if age>0.5 and Rect2(80,514,376,68).has_point(p):
+				sound.play(0,1,0)
+				page = 0
+				go("review")
+			elif age>0.5 and Rect2(80,594,376,68).has_point(p):
+				sound.play(0,1,0)
+				go("exercise")
 		"home":
 			if p.y>409 and p.y<491:
 				go("main")
@@ -294,6 +339,13 @@ func release(p):
 				go("home")
 				return
 			var hit = {"main":Rect2(258,393,242,172),"exercise":Rect2(265,425,217,178),"study":Rect2(78,415,380,80)}[state]
+			if state=="study":
+				var other = "hash" if p.y>498 else "fries"
+				hit = Rect2(78,415,380,166)
+				if other!=activity:
+					selected = false
+					if hit.has_point(p):
+						activity = other
 			if hit.has_point(p):
 				sound.play(0,1,0 if not selected else 1)
 				if selected:
@@ -307,38 +359,38 @@ func release(p):
 				new_question()
 			else:
 				selected = false
-				message({"main":"Choose eCDP Exercise","exercise":"Choose Self Study or Self Check","study":"Choose French Fries"}[state])
+				message({"main":"Choose eCDP Exercise","exercise":"Choose Self Study or Self Check","study":"Choose French Fries or Hashbrowns"}[state])
 		"review":
-			if page<5 and Rect2(380,618,84,86).has_point(p):
+			var last = reviews[activity].size()-1
+			if page<last and Rect2(380,618,84,86).has_point(p):
 				page += 1
 				sound.play(0,1,0)
-			elif page==5 and Rect2(112,483,290,100).has_point(p):
-				go("freezer")
+			elif page==last and Rect2(112,483,290,150).has_point(p):
+				go("freezer" if activity=="fries" else "hash")
 		"freezer":
 			if drag==4 and p.y<615:
 				go("fill")
+				pour(p)
 			else:
 				message(hints[state])
 		"fill":
-			var i = roundi((p.x-146)/78.0)
-			if drag==4 and i>=0 and i<4 and p.y>503 and p.y<640 and fills[i]<2:
-				fills[i] += 1
-				poured = i
-				pour_time = 0.42
-				bag = Vector2(minf(427,238+i*78),470)
-				if fills.min()==2:
-					go("rack")
+			if drag==4:
+				pour(p)
 			else:
 				message(hints[state])
 		"rack":
 			if drag>=0 and p.distance_to(hooks[hung.size()])<56:
 				hung.append(drag)
 				if hung.size()==4:
+					earn(6)
 					go("slide")
 			else:
+				if drag>=0 and p.distance_to(origin)>24:
+					fault(1)
 				message(hints[state])
 		"slide","vat","lower","fast","shake","lift":
 			if state=="shake" and drag==5 and strokes>=6 and p.y>592:
+				earn(9)
 				go("resume")
 				return
 			var ok = false
@@ -349,14 +401,20 @@ func release(p):
 				"shake": ok = drag==5 and origin.y-p.y>48
 				"lift": ok = drag==5 and strokes>=4 and p.y>592
 			if ok:
+				earn({"slide":3,"vat":3,"lower":3,"shake":3,"lift":6}.get(state,0))
 				go({"slide":"vat","vat":"lower","lower":"fast","fast":"clock","shake":"lift","lift":"resume"}[state])
 			else:
+				if state=="vat" and drag==5 and p.distance_to(origin)>24:
+					fault(1)
 				message(hints[state])
 		"resume":
 			if p.distance_to(Vector2(466,426))<58:
 				go("finish_clock")
 		"alarm":
 			if p.distance_to(Vector2(438,731))<55:
+				earn(3)
+				if age>5:
+					fault(1)
 				go("drain")
 		"drain":
 			drain_time = 0
@@ -380,19 +438,25 @@ func release(p):
 				"right":
 					if p.x>400 and p.y>384: next="salt"
 				"salt":
-					if drag==6 and crossed>=5: next="mix"
+					if drag==6 and crossed>=5:
+						next="mix"
+					elif drag==6 and p.distance_to(origin)>24:
+						fault(3)
 				"mix":
-					if drag==7 and strokes>=5: next="bag"
+					if drag==7 and strokes>=7 and p.y<656: next="bag"
 				"bag":
-					if drag==8 and strokes>=6: next="filled"
+					if drag==8 and strokes>=20: next="filled"
 				"filled":
 					if origin.distance_to(Vector2(143,629))<94 and p.x>=272 and p.y>=562 and p.y<710:
 						if carton==3:
-							next="done"
+							next="finish"
 						else:
 							carton += 1
 							next="bag"
 			if next!="":
+				earn({"tray":3,"tip":3,"hang":4,"salt":13,"mix":12}.get(state,0))
+				if next=="finish":
+					earn(21)
 				go(next)
 			else:
 				message(hints[state])
@@ -423,9 +487,28 @@ func release(p):
 					new_ticket()
 			elif p.y>685 and p.x>=156:
 				packed.clear()
-		"done","result","packed":
+		"result","packed":
 			if p.y>690 and p.x>225:
 				go("home")
+
+func pour(p):
+	var i = roundi((p.x-146)/78.0)
+	if i>=0 and i<4 and p.y>503 and p.y<640 and fills[i]<2:
+		var before = fills.min()
+		fills[i] += 1
+		poured = i
+		pour_time = 0.42
+		bag = Vector2(minf(427,238+i*78),470)
+		if fills.min()>before:
+			earn(3)
+		if fills.min()==2:
+			go("rack")
+	else:
+		# Setting the bag down away from a basket costs a point in the original.
+		if p.distance_to(origin)>24:
+			fault(1)
+		bag = Vector2(clampf(p.x,90,427),clampf(p.y,470,540))
+		message(hints["fill"])
 
 func new_question():
 	order = [1,2,3,4]
@@ -464,6 +547,31 @@ func deck_input(p):
 		sound.halt()
 		playing = false
 		track = 0
+
+func translated(s):
+	return strings.get(s,s)
+
+func clock(seconds):
+	part("clock",98,276,316,104,Vector2(98,276))
+	draw_rect(Rect2(190,285,210,78),Color.BLACK)
+	text_line("%02d : %02d" % [seconds/60,seconds%60],344,46,Color("ff69af"),190,210)
+
+func draw_score():
+	draw_texture(picture("result"),Vector2.ZERO)
+	text_line("Try Again",558,25,Color("5b5b5b"),88,360)
+	text_line("Finish",638,25,Color("5b5b5b"),88,360)
+	if age<0.4:
+		return
+	var n = final_score()
+	var good = n>=PASS
+	var lines = ["Here we go!","Let's challenge the next stage!"] if good else ["Hmmm, sorry...","Review the eCDP and try again!"]
+	for i in 2:
+		text_line(lines[i],108+i*27,24,Color.BLACK,2,512)
+		text_line(lines[i],106+i*27,24)
+	var digits = str(n)
+	for i in digits.length():
+		part("digits",36*int(digits[i]),0 if good else 72,36,72,Vector2(276-36*(digits.length()-i),172))
+	draw_texture(picture("pass" if good else "fail"),Vector2(170,172))
 
 func text_line(s,y,size=24,c=Color.WHITE,x=0,w=512):
 	var value = strings.get(s,s)
@@ -508,15 +616,24 @@ func _draw():
 			button("Sound Test",43,594,426,76)
 			text_line({"en":"English","fr":"FR   /   English fallback","ja":"JA   /   English fallback"}[lang],733,21)
 		"main","exercise","study":
-			var key = {"main":"pink","exercise":"self","study":"choice"}[state] if selected else state
+			var key = {"main":"pink","exercise":"self","study":"choice" if activity=="fries" else "choice_hash"}[state] if selected else state
 			draw_texture(picture(key),Vector2.ZERO)
 			if state=="main":
 				box(8,8,66,42,ink)
 				text_line("‹",42,34,Color.WHITE,8,66)
 		"review":
-			draw_texture(picture(reviews[page]),Vector2.ZERO)
-			if page<5 and age>3:
+			draw_texture(picture(reviews[activity][page]),Vector2.ZERO)
+			if page<reviews[activity].size()-1 and age>3:
 				pulse(Vector2(422,667))
+		"hash":
+			browns.draw()
+		"finish":
+			draw_texture(picture("fries_end" if activity=="fries" else "h_end"),Vector2.ZERO)
+			var pop = smoothstep(0.0,0.35,age)
+			var word = Vector2(300,80)*Vector2(1,pop)
+			draw_texture_rect(picture("finish_word"),Rect2(Vector2(130,574)-Vector2(0,word.y/2),word),false)
+		"done":
+			draw_score()
 		"freezer","fill","rack":
 			draw_station()
 		"resume","alarm","drain","transfer","tray","tip","dump","returning","hang","right","salt","mix","bag","filled":
@@ -524,7 +641,7 @@ func _draw():
 		"slide","vat","lower","fast","shake","lift","clock","finish_clock":
 			draw_texture(picture("clock" if state=="finish_clock" else state),Vector2.ZERO)
 			if state in ["clock","finish_clock"]:
-				var t = maxi(0,145-int(age*25)) if state=="finish_clock" else 175-int(age*10)
+				var t = maxi(0,145-int(age*60)) if state=="finish_clock" else maxi(145,175-int(age*60))
 				draw_rect(Rect2(190,285,210,78),Color.BLACK)
 				text_line("%02d : %02d" % [t/60,t%60],344,46,Color("ff69af"),190,210)
 			elif grab==5:
@@ -578,29 +695,21 @@ func _draw():
 		"history":
 			text_line("MY HISTORY",92,31,gold)
 			text_line("Local practice",145,23)
-			for i in 3:
-				var k = ["fries","quiz","pickup"][i]
-				var y = 215+145*i
-				box(28,y,456,118,Color("273f60"))
-				text_line(["French Fries","Self Check","Modern pickup"][i],y+40,25,gold)
-				var detail = str(records.get_value(k,"runs",0))+" completed"
-				if i>0:
-					detail += "    ·    Best "+str(records.get_value(k,"best",0))+("/10" if i==1 else "/5")
-				text_line(detail,y+85,22)
-		"result","packed","done":
-			if state=="done":
-				draw_texture(picture("finish"),Vector2.ZERO)
-				box(38,220,436,290,ink)
-			else:
-				part("fries",351,136,90,90,Vector2(211,124))
-			text_line({"done":"French Fries complete","packed":"Pickup complete","result":"French Fries"}[state],312,32,gold)
-			if state=="done":
-				text_line("3 cartons on the rack",398,23)
-				text_line("Practice complete",463,19,gold)
-			else:
-				text_line("%d / %d" % [score,5 if state=="packed" else 10],417,54)
+			for i in 4:
+				var k = ["fries","hash","quiz","pickup"][i]
+				var y = 178+124*i
+				box(28,y,456,106,Color("273f60"))
+				text_line(["French Fries","Hashbrowns","Self Check","Modern pickup"][i],y+38,25,gold)
+				var detail = "%d %s" % [records.get_value(k,"runs",0),translated("completed")]
+				if records.has_section_key(k,"best"):
+					detail += "    ·    %s %d / %d" % [translated("Best"),records.get_value(k,"best",0),[100,100,10,5][i]]
+				text_line(detail,y+80,22)
+		"result","packed":
+			part("fries",351,136,90,90,Vector2(211,124))
+			text_line({"packed":"Pickup complete","result":"French Fries"}[state],312,32,gold)
+			text_line("%d / %d" % [score,5 if state=="packed" else 10],417,54)
 			button("Home",235,695,253,56,true)
-	if state in ["history","sound","quiz","result","modern","packed","done"]:
+	if state in ["history","sound","quiz","result","modern","packed"]:
 		button("Back",18,695,136,56)
 	if state in ["tray","hang","salt"] and age<0.23:
 		var previous = {"tray":"transfer","hang":"returning","salt":"right"}[state]
@@ -612,9 +721,10 @@ func _draw():
 		var offset = int(512*smoothstep(0.0,0.27,age))
 		draw_texture(picture("slide"),Vector2(-offset,0))
 		draw_texture(picture("vat"),Vector2(512-offset,0))
-	if state in hints:
+	if state in hints or state=="hash":
 		box(8,8,62,42,ink)
 		text_line("‹",41,32,Color.WHITE,8,62)
+	if state in hints:
 		if (age>3 or hold>0.55 or ttl>0) and not (held and state in ["lift","shake","drain","salt","bag","mix"]):
 			banner(hints[state])
 			if state in targets:
@@ -636,7 +746,7 @@ func draw_finish():
 			var center = Vector2(251+carton*34,729)
 			if grab==8:
 				part("filled1",116,580,66,90,pos-Vector2(33,45))
-				banner("Fill  %d / 3" % mini(3,strokes/2))
+				banner("Fill  %d / 10" % mini(10,strokes/2))
 			else:
 				pulse(center)
 		elif held:
@@ -654,7 +764,7 @@ func draw_finish():
 			draw_circle(pos+Vector2(sin(j*2.0)*15,30+fmod(age*110+j*9,40)),2,Color.WHITE)
 	elif grab==7:
 		part("scoop",103,587,96,67,pos-Vector2(48,30))
-		banner("Stir   %d / 3" % mini(3,(strokes+1)/2))
+		banner("Stir   %d / 4" % mini(4,(strokes+1)/2))
 	elif state=="right":
 		button("›",433,535,65,67,true)
 	elif held and state in ["transfer","tip","returning","hang"]:
@@ -714,6 +824,106 @@ func drag_test(a,b):
 	move_pointer(b)
 	release(b)
 
+func test_faults():
+	# Values seen in the supplied game: bag set down in space 1, late alarm 1, failed salting 3.
+	go("freezer")
+	drag_test(Vector2(316,691),Vector2(275,470))
+	assert(state=="fill" and faults==1 and points==0)
+	go("alarm")
+	age = 4.5
+	tap(438,733)
+	assert(state=="drain" and faults==1)
+	go("alarm")
+	age = 6.0
+	tap(438,733)
+	assert(faults==2)
+	go("salt")
+	drag_test(Vector2(415,725),Vector2(120,560))
+	assert(state=="salt" and faults==5)
+	for pair in [[100,17,83],[100,10,90],[47,17,40],[117,17,100]]:
+		points = pair[0]
+		faults = pair[1]
+		assert(final_score()==pair[2])
+	return true
+
+func sleeve_test(n):
+	drag_test(Vector2(286+n*30,726),Vector2(92,650))
+	press(Vector2(208,736))
+	move_pointer(Vector2(170,650))
+	release(Vector2(112,640))
+	drag_test(Vector2(112,650),Vector2(84,720))
+
+func test_hash():
+	go("study")
+	selected = false
+	tap(260,540)
+	assert(selected and activity=="hash")
+	tap(260,455)
+	assert(selected and activity=="fries" and state=="study")
+	tap(260,540)
+	tap(260,540)
+	assert(state=="review" and activity=="hash")
+	for i in 4:
+		tap(420,666)
+	tap(256,575)
+	assert(state=="hash" and points==0)
+	drag_test(Vector2(368,632),Vector2(160,588))
+	_process(1.2)
+	assert(points==10)
+	drag_test(Vector2(170,540),Vector2(505,560))
+	drag_test(Vector2(82,585),Vector2(400,620))
+	tap(438,730)
+	assert(points==20)
+	tap(468,421)
+	_process(1.0)
+	assert(browns.now().kind=="clock")
+	_process(2.1)
+	tap(438,730)
+	assert(points==25)
+	press(Vector2(405,642))
+	move_pointer(Vector2(403,545))
+	_process(4.9)
+	release(Vector2(403,545))
+	assert(points==25 and browns.now().kind=="drain")
+	press(Vector2(405,642))
+	move_pointer(Vector2(403,545))
+	_process(5.1)
+	release(Vector2(403,545))
+	assert(points==35 and browns.now().kind=="slide")
+	drag_test(Vector2(403,542),Vector2(507,505))
+	tap(256,416)
+	drag_test(Vector2(84,500),Vector2(182,621))
+	_process(0.8)
+	assert(points==45)
+	drag_test(Vector2(180,590),Vector2(6,540))
+	drag_test(Vector2(420,570),Vector2(403,497))
+	tap(499,573)
+	assert(points==49 and faults==0)
+	for i in 3:
+		sleeve_test(i)
+		drag_test(Vector2(92,680),Vector2(412,632))
+	assert(state=="finish" and points==100 and faults==0)
+	_process(3.1)
+	assert(state=="done" and records.get_value("hash","best")==100)
+	_process(0.6)
+	tap(256,630)
+	assert(state=="exercise")
+	# Observed: sleeve short of its slot costs 3, tongs let go early cost 4.
+	go("hash")
+	browns.step = 16
+	browns.begin()
+	sleeve_test(0)
+	drag_test(Vector2(92,680),Vector2(356,632))
+	assert(faults==3 and state=="hash")
+	browns.step = 17
+	browns.begin()
+	drag_test(Vector2(208,736),Vector2(160,664))
+	assert(faults==7 and browns.step==17)
+	back()
+	assert(state=="study")
+	activity = "fries"
+	return true
+
 func run_tests():
 	await get_tree().process_frame
 	tap(242,450)
@@ -725,11 +935,12 @@ func run_tests():
 		tap(420,666)
 	tap(256,520)
 	assert(state=="freezer")
-	drag_test(Vector2(316,691),Vector2(236,555))
-	for j in 2:
-		for i in 4:
-			drag_test(bag,Vector2(145+i*78,560))
-	assert(state=="rack")
+	# Straight onto the first basket: no penalty.
+	drag_test(Vector2(316,691),Vector2(145,560))
+	assert(state=="fill" and fills==[1,0,0,0] and faults==0)
+	for n in range(1,8):
+		drag_test(bag,Vector2(145+(n%4)*78,560))
+	assert(state=="rack" and points==6 and faults==0)
 	for i in 4:
 		drag_test(Vector2(145+i*78,530),hooks[i])
 	assert(state=="slide")
@@ -777,22 +988,30 @@ func run_tests():
 	release(Vector2(219,676))
 	assert(state=="mix")
 	press(Vector2(227,722))
-	for i in 3:
+	for i in 4:
 		move_pointer(Vector2(150,606))
 		move_pointer(Vector2(150,680))
-	release(Vector2(150,688))
+	release(Vector2(150,610))
 	for i in 3:
 		assert(state=="bag" and carton==i+1)
 		press(Vector2(285+i*34,727))
 		move_pointer(Vector2(160,630))
-		for j in 3:
+		for j in 10:
 			move_pointer(Vector2(110,630))
 			move_pointer(Vector2(160,630))
 		release(Vector2(158,630))
 		assert(state=="filled")
 		drag_test(Vector2(155,635),Vector2(388,632))
-	assert(state=="done" and records.get_value("fries","runs")==1)
-	tap(340,710)
+	assert(state=="finish" and points==100 and faults==0)
+	_process(3.1)
+	assert(state=="done" and final_score()==100)
+	assert(records.get_value("fries","runs")==1 and records.get_value("fries","best")==100)
+	_process(0.6)
+	tap(256,550)
+	assert(state=="review" and page==0 and activity=="fries")
+	assert(test_faults())
+	assert(test_hash())
+	go("home")
 	tap(230,540)
 	for i in 5:
 		for id in ticket:
@@ -823,7 +1042,7 @@ func run_tests():
 	var loaded = check.load(temp)
 	assert(loaded==OK and check.get_value("quiz","best")==10 and check.get_value("pickup","best")==5)
 	DirAccess.remove_absolute(ProjectSettings.globalize_path(temp))
-	print("PASS original through three cartons, modern, sound, quiz, history round trip")
+	print("PASS fries and hashbrowns to 100, penalties, score screen, modern, sound, quiz, history round trip")
 	get_tree().quit()
 
 
