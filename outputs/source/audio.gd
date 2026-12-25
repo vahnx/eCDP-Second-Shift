@@ -1,0 +1,76 @@
+extends Node
+
+var banks = JSON.parse_string(FileAccess.get_file_as_string("res://events.dat"))
+var raw = FileAccess.open("res://samples.dat",FileAccess.READ)
+var buffers = {}
+var voices = []
+var queue = []
+var elapsed = 0.0
+var index = 0
+var unit = 0.0
+var archive = 0
+var category = 0
+var gain = 0.52
+var duration = 0.0
+
+func sample(key):
+	var id = str(archive)+":"+key
+	if not buffers.has(id):
+		var info = banks[archive].waves[key]
+		var wave = AudioStreamWAV.new()
+		wave.format = AudioStreamWAV.FORMAT_16_BITS
+		raw.seek(int(info[2]))
+		wave.data = raw.get_buffer(int(info[3]))
+		wave.mix_rate = int(info[0])
+		if info[1] >= 0:
+			wave.loop_begin = int(info[1])
+			wave.loop_end = int(info[3]/2)
+			wave.loop_mode = AudioStreamWAV.LOOP_FORWARD
+		buffers[id] = wave
+	return buffers[id]
+
+func halt():
+	queue = []
+	for voice in voices:
+		voice[0].stop()
+		voice[0].queue_free()
+	voices.clear()
+
+func play(bank,kind,n):
+	halt()
+	archive = bank
+	category = kind
+	var entry = banks[bank].groups[kind][n]
+	queue = entry[3]
+	unit = 1.25 / entry[1]
+	duration = unit*entry[2]
+	elapsed = 0.0
+	index = 0
+	_process(0)
+
+func _process(dt):
+	elapsed += dt
+	while index < queue.size() and queue[index][0]*unit <= elapsed:
+		var e = queue[index]
+		index += 1
+		var v = AudioStreamPlayer.new()
+		add_child(v)
+		v.stream = sample(e[1])
+		v.pitch_scale = e[2]
+		var life = maxf(0.03,e[3]*unit)
+		if category == 1 and v.stream.loop_mode == 0:
+			life = v.stream.get_length()/e[2]
+		duration = maxf(duration,elapsed+life)
+		voices.append([v,elapsed+life,e[4]*(0.65 if category else 0.18)])
+		v.volume_db = linear_to_db(gain*voices.back()[2])
+		v.play()
+	for j in range(voices.size()-1,-1,-1):
+		var a = voices[j]
+		var left = a[1]-elapsed
+		if left < -0.04 or not a[0].playing:
+			a[0].stop()
+			a[0].queue_free()
+			voices.remove_at(j)
+		else:
+			a[0].volume_db = linear_to_db(maxf(0.00001,gain*a[2]*clampf(1+left*25,0,1)))
+
