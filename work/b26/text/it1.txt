@@ -1,0 +1,444 @@
+0 Appena fatte e bollenti|Salate al punto giusto|Sacchetti ben pieni
+1 Temperatura: 168°C|Tempo: 2 min 55 s ± 5 s, vasca piena
+2 L'olio è molto caldo!|Prima di riempire il cestello, imposta il timer su «Patatine fritte».
+3 -(sacchetto compreso)|Piccole: 75 g|Medie: 143 g|Grandi: 181 g
+4 Controlla il peso con la bilancia per patatine.|Prepara abbastanza sacchetti, astucci e sale.|Controlla che l'olio arrivi alla linea.
+5 Usa il sapone McDonald's. Lavati bene le mani e asciugale con la carta.
+6 Lavati le mani almeno una volta all'ora.
+7 Prendi le patatine. Apri il sacco dall'alto.
+8 Maneggia con cura le patatine surgelate: si rompono facilmente.|Stanno nel freezer. Prendi solo quelle che servono e solo quando servono.
+9 Non ricongelare le patatine scongelate.|Se ne restano alla chiusura, buttale.|Butta anche quelle con cristalli di ghiaccio.
+10 Metti il sacco nella tramoggia e versa piano le patatine.
+11 Le patatine sono fragili. Versale con cura, senza scuotere il sacco.|Per mantenerne la qualità, segui tutta la procedura.
+12 Versa il sacco successivo nel verso opposto, poi chiudi la tramoggia.
+13 Versa i sacchi nella tramoggia alternando il verso.|Ripiega i sacchi aperti e rimettili nel freezer. Butta quelli vuoti.
+14 Imposta la quantità per cestello.
+15 Regola il selettore di carico sulla quantità voluta.
+16 Metti il cestello sulla guida superiore. Si riempie a intervalli fissi.
+17 Togli dal cestello i resti di patatine cotte.|Non usare cestelli con fili allentati o rovinati.
+18 Metti il vassoio sul tavolo e allinea quattro cestelli.
+20 Riempi i cestelli a due a due, da sinistra a destra.
+21 Dividi le patatine in parti uguali tra i cestelli.|Sono fragili: non scuotere il sacco.|Mentre le versi, guidale piano con le mani.
+22 Bassa affluenza: sei cestelli per sacco.|Affluenza normale e ore di punta: quattro cestelli per sacco.|Le patatine cadute nel vassoio speciale vanno nel cestello.
+23 Appendi i cestelli al supporto nell'ordine indicato.
+24 Segui la procedura per tenere le patatine in ottimo stato.|Ripiega i sacchi aperti e rimettili nel freezer. Butta quelli vuoti.
+25 Prendi il cestello davanti al dispenser.
+26 Prendi il cestello in basso, dal lato della friggitrice.
+27 Se la postazione buste è a destra, cala i cestelli nell'ordine indicato.
+28 Alterna i cestelli nella vasca per tenere l'olio alla giusta temperatura.|Aspetta almeno 30 s tra un cestello e l'altro.
+29 Cala il cestello nella vasca e avvia il timer.
+30 Quando suona (dopo 30 s), solleva il cestello e scuotilo 3 o 4 volte.
+31 Scuotendole, le patatine non si attaccano e friggono in modo più uniforme.
+32 Con il lato piatto della paletta, spingi le patatine dalla vasca verso il supporto patatine.
+34 Quando suona, spegnilo. Togli il cestello e scola per 5-10 s.
+35 Scuoti piano il cestello sopra la vasca, senza sbatterlo.|Controlla il colore: ben dorate.
+36 Quando l'olio è scolato, avvia il timer di mantenimento.
+37 Controlla l'aspetto delle patatine, poi avvia il timer di mantenimento.
+38 Ora versa le patatine nella vasca di confezionamento.
+39 Non mescolare patatine vecchie e nuove.
+41 Rimetti il cestello sopra la vasca a scolare.
+42 Metti il cestello vuoto sopra la vasca: l'olio ci cade dentro e non sul pavimento.|Poi rimetti il cestello sul supporto.
+43 Sala subito e mescola tutto.
+44 Sala con un triplo arco usando la saliera.|Il sale rovina l'olio: tienilo lontano dalla vasca.
+45 Dopo aver salato, mescola le patatine con la paletta, senza romperle!
+46 Tieni la paletta con una mano e il sacchetto o l'astuccio con l'altra.
+47 Con bassa affluenza, confeziona solo quello che serve.|Tieni il prodotto nella vasca, non sul supporto.
+48 Affluenza normale e ore di punta: prepara le misure L, M e S sul supporto.|Lascia libere le prime due file.
+49 Infila la punta stretta della paletta nel sacchetto. Premi i lati dell'astuccio e spingi il fondo per aprirlo.
+50 Tieni paletta e sacchetto con una sola mano.
+51 Tieni il manico con pollice e indice. Le altre dita reggono il sacchetto da dietro e sostengono la paletta.
+52 Inclina la paletta di lato per mettere le patatine in piedi, poi versale nel sacchetto.
+53 Non forzare le patatine nel sacchetto.
+54 Tieni separati paletta e astuccio. Non schiacciare l'astuccio.
+55 Metti le patatine confezionate sul supporto.
+57 Servi entro 7 minuti.
+58 Se il tempo di mantenimento è scaduto, butta subito le patatine.
+59 Cala il cestello 1 nell'olio.
+60 Qui la postazione buste è a destra.|Usa questo metodo quando c'è poca gente.
+61 Quando il timer suona, solleva il cestello, scola e avvia il mantenimento.
+62 Scola per 5-10 s.
+63 Dopo aver calato il cestello 2, versa il cestello 1 nella vasca di confezionamento.
+65 Cala il cestello 1. Dopo 30 s sollevalo, scuotilo e cala il cestello 2.
+66 Usa questo metodo quando il ristorante è pieno.
+67 Cala il cestello 3 dopo 30 s e il 4 dopo altri 30 s.
+68 Quando il timer suona, togli i cestelli in ordine.
+69 Togli il cestello, scola per 5-10 s e avvia il mantenimento.|Versa nella vasca, sala, mescola e confeziona.
+70 Ripeti questo ciclo fino alla fine dell'ora di punta.
+71 Caldi e freschi|Croccanti|Ben dorati
+72 Temperatura: 182°C|Tempo: 2 min 45 s ± 5 s
+73 L'olio è molto caldo!|Prepara abbastanza sacchetti.|Controlla che l'olio arrivi alla linea.
+75 Riempi i cestelli come indicato (confezionamento a destra).
+76 Riempili lontano dall'olio, così non ci cadono briciole.
+77 Metti la griglia sul cestello.|In un cestello entrano fino a otto hash brown, uno per scomparto.
+78 Cala il cestello nell'olio e avvia il timer.
+79 Se nella vasca c'è già un cestello, aspetta almeno 30 s.
+80 Quando suona, togli il cestello e scola per 5-10 s.
+81 Scuoti piano il cestello sopra la vasca, senza sbatterlo.
+82 Quando sono scolati, avvia il timer di mantenimento.
+83 Controlla l'aspetto del prodotto, poi avvia il timer di mantenimento.
+84 Versali nella vasca di confezionamento. Rimetti il cestello vuoto sopra la vasca dell'olio.
+85 Inclina il cestello di lato per svuotarlo.|Non mescolare prodotti vecchi e nuovi.
+86 Se serve, toglili con le pinze.|Metti il cestello vuoto sopra la vasca: l'olio ci cade dentro e non sul pavimento.
+88 Confeziona gli hash brown che servono.
+90 Apri il sacchetto con le pinze e infila l'hash brown.|Nelle ore di punta, disponi i sacchetti da davanti a dietro e da destra a sinistra.
+92 Servi entro 10 minuti.
+93 Il primo che entra è il primo che esce.|Se il tempo di mantenimento è scaduto, buttali subito.
+94 In questa postazione c'è olio bollente. Usa i guanti e fai molta attenzione.
+95 Usa guanti, grembiule e visiera quando maneggi l'olio.|Non toccare l'olio caldo e non gettarci nulla con forza.
+96 Metti l'olio nella vasca prima di accendere.|Calibra la friggitrice e prova il termostato di sicurezza.
+97 Accendi la cappa prima di usare la friggitrice.|Pulisci la vaschetta del grasso del condotto.
+98 -1. Residui bruciati\2. Aria   3. Sale\4. Calore\5. Detergente\6. Acqua
+99 I sei nemici accorciano la vita dell'olio.|Con olio rovinato la qualità peggiora.
+100 Impara a schiumare l'olio e a rabboccarlo.
+101 Se nella vasca restano residui, l'olio si rovina e va cambiato più spesso, con costi più alti.
+102 Copri la vasca quando non la usi, per esempio con bassa affluenza.|Pulisci intorno con un panno asciutto.
+103 Se l'olio scende sotto la linea, aggiungine.|Tieni sempre l'olio alla linea.
+104 Con poco olio il prodotto non è coperto e frigge male.|Con troppo olio non cuoce del tutto.
+105 Versa l'olio lungo il bordo della vasca per evitare schizzi.
+106 Sai perché la postazione di frittura deve restare pulita?
+107 È il punto più visibile del ristorante: dev'essere sempre pulito.
+108 Pulisci specchi, vetri e supporti con un panno asciutto.
+109 Niente attrezzi per le pulizie nella zona alimenti. Una postazione buste sporca peggiora la qualità.
+110 Togli sale e olio da vasche e supporti con un panno asciutto.
+111 Olio o sale rovesciati rendono le patatine unte o troppo salate.
+112 Se una patatina cade a terra, raccoglila con le pinze.
+113 Lavati le mani dopo le pulizie.
+114 Spazza il pavimento. Togliti il grembiule per pulire e poi lavati le mani.
+115 Asciuga subito l'olio rovesciato per evitare cadute e incendi.
+116 Schiumarola|Panno asciutto|Olio di rabbocco|Pinze per hash brown|Sacchetti per hash brown
+117 Chiedi al manager come gestire le scorte del ristorante.
+118 Paletta per patatine|Sale|Saliera|Sacchetti e astucci
+119 Nelle ore di punta non lasciare il tuo posto. Avvisa il crew se servono rifornimenti.|Se manca un ingrediente, la produzione rallenta.
+120 Conosci la regola «il primo che entra è il primo che esce»?
+121 Usa per primo ciò che è stato riposto per primo.
+122 Attenzione quando porti le latte d'olio!
+123 Piega le ginocchia e solleva con entrambe le braccia.|Non sollevare con la schiena.
+124 Divisa in ordine|Scarpe pulite
+125 Porta il cartellino|Porta cappellino o visiera|Lega i capelli lunghi|Porta una divisa pulita
+149 Pulisci i bagni ogni 30 minuti.
+150 Pulisci e disinfetta water, orinatoi e fasciatoi.|Usa il detergente per bagni McDonald's e panni monouso.
+151 Nelle ore di punta pulisci ogni 15 minuti.
+152 Usa guanti monouso.
+153 Usa gli attrezzi riservati al bagno.|Usa carta monouso, come la carta igienica.
+154 Pulisci specchi e lavandini.
+155 Pulisci pareti, divisori, porte e attrezzature.
+156 Pulisci water, orinatoi e cassette.
+157 Pulisci pavimenti e porte per eliminare gli odori.
+158 Elimina gli odori con il detergente per bagni McDonald's.|Altri dettagli nella «Guida C&S».
+159 Controlla i rifiuti nel mobile vassoi. Comprimili o svuotali se serve.
+160 Controllalo ogni 30 minuti e comprimi i rifiuti se serve.|Cambia il sacco prima che trabocchi.
+161 Togli resti e macchie dai bordi del coperchio.
+162 Raccogli i rifiuti da terra. Spazza polvere e piccoli resti.
+163 Spazza i piccoli rifiuti: cannucce, mozziconi, carta.
+164 Pulisci il cibo rovesciato.
+165 Togli le macchie di cibo con acqua calda.
+166 Lava i bordi.
+167 Lava i bordi regolarmente.
+168 Porta i rifiuti al cassonetto.
+169 Non trascinare i sacchi fino al cassonetto.|Non lasciare sacchi in vista nel parcheggio.
+170 Tieni chiusa e pulita l'area del cassonetto. Non lanciare i sacchi oltre il cancello.|Lavati le mani quando torni.
+171 Se c'è neve, spalala.
+172 Se serve, togli neve e ghiaccio dai marciapiedi con sale e pala.
+173 Controlla l'area giochi.|Assicurati che sia pulita.
+174 Controlla spesso il PlayPlace durante il giorno.|Cerca macchie, rifiuti e sporco.
+176 Svuota e pulisci i contenitori e metti sacchi nuovi.
+177 Se serve, chiudi la zona mentre pulisci.
+178 Se c'è un problema, puoi chiudere l'ingresso.|Il PlayPlace può trovarsi dentro il ristorante.
+179 Il modo in cui maneggi il cibo influisce sulla qualità e sulla sicurezza.
+180 Maneggiare male il cibo delude i clienti e fa calare le vendite.
+181 McDonald's applica il metodo HACCP.|HACCP: analisi dei pericoli e punti critici di controllo.
+182 Con controlli efficaci serviamo cibo senza batteri, virus o sostanze nocive.
+183 Che cosa mette in pericolo la sicurezza del cibo?
+184 Batteri e virus nocivi|Prodotti chimici (detergenti usati male)|Corpi estranei: vetro, metallo
+185 Sono microrganismi presenti ovunque: cibo, acqua, aria e perfino nel tuo corpo.
+186 Non tutti sono nocivi, ma alcuni causano intossicazioni.
+187 Come evitare che batteri nocivi arrivino sul cibo?
+188 Lavarsi bene le mani|Usare disinfettanti|Maneggiare bene i cibi crudi
+189 Tenere pulito|Tenere al freddo|Uccidere i batteri
+190 I batteri si moltiplicano nei cibi conservati male o buttati.
+191 Segui le procedure corrette per preparare e conservare il cibo.
+192 Tieni al freddo i cibi freddi e al caldo quelli caldi, così i batteri non crescono.
+193 La temperatura di mantenimento è quella al cuore dei cibi tenuti nell'UHC o nell'armadio dei nuggets.
+194 Uova: 74°C|Hamburger 10:1: 69°C
+195 Cuocere bene gli ingredienti crudi, come hamburger 10:1 e uova, uccide i batteri nocivi.
+196 Tra 4 e 60°C (zona di pericolo) i batteri crescono in fretta in carne, uova e verdure.
+197 L'armadio di mantenimento è a 60°C.|Rispetta la durata secondaria di ogni prodotto.
+198 Tieni i prodotti refrigerati sotto i 4°C.
+199 Tieni i surgelati a -18°C o meno.
+200 Stai male? Avvisa e non venire: raffreddore, diarrea, nausea o altri segni di infezione.
+201 Il rischio di trasmettere germi ad altri e al cibo è alto.
+202 Se ti senti male al lavoro, dillo al manager.
+203 Avvisalo subito: il rischio di trasmettere germi è alto.
+204 Non toccare il cibo se hai tagli o ferite alle mani.
+205 Nelle ferite crescono batteri che passano al cibo e causano intossicazioni.
+206 Tieni le unghie corte.
+207 Le unghie lunghe sono difficili da lavare bene.|I batteri si annidano sotto le unghie e tra le dita, poi passano al cibo.
+208 Lega i capelli lunghi sotto il cappellino o la visiera.
+209 Altrimenti possono cadere capelli nel cibo.|Un aspetto trascurato non piace ai clienti.
+210 Lavati le mani con il sapone McDonald's prima di iniziare.
+211 Il sapone e il metodo giusto eliminano bene batteri e virus.
+212 Batteri o virus sulle tue mani passano a tutto ciò che tocchi, come i tavoli.
+213 È la contaminazione secondaria (o crociata).|La sicurezza del cibo comincia da mani pulite.
+214 =6
+215 Mani lavate bene e spesso garantiscono un servizio sicuro.
+216 -1. Cappellino/visiera e grembiule\2. Abiti puliti\3. Lavare fino ai gomiti
+217 -4. Abbastanza sapone\5. Strofinare\6. Sciacquare\7. Asciugare con la carta
+218 Strofina i palmi tra loro.
+219 Intreccia le dita e strofina tra l'una e l'altra.
+220 Strofina il dorso di una mano con il palmo dell'altra.
+221 Strofina il dorso delle dita con i palmi.
+222 Stringi il pollice nell'altra mano e strofina dalla base.
+223 Il pollice della mano che stringe strofina l'altro pollice.
+224 Strofina bene sotto le unghie.
+225 Qui è utile uno spazzolino per unghie.
+226 Lava con cura dal polso al gomito.
+227 Sciacqua con acqua corrente e asciuga con la carta.|Sciacqua cinque secondi con un bicchiere da 18 oz pieno almeno all'80%.
+228 Almeno una volta all'ora|Dopo il bagno e le pulizie|Prima del lavoro|Prima di toccare il cibo
+229 Dopo una pausa|Dopo aver toccato i rifiuti|Dopo aver raccolto qualcosa da terra|Dopo esserti toccato il viso
+230 Microrganismi nocivi passano dal cibo crudo a quello cotto.
+231 Hamburger 10:1, uova e salsiccia crudi possono avere batteri pericolosi.
+232 Possono passare anche a cibi che non si cuociono.
+233 I batteri dei cibi crudi passano agli altri tramite mani, utensili e attrezzature.
+234 L'immagine mostra come succede.
+235 Un membro del crew tocca cibo crudo e poi un apparecchio. Un altro tocca l'apparecchio e poi altro cibo.
+236 Dopo aver toccato cibo crudo, pulisciti le mani con una salvietta o lavale subito.
+237 Il cibo contaminato da prodotti chimici non è sicuro.
+238 Tieni il cibo ad almeno 15 cm da terra.|Segui le istruzioni dei detergenti.
+239 Un prodotto chimico usato o riposto male può contaminare il cibo.
+240 Riponi i prodotti chimici a parte, lontano dal cibo.|Etichettali per evitare errori.|Usa solo i detergenti forniti.
+241 Vicino al cibo usa solo lo spray all'alcol McDonald's.
+242 Un pezzo di metallo o di plastica nel cibo è molto pericoloso.
+243 Segnala subito al manager gli oggetti rovinati: viti allentate, cestelli rotti, plastica crepata...
+244 Evita che corpi estranei finiscano nel cibo.
+245 Avvolgi il cibo prima di riporlo.|Non mettere le scatole di cibo per terra.
+246 Non tagliare i bordi dei cartoni.|Copri con la pellicola la carne nel freezer della piastra.
+247 È il tempo da quando un ingrediente esce dal freddo a quando si usa.
+248 Una volta aperto, un ingrediente resta fresco solo per un tempo limitato.
+249 Oltre quel tempo l'ingrediente non rispetta gli standard McDonald's e va buttato.
+250 =6
+251 L'albume crudo rimasto sul guscio può essere contaminato e causare un'intossicazione. Segui bene la procedura.
+252 Metti salviette antibatteriche alla postazione e cambiale almeno una volta all'ora, o quando sono secche o sporche.
+253 Cuociuova: 132-138°C
+254 Se la regolazione è sbagliata, il cibo resta crudo o cuoce troppo.|Per questo la temperatura di ogni apparecchio è molto importante.
+255 Cuociuova\Standard: 2 min\Prolungato: 2 min 30 s
+256 Per regolare il tempo, guarda la scheda di sicurezza e parti dal tempo del giorno prima.
+257 Chiedi al manager prima di cambiare un tempo. È lui che controlla le temperature di cottura e le regola.
+258 La tabella UHC indica quanto preparare.
+259 Controlla lì i livelli degli ingredienti. Seguono le vendite del ristorante.
+260 Indica gli ingredienti da preparare in base alle vendite (basse, normali, ore di punta).
+261 Senza seguire la tabella UHC c'è troppo o troppo poco prodotto e il ristorante ci perde.
+262 Evita la contaminazione crociata.
+263 Butta il guscio appena rotto l'uovo, nel contenitore accanto al cuociuova. Non rimetterlo mai nel vassoio.
+264 L'uovo crudo rimasto sul guscio può contaminare le uova intere.
+265 La spatola Hutzler gialla serve solo per le uova crude. Ha un suo contenitore quadrato.
+266 Rompi i tuorli con la spatola Hutzler gialla.|Usa la paletta per uova per il bacon canadese e per togliere le uova.
+267 Rimetti la spatola nel contenitore quadrato e puliscila ogni quattro ore.
+268 Contro la contaminazione, premi la punta della spatola sulla piastra calda per sterilizzarla.
+269 Tieni le uova ad almeno 60°C al cuore.
+270 Sopra i 60°C i batteri nocivi non crescono.
+271 Cotte bene|Buona forma|Calde e morbide
+272 132-138°C|Standard: 2 min|Prolungato: 2 min 30 s
+273 Le uova devono essere a temperatura ambiente.|Metti acqua tiepida nella caraffa.
+274 Spruzza l'olio sul cuociuova.
+275 2 o 3 spruzzi per anello, da 10 cm di altezza.
+276 Rompi le uova una alla volta al centro degli anelli.
+277 Batti l'uovo su una superficie piana e aprilo al centro dell'anello.|Butta il guscio nel contenitore accanto, senza lasciarne pezzi nell'uovo.
+278 Togli i pezzi di guscio con le pinzette sterilizzate.|Butta le uova con colore o aspetto strano.
+279 Pulisciti le mani con una salvietta antibatterica per evitare la contaminazione.
+280 Gira il tuorlo con la spatola Hutzler gialla, come indicato.
+281 Per le uova crude usa solo la spatola Hutzler gialla, per evitare la contaminazione.
+282 Appoggia la punta della spatola su ogni tuorlo e gira di 180° per appiattirlo.
+283 Chiudi il coperchio, versa l'acqua tiepida nell'imbuto e avvia il timer.
+284 Se l'acqua è troppo fredda c'è poco vapore e le uova cuociono male.
+286 Prepara un vassoio UHC con carta pulita.
+287 Usa sempre vassoi e carta puliti.|La carta mantiene il calore ed evita la contaminazione.
+288 Togli le uova dal cuociuova.
+289 Al secondo segnale apri subito il coperchio e poi gli anelli, in ordine.
+290 Toglile con la paletta per uova e mettile sul vassoio UHC.|Fino a 18 uova per vassoio (3 colonne, 6 file).
+291 Il tuorlo dev'essere rappreso e non colare.|L'uovo resta morbido, ma senza parti liquide.
+292 I bordi devono essere interi e l'uovo non deve tremare.
+294 Metti il vassoio nell'UHC e avvia il timer.
+295 Metti il vassoio al suo posto nell'UHC e avvia il timer.|Mantenimento: 20 min.|Temperatura dell'UHC: 79°C.
+296 Pulisci e riponi il cuociuova.
+297 Pulisci attrezzi per uova, vassoi UHC e utensili almeno ogni quattro ore.
+298 Un po' irregolari|Croccanti|Ben tostati
+299 Tempo per 5 muffin\(controlla a occhio)|HEMT-12: 50-55 s|MT12: 85-90 s
+300 Separa le metà del muffin.
+301 Tieni il muffin con due mani e separa piano le metà con i pollici.|Non torcerlo, si strapperebbe.
+302 Disponili sulla spatola grande.
+303 Lato tagliato in su: la corona verso il manico, la base davanti.
+304 Infila la spatola grande nel tostapane.
+305 Infila la spatola carica nel tostapane, poi tira la leva per sfilarla.|Riponi le spatole sotto il tostapane.
+307 Togli i muffin dal tostapane.
+308 Quando il tostapane suona, tira la leva per fermarlo.
+309 Infila la spatola nel tostapane per prendere i muffin.|Controlla che ci siano tutte le metà.
+310 Spruzza l'olio sui muffin.
+311 Tre spruzzi sul lato tostato della corona danno un gusto di burro.
+312 Metti i muffin sul vassoio UHC.
+313 Passali dalla spatola al vassoio, con il lato tostato della base in su.
+314 Metti la corona sulla base, lato tostato in giù, con i bordi allineati.|Massimo 5 per vassoio UHC (1 colonna, 5 file).
+316 Mettili nell'UHC e avvia il timer.
+317 Metti il vassoio al suo posto nell'UHC e avvia il timer.|Mantenimento massimo: 20 min.|Temperatura dell'UHC: 79°C.
+318 Butta i muffin rimasti dopo questo tempo o alla fine della colazione.
+319 Un po' irregolari|Elastici fuori e morbidi dentro.
+320 Inizia il pre-Q-ing con i griddle cake ancora surgelati.
+321 Dopo il Q-ing lascia raffreddare 8 min prima di assemblare il McGriddle.|Nel contenitore Q-ing grande entrano al massimo 3 porzioni (6 pezzi).
+322 Fai altro pre-Q-ing durante la colazione se serve.|Per la qualità, non superare un carico completo.
+323 Prendi dal freezer i cake che ti servono.
+324 A fine colazione rimetti i sacchetti nella cella frigorifera. Usali per primi il giorno dopo.
+325 Metti un foglio di carta nel contenitore Q-ing grande e allinea i griddle cake.
+326 Mettili uno a uno con il logo M in basso, poi copri.|La carta dura tutta la colazione; cambiala se si strappa.
+327 Metti il contenitore grande nel forno Q-ing.
+328 Quando suona, apri lo sportello e togli i griddle cake dal contenitore con le pinze.
+329 Toglili con cura, così la carta non si attacca ai griddle cake.
+330 Cambia la carta se si strappa.
+331 Spostali nel contenitore per scongelare o sul vassoio di alluminio.|Usa le pinze e non coprirli.
+332 Quel contenitore o vassoio serve solo per i griddle cake. Puliscilo prima di ogni uso.
+333 Contenitore per scongelare: 20 porzioni (40 pezzi), 2 colonne, 20 file|Vassoio di alluminio: 18 porzioni (36 pezzi), 2 colonne, 18 file
+334 Questi contenitori e vassoi possono essere caldi.
+335 Piega in due la carta UHC, scrivici l'ora di mantenimento e mettila sul contenitore.
+336 In alto scrivi l'ora 8 min dopo l'ultimo griddle cake. In basso scrivi quell'ora più tre ore.
+337 Niente matite in questa zona, per evitare la contaminazione. Usa una penna.
+338 Scritta l'ora, lascia raffreddare sopra il bunker o sotto l'UHC.
+339 Una volta freddi, mettili con le pinze in un contenitore quadrato con griglia, senza coprire.
+340 Contenitore da 1/2: massimo 24 porzioni (48 pezzi), 6 colonne, 8 file|Contenitore da 1/3: massimo 12 porzioni (24 pezzi), 6 colonne, 4 file
+341 La carta con l'ora segue i cake nel contenitore quadrato.
+342 Se quella carta si strappa, preparane una nuova.
+343 Non prendere i cake direttamente dal contenitore per scongelare o dal vassoio.|Segui l'ora scritta.
+344 Bollente|Succoso|Cotto bene
+345 I medaglioni di salsiccia surgelati sono crudi e possono avere batteri.
+346 Contro la contaminazione, segui bene le regole di sicurezza.
+347 Metti salviette antibatteriche al freezer della piastra e cambiale almeno una volta all'ora, o quando sono secche o sporche.
+348 Piastra superiore: 218°C|Piastra: 177°C
+349 Se la regolazione è sbagliata, la carne resta cruda o cuoce troppo.|Per questo la temperatura della piastra è molto importante.
+350 Medaglione di salsiccia: 82 s
+351 Le impostazioni si cambiano dal pannello davanti alla piastra.
+352 La piastra a regolazione automatica imposta da sola l'altezza in base al prodotto scelto.
+353 Piastra superiore: 218°C|Piastra: 177°C|Tempo: circa 82 s\(medaglioni di salsiccia)
+354 Prepara le salviette.|Chiedi al manager le regole d'igiene.
+355 Apri la piastra superiore e prendi la carne dal freezer della piastra.
+356 Disponi la carne da davanti a dietro e da sinistra a destra.
+357 Chiudi la piastra superiore e pulisciti le mani con una salvietta.
+358 Passa 4 medaglioni sul vassoio UHC, da davanti a dietro e da sinistra a destra.
+359 Tempo massimo per toglierli: 18 s.|Massimo 24 medaglioni per vassoio UHC (4 colonne, 6 file).
+360 Infila la spatola sotto la carne e tienila ferma con la spatola Hutzler grigia.|Togli un pezzo alla volta e impilane quattro.
+361 Con una lama poco affilata la carne si rompe e poi si secca durante il mantenimento.
+362 Inclina la spatola per scolare il succo. Premi con la Hutzler grigia, poi passa su un vassoio UHC con carta.
+363 Non mescolare carne vecchia e nuova sullo stesso vassoio.
+364 Metti il vassoio nell'UHC e avvia il timer.
+365 Metti il vassoio al suo posto nell'UHC e avvia il timer.|Mantenimento massimo: 60 min.|Temperatura dell'UHC: 79°C.
+366 Quando l'UHC suona e mostra «00», butta la carne. Non riavviare il timer. Così la qualità resta alta.
+367 Tieni la carne ad almeno 60°C.
+368 Pulisci la piastra, premi il tasto standby e pulisciti le mani con una salvietta.
+369 Contro la contaminazione, pulisciti le mani dopo aver premuto il tasto standby.
+373 Cuociuova: 135°C (4 s)|Piastra: 177°C (3 s)
+374 Usa sempre vassoi e carta puliti.
+375 Prendi il bacon canadese dal frigorifero.
+376 Prendi solo quello che userai in 30 minuti.
+377 Metti il bacon sulla zona fredda del cuociuova o della piastra.
+378 Mettilo a 5-10 cm dal bordo davanti.|Sei fette al massimo.
+379 Gira il bacon canadese.
+380 Quando hai disposto le sei fette, girale.|Dopo 3-4 s girale nello stesso ordine con la paletta per uova o la spatola per carne.
+381 Togli il bacon canadese a tre fette per volta.
+382 Toglilo dopo aver girato tutte e sei le fette.|Con la paletta per uova o la spatola per carne, segui lo stesso ordine.
+383 Metti una fetta su quella accanto, fino a tre.|Passale su un vassoio UHC con carta.
+386 Metti il vassoio al suo posto nell'UHC e avvia il timer.|Mantenimento massimo: 30 min.|Temperatura dell'UHC: 79°C.
+387 Quando l'UHC suona e mostra «00», butta il bacon. Non riavviare il timer. Così la qualità resta alta.
+388 La piastra scotta. Attenzione.|Se ti bruci, metti subito la parte sotto l'acqua fredda.
+389 Usa i guanti per non bruciarti.
+390 Per la pulizia finale usa i guanti e il detergente McDonald's per alte temperature.
+391 Pulisci la piastra dopo ogni carico.
+392 -1. Raschia la piastra da davanti a dietro.\2. Passa il tergipiastra dall'alto in basso sul foglio.
+393 -3. Con il tergipiastra spingi l'olio da dietro verso la canalina del grasso.\4. Pulisci i bordi del foglio e della piastra superiore almeno ogni 15 min.
+394 -5. Pulisci gli attrezzi con un panno umido e riponili.\6. Premi standby per chiudere la piastra superiore.
+395 Le scorte seguono la regola 24/2.
+396 Carta: scorte per 24 h. Surgelati nel freezer della piastra: per 2 h.|Chiedi al manager le regole del ristorante.
+397 Nelle ore di punta non lasciare il tuo posto. Avvisa il crew se servono rifornimenti, così la piastra non si ferma.
+398 Se manca un ingrediente, il servizio rallenta.
+399 Pulisci le lame di ricambio della spatola e del raschietto.
+400 Una lama poco affilata rompe la carne quando la togli dalla piastra.
+401 La carne rotta perde succo, si secca durante il mantenimento e perde qualità.
+402 Pulisci spatola e raschietto cinque volte al giorno.
+403 Apertura|Prima di pranzo|Dopo pranzo|Prima di cena|Dopo cena
+404 Pulisci e sterilizza attrezzature e utensili.
+405 Pulisci e disinfetta vassoi UHC, utensili e supporti almeno ogni quattro ore.
+406 Così si ferma la crescita dei batteri sulle attrezzature.
+407 Lava il pavimento intorno alla piastra.
+408 Lava i pavimenti almeno cinque volte al giorno.
+409 Cambia il foglio di cottura ogni giorno.
+410 Quando il cibo si attacca.|Quando il foglio si strappa.|Quando il rivestimento nero o marrone si consuma.
+411 I residui bruciati sul foglio riducono il calore e peggiorano gusto e aspetto della carne.
+412 Pulisci spesso la parte alta e il davanti della piastra.
+413 Usa un panno pulito e sterile.|La superficie dev'essere senza grasso né impronte.
+414 Quando la canalina del grasso è piena a 3/4, svuotala nel secchio apposito.
+415 Prima chiedi al tuo istruttore di mostrarti come si fa.
+416 La canalina del grasso è pesante. Non rovesciarla e non bruciarti.
+417 Pulisci subito il grasso rovesciato.|Usa i guanti per non bruciarti.
+418 Con la temperatura sbagliata la carne resta cruda o cuoce troppo.
+419 Un hamburger 10:1 deve arrivare a 69°C al cuore. Per questo è molto importante regolare bene la piastra per ogni prodotto.
+420 Regola il tempo perché l'hamburger 10:1 arrivi alla giusta temperatura al cuore.|Metti salviette antibatteriche al freezer della piastra.
+421 Hamburger 10:1: 38 s|Hamburger teriyaki: 80 s|Hamburger 4:1: chiedi al manager
+422 Sono rosa e si separano facilmente.
+423 La qualità cala se:\・restano troppo a lungo nel freezer della piastra;\・lo sportello del freezer resta aperto.
+424 La qualità cala anche se:\・la temperatura non è tra -23 e -18°C.
+425 Butta la carne cruda diventata marrone, rosso vivo o bianca.|Butta quella che si separa male o ha molto ghiaccio.
+426 Piastra superiore: 218°C|Piastra: 177°C|Tempo: circa 38 s
+427 Fai controllare al manager il prodotto scelto.
+429 Disponi gli hamburger 10:1 da sinistra a destra.|Se i bordi sono rossi dopo la cottura, non usarli.
+430 Metti il vassoio UHC vicino alla piastra.|Usa sempre vassoi e carta puliti.|La carta mantiene il calore ed evita la contaminazione.
+431 Quando la piastra superiore si apre, condisci la carne.
+432 Il condimento non deve scendere sotto la linea dello spargitore.|Se scende, può uscirne il doppio.
+433 Prime due file: inclina lo spargitore con i fori paralleli alla carne. Dietro, inclinalo e condisci.
+434 Se la carne in fondo si sposta, anche di poco, il condimento sarà irregolare.
+435 Passa gli hamburger sul vassoio UHC, da davanti a dietro.
+436 Toglili appena finita la cottura. Se cuociono troppo si seccano e perdono gusto.
+437 Con la spatola per carne e la Hutzler grigia, togline uno alla volta e impilane quattro.
+438 Non scolare il succo.|Togli il succo dalla spatola con una salvietta prima di riusarla.
+439 Rispetta il tempo per togliere la carne. Va dall'apertura della piastra superiore all'ultimo pezzo sul vassoio UHC.
+440 Tempo massimo per toglierli: 18 s.|Massimo 16 hamburger per vassoio UHC (4 colonne, 4 file).
+441 =262
+442 Usa due spatole per non toccare il cibo a mani nude.
+443 Metti il vassoio al suo posto nell'UHC e avvia il timer.|Mantenimento massimo: 15 min.|Temperatura dell'UHC: 85°C.
+445 Se i bordi degli hamburger 10:1 sono rossi dopo la cottura, non usarli.
+446 Piastra superiore: 218°C|Piastra: 177°C|Tempo: chiedi al manager
+449 Disponi gli hamburger 4:1 da davanti a dietro.
+450 Segui lo schema di posizione.|Massimo sei hamburger alla volta.
+452 Metti la carta nel vassoio UHC da 1/3 e aggancialo alla piastra.
+454 Quando la piastra superiore si apre, condisci gli hamburger 4:1 come indicato.
+455 Non toccare la piastra superiore.|Condisci da davanti a dietro, in senso orario.
+456 Passa gli hamburger 4:1 sul vassoio UHC, da davanti a dietro.
+457 Toglili a tre a tre, da davanti a dietro.|Non scolare il succo.|Maneggiali con cura per non romperli.
+458 Pulisci la spatola dopo ogni uso e rimettila nel suo supporto.|Rispetta la rotazione e riponila al suo posto.
+459 Tempo per toglierli: 15 s (sei hamburger).|Massimo 12 hamburger per vassoio (3 colonne, 4 file).
+462 Tieni gli hamburger 4:1 ad almeno 60°C.
+464 Pulisci la piastra con il raschietto e il tergipiastra.|Togli i residui bruciati con un panno da piastra.
+466 Taglia il bordo della carne. Un 4:1 è spesso e può restare rosso. Controlla che dentro non sia crudo.
+467 Se nelle ore di punta la carne sta finendo, fai il carico successivo prima di svuotare l'UHC.
+468 Non toccare la piastra superiore.|Condisci a S rovesciata (zigzag), da davanti a dietro.
+470 Vuol dire cuocere di seguito più carichi di hamburger 10:1.
+471 Serve per avere abbastanza carne nell'UHC.|Chiedi al manager quando usarla.
+472 Controlla le scorte.
+473 Apri la piastra superiore.
+474 Disponi il lotto A e chiudi la piastra superiore.
+475 Hai 10 s per disporre gli hamburger 10:1.
+476 Disponi il lotto B e chiudi la piastra superiore.
+478 Condisci e togli il lotto A.
+479 Condisci la carne, toglila e impilala sul vassoio UHC.
+480 Condisci e togli il lotto B.
+481 Metti il vassoio nell'UHC.
+482 Avvia il timer dell'UHC.
+483 Piastra superiore: 218°C|Piastra: 177°C|Tempo: circa 80 s
+484 Prodotto scelto:\TERIYAKI (piastra a regolazione automatica)
+486 Fino a 9 hamburger alla volta, disposti come i 10:1.|Le salviette non servono: la salsa teriyaki uccide i batteri.
+487 Chiudi la piastra superiore e prepara un vassoio UHC con carta pulita.
+488 Quando la piastra superiore si apre, passa la carne sul vassoio UHC, da davanti a dietro.
+489 Usa la spatola per carne e la Hutzler grigia.|Togline uno alla volta e impilane quattro.
+490 Togli il succo dalla spatola con una salvietta prima di riusarla.|Massimo 16 hamburger per vassoio UHC (4 colonne, 4 file).
+492 Metti il vassoio al suo posto nell'UHC e avvia il timer.|Mantenimento massimo: 60 min.|Temperatura dell'UHC: 85°C.
+494 Pulisci la piastra e premi standby per chiudere la piastra superiore.
+495 Fino a 8 hamburger alla volta, disposti come i 10:1.|Le salviette non servono: la salsa teriyaki uccide i batteri.
+498 Il lavoro di ognuno conta per la soddisfazione del cliente.
+499 Il nostro obiettivo: cibo fresco, fatto con ingredienti conservati alla temperatura giusta.
+500 La velocità conta: un servizio lento fa aspettare il cliente. Ma i panini devono anche essere belli.
+501 Tutti toccano il cibo: ognuno è responsabile della sua sicurezza.
+502 -(panino)|Caldo|Fresco|Invitante|Sicuro

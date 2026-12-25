@@ -1,0 +1,444 @@
+0 Fresquinhas e bem quentes|Com o sal na medida|Em sacos cheios
+1 Temperatura: 168°C|Tempo: 2 min 55 s ± 5 s, cuba cheia
+2 O óleo está muito quente!|Antes de encher o cesto, ajuste o timer em “Batatas fritas”.
+3 -(com o saquinho)|Pequena: 75 g|Média: 143 g|Grande: 181 g
+4 Confira o peso na balança de batatas.|Tenha saquinhos, caixinhas e sal suficientes.|Veja se o óleo chega à linha.
+5 Use o sabonete McDonald's. Lave bem as mãos e seque com papel-toalha.
+6 Lave as mãos pelo menos uma vez por hora.
+7 Pegue as batatas. Abra o saco por cima.
+8 Manuseie as batatas congeladas com cuidado: elas quebram fácil.|Ficam guardadas no freezer. Pegue só o necessário e só na hora de usar.
+9 Não congele de novo batatas descongeladas.|Se sobrarem no fechamento, descarte.|Descarte também batatas com cristais de gelo.
+10 Ponha o saco no funil e despeje as batatas devagar.
+11 As batatas são frágeis. Despeje com cuidado, sem sacudir o saco.|Para manter a qualidade, siga todos os passos.
+12 Despeje o próximo saco no sentido contrário e feche o funil.
+13 Despeje os sacos no funil alternando o sentido.|Dobre os sacos abertos e devolva ao freezer. Descarte os vazios.
+14 Ajuste a quantidade por cesto.
+15 Ajuste o seletor de carga para a quantidade desejada.
+16 Ponha o cesto na guia de cima. Ele se enche em intervalos fixos.
+17 Tire do cesto os restos de batata frita.|Não use cestos com arames soltos ou danificados.
+18 Ponha a bandeja na mesa e alinhe quatro cestos.
+20 Encha os cestos de dois em dois, da esquerda para a direita.
+21 Divida as batatas por igual entre os cestos.|Elas são frágeis: não sacuda o saco.|Ao despejar, guie-as de leve com as mãos.
+22 Movimento baixo: seis cestos por saco.|Movimento normal e pico: quatro cestos por saco.|As batatas que caem na bandeja especial vão para o cesto.
+23 Pendure os cestos no suporte na ordem indicada.
+24 Siga os passos para manter as batatas em perfeito estado.|Dobre os sacos abertos e devolva ao freezer. Descarte os vazios.
+25 Pegue o cesto da frente do dispensador.
+26 Pegue o cesto de baixo, do lado da fritadeira.
+27 Se a estação de embalagem fica à direita, abaixe os cestos na ordem indicada.
+28 Alterne os cestos na cuba para manter a temperatura do óleo.|Espere pelo menos 30 s entre um cesto e outro.
+29 Abaixe o cesto na cuba e inicie o timer.
+30 Quando tocar (após 30 s), levante o cesto e sacuda 3 ou 4 vezes.
+31 Sacudir evita que as batatas grudem e deixa a fritura mais uniforme.
+32 Com o lado plano da pá, empurre as batatas da bandeja para o suporte de batatas.
+34 Quando tocar, desligue. Tire o cesto e escorra de 5 a 10 s.
+35 Sacuda o cesto de leve sobre a cuba, sem bater.|Confira a cor: bem douradas.
+36 Depois de escorrer o óleo, inicie o timer de conservação.
+37 Confira a aparência das batatas e inicie o timer de conservação.
+38 Agora passe as batatas para a bandeja de embalagem.
+39 Não misture batatas velhas e novas.
+41 Ponha o cesto de volta sobre a cuba para escorrer.
+42 Ponha o cesto vazio sobre a cuba: o óleo pinga dentro dela, e não no chão.|Depois, devolva o cesto ao suporte.
+43 Salgue na hora e misture tudo.
+44 Salgue em arco triplo com o saleiro.|O sal estraga o óleo: mantenha-o longe da cuba.
+45 Depois de salgar, mexa as batatas com a pá, sem quebrá-las!
+46 Segure a pá com uma mão e o saquinho ou a caixinha com a outra.
+47 Com movimento baixo, embale só o necessário.|Guarde as batatas na bandeja, não no suporte.
+48 Movimento normal e pico: deixe tamanhos L, M e S no suporte.|Deixe livres as duas primeiras fileiras.
+49 Ponha a ponta estreita da pá no saquinho. Aperte os lados da caixinha e empurre o fundo para abri-la.
+50 Segure a pá e o saquinho com uma só mão.
+51 Segure o cabo com o polegar e o indicador. Os outros dedos seguram o saquinho por trás e apoiam a pá.
+52 Incline a pá para os lados para pôr as batatas em pé e despeje no saquinho.
+53 Não force as batatas no saquinho.
+54 Segure a pá e a caixinha separadas. Não amasse a caixinha.
+55 Ponha as batatas embaladas no suporte.
+57 Sirva em até 7 minutos.
+58 Se passar o tempo de conservação, descarte as batatas na hora.
+59 Abaixe o cesto 1 no óleo.
+60 Aqui, a estação de embalagem fica à direita.|Use este método quando a loja está calma.
+61 Quando o timer tocar, levante o cesto, escorra e inicie a conservação.
+62 Escorra de 5 a 10 s.
+63 Depois de abaixar o cesto 2, vire o cesto 1 na bandeja.
+65 Abaixe o cesto 1. Após 30 s, levante, sacuda e abaixe o cesto 2.
+66 Use este método quando a loja está cheia.
+67 Abaixe o cesto 3 após 30 s e o 4 após mais 30 s.
+68 Quando o timer tocar, tire os cestos na ordem.
+69 Tire o cesto, escorra de 5 a 10 s e inicie a conservação.|Vire na bandeja, salgue, misture e embale.
+70 Repita este ciclo até o fim do pico.
+71 Quentes e frescos|Crocantes|Bem dourados
+72 Temperatura: 182°C|Tempo: 2 min 45 s ± 5 s
+73 O óleo está muito quente!|Tenha saquinhos suficientes.|Veja se o óleo chega à linha.
+75 Encha os cestos como indicado (embalagem à direita).
+76 Encha longe do óleo para não caírem migalhas nele.
+77 Ponha a grade sobre o cesto.|Cabem até oito hash browns por cesto, um em cada espaço.
+78 Abaixe o cesto no óleo e inicie o timer.
+79 Se já houver um cesto na cuba, espere pelo menos 30 s.
+80 Quando tocar, tire o cesto e escorra de 5 a 10 s.
+81 Sacuda o cesto com cuidado sobre a cuba, sem bater.
+82 Depois de escorrer, inicie o timer de conservação.
+83 Confira a aparência do produto e inicie o timer de conservação.
+84 Passe para a bandeja de embalagem. Devolva o cesto vazio à cuba.
+85 Incline o cesto de lado para virar na bandeja.|Não misture produtos velhos e novos.
+86 Se precisar, retire com a pinça.|Ponha o cesto vazio sobre a cuba: o óleo pinga dentro dela, e não no chão.
+88 Embale os hash browns conforme a necessidade.
+90 Abra o saquinho com a pinça e ponha o hash brown.|No pico, arrume os saquinhos da frente para trás e da direita para a esquerda.
+92 Sirva em até 10 minutos.
+93 O primeiro que entra é o primeiro que sai.|Se passar o tempo de conservação, descarte na hora.
+94 Esta estação tem óleo quente. Use luvas e tome muito cuidado.
+95 Use luvas, avental e protetor facial para lidar com o óleo.|Não toque no óleo quente nem jogue nada com força.
+96 Ponha o óleo na cuba antes de ligar.|Calibre a fritadeira e teste o termostato de segurança.
+97 Ligue o exaustor antes de usar a fritadeira.|Limpe a bandeja de gordura do duto.
+98 -1. Resíduos queimados\2. Ar   3. Sal\4. Calor\5. Detergente\6. Água
+99 Os seis inimigos encurtam a vida do óleo.|Óleo estragado diminui a qualidade.
+100 Aprenda a escumar o óleo e a completar o nível.
+101 Se ficarem resíduos na cuba, o óleo estraga e precisa ser trocado mais vezes, o que custa caro.
+102 Tampe a cuba quando não a usar, como no movimento baixo.|Limpe em volta com um pano seco.
+103 Se o óleo ficar abaixo da linha, complete.|Mantenha sempre o óleo na linha.
+104 Com pouco óleo, o produto não fica coberto e frita mal.|Com óleo demais, não cozinha por completo.
+105 Despeje o óleo pela borda da cuba para não espirrar.
+106 Você sabe por que a estação de fritura deve ficar limpa?
+107 É o lugar mais visível da loja: precisa estar sempre limpo.
+108 Limpe espelhos, vidros e suportes com um pano seco.
+109 Não use material de limpeza na área de alimentos. Uma estação de embalagem suja reduz a qualidade.
+110 Limpe o sal e o óleo das bandejas e dos suportes com um pano seco.
+111 Óleo ou sal derramado deixa as batatas gordurosas ou salgadas demais.
+112 Se cair uma batata no chão, pegue com uma pinça.
+113 Lave as mãos depois de limpar.
+114 Varra o chão. Tire o avental para limpar e lave as mãos no final.
+115 Limpe na hora o óleo derramado para evitar escorregões e incêndios.
+116 Escumadeira|Pano seco|Óleo de reposição|Pinça para hash browns|Saquinhos para hash browns
+117 Pergunte ao gerente como cuidar do estoque da loja.
+118 Pá de batatas|Sal|Saleiro|Saquinhos e caixinhas
+119 No pico, não saia do seu posto. Avise a equipe se precisar repor.|Se faltar um ingrediente, a produção atrasa.
+120 Você conhece a regra “o primeiro que entra, sai primeiro”?
+121 Use primeiro o que foi guardado primeiro.
+122 Cuidado ao carregar as latas de óleo!
+123 Dobre os joelhos e levante com os dois braços.|Não levante com as costas.
+124 Uniforme arrumado|Sapatos limpos
+125 Use o crachá|Use boné ou viseira|Prenda o cabelo comprido|Use uniforme limpo
+149 Limpe os banheiros a cada 30 minutos.
+150 Limpe e desinfete vasos, mictórios e trocadores.|Use o limpador de banheiro McDonald's e panos descartáveis.
+151 No pico, limpe a cada 15 minutos.
+152 Use luvas descartáveis.
+153 Use os utensílios próprios do banheiro.|Use papel descartável, como papel higiênico.
+154 Limpe espelhos e pias.
+155 Limpe paredes, divisórias, portas e equipamentos.
+156 Limpe vasos, mictórios e caixas-d'água.
+157 Limpe pisos e portas para eliminar os odores.
+158 Elimine os odores com o limpador de banheiro McDonald's.|Mais detalhes no “Guia C&S”.
+159 Confira a lixeira de bandejas. Compacte ou esvazie se precisar.
+160 Confira a cada 30 minutos e compacte se precisar.|Troque o saco antes que transborde.
+161 Limpe os restos e as manchas das bordas da tampa.
+162 Recolha o lixo do chão. Varra o pó e os restos pequenos.
+163 Varra o lixo pequeno: canudos, bitucas e papéis.
+164 Limpe a comida derramada.
+165 Tire as manchas de comida com água quente.
+166 Limpe as beiradas.
+167 Limpe as beiradas com regularidade.
+168 Leve o lixo para a caçamba.
+169 Não arraste os sacos até a caçamba.|Não deixe sacos à vista no estacionamento.
+170 Mantenha a área da caçamba fechada e limpa. Não jogue os sacos por cima.|Lave as mãos ao voltar.
+171 Se houver neve, retire.
+172 Se precisar, tire a neve e o gelo das calçadas com sal e pá.
+173 Inspecione a área de brinquedos.|Veja se está limpa.
+174 Inspecione o PlayPlace várias vezes ao dia.|Procure manchas, lixo e sujeira.
+176 Esvazie e limpe as lixeiras e ponha sacos novos.
+177 Se precisar, feche a área durante a limpeza.
+178 Se houver um problema, você pode fechar a entrada.|O PlayPlace pode ficar dentro da loja.
+179 O jeito de lidar com os alimentos afeta a qualidade e a segurança deles.
+180 Lidar mal com os alimentos decepciona o cliente e derruba as vendas.
+181 O McDonald's aplica o método HACCP.|HACCP: análise de perigos e pontos críticos de controle.
+182 Com controles eficazes, servimos comida sem bactérias, vírus nem substâncias nocivas.
+183 O que põe em risco a segurança dos alimentos?
+184 Bactérias e vírus nocivos|Químicos (limpadores mal usados)|Corpos estranhos: vidro, metal
+185 São micro-organismos que estão em toda parte: comida, água, ar e até no seu corpo.
+186 Nem todas são nocivas, mas algumas causam intoxicação.
+187 Como evitar que bactérias nocivas cheguem aos alimentos?
+188 Lavar bem as mãos|Usar desinfetantes|Lidar bem com alimentos crus
+189 Manter limpo|Manter frio|Matar as bactérias
+190 As bactérias se multiplicam em alimentos mal guardados ou descartados.
+191 Siga os passos corretos para preparar e guardar os alimentos.
+192 Guarde o frio no frio e o quente no quente para as bactérias não crescerem.
+193 A temperatura de conservação é a do interior dos alimentos guardados no UHC ou no armário de nuggets.
+194 Ovos: 74°C|Carne 10:1: 69°C
+195 Cozinhar bem os ingredientes crus, como carnes 10:1 e ovos, mata as bactérias nocivas.
+196 Entre 4 e 60°C (zona de perigo), as bactérias crescem rápido em carne, ovos e verduras.
+197 O armário de conservação fica a 60°C.|Respeite a validade secundária de cada produto.
+198 Guarde os refrigerados abaixo de 4°C.
+199 Guarde os congelados a -18°C ou menos.
+200 Está doente? Avise e não venha: resfriado, diarreia, enjoo ou outro sinal de infecção.
+201 O risco de passar germes para outras pessoas e para a comida é alto.
+202 Se você se sentir mal no trabalho, avise o gerente.
+203 Avise na hora: o risco de transmitir germes é alto.
+204 Não toque nos alimentos se tiver cortes ou feridas nas mãos.
+205 Nas feridas crescem bactérias, que passam para a comida e causam intoxicação.
+206 Mantenha as unhas curtas.
+207 Unhas compridas são difíceis de lavar bem.|As bactérias ficam sob as unhas e entre os dedos e passam para a comida.
+208 Prenda o cabelo comprido sob o boné ou a viseira.
+209 Senão, pode cair cabelo na comida.|Uma aparência descuidada desagrada aos clientes.
+210 Lave as mãos com o sabonete McDonald's antes de começar.
+211 Sabonete e o método certo eliminam bem bactérias e vírus.
+212 Bactérias ou vírus das suas mãos passam para tudo o que você toca, como as mesas.
+213 É a contaminação secundária (ou cruzada).|A segurança alimentar começa com mãos limpas.
+214 =6
+215 Mãos lavadas bem e com frequência garantem um serviço seguro.
+216 -1. Boné/viseira e avental\2. Roupa limpa\3. Lavar até os cotovelos
+217 -4. Sabonete suficiente\5. Esfregar\6. Enxaguar\7. Secar com papel
+218 Esfregue as palmas uma na outra.
+219 Entrelace os dedos e esfregue entre eles.
+220 Esfregue o dorso de uma mão com a palma da outra.
+221 Esfregue o dorso dos dedos com as palmas.
+222 Segure o polegar com a outra mão e esfregue desde a base.
+223 O polegar da mão que segura esfrega o outro polegar.
+224 Esfregue bem embaixo das unhas.
+225 Uma escova de unhas ajuda bem aqui.
+226 Lave com cuidado do pulso ao cotovelo.
+227 Enxágue em água corrente e seque com papel-toalha.|Enxágue por cinco segundos com um copo de 18 oz cheio até pelo menos 80%.
+228 Pelo menos uma vez por hora|Depois do banheiro e da limpeza|Antes de trabalhar|Antes de tocar em comida
+229 Depois de uma pausa|Depois de tocar no lixo|Depois de pegar algo do chão|Depois de tocar no rosto
+230 Micro-organismos nocivos passam da comida crua para a cozida.
+231 Carnes 10:1, ovos e linguiça crus podem ter bactérias perigosas.
+232 Eles também podem passar para alimentos que não são cozidos.
+233 As bactérias do cru passam para outros alimentos pelas mãos, pelos utensílios e pelos equipamentos.
+234 A imagem mostra como isso acontece.
+235 Alguém da equipe toca em comida crua e depois num aparelho. Outra pessoa toca nesse aparelho e depois em outra comida.
+236 Depois de tocar em algo cru, limpe as mãos com um lenço ou lave-as na hora.
+237 Um alimento contaminado por químicos não é seguro.
+238 Guarde a comida a pelo menos 15 cm do chão.|Siga as instruções dos detergentes.
+239 Um químico mal usado ou mal guardado pode contaminar os alimentos.
+240 Guarde os químicos à parte, longe da comida.|Ponha etiquetas para evitar erros.|Use só os detergentes fornecidos.
+241 Perto da comida, use só o spray de álcool McDonald's.
+242 Um pedaço de metal ou plástico na comida é muito perigoso.
+243 Avise o gerente na hora se vir algo danificado: parafuso solto, cesto quebrado, plástico rachado...
+244 Evite que corpos estranhos entrem na comida.
+245 Embale a comida antes de guardar.|Não ponha as caixas de comida no chão.
+246 Não corte as bordas das caixas de papelão.|Cubra com plástico as carnes do freezer da chapa.
+247 É o tempo desde que o ingrediente sai do frio até ser usado.
+248 Depois de aberto, um ingrediente só fica fresco por tempo limitado.
+249 Passado esse tempo, o ingrediente não atende aos padrões do McDonald's e deve ser descartado.
+250 =6
+251 A clara crua que fica na casca pode estar contaminada e causar intoxicação. Siga bem os passos.
+252 Ponha lenços antibacterianos na estação e troque-os pelo menos uma vez por hora, ou se secarem ou sujarem.
+253 Cozedor de ovos: 132-138°C
+254 Com o ajuste errado, a comida fica crua ou passa do ponto.|Por isso a temperatura de cada aparelho é muito importante.
+255 Cozedor de ovos\Padrão: 2 min\Prolongado: 2 min 30 s
+256 Para ajustar o tempo, consulte a ficha de segurança e parta do tempo do dia anterior.
+257 Consulte o gerente antes de mudar um tempo. É ele quem confere as temperaturas de preparo e faz o ajuste.
+258 A tabela UHC mostra quanto preparar.
+259 Confira nela os níveis de ingredientes. Eles acompanham as vendas da loja.
+260 Ela mostra os ingredientes a preparar conforme o movimento (baixo, normal, pico).
+261 Sem seguir a tabela UHC, sobra ou falta produto e a loja perde dinheiro.
+262 Evite a contaminação cruzada.
+263 Descarte a casca assim que quebrar o ovo, no recipiente ao lado do cozedor. Nunca a devolva à bandeja.
+264 O ovo cru da casca pode contaminar os ovos inteiros.
+265 A espátula Hutzler amarela é só para ovos crus. Ela tem seu próprio recipiente quadrado.
+266 Fure as gemas com a espátula Hutzler amarela.|Use a pá de ovos para o bacon canadense e para tirar os ovos.
+267 Devolva a espátula ao recipiente quadrado e limpe-a a cada quatro horas.
+268 Contra a contaminação, pressione a ponta da espátula na placa quente para esterilizá-la.
+269 Mantenha os ovos a pelo menos 60°C por dentro.
+270 Acima de 60°C, as bactérias nocivas não crescem.
+271 Bem cozidos|Boa forma|Quentes e macios
+272 132-138°C|Padrão: 2 min|Prolongado: 2 min 30 s
+273 Os ovos devem estar em temperatura ambiente.|Ponha água morna na jarra.
+274 Borrife óleo no cozedor de ovos.
+275 Borrife 2 ou 3 vezes em cada aro, a 10 cm de altura.
+276 Quebre os ovos um a um no centro dos aros.
+277 Bata o ovo numa superfície plana e abra-o no centro do aro.|Jogue a casca no recipiente ao lado, sem deixar pedaços no ovo.
+278 Tire os pedaços de casca com a pinça esterilizada.|Descarte ovos com cor ou aspecto estranho.
+279 Limpe as mãos com um lenço antibacteriano para evitar a contaminação.
+280 Gire a gema com a espátula Hutzler amarela, como indicado.
+281 Use só a espátula Hutzler amarela com ovos crus para evitar a contaminação.
+282 Apoie a ponta da espátula em cada gema e gire 180° para achatá-la.
+283 Feche a tampa, despeje a água morna no funil e inicie o timer.
+284 Se a água estiver fria demais, falta vapor e os ovos cozinham mal.
+286 Prepare uma bandeja UHC com papel limpo.
+287 Use sempre bandejas e papéis limpos.|O papel guarda o calor e evita a contaminação.
+288 Tire os ovos do cozedor.
+289 No segundo aviso, abra na hora a tampa e depois os aros, em ordem.
+290 Tire com a pá de ovos e ponha na bandeja UHC.|Até 18 ovos por bandeja (3 colunas, 6 fileiras).
+291 A gema deve ficar firme, sem escorrer.|O ovo fica macio, mas sem partes líquidas.
+292 As bordas devem ficar inteiras e o ovo não deve tremer.
+294 Ponha a bandeja no UHC e inicie o timer.
+295 Ponha a bandeja no lugar dela no UHC e inicie o timer.|Conservação: 20 min.|Temperatura do UHC: 79°C.
+296 Limpe e guarde o cozedor de ovos.
+297 Limpe o equipamento de ovos, as bandejas UHC e os utensílios pelo menos a cada quatro horas.
+298 Um pouco irregulares|Crocantes|Bem tostados
+299 Tempo para 5 muffins\(confira a olho)|HEMT-12: 50-55 s|MT12: 85-90 s
+300 Separe as metades do muffin.
+301 Segure o muffin com as duas mãos e separe as metades com cuidado, usando os polegares.|Não torça, senão ele rasga.
+302 Arrume na espátula grande.
+303 Lado cortado para cima: a coroa junto ao cabo e a base na frente.
+304 Ponha a espátula grande no tostador.
+305 Ponha a espátula carregada no tostador e puxe a alavanca para retirá-la.|Guarde as espátulas embaixo do tostador.
+307 Tire os muffins do tostador.
+308 Quando o tostador tocar, puxe a alavanca para parar.
+309 Ponha a espátula no tostador para tirar os muffins.|Veja se todas as metades estão lá.
+310 Borrife óleo nos muffins.
+311 Três borrifadas no lado tostado da coroa dão gosto de manteiga.
+312 Arrume os muffins na bandeja UHC.
+313 Passe da espátula para a bandeja, com o lado tostado da base para cima.
+314 Ponha a coroa sobre a base, lado tostado para baixo, com as bordas alinhadas.|Máximo de 5 por bandeja UHC (1 coluna, 5 fileiras).
+316 Ponha no UHC e inicie o timer.
+317 Ponha a bandeja no lugar dela no UHC e inicie o timer.|Conservação máxima: 20 min.|Temperatura do UHC: 79°C.
+318 Descarte os muffins que sobrarem depois desse tempo ou no fim do café da manhã.
+319 Um pouco irregulares|Elásticas por fora e macias por dentro.
+320 Comece o pré-Q-ing com os griddle cakes ainda congelados.
+321 Depois do Q-ing, deixe esfriar 8 min antes de montar o McGriddle.|Na bandeja grande de Q-ing cabem até 3 porções (6 unidades).
+322 Faça mais pré-Q-ing durante o café da manhã se precisar.|Pela qualidade, não passe de uma carga completa.
+323 Tire do freezer a quantidade de cakes necessária.
+324 No fim do café da manhã, devolva os sacos à câmara fria. Use-os primeiro no dia seguinte.
+325 Ponha um papel na bandeja grande de Q-ing e alinhe os griddle cakes.
+326 Ponha um a um, com o logo M para baixo, e tampe.|O papel serve para todo o café da manhã; troque se rasgar.
+327 Ponha a bandeja grande no forno Q-ing.
+328 Quando tocar, abra a porta e tire os griddle cakes da bandeja com a pinça.
+329 Tire com cuidado para o papel não grudar nos griddle cakes.
+330 Troque o papel se rasgar.
+331 Passe para o recipiente de descongelar ou a bandeja de alumínio.|Use a pinça e não tampe.
+332 Esse recipiente ou bandeja é só para griddle cakes. Limpe antes de cada uso.
+333 Recipiente de descongelar: 20 porções (40 unidades), 2 colunas, 20 fileiras|Bandeja de alumínio: 18 porções (36 unidades), 2 colunas, 18 fileiras
+334 Esses recipientes e bandejas podem estar quentes.
+335 Dobre o papel UHC ao meio, anote o horário de conservação e ponha sobre o recipiente.
+336 Em cima, anote a hora 8 min depois de pôr o último griddle cake. Embaixo, essa hora mais três horas.
+337 Não use lápis nesta área, para evitar a contaminação. Use caneta.
+338 Com o horário anotado, deixe esfriar em cima do bunker ou embaixo do UHC.
+339 Já frios, ponha com a pinça num recipiente quadrado com grade, sem tampar.
+340 Recipiente 1/2: até 24 porções (48 unidades), 6 colunas, 8 fileiras|Recipiente 1/3: até 12 porções (24 unidades), 6 colunas, 4 fileiras
+341 O papel com o horário vai junto com os cakes para o recipiente quadrado.
+342 Se esse papel rasgar, faça outro.
+343 Não pegue os cakes direto do recipiente de descongelar nem da bandeja.|Siga o horário anotado.
+344 Bem quente|Suculenta|Bem passada
+345 As carnes de linguiça congeladas estão cruas e podem ter bactérias.
+346 Contra a contaminação, siga bem as regras de segurança.
+347 Ponha lenços antibacterianos no freezer da chapa e troque-os pelo menos uma vez por hora, ou se secarem ou sujarem.
+348 Placa superior: 218°C|Chapa: 177°C
+349 Com o ajuste errado, a carne fica crua ou passa do ponto.|Por isso a temperatura da chapa é muito importante.
+350 Carne de linguiça: 82 s
+351 Os ajustes são feitos no painel da frente da chapa.
+352 A chapa de ajuste automático regula sozinha a altura conforme o produto escolhido.
+353 Placa superior: 218°C|Chapa: 177°C|Tempo: cerca de 82 s\(carne de linguiça)
+354 Prepare os lenços.|Pergunte ao gerente as regras de higiene.
+355 Abra a placa e pegue as carnes no freezer da chapa.
+356 Ponha as carnes da frente para trás e da esquerda para a direita.
+357 Feche a placa e limpe as mãos com um lenço.
+358 Passe 4 carnes para a bandeja UHC, da frente para trás e da esquerda para a direita.
+359 Tempo máximo para retirar: 18 s.|Máximo de 24 carnes por bandeja UHC (4 colunas, 6 fileiras).
+360 Ponha a espátula sob a carne e segure-a com a espátula Hutzler cinza.|Retire uma a uma e empilhe quatro.
+361 Com a lâmina sem fio, as carnes quebram e depois ressecam na conservação.
+362 Incline a espátula para escorrer o suco. Pressione com a Hutzler cinza e passe para uma bandeja UHC com papel.
+363 Não misture carnes velhas e novas na mesma bandeja.
+364 Ponha a bandeja no UHC e inicie o timer.
+365 Ponha a bandeja no lugar dela no UHC e inicie o timer.|Conservação máxima: 60 min.|Temperatura do UHC: 79°C.
+366 Quando o UHC tocar e mostrar “00”, descarte as carnes. Não reinicie o timer. Assim se mantém a qualidade.
+367 Mantenha as carnes a pelo menos 60°C.
+368 Limpe a chapa, aperte o botão de espera e limpe as mãos com um lenço.
+369 Contra a contaminação, limpe as mãos depois de apertar o botão de espera.
+373 Cozedor de ovos: 135°C (4 s)|Chapa: 177°C (3 s)
+374 Use sempre bandejas e papéis limpos.
+375 Tire o bacon canadense da geladeira.
+376 Tire só o que vai usar em 30 minutos.
+377 Ponha o bacon na área fria do cozedor de ovos ou da chapa.
+378 Ponha a 5-10 cm da borda da frente.|Seis fatias no máximo.
+379 Vire o bacon canadense.
+380 Com as seis fatias postas, vire-as.|Após 3-4 s, vire na mesma ordem com a pá de ovos ou a espátula de carne.
+381 Retire o bacon canadense de três em três.
+382 Retire depois de virar as seis fatias.|Com a pá de ovos ou a espátula de carne, siga a mesma ordem.
+383 Ponha uma fatia sobre a do lado, até três.|Passe para uma bandeja UHC com papel.
+386 Ponha a bandeja no lugar dela no UHC e inicie o timer.|Conservação máxima: 30 min.|Temperatura do UHC: 79°C.
+387 Quando o UHC tocar e mostrar “00”, descarte o bacon. Não reinicie o timer. Assim se mantém a qualidade.
+388 A chapa está quente. Cuidado.|Se você se queimar, ponha logo em água fria.
+389 Use luvas para não se queimar.
+390 Na limpeza final, use luvas e o limpador McDonald's de alta temperatura.
+391 Limpe a chapa depois de cada carga.
+392 -1. Raspe a chapa da frente para trás.\2. Passe o rodo de cima para baixo na folha.
+393 -3. Com o rodo, empurre o óleo de trás para a calha de gordura.\4. Limpe as bordas da folha e da placa pelo menos a cada 15 min.
+394 -5. Limpe as ferramentas com um pano úmido e guarde.\6. Aperte o botão de espera para fechar a placa.
+395 O estoque segue a regra 24/2.
+396 Papel: estoque para 24 h. Congelados no freezer da chapa: para 2 h.|Pergunte ao gerente as regras da loja.
+397 No pico, não saia do seu posto. Avise a equipe se precisar repor, para a chapa não parar.
+398 Se faltar um ingrediente, o serviço atrasa.
+399 Limpe as lâminas de reposição da espátula e do raspador.
+400 Uma lâmina sem fio quebra as carnes ao tirá-las da chapa.
+401 Uma carne quebrada perde suco, resseca na conservação e perde qualidade.
+402 Limpe a espátula e o raspador cinco vezes por dia.
+403 Abertura|Antes do almoço|Depois do almoço|Antes do jantar|Depois do jantar
+404 Limpe e esterilize equipamentos e utensílios.
+405 Limpe e desinfete bandejas UHC, utensílios e suportes pelo menos a cada quatro horas.
+406 Isso interrompe o crescimento de bactérias nos equipamentos.
+407 Passe pano no piso em volta da chapa.
+408 Passe pano nos pisos pelo menos cinco vezes por dia.
+409 Troque a folha de cozimento todos os dias.
+410 Quando a comida gruda.|Quando a folha rasga.|Quando o revestimento preto ou marrom se gasta.
+411 Resíduos queimados na folha reduzem o calor e pioram o sabor e o aspecto da carne.
+412 Limpe com frequência o topo e a frente da chapa.
+413 Use um pano limpo e estéril.|A superfície não pode ter gordura nem marcas de dedos.
+414 Quando a calha de gordura chegar a 3/4, esvazie no balde próprio.
+415 Peça antes ao instrutor que mostre como se faz.
+416 A calha de gordura é pesada. Não derrame nem se queime.
+417 Limpe na hora a gordura derramada.|Use luvas para não se queimar.
+418 Com a temperatura errada, a carne fica crua ou passa do ponto.
+419 Uma carne 10:1 deve chegar a 69°C por dentro. Por isso é muito importante ajustar bem a chapa para cada produto.
+420 Ajuste o tempo para a carne 10:1 chegar à temperatura interna certa.|Ponha lenços antibacterianos no freezer da chapa.
+421 Carne 10:1: 38 s|Carne teriyaki: 80 s|Carne 4:1: veja com o gerente
+422 São rosadas e se separam com facilidade.
+423 A qualidade cai se:\・elas ficam tempo demais no freezer da chapa;\・a porta do freezer fica aberta.
+424 A qualidade também cai se:\・a temperatura não está entre -23 e -18°C.
+425 Descarte carnes cruas marrons, vermelho-vivo ou brancas.|Descarte as difíceis de separar ou com muito gelo.
+426 Placa superior: 218°C|Chapa: 177°C|Tempo: cerca de 38 s
+427 Peça ao gerente que confira o produto escolhido.
+429 Ponha as carnes 10:1 da esquerda para a direita.|Se as bordas ficarem vermelhas depois do preparo, não use.
+430 Ponha a bandeja UHC perto da chapa.|Use sempre bandejas e papéis limpos.|O papel guarda o calor e evita a contaminação.
+431 Quando a placa abrir, tempere as carnes.
+432 O tempero não deve ficar abaixo da linha do dispensador.|Abaixo dela, pode sair o dobro.
+433 Duas primeiras fileiras: incline o dispensador com os furos paralelos às carnes. Atrás, incline e tempere.
+434 Se as carnes de trás se mexerem, mesmo pouco, o tempero fica desigual.
+435 Passe as carnes para a bandeja UHC, da frente para trás.
+436 Retire assim que o preparo terminar. Se passarem do ponto, ressecam e perdem sabor.
+437 Com a espátula de carne e a Hutzler cinza, retire uma a uma e empilhe quatro.
+438 Não escorra o suco.|Limpe o suco da espátula com um lenço antes de usá-la de novo.
+439 Respeite o tempo de retirada. Ele vai da abertura da placa até a última carne chegar à bandeja UHC.
+440 Tempo máximo para retirar: 18 s.|Máximo de 16 carnes por bandeja UHC (4 colunas, 4 fileiras).
+441 =262
+442 Use duas espátulas para não tocar na comida com as mãos.
+443 Ponha a bandeja no lugar dela no UHC e inicie o timer.|Conservação máxima: 15 min.|Temperatura do UHC: 85°C.
+445 Se as bordas das carnes 10:1 ficarem vermelhas depois do preparo, não use.
+446 Placa superior: 218°C|Chapa: 177°C|Tempo: veja com o gerente
+449 Ponha as carnes 4:1 da frente para trás.
+450 Siga o esquema de posição.|No máximo seis carnes por vez.
+452 Ponha o papel na bandeja UHC de 1/3 e pendure-a na chapa.
+454 Quando a placa abrir, tempere as carnes 4:1 como indicado.
+455 Não toque na placa superior.|Tempere da frente para trás, no sentido do relógio.
+456 Passe as carnes 4:1 para a bandeja UHC, da frente para trás.
+457 Retire de três em três, da frente para trás.|Não escorra o suco.|Manuseie com cuidado para não quebrar.
+458 Limpe a espátula depois de cada uso e devolva ao suporte.|Respeite a rotação e guarde no lugar certo.
+459 Tempo para retirar: 15 s (seis carnes).|Máximo de 12 carnes por bandeja (3 colunas, 4 fileiras).
+462 Mantenha as carnes 4:1 a pelo menos 60°C.
+464 Limpe a chapa com o raspador e o rodo.|Tire os resíduos queimados com um pano de chapa.
+466 Corte a borda da carne. A 4:1 é grossa e pode continuar vermelha. Veja se não está crua por dentro.
+467 Se a carne estiver acabando no pico, faça a próxima carga antes de esvaziar o UHC.
+468 Não toque na placa superior.|Tempere em S invertido (zigue-zague), da frente para trás.
+470 É preparar em seguida várias cargas de carnes 10:1.
+471 Serve para manter carne suficiente no UHC.|Pergunte ao gerente quando usar.
+472 Confira o estoque.
+473 Abra a placa.
+474 Ponha o lote A e feche a placa.
+475 Você tem 10 s para pôr as carnes 10:1.
+476 Ponha o lote B e feche a placa.
+478 Tempere e retire o lote A.
+479 Tempere as carnes, retire e empilhe na bandeja UHC.
+480 Tempere e retire o lote B.
+481 Ponha a bandeja no UHC.
+482 Inicie o timer do UHC.
+483 Placa superior: 218°C|Chapa: 177°C|Tempo: cerca de 80 s
+484 Produto escolhido:\TERIYAKI (chapa de ajuste automático)
+486 Até 9 carnes por vez, arrumadas como as 10:1.|Não precisa de lenços: o molho teriyaki mata as bactérias.
+487 Feche a placa e prepare uma bandeja UHC com papel limpo.
+488 Quando a placa abrir, passe as carnes para a bandeja UHC, da frente para trás.
+489 Use a espátula de carne e a Hutzler cinza.|Retire uma a uma e empilhe quatro.
+490 Limpe o suco da espátula com um lenço antes de usá-la de novo.|Máximo de 16 carnes por bandeja UHC (4 colunas, 4 fileiras).
+492 Ponha a bandeja no lugar dela no UHC e inicie o timer.|Conservação máxima: 60 min.|Temperatura do UHC: 85°C.
+494 Limpe a chapa e aperte o botão de espera para fechar a placa.
+495 Até 8 carnes por vez, arrumadas como as 10:1.|Não precisa de lenços: o molho teriyaki mata as bactérias.
+498 O trabalho de cada um conta para a satisfação do cliente.
+499 Nossa meta: comida fresca, feita com ingredientes guardados na temperatura certa.
+500 A rapidez importa: um serviço lento faz o cliente esperar. Mas os sanduíches também precisam ser bonitos.
+501 Todos tocam na comida: cada um é responsável pela segurança dela.
+502 -(sanduíche)|Quente|Fresco|Apetitoso|Seguro

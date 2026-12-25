@@ -1,0 +1,444 @@
+0 Recién hechas y calientes|Con la sal justa|En bolsas llenas
+1 Temperatura: 168°C|Tiempo: 2 min 55 s ± 5 s, cuba llena
+2 ¡El aceite está muy caliente!|Antes de llenar la canasta, pon el temporizador en «Papas fritas».
+3 -(con la bolsa)|Chica: 75 g|Mediana: 143 g|Grande: 181 g
+4 Comprueba el peso con la báscula de papas.|Ten suficientes bolsas, cajas y sal.|Revisa que el aceite llegue a la línea.
+5 Usa el jabón McDonald's. Lávate bien las manos y sécalas con papel.
+6 Lávate las manos al menos una vez por hora.
+7 Saca las papas. Abre la bolsa por arriba.
+8 Trata con cuidado las papas congeladas: se rompen con facilidad.|Se guardan en el congelador. Saca solo las que necesites y cuando las necesites.
+9 No vuelvas a congelar papas descongeladas.|Si sobran al cerrar, tíralas.|Tira también las papas con cristales de hielo.
+10 Pon la bolsa en la tolva y vierte las papas despacio.
+11 Las papas son frágiles. Viértelas con cuidado, sin sacudir la bolsa.|Para mantener su calidad, sigue todos los pasos.
+12 Vierte la siguiente bolsa en sentido contrario y cierra la tolva.
+13 Vierte las bolsas en la tolva alternando el sentido.|Dobla las bolsas empezadas y devuélvelas al congelador. Tira las vacías.
+14 Ajusta la cantidad por canasta.
+15 Pon el selector de carga en la cantidad deseada.
+16 Pon la canasta en la guía superior. Se llena a intervalos fijos.
+17 Quita de la canasta los restos de papas cocidas.|No uses canastas con alambres flojos o dañados.
+18 Pon la bandeja en la mesa y alinea cuatro canastas.
+20 Llena las canastas de dos en dos, de izquierda a derecha.
+21 Reparte las papas por igual entre las canastas.|Son frágiles: no sacudas la bolsa.|Al verterlas, guíalas suavemente con las manos.
+22 Pocas ventas: seis canastas por bolsa.|Ventas normales y hora pico: cuatro canastas por bolsa.|Las papas que caen en la bandeja especial van a la canasta.
+23 Cuelga las canastas en el soporte en el orden indicado.
+24 Sigue los pasos para mantener las papas en perfecto estado.|Dobla las bolsas empezadas y devuélvelas al congelador. Tira las vacías.
+25 Toma la canasta de la parte delantera del dispensador.
+26 Toma la canasta de abajo, del lado de la freidora.
+27 Si el puesto de embolsado está a la derecha, mete las canastas en el orden indicado.
+28 Alterna las canastas en la cuba para que el aceite mantenga su temperatura.|Espera al menos 30 s entre canastas.
+29 Mete la canasta en la cuba e inicia el temporizador.
+30 Cuando suene (a los 30 s), levanta la canasta y sacúdela 3 o 4 veces.
+31 Al sacudirlas, las papas no se pegan y se cocinan de manera más uniforme.
+32 Con el lado plano de la pala, empuja las papas de la bandeja hacia el riel de papas.
+34 Cuando suene, apágalo. Saca la canasta y escurre de 5 a 10 s.
+35 Sacude la canasta suavemente sobre la cuba, sin golpearla.|Revisa el color: bien doradas.
+36 Una vez escurrido el aceite, inicia el temporizador de conservación.
+37 Revisa el aspecto de las papas e inicia el temporizador de conservación.
+38 Ahora pasa las papas a la bandeja de embolsado.
+39 No mezcles papas viejas y nuevas.
+41 Vuelve a poner la canasta sobre la cuba para que escurra.
+42 Pon la canasta vacía sobre la cuba: el aceite cae dentro y no al piso.|Después, devuelve la canasta al soporte.
+43 Echa la sal enseguida y mezcla todo.
+44 Echa la sal en un arco triple con el salero.|La sal daña el aceite: mantenla lejos de la cuba.
+45 Después de salar, remueve las papas con la pala, ¡sin romperlas!
+46 Sostén la pala con una mano y la bolsa o la caja con la otra.
+47 Con pocas ventas, embolsa solo lo necesario.|Guarda las papas en la bandeja, no en el riel.
+48 Ventas normales y hora pico: prepara tamaños L, M y S en el riel.|Deja libres las dos primeras filas.
+49 Mete la punta estrecha de la pala en la bolsa. Aprieta los lados de la caja y empuja el fondo para abrirla.
+50 Sostén la pala y la bolsa con una sola mano.
+51 Sujeta el mango con el pulgar y el índice. Los demás dedos sujetan la bolsa por detrás y apoyan la pala.
+52 Inclina la pala a los lados para poner las papas de pie y échalas en la bolsa.
+53 No metas las papas a la fuerza.
+54 Sostén la pala y la caja por separado. No aplastes la caja.
+55 Pon las papas embolsadas en el riel.
+57 Sirve en menos de 7 minutos.
+58 Si pasa el tiempo de conservación, tira las papas enseguida.
+59 Mete la canasta 1 en el aceite.
+60 Aquí, el puesto de embolsado está a la derecha.|Usa este método cuando hay poca gente.
+61 Cuando suene el temporizador, levanta la canasta, escurre e inicia la conservación.
+62 Escurre de 5 a 10 s.
+63 Después de meter la canasta 2, vacía la canasta 1 en la bandeja.
+65 Mete la canasta 1. A los 30 s, levántala, sacúdela y mete la canasta 2.
+66 Usa este método cuando el restaurante está lleno.
+67 Mete la canasta 3 a los 30 s y la 4 después de otros 30 s.
+68 Cuando suene el temporizador, saca las canastas en orden.
+69 Saca la canasta, escurre de 5 a 10 s e inicia la conservación.|Vacíala en la bandeja, sala, mezcla y embolsa.
+70 Repite este ciclo hasta que termine la hora pico.
+71 Calientes y frescos|Crujientes|Bien dorados
+72 Temperatura: 182°C|Tiempo: 2 min 45 s ± 5 s
+73 ¡El aceite está muy caliente!|Ten suficientes bolsas.|Revisa que el aceite llegue a la línea.
+75 Llena las canastas como se indica (embolsado a la derecha).
+76 Llénalas lejos del aceite para que no caigan migas.
+77 Pon la rejilla sobre la canasta.|En una canasta caben hasta ocho hash browns, uno por hueco.
+78 Mete la canasta en el aceite e inicia el temporizador.
+79 Si ya hay una canasta en la cuba, espera al menos 30 s.
+80 Cuando suene, saca la canasta y escurre de 5 a 10 s.
+81 Sacude la canasta con cuidado sobre la cuba, sin golpearla.
+82 Una vez escurridos, inicia el temporizador de conservación.
+83 Revisa el aspecto del producto e inicia el temporizador de conservación.
+84 Pásalos a la bandeja de embolsado. Devuelve la canasta vacía a la cuba.
+85 Inclina la canasta de lado para vaciarla en la bandeja.|No mezcles productos viejos y nuevos.
+86 Si hace falta, sácalos con las pinzas.|Pon la canasta vacía sobre la cuba: el aceite cae dentro y no al piso.
+88 Embolsa los hash browns que necesites.
+90 Abre la bolsa con las pinzas y mete el hash brown.|En hora pico, coloca las bolsas de delante hacia atrás y de derecha a izquierda.
+92 Sirve en menos de 10 minutos.
+93 Lo primero que entra es lo primero que sale.|Si pasa el tiempo de conservación, tíralos enseguida.
+94 En este puesto hay aceite caliente. Usa guantes y ten mucho cuidado.
+95 Usa guantes, delantal y careta para manejar el aceite.|No toques el aceite caliente ni eches nada con brusquedad.
+96 Pon el aceite en la cuba antes de encender.|Calibra la freidora y prueba el termostato de seguridad.
+97 Enciende el extractor antes de usar la freidora.|Limpia la bandeja de grasa del conducto.
+98 -1. Residuos de carbón\2. Aire   3. Sal\4. Calor\5. Detergente\6. Agua
+99 Los seis enemigos acortan la vida del aceite.|Con aceite en mal estado, baja la calidad.
+100 Aprende a espumar el aceite y a reponer el nivel.
+101 Si quedan residuos en la cuba, el aceite se estropea y hay que cambiarlo más a menudo, lo que sale caro.
+102 Tapa la cuba cuando no la uses, por ejemplo con pocas ventas.|Limpia alrededor con un paño seco.
+103 Si el aceite baja de la línea, añade más.|Mantén siempre el aceite en la línea.
+104 Con poco aceite, el producto no queda cubierto y se fríe mal.|Con demasiado, no se cocina del todo.
+105 Vierte el aceite por el borde de la cuba para que no salpique.
+106 ¿Sabes por qué hay que mantener limpio el puesto de fritura?
+107 Es el lugar más visible del restaurante: debe estar siempre limpio.
+108 Limpia espejos, cristales y rieles con un paño seco.
+109 No uses utensilios de limpieza en la zona de alimentos. Un puesto de embolsado sucio baja la calidad.
+110 Limpia la sal y el aceite de bandejas y rieles con un paño seco.
+111 El aceite o la sal derramados dejan las papas grasosas o muy saladas.
+112 Si cae una papa al piso, recógela con unas pinzas.
+113 Lávate las manos después de limpiar.
+114 Barre el piso. Quítate el delantal para limpiar y lávate las manos al terminar.
+115 Limpia enseguida el aceite derramado para evitar resbalones e incendios.
+116 Espumadera|Paño seco|Aceite de reposición|Pinzas para hash browns|Bolsas para hash browns
+117 Pregunta a tu gerente cómo se maneja el stock del local.
+118 Pala para papas|Sal|Salero|Bolsas y cajas
+119 En hora pico no dejes tu puesto. Avisa al equipo si hay que reponer.|Si falta un ingrediente, la producción se frena.
+120 ¿Conoces la regla «lo primero que entra, sale primero»?
+121 Usa primero lo que se guardó primero.
+122 ¡Cuidado al cargar las latas de aceite!
+123 Dobla las rodillas y levanta con los dos brazos.|No levantes con la espalda.
+124 Uniforme cuidado|Zapatos limpios
+125 Lleva tu gafete|Usa gorra o visera|Recógete el pelo largo|Usa un uniforme limpio
+149 Limpia los baños cada 30 minutos.
+150 Limpia y desinfecta inodoros, urinarios y cambiadores.|Usa el limpiador de baños McDonald's y paños desechables.
+151 En hora pico, limpia cada 15 minutos.
+152 Usa guantes desechables.
+153 Usa los utensilios propios del baño.|Usa papel desechable, como papel higiénico.
+154 Limpia espejos y lavabos.
+155 Limpia paredes, divisiones, puertas y equipos.
+156 Limpia inodoros, urinarios y tanques.
+157 Limpia pisos y puertas para eliminar los olores.
+158 Elimina los olores con el limpiador de baños McDonald's.|Más detalles en la «Guía C&S».
+159 Revisa el bote del mueble de bandejas. Compáctalo o vacíalo si hace falta.
+160 Revísalo cada 30 minutos y compáctalo si hace falta.|Cambia la bolsa antes de que rebose.
+161 Limpia los restos y las manchas de los bordes de la tapa.
+162 Recoge la basura del suelo. Barre el polvo y los restos pequeños.
+163 Barre la basura pequeña: pajillas, colillas y papeles.
+164 Limpia la comida derramada.
+165 Quita las manchas de comida con agua caliente.
+166 Friega las repisas.
+167 Friega las repisas con regularidad.
+168 Lleva la basura al contenedor.
+169 No arrastres las bolsas hasta el contenedor.|No dejes bolsas a la vista en el estacionamiento.
+170 Mantén cerrada y limpia la zona del contenedor. No tires las bolsas por encima.|Lávate las manos al volver.
+171 Si hay nieve, quítala.
+172 Si hace falta, quita la nieve y el hielo de las aceras con sal y una pala.
+173 Inspecciona la zona de juegos.|Asegúrate de que esté limpia.
+174 Inspecciona el PlayPlace a menudo durante el día.|Busca manchas, basura y suciedad.
+176 Vacía y limpia los botes y pon bolsas nuevas.
+177 Si hace falta, cierra la zona mientras limpias.
+178 Si hay un problema, puedes cerrar la entrada.|El PlayPlace puede estar dentro del local.
+179 Tu forma de manejar los alimentos influye en su calidad y seguridad.
+180 Manejar mal los alimentos decepciona al cliente y baja las ventas.
+181 McDonald's aplica el método HACCP.|HACCP: análisis de peligros y puntos críticos de control.
+182 Con controles eficaces servimos comida sin bacterias, virus ni sustancias dañinas.
+183 ¿Qué pone en peligro la seguridad de los alimentos?
+184 Bacterias y virus dañinos|Químicos (limpiadores mal usados)|Cuerpos extraños: vidrio, metal
+185 Son microorganismos que están en todas partes: comida, agua, aire y hasta en tu cuerpo.
+186 No todas son dañinas, pero algunas causan intoxicaciones.
+187 ¿Cómo evitar que las bacterias dañinas lleguen a los alimentos?
+188 Lavarse bien las manos|Usar desinfectantes|Manejar bien los alimentos crudos
+189 Mantener limpio|Mantener frío|Matar las bacterias
+190 Las bacterias se multiplican en los alimentos mal conservados o desechados.
+191 Sigue los pasos correctos para preparar y guardar los alimentos.
+192 Guarda lo frío en frío y lo caliente en caliente para que no crezcan las bacterias.
+193 La temperatura de conservación es la del interior de los alimentos guardados en el UHC o el gabinete de nuggets.
+194 Huevos: 74°C|Carne 10:1: 69°C
+195 Cocinar bien los ingredientes crudos, como las carnes 10:1 y los huevos, mata las bacterias dañinas.
+196 Entre 4 y 60°C (zona de peligro), las bacterias crecen rápido en la carne, los huevos o las verduras.
+197 El gabinete de conservación está a 60°C.|Respeta la vida útil secundaria de cada producto.
+198 Guarda los refrigerados a menos de 4°C.
+199 Guarda los congelados a -18°C o menos.
+200 Si estás enfermo, avisa y no vengas: resfriado, diarrea, náuseas u otra señal de infección.
+201 El riesgo de contagiar a otras personas y a los alimentos es alto.
+202 Si te sientes mal en el trabajo, díselo a tu gerente.
+203 Avisa enseguida: el riesgo de transmitir gérmenes es alto.
+204 No toques los alimentos si tienes heridas o cortes en las manos.
+205 En las heridas crecen bacterias que pasan a la comida y causan intoxicaciones.
+206 Lleva las uñas cortas.
+207 Las uñas largas son difíciles de lavar bien.|Las bacterias se meten bajo las uñas y entre los dedos, y pasan a la comida.
+208 Recógete el pelo largo bajo la gorra o la visera.
+209 Si no, puede caer pelo en la comida.|Un aspecto descuidado disgusta a los clientes.
+210 Lávate las manos con jabón McDonald's antes de empezar.
+211 Con jabón y el método correcto se eliminan bien las bacterias y los virus.
+212 Las bacterias o virus de tus manos pasan a todo lo que tocas, como las mesas.
+213 Es la contaminación secundaria (o cruzada).|La seguridad alimentaria empieza con unas manos limpias.
+214 =6
+215 Unas manos bien lavadas y a menudo garantizan un servicio seguro.
+216 -1. Gorra/visera y delantal\2. Ropa limpia\3. Lavar hasta los codos
+217 -4. Suficiente jabón\5. Frotar\6. Enjuagar\7. Secar con papel
+218 Frota las palmas entre sí.
+219 Entrelaza los dedos y frota entre ellos.
+220 Frota el dorso de una mano con la palma de la otra.
+221 Frota el dorso de los dedos con las palmas.
+222 Toma el pulgar con la otra mano y frota desde la base.
+223 El pulgar de la mano que aprieta frota el otro pulgar.
+224 Frota bien debajo de las uñas.
+225 Aquí va bien un cepillo de uñas.
+226 Lava con cuidado de la muñeca al codo.
+227 Enjuaga con agua corriente y seca con papel.|Enjuaga cinco segundos con un vaso de 18 oz lleno al menos al 80%.
+228 Al menos una vez por hora|Después de ir al baño o limpiar|Antes de trabajar|Antes de tocar comida
+229 Después de un descanso|Después de tocar basura|Después de recoger algo del piso|Después de tocarte la cara
+230 Microorganismos dañinos pasan de la comida cruda a la cocinada.
+231 Las carnes 10:1, los huevos y la salchicha crudos pueden llevar bacterias peligrosas.
+232 También pueden pasar a alimentos que no se cocinan.
+233 Las bacterias de lo crudo pasan a otros alimentos por las manos, los utensilios y los equipos.
+234 La imagen muestra cómo sucede.
+235 Alguien del equipo toca comida cruda y luego un aparato. Otra persona toca ese aparato y después otra comida.
+236 Después de tocar algo crudo, límpiate las manos con una toallita o lávatelas enseguida.
+237 Un alimento contaminado con químicos no es seguro.
+238 Guarda la comida al menos a 15 cm del piso.|Sigue las instrucciones de los detergentes.
+239 Un químico mal usado o mal guardado puede contaminar los alimentos.
+240 Guarda los químicos aparte, lejos de la comida.|Ponles etiqueta para evitar errores.|Usa solo los detergentes del local.
+241 Cerca de la comida, usa solo el aerosol de alcohol McDonald's.
+242 Un trozo de metal o plástico en la comida es muy peligroso.
+243 Avisa enseguida al gerente si ves algo dañado: tornillos flojos, canastas rotas, plástico agrietado...
+244 Evita que entren cuerpos extraños en la comida.
+245 Envuelve la comida antes de guardarla.|No pongas las cajas de comida en el piso.
+246 No cortes los bordes de las cajas de cartón.|Cubre con plástico las carnes del congelador de la parrilla.
+247 Es el tiempo desde que un ingrediente sale del frío hasta que se usa.
+248 Una vez abierto, un ingrediente solo se mantiene fresco un tiempo limitado.
+249 Pasado ese tiempo, el ingrediente no cumple las normas de McDonald's y hay que tirarlo.
+250 =6
+251 La clara cruda que queda en la cáscara puede estar contaminada y causar una intoxicación. Sigue bien los pasos.
+252 Pon toallitas antibacterianas en el puesto y cámbialas al menos una vez por hora, o si se secan o ensucian.
+253 Cocedor de huevos: 132-138°C
+254 Con un mal ajuste, la comida queda cruda o demasiado cocida.|Por eso la temperatura de cada aparato es muy importante.
+255 Cocedor de huevos\Estándar: 2 min\Prolongado: 2 min 30 s
+256 Para ajustar el tiempo, consulta la hoja de seguridad y parte del tiempo del día anterior.
+257 Consulta a tu gerente antes de cambiar un tiempo. Es quien revisa las temperaturas de cocción y las ajusta.
+258 La tabla UHC indica cuánto hay que preparar.
+259 Revisa en ella los niveles de ingredientes. Dependen de las ventas del local.
+260 Indica los ingredientes que hay que preparar según las ventas (pocas, normales, hora pico).
+261 Si no se sigue la tabla UHC, sobra o falta producto y el local pierde dinero.
+262 Evita la contaminación cruzada.
+263 Tira la cáscara en cuanto rompas el huevo, en el recipiente junto al cocedor. Nunca la devuelvas a la bandeja.
+264 El huevo crudo de la cáscara puede contaminar los huevos enteros.
+265 La espátula Hutzler amarilla es solo para huevos crudos. Tiene su propio recipiente cuadrado.
+266 Rompe las yemas con la espátula Hutzler amarilla.|Usa la pala de huevos para el tocino canadiense y para sacar los huevos.
+267 Devuelve la espátula a su recipiente cuadrado y límpiala cada cuatro horas.
+268 Contra la contaminación, presiona la punta de la espátula en la placa caliente para esterilizarla.
+269 Mantén los huevos al menos a 60°C por dentro.
+270 Por encima de 60°C, las bacterias dañinas no crecen.
+271 Bien cocidos|Buena forma|Calientes y jugosos
+272 132-138°C|Estándar: 2 min|Prolongado: 2 min 30 s
+273 Los huevos deben estar a temperatura ambiente.|Pon agua tibia en la jarra.
+274 Rocía aceite en el cocedor de huevos.
+275 Rocía 2 o 3 veces cada aro, a 10 cm de altura.
+276 Rompe los huevos uno a uno en el centro de los aros.
+277 Golpea el huevo en una superficie plana y ábrelo en el centro del aro.|Tira la cáscara en el recipiente de al lado, sin dejar trozos en el huevo.
+278 Quita los trozos de cáscara con las pinzas esterilizadas.|Tira los huevos de color o aspecto raro.
+279 Límpiate las manos con una toallita antibacteriana para evitar la contaminación.
+280 Gira la yema con la espátula Hutzler amarilla, como se indica.
+281 Usa solo la espátula Hutzler amarilla con los huevos crudos para evitar la contaminación.
+282 Apoya la punta de la espátula en cada yema y gira 180° para aplanarla.
+283 Cierra la tapa, vierte agua tibia en el embudo e inicia el temporizador.
+284 Si el agua está muy fría, no hay bastante vapor y los huevos se cocinan mal.
+286 Prepara una bandeja UHC con papel limpio.
+287 Usa siempre bandejas y papeles limpios.|El papel guarda el calor y evita la contaminación.
+288 Saca los huevos del cocedor.
+289 Al segundo aviso, abre enseguida la tapa y después los aros, en orden.
+290 Sácalos con la pala de huevos y ponlos en la bandeja UHC.|Hasta 18 huevos por bandeja (3 columnas, 6 filas).
+291 La yema debe quedar cuajada, sin correr.|El huevo queda jugoso, pero sin partes líquidas.
+292 Los bordes deben estar enteros y el huevo no debe temblar.
+294 Pon la bandeja en el UHC e inicia el temporizador.
+295 Pon la bandeja en su lugar del UHC e inicia el temporizador.|Conservación: 20 min.|Temperatura del UHC: 79°C.
+296 Limpia y guarda el cocedor de huevos.
+297 Limpia el equipo de huevos, las bandejas UHC y los utensilios al menos cada cuatro horas.
+298 Algo irregulares|Crujientes|Bien tostados
+299 Tiempo para 5 muffins\(revísalos a ojo)|HEMT-12: 50-55 s|MT12: 85-90 s
+300 Separa las mitades del muffin.
+301 Toma el muffin con las dos manos y separa las mitades con cuidado con los pulgares.|No lo tuerzas o se romperá.
+302 Colócalas en la espátula grande.
+303 Cara cortada hacia arriba: la corona junto al mango y la base delante.
+304 Mete la espátula grande en el tostador.
+305 Mete la espátula cargada en el tostador y tira de la palanca para sacarla.|Guarda las espátulas debajo del tostador.
+307 Saca los muffins del tostador.
+308 Cuando suene el tostador, tira de la palanca para pararlo.
+309 Mete la espátula en el tostador para sacar los muffins.|Comprueba que estén todas las mitades.
+310 Rocía aceite de cocina en los muffins.
+311 Tres rociadas en la cara tostada de la corona dan sabor a mantequilla.
+312 Coloca los muffins en la bandeja UHC.
+313 Pásalos de la espátula a la bandeja, con la cara tostada de la base hacia arriba.
+314 Pon la corona sobre la base, cara tostada hacia abajo, con los bordes alineados.|Máximo 5 por bandeja UHC (1 columna, 5 filas).
+316 Ponlos en el UHC e inicia el temporizador.
+317 Pon la bandeja en su lugar del UHC e inicia el temporizador.|Conservación máxima: 20 min.|Temperatura del UHC: 79°C.
+318 Tira los muffins que queden al pasar ese tiempo o al terminar el desayuno.
+319 Algo irregulares|Elásticas por fuera y blandas por dentro.
+320 Empieza el pre-Q-ing con los griddle cakes aún congelados.
+321 Después del Q-ing, deja enfriar 8 min antes de montar el McGriddle.|En la bandeja grande de Q-ing caben hasta 3 raciones (6 piezas).
+322 Haz más pre-Q-ing durante el desayuno si hace falta.|Por calidad, no pases de una tanda completa.
+323 Saca del congelador los cakes que necesites.
+324 Al terminar el desayuno, devuelve las bolsas a la cámara fría. Úsalas primero al día siguiente.
+325 Pon un papel en la bandeja grande de Q-ing y alinea los griddle cakes.
+326 Ponlos uno a uno con el logo M hacia abajo y tapa.|El papel sirve todo el desayuno; cámbialo si se rompe.
+327 Mete la bandeja grande en el horno Q-ing.
+328 Cuando suene, abre la puerta y saca los griddle cakes de la bandeja con las pinzas.
+329 Sácalos con cuidado para que el papel no se pegue a los griddle cakes.
+330 Cambia el papel si se rompe.
+331 Pásalos al recipiente de descongelar o a la bandeja de aluminio.|Usa las pinzas y no los tapes.
+332 Ese recipiente o bandeja es solo para griddle cakes. Límpialo antes de cada uso.
+333 Recipiente de descongelar: 20 raciones (40 piezas), 2 columnas, 20 filas|Bandeja de aluminio: 18 raciones (36 piezas), 2 columnas, 18 filas
+334 Estos recipientes y bandejas pueden estar calientes.
+335 Dobla el papel UHC por la mitad, anota la hora de conservación y ponlo sobre el recipiente.
+336 Arriba, anota la hora 8 min después de poner el último griddle cake. Abajo, esa hora más tres horas.
+337 No uses lápiz en esta zona, para evitar la contaminación. Usa bolígrafo.
+338 Anotada la hora, deja enfriar encima del búnker o debajo del UHC.
+339 Ya fríos, ponlos con las pinzas en un recipiente cuadrado con rejilla, sin tapar.
+340 Recipiente 1/2: máximo 24 raciones (48 piezas), 6 columnas, 8 filas|Recipiente 1/3: máximo 12 raciones (24 piezas), 6 columnas, 4 filas
+341 El papel con la hora acompaña a los cakes al recipiente cuadrado.
+342 Si ese papel se rompe, haz uno nuevo.
+343 No tomes los cakes directamente del recipiente de descongelar ni de la bandeja.|Sigue la hora anotada.
+344 Bien caliente|Jugosa|Bien cocida
+345 Las carnes de salchicha congeladas están crudas y pueden llevar bacterias.
+346 Contra la contaminación, sigue bien las normas de seguridad.
+347 Pon toallitas antibacterianas en el congelador de la parrilla y cámbialas al menos una vez por hora, o si se secan o ensucian.
+348 Placa superior: 218°C|Parrilla: 177°C
+349 Con un mal ajuste, la carne queda cruda o demasiado cocida.|Por eso la temperatura de la parrilla es muy importante.
+350 Carne de salchicha: 82 s
+351 Los ajustes se hacen en el panel delantero de la parrilla.
+352 La parrilla de ajuste automático regula sola su altura según el producto elegido.
+353 Placa superior: 218°C|Parrilla: 177°C|Tiempo: unos 82 s\(carne de salchicha)
+354 Prepara las toallitas.|Pregunta al gerente las normas de higiene.
+355 Abre la placa y saca las carnes del congelador de la parrilla.
+356 Pon las carnes de delante hacia atrás y de izquierda a derecha.
+357 Cierra la placa y límpiate las manos con una toallita.
+358 Pasa 4 carnes a la bandeja UHC, de delante hacia atrás y de izquierda a derecha.
+359 Tiempo máximo para retirarlas: 18 s.|Máximo 24 carnes por bandeja UHC (4 columnas, 6 filas).
+360 Mete la espátula bajo la carne y sujétala con la espátula Hutzler gris.|Retíralas de una en una y apila cuatro.
+361 Con una cuchilla sin filo, las carnes se rompen y luego se secan durante la conservación.
+362 Inclina la espátula para escurrir el jugo. Presiona con la Hutzler gris y pásalas a una bandeja UHC con papel.
+363 No mezcles carnes viejas y nuevas en una bandeja.
+364 Mete la bandeja en el UHC e inicia el temporizador.
+365 Pon la bandeja en su lugar del UHC e inicia el temporizador.|Conservación máxima: 60 min.|Temperatura del UHC: 79°C.
+366 Cuando el UHC suene y muestre «00», tira las carnes. No reinicies el temporizador. Así se cuida la calidad.
+367 Mantén las carnes al menos a 60°C.
+368 Limpia la parrilla, pulsa el botón de espera y límpiate las manos con una toallita.
+369 Contra la contaminación, límpiate las manos después de pulsar el botón de espera.
+373 Cocedor de huevos: 135°C (4 s)|Parrilla: 177°C (3 s)
+374 Usa siempre bandejas y papeles limpios.
+375 Saca el tocino canadiense del refrigerador.
+376 Saca solo lo que vayas a usar en 30 minutos.
+377 Pon el tocino en la zona fría del cocedor de huevos o de la parrilla.
+378 Ponlo a 5-10 cm del borde delantero.|Seis lonchas como máximo.
+379 Dale la vuelta al tocino canadiense.
+380 Con las seis lonchas puestas, dales la vuelta.|A los 3-4 s, gíralas en el mismo orden con la pala de huevos o la espátula de carne.
+381 Retira el tocino canadiense de tres en tres.
+382 Retíralo después de girar las seis lonchas.|Con la pala de huevos o la espátula de carne, sigue el mismo orden.
+383 Pon una loncha sobre la de al lado, hasta tres.|Pásalas a una bandeja UHC con papel.
+386 Pon la bandeja en su lugar del UHC e inicia el temporizador.|Conservación máxima: 30 min.|Temperatura del UHC: 79°C.
+387 Cuando el UHC suene y muestre «00», tira el tocino. No reinicies el temporizador. Así se cuida la calidad.
+388 La parrilla quema. Ten cuidado.|Si te quemas, échate enseguida agua fría.
+389 Usa guantes para no quemarte.
+390 Para la limpieza final, usa guantes y el limpiador McDonald's de alta temperatura.
+391 Limpia la parrilla después de cada tanda.
+392 -1. Raspa la parrilla de delante hacia atrás.\2. Pasa el limpiador de goma de arriba abajo por la lámina.
+393 -3. Con el limpiador de goma, empuja el aceite de atrás hacia el canal de grasa.\4. Limpia los bordes de la lámina y la placa al menos cada 15 min.
+394 -5. Limpia las herramientas con un paño húmedo y guárdalas.\6. Pulsa el botón de espera para cerrar la placa.
+395 El stock sigue la regla 24/2.
+396 Papel: stock para 24 h. Congelados en el congelador de la parrilla: para 2 h.|Pregunta al gerente las normas del local.
+397 En hora pico no dejes tu puesto. Avisa al equipo si hay que reponer, para que la parrilla no pare.
+398 Si falta un ingrediente, el servicio se frena.
+399 Limpia las cuchillas de repuesto de la espátula y del rascador.
+400 Una cuchilla sin filo rompe las carnes al retirarlas de la parrilla.
+401 Una carne rota pierde jugo, se seca durante la conservación y baja de calidad.
+402 Limpia la espátula y el rascador cinco veces al día.
+403 Apertura|Antes del almuerzo|Después del almuerzo|Antes de la cena|Después de la cena
+404 Limpia y esteriliza equipos y utensilios.
+405 Limpia y desinfecta bandejas UHC, utensilios y soportes al menos cada cuatro horas.
+406 Así se frena el crecimiento de bacterias en los equipos.
+407 Friega el piso alrededor de la parrilla.
+408 Friega los pisos al menos cinco veces al día.
+409 Cambia la lámina de cocción cada día.
+410 Cuando la comida se pega.|Cuando la lámina se rompe.|Cuando se gasta el recubrimiento negro o café.
+411 Los residuos de carbón en la lámina reducen el calor y empeoran el sabor y el aspecto de la carne.
+412 Limpia a menudo la parte de arriba y el frente de la parrilla.
+413 Usa un paño limpio y estéril.|La superficie no debe tener grasa ni huellas.
+414 Cuando el canal de grasa esté a 3/4, vacíalo en la cubeta especial.
+415 Pide antes a tu instructor que te enseñe.
+416 El canal de grasa pesa. No lo derrames ni te quemes.
+417 Limpia enseguida la grasa derramada.|Usa guantes para no quemarte.
+418 Con una temperatura incorrecta, la carne queda cruda o demasiado cocida.
+419 Una carne 10:1 debe llegar a 69°C por dentro. Por eso es muy importante ajustar bien la parrilla para cada producto.
+420 Ajusta el tiempo para que la carne 10:1 llegue a la temperatura interna correcta.|Pon toallitas antibacterianas en el congelador de la parrilla.
+421 Carne 10:1: 38 s|Carne teriyaki: 80 s|Carne 4:1: pregunta al gerente
+422 Son rosadas y se separan con facilidad.
+423 La calidad baja si:\・pasan demasiado tiempo en el congelador de la parrilla;\・la puerta del congelador queda abierta.
+424 La calidad también baja si:\・la temperatura no está entre -23 y -18°C.
+425 Tira las carnes crudas de color café, rojo vivo o blanco.|Tira las que se separan mal o tienen mucho hielo.
+426 Placa superior: 218°C|Parrilla: 177°C|Tiempo: unos 38 s
+427 Pide al gerente que revise el producto elegido.
+429 Pon las carnes 10:1 de izquierda a derecha.|Si los bordes quedan rojos tras la cocción, no las uses.
+430 Pon la bandeja UHC cerca de la parrilla.|Usa siempre bandejas y papeles limpios.|El papel guarda el calor y evita la contaminación.
+431 Cuando se abra la placa, condimenta las carnes.
+432 El condimento no debe estar por debajo de la línea del dispensador.|Si lo está, puede salir el doble.
+433 Dos primeras filas: inclina el dispensador con los agujeros paralelos a las carnes. Atrás, inclínalo y condimenta.
+434 Si mueves las carnes de atrás, aunque sea un poco, el condimento quedará desigual.
+435 Pasa las carnes a la bandeja UHC, de delante hacia atrás.
+436 Retíralas en cuanto acabe la cocción. Si se pasan, se secan y pierden sabor.
+437 Con la espátula de carne y la Hutzler gris, retíralas de una en una y apila cuatro.
+438 No escurras el jugo.|Limpia el jugo de la espátula con una toallita antes de volver a usarla.
+439 Respeta el tiempo de retirada. Va desde que se abre la placa hasta que la última carne llega a la bandeja UHC.
+440 Tiempo máximo para retirarlas: 18 s.|Máximo 16 carnes por bandeja UHC (4 columnas, 4 filas).
+441 =262
+442 Usa dos espátulas para no tocar la comida con las manos.
+443 Pon la bandeja en su lugar del UHC e inicia el temporizador.|Conservación máxima: 15 min.|Temperatura del UHC: 85°C.
+445 Si los bordes de las carnes 10:1 quedan rojos tras la cocción, no las uses.
+446 Placa superior: 218°C|Parrilla: 177°C|Tiempo: pregunta al gerente
+449 Pon las carnes 4:1 de delante hacia atrás.
+450 Sigue el esquema de colocación.|Seis carnes como máximo a la vez.
+452 Pon el papel en la bandeja UHC de 1/3 y cuélgala en la parrilla.
+454 Cuando se abra la placa, condimenta las carnes 4:1 como se indica.
+455 No toques la placa superior.|Condimenta de delante hacia atrás, en el sentido del reloj.
+456 Pasa las carnes 4:1 a la bandeja UHC, de delante hacia atrás.
+457 Retíralas de tres en tres, de delante hacia atrás.|No escurras el jugo.|Trátalas con cuidado para no romperlas.
+458 Limpia la espátula después de cada uso y devuélvela a su soporte.|Respeta la rotación y guárdala en su lugar.
+459 Tiempo para retirarlas: 15 s (seis carnes).|Máximo 12 carnes por bandeja (3 columnas, 4 filas).
+462 Mantén las carnes 4:1 al menos a 60°C.
+464 Limpia la parrilla con el rascador y el limpiador de goma.|Quita los residuos de carbón con un paño de parrilla.
+466 Corta el borde de la carne. Una 4:1 es gruesa y puede seguir roja. Comprueba que no esté cruda por dentro.
+467 Si la carne se acaba en hora pico, haz la siguiente tanda antes de vaciar el UHC.
+468 No toques la placa superior.|Condimenta en S invertida (zigzag), de delante hacia atrás.
+470 Es cocinar seguidas varias tandas de carnes 10:1.
+471 Sirve para tener bastante carne en el UHC.|Pregunta al gerente cuándo usarla.
+472 Revisa el stock.
+473 Abre la placa.
+474 Pon el lote A y cierra la placa.
+475 Tienes 10 s para poner las carnes 10:1.
+476 Pon el lote B y cierra la placa.
+478 Condimenta y retira el lote A.
+479 Condimenta las carnes, retíralas y apílalas en la bandeja UHC.
+480 Condimenta y retira el lote B.
+481 Pon la bandeja en el UHC.
+482 Inicia el temporizador del UHC.
+483 Placa superior: 218°C|Parrilla: 177°C|Tiempo: unos 80 s
+484 Producto elegido:\TERIYAKI (parrilla de ajuste automático)
+486 Hasta 9 carnes a la vez, colocadas como las 10:1.|No hacen falta toallitas: la salsa teriyaki mata las bacterias.
+487 Cierra la placa y prepara una bandeja UHC con papel limpio.
+488 Cuando se abra la placa, pasa las carnes a la bandeja UHC, de delante hacia atrás.
+489 Usa la espátula de carne y la Hutzler gris.|Retíralas de una en una y apila cuatro.
+490 Limpia el jugo de la espátula con una toallita antes de volver a usarla.|Máximo 16 carnes por bandeja UHC (4 columnas, 4 filas).
+492 Pon la bandeja en su lugar del UHC e inicia el temporizador.|Conservación máxima: 60 min.|Temperatura del UHC: 85°C.
+494 Limpia la parrilla y pulsa el botón de espera para cerrar la placa.
+495 Hasta 8 carnes a la vez, colocadas como las 10:1.|No hacen falta toallitas: la salsa teriyaki mata las bacterias.
+498 El trabajo de cada uno cuenta para la satisfacción del cliente.
+499 Nuestra meta: comida fresca, hecha con ingredientes guardados a la temperatura correcta.
+500 La rapidez importa: un servicio lento hace esperar al cliente. Pero los sándwiches también deben verse bien.
+501 Todos tocan la comida: cada uno es responsable de su seguridad.
+502 -(sándwich)|Caliente|Fresco|Apetitoso|Seguro

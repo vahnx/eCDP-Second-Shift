@@ -423,12 +423,21 @@ Order: try the current portrait APK on the user's phone (are small drag targets 
 - work/b28/shots.sh draws all 100 questions and all film titles of each language as contact sheets into work/b28/shots and prints what does not fit and the smallest lettering (none under 23 of 24). About 40 seconds for 15 languages.
 - Verified: editor tests; all questions and titles measured in the 15 languages; looked at: the photo questions and titles in all 15, and all 100 questions in Arabic, Urdu, Hindi and Bengali. Not checked: exported builds, a browser round.
 
+## After Build 27, not exported yet: SOC Guide pages in Spanish, Portuguese and Italian
+
+- Only wording: all 942 page and Advice texts in es, pt and it. No game code changed. Source: work/b26/text/es*.txt, pt*.txt and it*.txt, in the format of fr*.txt (es9, pt9 and it9 hold the =n lines). titles.txt is now English|French|Japanese|Spanish|Portuguese|Italian; new languages go at the end.
+- Metric only, as in French and Japanese. Written by Claude, not checked by native readers.
+- build_pages.py puts a no-break space between a number and its unit (s, min, g, cm and so on) in es, pt and it, so a line never begins with the unit. French and Japanese were left as they were.
+- The word scripts were run in the order given under Build 26. They can write the other languages' soc.dat with the lines in another order and the same content; those files were put back, so only es, pt and it differ.
+- `sh work/b26/look.sh es pt it` measures and draws only the named languages; without names it does all five.
+- Verified: editor tests; all pages and Advices measured in the three languages (all at the full size, 24); a script found none still in English; work/b28/check.py clean; about 60 pages and Advices of each language looked at. Not checked: exported builds, a browser round.
+
 ## To do: translate EVERYTHING (asked for by the user, 2026-12-25)
 
-**No English may be left in any of the 18 languages.** English, French and Japanese are complete. In the other 15 (zh, zh-TW, hi, es, ar, bn, pt, ru, ur, id, de, ko, it, tr, pl) one part is left:
+**No English may be left in any of the 18 languages.** English, French, Japanese, Spanish, Portuguese and Italian are complete as far as known. In the other 12 (zh, zh-TW, hi, ar, bn, ru, ur, id, de, ko, tr, pl) one part is left:
 
 1. ~~Challenge the McDonald's: all 100 questions and their answers.~~ Done, see above.
-2. **SOC Guide: 942 page and Advice texts.** Only titles, lists, buttons, film titles and the chapter Cleaning Store are translated. See "Build 26" for how to add a language. A few languages per chat.
+2. **SOC Guide: 942 page and Advice texts.** Only titles, lists, buttons, film titles and the chapter Cleaning Store are translated in those 12. Suggested next: de, pl and id (same letters and line breaking as the finished ones). See "Build 26" for how to add a language. A few languages per chat.
 3. ~~The titles of the 24 films.~~ Done, see above.
 
 Then look for anything else in English: the PROBLEM lines of the shots.sh scripts list missing texts of the screens, but not pages that fall back to English, so compare those with the English files. Names that stay the same everywhere are listed in IMAGE-TEXT.md.
@@ -437,7 +446,7 @@ Then look for anything else in English: the PROBLEM lines of the shots.sh script
 
 In the agreed order. Steps that edit main.gd go one at a time, one per chat. ecdp-rust has all of them, see the files named.
 
-1. ~~SOC Guide~~: done in Build 20, except the page translations.
+1. ~~SOC Guide~~: done in Build 20, except the page translations in 12 languages.
 2. ~~MGR Mode~~: done in Build 21.
 3. ~~Challenge the McDonald's~~: done in Build 22.
 4. ~~Opening logos, opening film and 24 SOC films~~: done in Build 23.

@@ -1,0 +1,433 @@
+503 Desde que el pedido sale en el KVS hasta que llega a la HLZ: de 35 a 50 s.
+504 Desde que el pedido sale en el KVS, cada segundo cuenta.
+505 Cuanto más se vende, más rápido debe ir el montaje.
+506 No dejes tu puesto.|El iniciador atiende el KVS.
+507 Al ver el pedido, mete los panes en el tostador o la vaporera y prepara el papel o la caja.
+508 Pone los panes tostados en el papel o la caja, los pasa al montador y borra el pedido del KVS.
+509 El iniciador sigue montando y no tuesta el siguiente pan hasta que el primero llega a la HLZ.
+510 Una persona monta como máximo dos productos a la vez.|El iniciador tuesta mientras vigila la línea.
+511 El montador arma el producto y hace sándwiches calientes y frescos.
+512 Son dos. Uno pone los condimentos. El otro saca la carne, la coloca y envuelve el sándwich.
+513 Empieza en cuanto el pedido sale en el KVS.
+514 El KVS le dice al iniciador qué panes tostar o hacer al vapor.
+515 Los pedidos especiales (grill orders) también salen en el KVS.
+516 El iniciador pone una etiqueta grill en el papel o la caja para avisar al montador.
+517 El montador reconoce el sándwich por el papel y los panes.
+518 Avisa al equipo de freidora y parrilla cuando baja el stock del UHC.
+519 Prepara las toallitas antibacterianas.|Pregunta al gerente las reglas de seguridad.
+520 ¿Controlas el tiempo de conservación de los productos?
+521 Con buenos ingredientes y respetando el tiempo de conservación, la comida es fresca.
+522 Usa las pinzas y espátulas correctas para evitar la contaminación de la salchicha y los huevos crudos.
+523 Si se siguen los pasos, los clientes con alergias también comen tranquilos.
+524 La espátula Hutzler amarilla es solo para girar las yemas, nunca para el montaje.
+525 Respeta la rotación al guardar los ingredientes.
+526 Sigue la regla «lo primero que entra, sale primero».\(Lo nuevo se guarda detrás de lo viejo.)
+527 Revisa las fechas y usa primero lo que caduca antes.
+528 Si se guardan mal, los productos viejos caducan sin usarse: es desperdicio y dinero perdido.
+529 Revisa la calidad y tira lo que no cumpla.|Cada local tiene sus normas para guardar: consulta a tu gerente.
+530 Comprueba que la mesa esté encendida.
+531 Enciéndela al pasar al menú normal.
+532 No dejes ingredientes mucho tiempo en la mesa. Tíralos cuando pase su tiempo.
+533 ¿Cuál es la vida útil secundaria de cada ingrediente?
+534 -Lechuga cortada\Queso en lonchas
+535 -Tocino en lonchas\Griddle cakes (3 h 8 min)
+536 -Salsa tártara\Tres días:\Salsa César
+537 Es llevar una salsa a temperatura ambiente. De ello depende un buen sándwich.
+538 Sin atemperar, el sándwich se enfría.|Pon la etiqueta del día en cada botella.
+539 Deja espacio entre las botellas para que circule el aire.|Guárdalas en su lugar, debajo de la mesa.
+540 Pega la etiqueta del día dentro de la línea de puntos.
+541 Pégala en la parte sin plástico.|La salsa se usa 3 horas después. Respeta también la fecha de la botella.
+542 Controla la vida útil secundaria de los productos.
+543 Para los refrigerados puestos en la mesa, controla el tiempo con un temporizador de 8 o 10 canales.
+544 ¿Cómo se rotan los ingredientes de la mesa?
+545 Termina los viejos antes de sacar los nuevos.|Trae los nuevos en recipientes limpios y esterilizados.
+546 No mezcles ingredientes viejos y nuevos.
+547 ¿Por qué hay que respetar el tiempo de conservación?
+548 Revisa el stock en la tabla UHC. Avisa a la parrilla si queda poco de algo.
+550 ¿Cuánto se conserva cada producto en el UHC?
+551 Conservación\Salchicha: 60 min\Huevo: 20 min\Tocino canadiense: 30 min\Muffin: 20 min
+552 Conservación\Nuggets: 20 min\Pescado: 30 min\Pollo Premier: 30 min
+553 Mantén la carne, los fritos y los huevos al menos a 60°C.
+554 -(montaje)|Ingredientes frescos|Montaje correcto
+555 Este es un Egg McMuffin bien montado.
+556 Prepara el papel. Pon encima la base del muffin.
+557 La base en el centro, cara cortada hacia arriba. La corona detrás, cara cortada hacia arriba.
+558 Pon una loncha de queso.
+559 Pon el queso sobre la base del muffin.
+560 Pon un huevo redondo del UHC.
+561 Pon el huevo sobre el queso con sus pinzas.|Usa primero los huevos más antiguos.
+562 Pon una loncha de tocino canadiense del UHC.
+563 Pon el tocino sobre el huevo con sus pinzas.|Usa primero el más antiguo.
+564 Por último, pon la corona.
+565 Ponla con la cara cortada hacia abajo, sobre el tocino.
+566 Envuelve el producto y deslízalo a la HLZ.
+568 Pon tres hot cakes.
+569 Pon tres hot cakes descongelados en la caja.|Apílalos bien rectos y cierra la tapa.
+570 Mete los hot cakes en el horno Q-ing.
+571 Un pedido: paralelo a la puerta. Dos pedidos pueden ir uno sobre otro.
+572 Calienta los hot cakes.
+573 Este es el sándwich terminado.
+575 ¿Por qué la mesa debe estar limpia y desinfectada?
+576 Limpia la zona con toallitas antibacterianas.|Una zona limpia evita la contaminación cruzada.
+577 Prepara suficientes ingredientes y envases.
+578 Así, los montadores no tienen que parar para buscar más.
+579 -(menú normal)|Ingredientes frescos|Montaje correcto
+580 Usa las pinzas y espátulas correctas para evitar la contaminación de las carnes 10:1 y los huevos crudos.
+581 -Lechuga cortada\Queso en lonchas\Cebolla deshidratada\Cebolla en rodajas
+582 -Tocino en lonchas\Salsa teriyaki
+583 -Salsa tártara\Salsa Big Mac
+584 -Salsa dulce de limón\Salsa César\Relleno Southern
+585 -Mostaza\Ketchup\Pepinillos
+586 Conservación\Carne 10:1: 15 min\Carne 4:1: 15 min\Teriyaki: 60 min\Nuggets: 20 min
+587 Conservación\Pescado: 30 min\Pollo Premier: 30 min\Gambas: 30 min
+588 Bien caliente|Tostado uniforme|Sin aplastar
+589 Revisa los ajustes.|Prepara una caja para los panes desechados.
+590 Tostador (corona 3, base B)\Tiempo máximo: 15 s\Placa principal: 293 ± 3°C\Placa auxiliar: 204 ± 3°C
+591 Vapor máximo: 8 ± 1 s|Vaporera: 130-150°C
+592 Elige los panes, mételos en el tostador y saca el papel o la caja.
+593 Tipos: normal, cuarto de libra y Big Mac.|Dos panes como máximo a la vez.
+594 Panes normales y de cuarto de libra\Base en la ranura de delante, corona en la de atrás.
+595 Panes Big Mac\Base y club delante, corona detrás. Cara cortada contra la placa central. El club se tuesta solo por un lado.
+597 Pedido grill: añade una etiqueta grill.
+598 Pégala en la caja o en el centro del papel.
+599 Al terminar, pon los panes en el papel o en la caja.
+600 Panes normales\Corona en el centro del papel, base del lado de la HLZ.
+601 Panes Big Mac\Cara tostada hacia arriba: base en el fondo de la caja, corona en la tapa y el club sobre la corona.
+602 Si el montador aún prepara el pedido anterior, el iniciador empieza a montar.
+603 Borra el pedido cuando el montador tome el sándwich.
+604 ¿Solo una persona en la mesa? Bórralo cuando todos los sándwiches estén en la HLZ.
+605 Elige los panes y pon 1 o 2 en la bandeja de vapor.
+606 Tipos: normal y cuarto de libra|Base del lado del asa, corona del otro lado.|Cara cortada hacia abajo.
+607 Mete la bandeja y pulsa Start.|Saca el papel o la caja.|Cuando suene, tira de la bandeja y saca los panes.
+611 El dibujo de la derecha muestra cómo montar el producto.
+612 Pon los panes tostados en su papel.
+613 Cara cortada hacia arriba: corona en el centro, base del lado de la HLZ.
+614 Pon una dosis de mostaza en el centro de la corona.
+615 A 2,5 cm del centro de la corona, acciona la palanca con firmeza.
+616 Pon una dosis de ketchup en el centro, sobre la mostaza.
+617 Pon una dosis de cebolla rehidratada.
+618 Con la herramienta de cebolla, pon 3,5 g de cebolla rehidratada sobre el ketchup.
+619 Pon un pepinillo sobre la cebolla.
+620 Si es pequeño, pon dos juntos sin encimarlos.
+621 Para una hamburguesa con queso, pon una loncha de queso sobre el pepinillo.
+622 Pon el queso sobre el pepinillo.
+623 Pon una carne 10:1 del UHC.
+624 Pon la carne 10:1 sobre el pepinillo o el queso con sus pinzas.|Usa primero las más antiguas.
+625 Pon la base para terminar el sándwich.
+626 Cuida el montaje: el sándwich debe verse delicioso.
+627 Envuelve el sándwich y deslízalo a la HLZ.
+629 Este es un McBurger teriyaki bien montado.
+630 Pon los panes de cuarto de libra tostados en el envoltorio tipo bolsa.
+631 Ponlos del lado de la HLZ, cara cortada hacia arriba: corona delante, base detrás.
+632 Pon una dosis de salsa dulce de limón en la corona.
+633 Pistola de mango negro, a 2,5 cm del centro de la corona: una dosis.
+634 Pon la lechuga.
+635 Pon 14-16 g de lechuga sobre la salsa dulce de limón.
+636 Pon la carne teriyaki bañada en salsa.
+637 Con sus pinzas, moja la carne en salsa teriyaki. Escurre un lado en el alambre y ponla sobre la lechuga.
+638 Usa primero las carnes más antiguas.
+639 Pon la base para terminar la hamburguesa.
+641 Este es un Big Mac bien montado.
+642 Pon los panes Big Mac tostados en su caja.
+643 En la tapa: corona con la cara cortada hacia arriba y club con la cara tostada hacia arriba.|Base del lado de la HLZ, cara cortada hacia arriba.
+644 Pon una dosis de salsa Big Mac en el club y otra en la base.
+645 Pistola de mango rojo, a 2,5 cm: una dosis en el centro del club y otra en el centro de la base.
+646 Pon la cebolla en la base y el club.
+647 Con la herramienta de cebolla, pon 3,5 g en el club y 3,5 g en la base: 7 g en total.
+648 Pon lechuga en cada pan.
+649 Pon 8-10 g de lechuga en el club y en la base: 18 g en total.
+650 Pon dos pepinillos en el club.
+651 Ponlos sobre la lechuga del club, sin encimarlos.|Si son pequeños, pon tres.
+652 Pon una loncha de queso en la base.
+653 Pon el queso sobre la lechuga de la base.
+654 Pon una carne 10:1 del UHC en cada pan.
+655 Con sus pinzas, pon una carne 10:1 en la base y otra en el club.|Usa primero las más antiguas.
+656 Por último, pon el club montado sobre la base montada y encima la corona.
+657 Cierra la caja y deslízala a la HLZ.
+660 Pon los panes normales al vapor en su papel.
+662 Pon una dosis de salsa tártara en la corona.
+663 Pon una porción de pescado del UHC.
+664 Pon el pescado sobre la salsa tártara con sus pinzas.|Usa primero las porciones más antiguas.
+665 Pon una loncha de queso.
+666 Pon media loncha en el centro, con el lado largo paralelo al lado largo del pescado.
+667 Pon la base sobre la corona montada.
+671 Pon los panes de cuarto de libra tostados en su caja.
+672 Ponlos con la base del lado de la HLZ.
+673 Corona con la cara tostada hacia arriba; al lado, la base con la cara cortada hacia arriba.
+674 Pon una dosis de mostaza en la corona.
+675 Pon una dosis de 15 ml de ketchup.
+676 Pasa la palanca a la izquierda y empuja hasta el fondo.
+677 Pon 7 g de cebolla sobre el ketchup.
+678 Pon 2 pepinillos sobre la cebolla.
+679 No los encimes.
+680 Pon una loncha de queso en la base y otra en la corona.
+681 Pon una carne 4:1 sobre el queso de la corona.
+683 Alterna la posición de las lonchas de queso.
+684 Cierra el lado de la base de la caja sobre la hamburguesa.
+685 Dale la vuelta a la caja y deslízala suavemente a la HLZ.
+686 Pon 2 pepinillos sobre la cebolla, sin encimarlos.
+687 Pon una loncha de queso en la base y otra sobre los pepinillos.
+688 Pon 2 carnes 4:1 sobre el queso de la corona.
+689 Levanta la carne 4:1 de arriba y mete una loncha de queso.
+690 Pon la 2.ª carne 4:1 sobre ese queso.
+691 Pon el lado de la base sobre el de la corona.
+692 Cierra la caja por el lado de la base.
+700 Bien caliente|Sabor fresco|Crujiente por fuera|Tierno por dentro|Bien preparado
+701 Pollo y pasteles: 182°C|Pescado: 166°C
+702 Revisa las temperaturas una vez al día.|Con un mal ajuste, el pollo o el pescado queda crudo o demasiado cocido.
+703 Por eso el tiempo y la temperatura son esenciales para la seguridad.
+704 Ajusta el tiempo para llegar a la temperatura interna correcta.
+705 Pollo: 3 min 30 s ± 5 s|Pescado y gambas: 3 min 35 s ± 5 s
+706 Revisa los tiempos una vez al día.|Consulta a tu gerente antes de cambiar un ajuste.
+707 Pastel de manzana: 5 min 55 s ± 7 s
+708 Si los ajustes han cambiado, quizá los cambió el gerente en su última revisión.
+709 Cuidado con las quemaduras en la freidora.|Evita las salpicaduras y el contacto del aceite con la piel.
+710 Fríe juntos los mismos productos: pescado con pescado, pollo con pollo.
+711 Fríe solo los productos indicados: el olor pasa al aceite.
+712 Revisa a menudo el nivel del aceite.
+713 Revísalo durante todo el día y rellena hasta la línea cuando haga falta.
+714 Mantén siempre el nivel correcto. Consulta «Productos fritos ⑥ Mantenimiento».
+715 Cuida la conservación en caliente.
+716 Inicia siempre el temporizador del UHC al meter un producto.
+717 Así, el cliente recibe comida fresca y bien caliente.
+718 Cuando el UHC suene y muestre «00», tira el producto. No reinicies el temporizador.
+719 Cuidado con el empanizado antes de freír.
+720 Pon la canasta en una bandeja con rejilla que recoja lo que cae.|Así el empanizado crudo no toca los productos cocinados.
+721 La bandeja evita además que el empanizado caiga en el aceite y lo estropee.
+722 Pon las porciones en la canasta.
+723 Pon la canasta de filetes en la bandeja con rejilla. Con las dos manos, pon hasta 8 porciones con el lado corto hacia abajo.
+724 Hasta 8 porciones para una bandeja UHC de 1/2 y hasta 6 para una de 1/3.
+725 La rejilla de la canasta evita que las porciones floten.
+726 Sin salpicar, mete la canasta en el aceite e inicia el temporizador.
+727 No frías pescado en la cuba del pollo.|No frías dos canastas a la vez en una cuba.
+728 Espera al menos 30 s antes de meter otra canasta en la misma cuba.
+729 Sacude suavemente o usa las pinzas para sumergir bien las porciones.|Tira las que no se hayan sumergido del todo.
+731 Cuando suene el temporizador, levanta la canasta y escurre.
+732 Inclínala de 5 a 10 s sobre la cuba y sacude suavemente 3 o 4 veces.|No golpees la canasta.
+733 Pasa las porciones de la canasta a la bandeja UHC con rejilla.
+734 Bandeja UHC de 1/2: hasta 14 porciones.|Bandeja UHC de 1/3: hasta 7 porciones.
+735 Pon la canasta de lado y pasa las porciones a la bandeja con rejilla con las pinzas.
+736 No mezcles porciones viejas y nuevas.|Pon la canasta vacía sobre la cuba para que el aceite caiga dentro y no al piso.
+739 Pon la bandeja en su lugar del UHC e inicia el temporizador.|Conservación: 30 min.|Temperatura del UHC: 93°C.
+740 Pon las piezas de pollo en la canasta.
+741 Pon la canasta de pollo en la bandeja con rejilla. Con las dos manos, pon hasta 6 piezas.
+743 Bandeja UHC de 1/2: hasta 12 piezas.|Bandeja UHC de 1/3: hasta 6 piezas.
+744 Pon la canasta de lado y pasa las piezas a la bandeja con rejilla con las pinzas.
+746 Pon los nuggets en la canasta.
+747 Échalos en la canasta, sobre la bandeja con rejilla (una bolsa = una tanda completa).
+748 No hace falta repartirlos por igual, pero todos deben quedar dentro del aceite.
+749 Bandeja UHC de 1/2: canasta llena, bolsa entera. Bandeja de 1/3: media canasta, media bolsa.
+750 Sacude la canasta para colocar bien los nuggets. Si hace falta, coloca algunos a mano.
+751 Cuando suene el temporizador, levanta la canasta, sacúdela y vuelve a meterla.
+752 Sacudir evita que las piezas se peguen y da una cocción uniforme.
+753 Bandeja UHC de 1/2: hasta 50 nuggets.|Bandeja UHC de 1/3: hasta 25 nuggets.
+754 Pasa los nuggets a la bandeja con rejilla y sacúdela suavemente para repartirlos.
+756 Pon la bandeja en su lugar del UHC e inicia el temporizador.|Conservación: 20 min.|Temperatura del UHC: 93°C.
+757 Pon las porciones de gamba en la canasta.
+758 Pon la canasta de pollo o de pasteles en una bandeja con rejilla.|Con las dos manos, pon hasta 8 porciones.
+760 No frías pollo en la cuba del pescado.|No frías dos canastas a la vez en una cuba.
+761 Espera al menos 30 s antes de meter otra canasta en la misma cuba.|Tira las porciones que no se hayan sumergido del todo.
+763 Pon los pasteles de manzana en la canasta.
+764 Pon la canasta de pasteles en la bandeja con rejilla.|Con las dos manos, pon hasta 8 pasteles, o 16 en una canasta de dos pisos.
+765 La rejilla de la canasta evita que los pasteles floten.
+766 No frías dos canastas a la vez en una cuba.|Espera al menos 30 s antes de meter otra canasta en la misma cuba.
+767 Si hace falta, sumerge bien los pasteles con las pinzas.|Tira los que no se hayan sumergido del todo.
+768 Ajusta el tiempo de conservación con el temporizador.
+769 Conservación de los pasteles: 70 min, más 20 min para enfriar: 90 min en total.
+770 Pasa los pasteles de la canasta a la bandeja.
+771 Inclina la canasta y pon los pasteles uno a uno en una bandeja limpia, con el lado dorado hacia arriba.
+772 Pon la canasta vacía sobre la cuba para que el aceite caiga dentro y no al piso.
+773 Ponlos en su caja y mételos en la vitrina de pasteles.
+774 Conservación máxima: 90 min.|Temperatura de la vitrina: 60 ± 5°C.
+775 Pon la ventana de la caja hacia atrás. Si no, el aire toca el pastel y lo enfría.
+776 Usa guantes, delantal y careta para manejar el aceite caliente.|No metas las manos en el aceite ni eches nada con brusquedad.
+779 Maneja bien la comida sin terminar.|Mantén ordenados los puestos.|Limpia la bandeja UHC.
+780 Limpia enseguida las manchas con un paño seco o una toallita antibacteriana.
+781 Una zona sucia empeora la calidad de la comida.
+782 Pregunta al gerente cómo se maneja el stock.|En hora pico no dejes tu puesto. Avisa al equipo si hay que reponer.
+783 Si falta un ingrediente, la producción se frena.|Pollo y pescado congelados: dos horas como máximo en el congelador del puesto.
+785 Dobla las rodillas y levanta con los brazos.|No levantes con la espalda.
+786 Rápido|Pedido correcto|Trato amable
+787 Nivel de stock|Promociones en curso|Productos en promoción|Juguetes de la Cajita Feliz|Cambio suficiente
+788 Desde el saludo hasta la entrega del pedido: menos de 90 s.
+789 No más de 90 s después del saludo.
+790 Desde que dices el precio hasta que entregas el pedido: menos de 60 s.
+791 Desde que el cliente entra en la fila hasta que recibe su pedido: menos de 3 min 30 s.
+792 El tiempo total en el mostrador no debe pasar de 3 min 30 s.|La fila debe avanzar sin atascos.
+793 Quien está en la caja se queda en el mostrador, listo para el siguiente cliente.
+794 El personal de apoyo monta rápido los pedidos para que la fila avance.|Los dos equipos deben trabajar juntos.
+795 Saluda al cliente con una sonrisa antes de 10 s.
+796 Si sabes su nombre, úsalo.|Míralo a los ojos.
+797 Busca tu propio saludo (adecuado) y cámbialo de vez en cuando.
+798 «Buenos días, Sr./Sra. XXX, ¿cómo está?»
+799 Trata al cliente con amabilidad. «¿Me dice su pedido?» no es un saludo.
+800 No ofrezcas nada mientras saludas.
+801 Toma el pedido en menos de 20-25 s.
+802 Toma el pedido en 25 s.
+803 -1. No interrumpas al cliente.
+804 Escucha hasta que termine el pedido.|Espera con paciencia.
+805 -2. Comprueba el pedido.
+806 Si no oíste algo, di: «Disculpe, no lo oí bien.»|Registra el pedido en el POS.
+807 -3. Haz una sugerencia.
+808 Una sugerencia ayuda al cliente: algo olvidado, un menú especial o una promoción.
+809 Sé natural. Si no dijo el tamaño de la bebida: «¿Mediana está bien?»
+810 Sugiere solo un producto a la vez.
+811 -4. Confirma el pedido.
+812 Confirma tamaño, sabor y producto. Es clave para que el pedido sea correcto.
+813 Con un café, pregunta si quiere crema o azúcar.
+814 Desde que dices el precio hasta terminar el pago: menos de 10-15 s.
+815 -1. Di el total.
+816 Haz una pausa para ver si el pedido está completo.|Después, di el total.
+817 -2. Repite la cantidad recibida.
+818 Registra en el POS la cantidad recibida.|Desdobla y revisa los billetes.|Ponlos en la pinza para evitar robos.
+819 Da el cambio antes de guardar los billetes en el cajón. Así se evitan errores y malentendidos.
+820 -3. Di cuánto cambio das.
+821 Di la cantidad y entrega los billetes antes que las monedas.|Cuenta primero para ti y después delante del cliente.
+822 Da siempre el recibo, para comer aquí o para llevar.
+823 -4. Dile «gracias» al cliente.
+824 Si hace falta, mueve la bandeja a un lugar libre.|Pon los condimentos en la bandeja o el mostrador.
+825 Con billetes grandes (más de 5.000 yenes), pide al gerente que los revise, según las normas del local.
+826 Aprende del equipo con experiencia a registrar cupones, tarjetas Mac y tarjetas de regalo.
+827 Trata los cupones de otras tiendas como los de McDonald's. Pregunta al gerente para qué productos valen.
+828 Desde que el último sándwich llega a la HLZ hasta servir: de 12 a 16 s.
+829 El runner comprueba el pedido en la pantalla.
+830 Prepara una bandeja con su mantel, que el cliente pueda leer.
+831 Reúne el resto del pedido y compáralo con el recibo.
+832 Para llevar: una pajilla por bebida y una servilleta por producto.
+833 Monta el pedido según las instrucciones.|Primero las bebidas y después la comida.
+834 Orden de montaje\●Condimentos, bebidas frías\●Batidos, bebidas calientes\●Ensaladas, sándwiches\●Pasteles, papas\●Postres fríos
+835 Para el hielo, usa solo la pala.|No toques el hielo con las manos.
+836 Té helado: hielo hasta la 2.ª línea desde abajo.
+837 Refresco: hielo hasta la 1.ª línea desde abajo.
+838 Pon tapa a todas las bebidas y colócalas de forma segura.
+839 Los vasos y las tapas cambian según la bebida. Pregunta a tu instructor.|Si hace falta, presiona el botón de la tapa que indica la bebida.
+840 No sirvas bebidas frías con el vaso húmedo: llevan demasiado tiempo esperando.
+841 Un vaso húmedo y blando lleva demasiado tiempo lleno.
+842 Las papas deben estar crujientes, saladas, doradas y servirse en menos de 7 minutos.
+843 Nunca sirvas un producto con el tiempo vencido.
+844 Monta el pedido solo si todos los productos están listos a la vez.
+845 No dejes pedidos incompletos en la HLZ ni en la zona de fritura.|Pregunta al equipo con experiencia dónde van los condimentos.
+846 Sirve siempre el helado con el papel en el cono.
+847 Coloca así los productos en la bandeja, o elige una bolsa del tamaño adecuado.
+848 Compara con el recibo.|Prepara condimentos fríos, tenedores y cucharas.|Comprueba la calidad de los productos.
+849 Si usas bolsa, dobla la parte de arriba como se indica antes de darla.
+850 Dobla dos veces la parte de arriba.|El logo M debe mirar al cliente.
+851 Para llevar: coloca como se indica.
+852 Las papas van de pie en la bolsa.|Revisa las fechas, como la de la leche.|La persona del mostrador es la responsable del pedido.
+853 Un sundae: en una bolsa con cuchara. Tres o más: en una bandeja.
+854 Pedido cancelado o equivocado: no reutilices los productos, aunque estén cerrados.
+855 Ordena bien todo. Las papas entre sándwiches y pasteles siguen calientes y no se caen.
+856 No pongas hash browns o papas junto a bebidas frías o batidos.
+857 El cartón de sujeción no debe tocar las papas. Revísalo a menudo y usa solo cartones limpios.
+858 Mete primero los condimentos.|En promociones, no olvides el regalo.
+859 Entrega el pedido con una sonrisa.
+860 Ningún cliente debe irse sin una sonrisa.|Tu sonrisa está incluida en el precio.
+861 Desliza la bandeja con suavidad hacia el cliente.
+862 El logo M de la bolsa debe mirar al cliente.
+863 Con una bebida caliente, sujeta el vaso por el centro, no por la tapa.
+864 Asegúrate de que el cliente esté listo para tomar el vaso.
+865 Da las gracias de corazón al cliente e invítalo a volver.
+866 Agradece su visita e invítalo a volver.|Míralo a los ojos y sonríe.
+867 -(postres fríos)|Producto seguro|Cremoso, sin derretir|Apetitoso|Cantidad justa
+868 Tanque de mezcla: 1-4°C
+869 La mezcla de batido y de helado debe estar entre 1 y 4°C.|Revisa su temperatura en la tolva de la máquina.
+870 Helado suave|McFlurry\Peso: pregunta al gerente.
+871 Es importante revisar el rendimiento de las máquinas.|Pesa con regularidad batidos y postres fríos.
+872 Sundaes\Peso: pregunta al gerente.
+873 Vaso frío de 10 oz: 190 ± 5 g|Vaso frío de 14 oz: 304 ± 8 g
+874 Pon el vaso en el soporte, bajo la boquilla correcta, y pulsa el botón.
+875 Tira de la palanca hasta el fondo, salvo si la máquina tiene botón.
+876 Después de tirar, suelta la palanca (salvo en modelos con botón).
+877 Al soltarla, se cierra sola.|No la cierres tú, o el batido se desbordará.
+878 Quita la mezcla que quede en la boquilla. La máquina para sola cuando el McShake está lleno.
+879 Limpia suavemente la boquilla con el borde del vaso.|El centro de la mezcla debe ser blanco.
+880 Usa las dos manos.|Sirve el McShake con una sonrisa y una pajilla.
+881 Hacer bien un helado exige práctica.|Pide al equipo con experiencia que te enseñe y practica.
+882 Desinféctate las manos con el producto McDonald's.
+883 Toma un cono del dispensador.
+884 Sujétalo por el papel, sin tocarlo con las manos.
+885 Sujeta el cono con la punta de los dedos: así gira mejor.
+886 Deja caer primero en un vaso la mezcla derretida que quedó en la boquilla.
+887 Pon el helado a lo largo del borde del cono.
+888 Vierte en círculo, más o menos del tamaño del borde del cono.
+889 Da unas tres vueltas en horizontal, bajando poco a poco el cono, y termina en punta.
+890 Baja el cono con una mano y sube la palanca con la otra: se forma la espiral.
+891 Para dos conos o más, usa el soporte de conos.
+892 Hacer bien un sundae exige práctica.|Pide al equipo con experiencia que te enseñe y practica.
+893 Baja del todo la palanca de la máquina.
+895 Sujeta el vaso con firmeza, sin moverlo.
+896 Llena casi hasta arriba, sin pasarte.|Guía: 80-90% del vaso (unas cuatro vueltas y media).
+897 Con demasiado helado, la cobertura no se reparte y la parte de arriba se aplasta con la tapa.
+898 Cuando la mezcla llegue arriba, sube la palanca mientras bajas el vaso.
+899 Reparte la cobertura con su herramienta, girando el vaso.|Pon la tapa.
+900 Vierte por la pared interior sujetando bien el vaso. Gíralo para llenar los lados y el centro.
+901 Baja el vaso poco a poco. Guía: cinco vueltas y media, 9/10 del vaso.
+902 Con el vaso en una superficie plana, encaja la tapa desde arriba.
+903 Pon el vaso bajo el dispensador de trocitos.
+904 Desliza la palanca a un lado y luego al otro para echar los trocitos.
+905 Mete la cuchara en el eje de la batidora McFlurry hasta oír un clic.
+906 No toques la punta de la cuchara.
+907 Sube el vaso hasta que la mezcla rodee la cuchara.|Mezcla de 5 a 8 s.
+908 Sujeta el vaso con las dos manos y pisa el pedal de 5 a 8 s.|Muévelo arriba y abajo, a izquierda y derecha.
+909 Para la máquina y suelta la cuchara.|Una mano en el vaso y la otra en la cuchara.
+910 Deja la cuchara en el vaso.|Toca solo el mango.|Sirve con una sonrisa.
+911 La máquina debe helar la mezcla antes de la primera porción.
+912 Necesita 15 minutos para arrancar.
+913 Limpia y desinfecta las máquinas con los cepillos y los pasos indicados.
+914 Es esencial al abrir: domina el procedimiento.
+915 La mezcla lleva leche. En el refrigerador o en el tanque, mantenla entre 1 y 4°C por dentro.
+916 Si hay un lavamanos cerca, revisa que no haya agua.|Mantén seca la zona de la máquina.
+917 La zona de postres fríos es muy visible para los clientes.
+918 Mantenla limpia y ordenada.|Limpia a menudo con un paño rosa limpio.
+919 Limpia mostradores, batidoras McFlurry, protectores y otras superficies.
+920 Limpia y esteriliza el equipo al menos cada cuatro horas.
+921 Limpia el piso y después lávate siempre las manos.
+922 Limpia enseguida lo que se derrame para evitar caídas.
+924 Papel y coberturas: stock para 24 horas.|Revisa la mezcla en hora pico y al cerrar.
+925 Pregunta al gerente cómo se maneja el stock.|FIFO: lo primero que entra, sale primero. Usa siempre lo más antiguo.
+926 Levanta con cuidado las cajas de productos.
+927 Nivel de stock|Metas del servicio al auto|Promociones en curso|Productos en promoción|Juguetes de la Cajita Feliz
+928 Desde que el auto para en la caja hasta la entrega de los productos.
+929 Desde que el auto entra en la fila hasta la entrega del pedido: menos de 3 min 30 s.
+930 El tiempo TE del cliente no debe pasar de 3 min 30 s.|La mayoría de las ventas son del servicio al auto.
+931 La fila de autos debe avanzar sin atascos.|Causa una buena impresión para vender aún más.
+932 Saluda al cliente con voz alegre.|Sé amable y sincero.|No lo hagas esperar más de 10 s.
+934 «Hola, gracias por visitarnos hoy.»
+939 Si no oíste algo, di: «Disculpe, no lo oí bien.»
+942 -5. Di el precio.
+943 Haz una pausa para ver si el pedido está completo.|Di el total, guía el auto a la caja y pulsa la tecla Store.
+944 Mira en la pantalla qué bebida hay que preparar.
+945 Pide las bebidas a los runners.|Ponlas en la mesa de montaje.
+951 Más de tres bebidas: usa un portavasos de cartón.
+952 Encaja bien los vasos en el soporte.|Pon las bebidas en la mesa de montaje.
+953 -Menos de 12-16 s|Desde que el último sándwich llega a la HLZ hasta servir: de 12 a 16 s.
+954 Un pedido se monta en 12-16 s.
+955 Coloca bien los productos, como se indica.
+956 Revisa la conservación y las fechas.|Comprueba el pedido en la pantalla del servicio al auto.
+957 Deja abiertas las bolsas sin terminar para poder revisarlas.
+958 Comprueba que los pedidos grill sean exactos.
+959 Decide si el cliente debe estacionarse.
+960 Si el pedido no está listo 15 s después de que llegue el auto, es mejor que se estacione.
+961 Pídele que se estacione lo antes posible.
+962 Eres la primera persona que el cliente ve en la ventanilla.
+963 Cuentan la actitud, la honestidad, la motivación, la confianza y un aspecto cuidado. Y la sonrisa.
+964 Una voz amable compensa lo incómodo de pedir por un altavoz.
+965 Desde que el auto llega a la caja hasta el pago: menos de 10-15 s.
+970 Desde que el auto llega a la ventanilla de entrega hasta que das el pedido: 10-15 s.
+971 Revisa el orden de montaje en la pantalla del servicio al auto.
+972 Prepara los condimentos del pedido y mételos en la bolsa.
+973 Presiona el botón de la tapa que indica la bebida.
+974 Tres bebidas o más: usa un portavasos de cartón.
+975 Sujeta las bebidas por el centro del vaso, no por la tapa.
+976 Saluda al cliente con una sonrisa y entrega el pedido.
+977 Antes de dar la bolsa, dobla la parte de arriba como se indica.
+978 Entrega primero la comida y después las bebidas, cuando el cliente esté listo.
+979 Entregado el pedido, actualiza la pantalla.
+980 Ordena tu puesto y repón lo que falte.
+981 Así encontrarás rápido lo que necesites.
+982 Un pedido devuelto, aunque esté cerrado, no se puede reutilizar ni revender.
+984 Entrega el pedido.|Da las gracias al cliente e invítalo a volver.|Míralo a los ojos y sonríe.
+659 =573
+682 =667
+784 =121
+923 =395

@@ -1,174 +1,174 @@
-What Customers Want|Attentes des clients|お客様の期待
-Customers Want...|Attentes des clients|お客様の期待
-Customer's Expectations|Attentes des clients|お客様の期待
-Customer's Expectation|Attentes des clients|お客様の期待
-The Customer's Expectations|Attentes des clients|お客様の期待
-Frier|Friteuse|フライヤー
-Frier Temperature|Température des friteuses|フライヤーの温度
-Attention!|Attention !|注意！
-Caution!|Attention !|注意！
-Fries Size & Weight|Taille et poids des frites|ポテトのサイズと重量
-Did you wash your hands?|Mains lavées ?|手洗いはしましたか？
-Washed Your Hands?|Mains lavées ?|手洗いはしましたか？
-Arch Fry Dispenser|Distributeur de frites|アーチフライディスペンサー
-Manual Basketing|Remplissage manuel|手作業のバスケッティング
-If using Arch Fry Dispenser...|Avec le distributeur...|ディスペンサーを使う場合
-If using the fry rack...|Avec le rack à frites...|フライラックを使う場合
-Cooking French Fries|Cuisson des frites|ポテトのクッキング
-(For Fry Bags)|(Sachets de frites)|（ポテトバッグの場合）
-(For Fry Boxes)|(Boîtes de frites)|（ポテトボックスの場合）
-Low Volume Sales|Faible affluence|低売上時
-Peak Time|Heure de pointe|ピーク時
-Notes|Remarques|確認事項
-Making Hashbrowns|Cuisson des hashbrowns|ハッシュポテトの調理
-Safety|Sécurité|安全
-To Prevent Burns|Éviter les brûlures|やけどの防止
-Preventing Burns|Éviter les brûlures|やけどの防止
-To Prevent Fires|Éviter les incendies|火災の防止
-Preventing Fires|Éviter les incendies|火災の防止
-The Six Enemies of Oil|Les six ennemis de l'huile|オイルの６つの敵
-Oil Care|Entretien de l'huile|オイルの管理
-Cleanliness|Propreté|清潔さ
-Floor Cleaning|Nettoyage du sol|床の清掃
-Material Checklist|Liste du matériel|資材のチェック
-Materials Checklist|Liste du matériel|資材のチェック
-Checklist|À vérifier|チェックリスト
-Cleaning Procedures|Procédure de nettoyage|清掃の手順
-Cleaning Point|Point de nettoyage|清掃のポイント
-Cleaning the PlayPlace|Nettoyage du PlayPlace|プレイプレイスの清掃
-Food Safety|Sécurité alimentaire|食品の安全
-Bacteria|Bactéries|細菌
-Three Prevention Principles|Trois principes|予防の３原則
-Food Storage Temperature|Température de conservation|食品の保管温度
-Heat Kills Bacteria|La chaleur tue les bactéries|加熱で細菌を殺す
-Refrigeration Slows Growth|Le froid les ralentit|冷蔵で増殖を遅らせる
-Bacteria Don't Grow If Frozen|Le gel stoppe les bactéries|冷凍で増殖を止める
-Five Hygiene Tips: ①|Cinq règles d'hygiène : ①|衛生の５つのポイント①
-Five Hygiene Tips: ②|Cinq règles d'hygiène : ②|衛生の５つのポイント②
-Five Hygiene Tips: ③|Cinq règles d'hygiène : ③|衛生の５つのポイント③
-Five Hygiene Tips: ④|Cinq règles d'hygiène : ④|衛生の５つのポイント④
-Five Hygiene Tips: ⑤|Cinq règles d'hygiène : ⑤|衛生の５つのポイント⑤
-Hand Washing|Lavage des mains|手洗い
-Correct Hand-Washing Method|Bien se laver les mains|正しい手洗いの方法
-Hand Washing Step ①|Lavage des mains ①|手洗いの手順①
-Hand Washing Step ②|Lavage des mains ②|手洗いの手順②
-Hand Washing Step ③|Lavage des mains ③|手洗いの手順③
-Hand Washing Step ④|Lavage des mains ④|手洗いの手順④
-Hand Washing Step ⑤|Lavage des mains ⑤|手洗いの手順⑤
-Hand Washing Step ⑥|Lavage des mains ⑥|手洗いの手順⑥
-Hand Washing Step ⑦|Lavage des mains ⑦|手洗いの手順⑦
-When Do I Wash My Hands?|Quand se laver les mains ?|手洗いのタイミング
-Secondary Contamination|Contamination croisée|二次汚染
-Chemical Contamination|Contamination chimique|化学物質による汚染
-Foreign-Matter Contamination|Corps étrangers|異物混入
-What is Secondary Shelf Life?|La durée secondaire ?|二次シェルフライフとは？
-Prepare Wet Wipes|Préparer les lingettes|ウェットワイパーの準備
-Temperature Settings|Réglage de la température|温度設定
-Cooking Time Settings|Réglage du temps de cuisson|クッキングタイムの設定
-Cooking Times|Temps de cuisson|クッキングタイム
-Stock Checking|Contrôle des stocks|ストックの確認
-Using the Spatula|Utiliser la spatule|スパチュラの使い方
-Hot Holding|Maintien au chaud|ホットホールディング
-Egg Cooker Temp. & Time|Cuiseur : temp. et temps|エッグクッカーの温度と時間
-Cooking|Cuisson|クッキング
-Muffin Toaster Settings|Réglage du toaster|マフィントースターの設定
-Important Point|Point important|重要ポイント
-Grill Temperature|Température du gril|グリルの温度
-Changing Settings|Modifier les réglages|設定の変更
-Grill Settings|Réglages du gril|グリルの設定
-Getting Ready|Préparation|準備
-Grill Cleaning|Nettoyage du gril|グリルの清掃
-Material Stock|Stock de matériel|資材のストック
-Cleaning Spare Blades|Lames de rechange|替え刃の清掃
-Clean The Grill Area|Nettoyer la zone du gril|グリルエリアの清掃
-1/10th Patty|Steak 10:1|10:1パティ
-Batch Cooking|Cuisson par lots|バッチクッキング
-Cooking in Two Runs|Cuisson en deux lots|２ランのクッキング
-Everyone Works Together|Un travail d'équipe|チームワーク
-35-50s Prep Time|Préparation : 35-50 s|35～50秒で提供
-Role of Each Position|Rôle de chaque poste|各ポジションの役割
-The Assembler's Job|Rôle de l'assembleur|アッセンブラーの役割
-Communication|Communication|コミュニケーション
-Holding Time|Temps de maintien|ホールディングタイム
-Use Special Tongs or Spatulas|Pinces et spatules dédiées|専用のトングとスパチュラ
-Rotation|Rotation|ローテーション
-The Prep Table|Table de préparation|プレップテーブル
-Secondary Shelf Life|Durée de vie secondaire|二次シェルフライフ
-Two Hours|Deux heures|２時間
-Three Hours|Trois heures|３時間
-Two Days|Deux jours|２日
-Three Days|Trois jours|３日
-Seven Days|Sept jours|７日
-Tempering Sauces|Tempérage des sauces|ソースのテンパリング
-Shelf Life|Durée de vie|シェルフライフ
-UHC Holding Time|Temps de maintien UHC|UHCホールディングタイム
-Egg McMuffin|Egg McMuffin|エッグマックマフィン
-McGriddle|McGriddle|マックグリドル
-Procedure|Procédure|手順
-Station Maintenance|Entretien du poste|ステーションの管理
-Prep|Préparation|準備
-Toasting Buns: ①|Toaster les pains : ①|バンズのトースト①
-Toasting Buns: ②|Toaster les pains : ②|バンズのトースト②
-Toasting Buns: ③|Toaster les pains : ③|バンズのトースト③
-Toasting Buns: ④|Toaster les pains : ④|バンズのトースト④
-Toasting Buns: ⑤|Toaster les pains : ⑤|バンズのトースト⑤
-Steamed Buns: ①|Pains vapeur : ①|スチームバンズ①
-Steamed Buns: ②|Pains vapeur : ②|スチームバンズ②
-Steamed Buns: ③|Pains vapeur : ③|スチームバンズ③
-Steamed Buns: ④|Pains vapeur : ④|スチームバンズ④
-Hamburgers/Cheeseburgers|Hamburgers/Cheeseburgers|ハンバーガー／チーズバーガー
-Teriyaki Burger|Teriyaki McBurger|てりやきマックバーガー
-Big Mac|Big Mac|ビッグマック
-Filet-O-Fish|Filet-O-Fish|フィレオフィッシュ
-Quarter-Pounder Cheese|Quarter Pounder Cheese|クォーターパウンダー・チーズ
-Double Cheeseburger|Double Cheeseburger|ダブルチーズバーガー
-Bacon-Lettuce Burger|Burger bacon-laitue|ベーコンレタスバーガー
-Chicken Filet|Chicken Filet|チキンフィレオ
-Filet-O-Shrimp|Filet-O-Shrimp|えびフィレオ
-Quality|Qualité|品質
-Within 90s|Moins de 90 s|90秒以内
-Within 60s|Moins de 60 s|60秒以内
-Within 45s|Moins de 45 s|45秒以内
-Within 3m 30s|Moins de 3 min 30 s|3分30秒以内
-Within 10s|Moins de 10 s|10秒以内
-Within 20-25s|Moins de 20-25 s|20～25秒以内
-Within 10-15s|Moins de 10-15 s|10～15秒以内
-Within 12-16s|Moins de 12-16 s|12～16秒以内
-12-16s|12-16 s|12～16秒
-Order Taker & Cashier|Prise de commande et caisse|オーダーテイカー＆キャッシャー
-Order Taker|Prise de commande|オーダーテイカー
-Cashier|Caissier|キャッシャー
-Runner|Runner|ランナー
-Drinker|Préposé aux boissons|ドリンカー
-Presenter|Remise des commandes|プレゼンター
-Temperature|Température|温度
-Weights (Mix & Cup Only)|Poids (mix et gobelet)|重量（ミックスとカップのみ）
-Choose The Right Cup|Choisir le bon gobelet|正しいカップを選ぶ
-Press the Flavour Buttom|Choisir le parfum|フレーバーボタンを押す
-Pull The Handle Forward|Tirer le levier|レバーを手前に引く
-Let Go Of The Handle|Lâcher le levier|レバーをはなす
-Clean The Nozzle|Nettoyer la buse|ノズルをきれいにする
-Cover & Serve|Couvrir et servir|ふたをして提供
-Soft-Serve|Glace à l'italienne|ソフトツイスト
-Disinfect Your Hands|Se désinfecter les mains|手の消毒
-Cone Preparation|Préparer le cornet|コーンの準備
-Bring The Cone Under Spout|Cornet sous la buse|コーンを抽出口の下へ
-Pull Handle Forward All The Way|Tirer le levier à fond|レバーをいっぱいに引く
-Put The Mix In The Cone|Remplir le cornet|ミックスをコーンに入れる
-Turn The Cone|Tourner le cornet|コーンを回す
-Raise The Handle & Serve|Relever le levier et servir|レバーを上げて提供
-Sundaes|Sundaes|サンデー
-Bring The Cup Under Spout|Gobelet sous la buse|カップを抽出口の下へ
-Put The Ice Cream In Cup|Remplir le gobelet|カップにソフトを入れる
-Raise The Handle|Relever le levier|レバーを上げる
-Add The Toppings|Ajouter le nappage|トッピングをかける
-Pour Mix Along Inner Wall|Verser le long de la paroi|カップの内側にそって入れる
-Put On The Lid|Mettre le couvercle|ふたをする
-Add Mix-Ins|Ajouter les éclats|ミックスインを入れる
-Put The Mixing Spoon In|Fixer la cuillère|ミキシングスプーンの取り付け
-Push Up The Cup|Remonter le gobelet|カップを押し上げる
-Serve It|Servir|提供
-Proper Start-Up Time|Temps de démarrage|立ち上げ時間
-Clean & Sterilise|Nettoyer et désinfecter|洗浄と殺菌
-Maintain Temperature|Maintenir la température|温度の維持
-Area Cleaning|Nettoyage de la zone|エリアの清掃
+What Customers Want|Attentes des clients|お客様の期待|Qué esperan los clientes|O que os clientes esperam|Che cosa vogliono i clienti
+Customers Want...|Attentes des clients|お客様の期待|Qué esperan los clientes|O que os clientes esperam|Che cosa vogliono i clienti
+Customer's Expectations|Attentes des clients|お客様の期待|Qué esperan los clientes|O que os clientes esperam|Che cosa vogliono i clienti
+Customer's Expectation|Attentes des clients|お客様の期待|Qué esperan los clientes|O que os clientes esperam|Che cosa vogliono i clienti
+The Customer's Expectations|Attentes des clients|お客様の期待|Qué esperan los clientes|O que os clientes esperam|Che cosa vogliono i clienti
+Frier|Friteuse|フライヤー|Freidora|Fritadeira|Friggitrice
+Frier Temperature|Température des friteuses|フライヤーの温度|Temperatura de las freidoras|Temperatura das fritadeiras|Temperatura delle friggitrici
+Attention!|Attention !|注意！|¡Atención!|Atenção!|Attenzione!
+Caution!|Attention !|注意！|¡Atención!|Atenção!|Attenzione!
+Fries Size & Weight|Taille et poids des frites|ポテトのサイズと重量|Tamaño y peso de las papas|Tamanho e peso das batatas|Misura e peso delle patatine
+Did you wash your hands?|Mains lavées ?|手洗いはしましたか？|¿Te lavaste las manos?|Lavou as mãos?|Ti sei lavato le mani?
+Washed Your Hands?|Mains lavées ?|手洗いはしましたか？|¿Te lavaste las manos?|Lavou as mãos?|Ti sei lavato le mani?
+Arch Fry Dispenser|Distributeur de frites|アーチフライディスペンサー|Dispensador de papas|Dispensador de batatas|Dispenser di patatine
+Manual Basketing|Remplissage manuel|手作業のバスケッティング|Llenar canastas a mano|Encher cestos à mão|Riempire i cestelli a mano
+If using Arch Fry Dispenser...|Avec le distributeur...|ディスペンサーを使う場合|Con el dispensador...|Com o dispensador...|Con il dispenser...
+If using the fry rack...|Avec le rack à frites...|フライラックを使う場合|Con el soporte de canastas...|Com o suporte de cestos...|Con il supporto dei cestelli...
+Cooking French Fries|Cuisson des frites|ポテトのクッキング|Cocción de las papas|Preparo das batatas|Cottura delle patatine
+(For Fry Bags)|(Sachets de frites)|（ポテトバッグの場合）|(Bolsas de papas)|(Saquinhos de batata)|(Sacchetti di patatine)
+(For Fry Boxes)|(Boîtes de frites)|（ポテトボックスの場合）|(Cajas de papas)|(Caixinhas de batata)|(Astucci di patatine)
+Low Volume Sales|Faible affluence|低売上時|Pocas ventas|Movimento baixo|Bassa affluenza
+Peak Time|Heure de pointe|ピーク時|Hora pico|Horário de pico|Ora di punta
+Notes|Remarques|確認事項|Notas|Observações|Note
+Making Hashbrowns|Cuisson des hashbrowns|ハッシュポテトの調理|Cocción de los hash browns|Preparo dos hash browns|Cottura degli hash brown
+Safety|Sécurité|安全|Seguridad|Segurança|Sicurezza
+To Prevent Burns|Éviter les brûlures|やけどの防止|Evitar quemaduras|Evitar queimaduras|Evitare le ustioni
+Preventing Burns|Éviter les brûlures|やけどの防止|Evitar quemaduras|Evitar queimaduras|Evitare le ustioni
+To Prevent Fires|Éviter les incendies|火災の防止|Evitar incendios|Evitar incêndios|Evitare gli incendi
+Preventing Fires|Éviter les incendies|火災の防止|Evitar incendios|Evitar incêndios|Evitare gli incendi
+The Six Enemies of Oil|Les six ennemis de l'huile|オイルの６つの敵|Los seis enemigos del aceite|Os seis inimigos do óleo|I sei nemici dell'olio
+Oil Care|Entretien de l'huile|オイルの管理|Cuidado del aceite|Cuidados com o óleo|Cura dell'olio
+Cleanliness|Propreté|清潔さ|Limpieza|Limpeza|Pulizia
+Floor Cleaning|Nettoyage du sol|床の清掃|Limpieza del piso|Limpeza do piso|Pulizia del pavimento
+Material Checklist|Liste du matériel|資材のチェック|Lista de materiales|Lista de materiais|Lista del materiale
+Materials Checklist|Liste du matériel|資材のチェック|Lista de materiales|Lista de materiais|Lista del materiale
+Checklist|À vérifier|チェックリスト|Para revisar|Para conferir|Da controllare
+Cleaning Procedures|Procédure de nettoyage|清掃の手順|Pasos de limpieza|Passos da limpeza|Procedura di pulizia
+Cleaning Point|Point de nettoyage|清掃のポイント|Punto de limpieza|Ponto de limpeza|Punto di pulizia
+Cleaning the PlayPlace|Nettoyage du PlayPlace|プレイプレイスの清掃|Limpieza del PlayPlace|Limpeza do PlayPlace|Pulizia del PlayPlace
+Food Safety|Sécurité alimentaire|食品の安全|Seguridad alimentaria|Segurança alimentar|Sicurezza alimentare
+Bacteria|Bactéries|細菌|Bacterias|Bactérias|Batteri
+Three Prevention Principles|Trois principes|予防の３原則|Tres principios de prevención|Três princípios de prevenção|Tre principi di prevenzione
+Food Storage Temperature|Température de conservation|食品の保管温度|Temperatura de conservación|Temperatura de armazenamento|Temperatura di conservazione
+Heat Kills Bacteria|La chaleur tue les bactéries|加熱で細菌を殺す|El calor mata las bacterias|O calor mata as bactérias|Il calore uccide i batteri
+Refrigeration Slows Growth|Le froid les ralentit|冷蔵で増殖を遅らせる|El frío las frena|O frio as retarda|Il freddo li rallenta
+Bacteria Don't Grow If Frozen|Le gel stoppe les bactéries|冷凍で増殖を止める|Congelar las detiene|Congelar as detém|Il gelo li ferma
+Five Hygiene Tips: ①|Cinq règles d'hygiène : ①|衛生の５つのポイント①|Cinco reglas de higiene: ①|Cinco regras de higiene: ①|Cinque regole d'igiene: ①
+Five Hygiene Tips: ②|Cinq règles d'hygiène : ②|衛生の５つのポイント②|Cinco reglas de higiene: ②|Cinco regras de higiene: ②|Cinque regole d'igiene: ②
+Five Hygiene Tips: ③|Cinq règles d'hygiène : ③|衛生の５つのポイント③|Cinco reglas de higiene: ③|Cinco regras de higiene: ③|Cinque regole d'igiene: ③
+Five Hygiene Tips: ④|Cinq règles d'hygiène : ④|衛生の５つのポイント④|Cinco reglas de higiene: ④|Cinco regras de higiene: ④|Cinque regole d'igiene: ④
+Five Hygiene Tips: ⑤|Cinq règles d'hygiène : ⑤|衛生の５つのポイント⑤|Cinco reglas de higiene: ⑤|Cinco regras de higiene: ⑤|Cinque regole d'igiene: ⑤
+Hand Washing|Lavage des mains|手洗い|Lavado de manos|Lavagem das mãos|Lavaggio delle mani
+Correct Hand-Washing Method|Bien se laver les mains|正しい手洗いの方法|Lavarse bien las manos|Lavar bem as mãos|Lavarsi bene le mani
+Hand Washing Step ①|Lavage des mains ①|手洗いの手順①|Lavado de manos ①|Lavagem das mãos ①|Lavaggio delle mani ①
+Hand Washing Step ②|Lavage des mains ②|手洗いの手順②|Lavado de manos ②|Lavagem das mãos ②|Lavaggio delle mani ②
+Hand Washing Step ③|Lavage des mains ③|手洗いの手順③|Lavado de manos ③|Lavagem das mãos ③|Lavaggio delle mani ③
+Hand Washing Step ④|Lavage des mains ④|手洗いの手順④|Lavado de manos ④|Lavagem das mãos ④|Lavaggio delle mani ④
+Hand Washing Step ⑤|Lavage des mains ⑤|手洗いの手順⑤|Lavado de manos ⑤|Lavagem das mãos ⑤|Lavaggio delle mani ⑤
+Hand Washing Step ⑥|Lavage des mains ⑥|手洗いの手順⑥|Lavado de manos ⑥|Lavagem das mãos ⑥|Lavaggio delle mani ⑥
+Hand Washing Step ⑦|Lavage des mains ⑦|手洗いの手順⑦|Lavado de manos ⑦|Lavagem das mãos ⑦|Lavaggio delle mani ⑦
+When Do I Wash My Hands?|Quand se laver les mains ?|手洗いのタイミング|¿Cuándo lavarse las manos?|Quando lavar as mãos?|Quando lavarsi le mani?
+Secondary Contamination|Contamination croisée|二次汚染|Contaminación cruzada|Contaminação cruzada|Contaminazione crociata
+Chemical Contamination|Contamination chimique|化学物質による汚染|Contaminación química|Contaminação química|Contaminazione chimica
+Foreign-Matter Contamination|Corps étrangers|異物混入|Cuerpos extraños|Corpos estranhos|Corpi estranei
+What is Secondary Shelf Life?|La durée secondaire ?|二次シェルフライフとは？|¿Qué es la vida útil secundaria?|O que é a validade secundária?|Che cos'è la durata secondaria?
+Prepare Wet Wipes|Préparer les lingettes|ウェットワイパーの準備|Preparar las toallitas|Preparar os lenços|Preparare le salviette
+Temperature Settings|Réglage de la température|温度設定|Ajuste de la temperatura|Ajuste da temperatura|Regolare la temperatura
+Cooking Time Settings|Réglage du temps de cuisson|クッキングタイムの設定|Ajuste del tiempo de cocción|Ajuste do tempo de preparo|Regolare il tempo di cottura
+Cooking Times|Temps de cuisson|クッキングタイム|Tiempos de cocción|Tempos de preparo|Tempi di cottura
+Stock Checking|Contrôle des stocks|ストックの確認|Control del stock|Controle do estoque|Controllo delle scorte
+Using the Spatula|Utiliser la spatule|スパチュラの使い方|Uso de la espátula|Uso da espátula|Uso della spatola
+Hot Holding|Maintien au chaud|ホットホールディング|Mantener caliente|Manter quente|Mantenere in caldo
+Egg Cooker Temp. & Time|Cuiseur : temp. et temps|エッグクッカーの温度と時間|Cocedor: temp. y tiempo|Cozedor: temp. e tempo|Cuociuova: temp. e tempo
+Cooking|Cuisson|クッキング|Cocción|Preparo|Cottura
+Muffin Toaster Settings|Réglage du toaster|マフィントースターの設定|Ajustes del tostador|Ajustes do tostador|Regolazione del tostapane
+Important Point|Point important|重要ポイント|Punto importante|Ponto importante|Punto importante
+Grill Temperature|Température du gril|グリルの温度|Temperatura de la parrilla|Temperatura da chapa|Temperatura della piastra
+Changing Settings|Modifier les réglages|設定の変更|Cambiar los ajustes|Mudar os ajustes|Cambiare le impostazioni
+Grill Settings|Réglages du gril|グリルの設定|Ajustes de la parrilla|Ajustes da chapa|Impostazioni della piastra
+Getting Ready|Préparation|準備|Preparación|Preparação|Preparazione
+Grill Cleaning|Nettoyage du gril|グリルの清掃|Limpieza de la parrilla|Limpeza da chapa|Pulizia della piastra
+Material Stock|Stock de matériel|資材のストック|Stock de materiales|Estoque de materiais|Scorte di materiale
+Cleaning Spare Blades|Lames de rechange|替え刃の清掃|Cuchillas de repuesto|Lâminas de reposição|Lame di ricambio
+Clean The Grill Area|Nettoyer la zone du gril|グリルエリアの清掃|Limpiar la zona de la parrilla|Limpar a área da chapa|Pulire la zona della piastra
+1/10th Patty|Steak 10:1|10:1パティ|Carne 10:1|Carne 10:1|Hamburger 10:1
+Batch Cooking|Cuisson par lots|バッチクッキング|Cocción por lotes|Preparo em lotes|Cottura a lotti
+Cooking in Two Runs|Cuisson en deux lots|２ランのクッキング|Cocción en dos lotes|Preparo em dois lotes|Cottura in due lotti
+Everyone Works Together|Un travail d'équipe|チームワーク|Trabajo en equipo|Trabalho em equipe|Lavoro di squadra
+35-50s Prep Time|Préparation : 35-50 s|35～50秒で提供|Preparación: 35-50 s|Preparo: 35-50 s|Preparazione: 35-50 s
+Role of Each Position|Rôle de chaque poste|各ポジションの役割|Función de cada puesto|Função de cada posição|Ruolo di ogni postazione
+The Assembler's Job|Rôle de l'assembleur|アッセンブラーの役割|Función del montador|Função do montador|Ruolo dell'assemblatore
+Communication|Communication|コミュニケーション|Comunicación|Comunicação|Comunicazione
+Holding Time|Temps de maintien|ホールディングタイム|Tiempo de conservación|Tempo de conservação|Tempo di mantenimento
+Use Special Tongs or Spatulas|Pinces et spatules dédiées|専用のトングとスパチュラ|Pinzas y espátulas propias|Pinças e espátulas próprias|Pinze e spatole dedicate
+Rotation|Rotation|ローテーション|Rotación|Rotação|Rotazione
+The Prep Table|Table de préparation|プレップテーブル|Mesa de preparación|Mesa de preparo|Tavolo di preparazione
+Secondary Shelf Life|Durée de vie secondaire|二次シェルフライフ|Vida útil secundaria|Validade secundária|Durata secondaria
+Two Hours|Deux heures|２時間|Dos horas|Duas horas|Due ore
+Three Hours|Trois heures|３時間|Tres horas|Três horas|Tre ore
+Two Days|Deux jours|２日|Dos días|Dois dias|Due giorni
+Three Days|Trois jours|３日|Tres días|Três dias|Tre giorni
+Seven Days|Sept jours|７日|Siete días|Sete dias|Sette giorni
+Tempering Sauces|Tempérage des sauces|ソースのテンパリング|Atemperar las salsas|Têmpera dos molhos|Temperare le salse
+Shelf Life|Durée de vie|シェルフライフ|Vida útil|Validade|Durata
+UHC Holding Time|Temps de maintien UHC|UHCホールディングタイム|Tiempo de conservación UHC|Tempo de conservação UHC|Tempo di mantenimento UHC
+Egg McMuffin|Egg McMuffin|エッグマックマフィン|Egg McMuffin|Egg McMuffin|Egg McMuffin
+McGriddle|McGriddle|マックグリドル|McGriddle|McGriddle|McGriddle
+Procedure|Procédure|手順|Pasos|Passos|Procedura
+Station Maintenance|Entretien du poste|ステーションの管理|Cuidado del puesto|Cuidados com a estação|Cura della postazione
+Prep|Préparation|準備|Preparación|Preparação|Preparazione
+Toasting Buns: ①|Toaster les pains : ①|バンズのトースト①|Tostar los panes: ①|Tostar os pães: ①|Tostare i pani: ①
+Toasting Buns: ②|Toaster les pains : ②|バンズのトースト②|Tostar los panes: ②|Tostar os pães: ②|Tostare i pani: ②
+Toasting Buns: ③|Toaster les pains : ③|バンズのトースト③|Tostar los panes: ③|Tostar os pães: ③|Tostare i pani: ③
+Toasting Buns: ④|Toaster les pains : ④|バンズのトースト④|Tostar los panes: ④|Tostar os pães: ④|Tostare i pani: ④
+Toasting Buns: ⑤|Toaster les pains : ⑤|バンズのトースト⑤|Tostar los panes: ⑤|Tostar os pães: ⑤|Tostare i pani: ⑤
+Steamed Buns: ①|Pains vapeur : ①|スチームバンズ①|Panes al vapor: ①|Pães no vapor: ①|Pani al vapore: ①
+Steamed Buns: ②|Pains vapeur : ②|スチームバンズ②|Panes al vapor: ②|Pães no vapor: ②|Pani al vapore: ②
+Steamed Buns: ③|Pains vapeur : ③|スチームバンズ③|Panes al vapor: ③|Pães no vapor: ③|Pani al vapore: ③
+Steamed Buns: ④|Pains vapeur : ④|スチームバンズ④|Panes al vapor: ④|Pães no vapor: ④|Pani al vapore: ④
+Hamburgers/Cheeseburgers|Hamburgers/Cheeseburgers|ハンバーガー／チーズバーガー|Hamburguesa/Cheeseburger|Hambúrguer/Cheeseburger|Hamburger/Cheeseburger
+Teriyaki Burger|Teriyaki McBurger|てりやきマックバーガー|McBurger teriyaki|McBurger teriyaki|McBurger teriyaki
+Big Mac|Big Mac|ビッグマック|Big Mac|Big Mac|Big Mac
+Filet-O-Fish|Filet-O-Fish|フィレオフィッシュ|Filet-O-Fish|Filet-O-Fish|Filet-O-Fish
+Quarter-Pounder Cheese|Quarter Pounder Cheese|クォーターパウンダー・チーズ|Cuarto de libra con queso|Quarteirão com queijo|Quarter Pounder Cheese
+Double Cheeseburger|Double Cheeseburger|ダブルチーズバーガー|Hamburguesa doble con queso|Cheeseburger duplo|Double Cheeseburger
+Bacon-Lettuce Burger|Burger bacon-laitue|ベーコンレタスバーガー|Hamburguesa tocino y lechuga|Hambúrguer bacon e alface|Hamburger bacon e insalata
+Chicken Filet|Chicken Filet|チキンフィレオ|Filete de pollo|Filé de frango|Filetto di pollo
+Filet-O-Shrimp|Filet-O-Shrimp|えびフィレオ|Filet-O-Shrimp|Filet-O-Shrimp|Filet-O-Shrimp
+Quality|Qualité|品質|Calidad|Qualidade|Qualità
+Within 90s|Moins de 90 s|90秒以内|Menos de 90 s|Menos de 90 s|Meno di 90 s
+Within 60s|Moins de 60 s|60秒以内|Menos de 60 s|Menos de 60 s|Meno di 60 s
+Within 45s|Moins de 45 s|45秒以内|Menos de 45 s|Menos de 45 s|Meno di 45 s
+Within 3m 30s|Moins de 3 min 30 s|3分30秒以内|Menos de 3 min 30 s|Menos de 3 min 30 s|Meno di 3 min 30 s
+Within 10s|Moins de 10 s|10秒以内|Menos de 10 s|Menos de 10 s|Meno di 10 s
+Within 20-25s|Moins de 20-25 s|20～25秒以内|Menos de 20-25 s|Menos de 20-25 s|Meno di 20-25 s
+Within 10-15s|Moins de 10-15 s|10～15秒以内|Menos de 10-15 s|Menos de 10-15 s|Meno di 10-15 s
+Within 12-16s|Moins de 12-16 s|12～16秒以内|Menos de 12-16 s|Menos de 12-16 s|Meno di 12-16 s
+12-16s|12-16 s|12～16秒|12-16 s|12-16 s|12-16 s
+Order Taker & Cashier|Prise de commande et caisse|オーダーテイカー＆キャッシャー|Pedidos y caja|Pedidos e caixa|Ordini e cassa
+Order Taker|Prise de commande|オーダーテイカー|Toma de pedidos|Anotar pedidos|Presa ordini
+Cashier|Caissier|キャッシャー|Caja|Caixa|Cassa
+Runner|Runner|ランナー|Runner|Runner|Runner
+Drinker|Préposé aux boissons|ドリンカー|Encargado de bebidas|Responsável pelas bebidas|Addetto alle bibite
+Presenter|Remise des commandes|プレゼンター|Entrega de pedidos|Entrega dos pedidos|Consegna degli ordini
+Temperature|Température|温度|Temperatura|Temperatura|Temperatura
+Weights (Mix & Cup Only)|Poids (mix et gobelet)|重量（ミックスとカップのみ）|Peso (mezcla y vaso)|Peso (mistura e copo)|Peso (miscela e bicchiere)
+Choose The Right Cup|Choisir le bon gobelet|正しいカップを選ぶ|Elegir el vaso correcto|Escolher o copo certo|Scegliere il bicchiere giusto
+Press the Flavour Buttom|Choisir le parfum|フレーバーボタンを押す|Elegir el sabor|Escolher o sabor|Scegliere il gusto
+Pull The Handle Forward|Tirer le levier|レバーを手前に引く|Tirar de la palanca|Puxar a alavanca|Tirare la leva
+Let Go Of The Handle|Lâcher le levier|レバーをはなす|Soltar la palanca|Soltar a alavanca|Lasciare la leva
+Clean The Nozzle|Nettoyer la buse|ノズルをきれいにする|Limpiar la boquilla|Limpar o bico|Pulire l'ugello
+Cover & Serve|Couvrir et servir|ふたをして提供|Tapar y servir|Tampar e servir|Coprire e servire
+Soft-Serve|Glace à l'italienne|ソフトツイスト|Helado suave|Sorvete de casquinha|Gelato soft
+Disinfect Your Hands|Se désinfecter les mains|手の消毒|Desinfectarse las manos|Desinfetar as mãos|Disinfettarsi le mani
+Cone Preparation|Préparer le cornet|コーンの準備|Preparar el cono|Preparar a casquinha|Preparare il cono
+Bring The Cone Under Spout|Cornet sous la buse|コーンを抽出口の下へ|Cono bajo la boquilla|Casquinha sob o bico|Cono sotto l'ugello
+Pull Handle Forward All The Way|Tirer le levier à fond|レバーをいっぱいに引く|Palanca hasta el fondo|Puxar a alavanca até o fim|Tirare la leva fino in fondo
+Put The Mix In The Cone|Remplir le cornet|ミックスをコーンに入れる|Llenar el cono|Encher a casquinha|Riempire il cono
+Turn The Cone|Tourner le cornet|コーンを回す|Girar el cono|Girar a casquinha|Girare il cono
+Raise The Handle & Serve|Relever le levier et servir|レバーを上げて提供|Subir la palanca y servir|Subir a alavanca e servir|Alzare la leva e servire
+Sundaes|Sundaes|サンデー|Sundaes|Sundaes|Sundaes
+Bring The Cup Under Spout|Gobelet sous la buse|カップを抽出口の下へ|Vaso bajo la boquilla|Copo sob o bico|Bicchiere sotto l'ugello
+Put The Ice Cream In Cup|Remplir le gobelet|カップにソフトを入れる|Llenar el vaso|Encher o copo|Riempire il bicchiere
+Raise The Handle|Relever le levier|レバーを上げる|Subir la palanca|Subir a alavanca|Alzare la leva
+Add The Toppings|Ajouter le nappage|トッピングをかける|Añadir la cobertura|Pôr a cobertura|Aggiungere la copertura
+Pour Mix Along Inner Wall|Verser le long de la paroi|カップの内側にそって入れる|Verter por la pared interior|Verter pela parede interna|Versare lungo la parete
+Put On The Lid|Mettre le couvercle|ふたをする|Poner la tapa|Pôr a tampa|Mettere il coperchio
+Add Mix-Ins|Ajouter les éclats|ミックスインを入れる|Añadir los trocitos|Pôr os pedacinhos|Aggiungere i pezzetti
+Put The Mixing Spoon In|Fixer la cuillère|ミキシングスプーンの取り付け|Colocar la cuchara|Encaixar a colher|Inserire il cucchiaio
+Push Up The Cup|Remonter le gobelet|カップを押し上げる|Subir el vaso|Erguer o copo|Alzare il bicchiere
+Serve It|Servir|提供|Servir|Servir|Servire
+Proper Start-Up Time|Temps de démarrage|立ち上げ時間|Tiempo de arranque|Tempo de partida|Tempo di avvio
+Clean & Sterilise|Nettoyer et désinfecter|洗浄と殺菌|Limpiar y desinfectar|Limpar e desinfetar|Pulire e disinfettare
+Maintain Temperature|Maintenir la température|温度の維持|Mantener la temperatura|Manter a temperatura|Mantenere la temperatura
+Area Cleaning|Nettoyage de la zone|エリアの清掃|Limpieza de la zona|Limpeza da área|Pulizia della zona
