@@ -67,15 +67,19 @@ bacon.rs and fish.rs do hold both layouts: `variant` 0 is the default one and **
 
 ## The burger kitchen is mirrored too
 
-The supplied game uses the mirrored burger kitchen: bread cart at the left, then toaster, prep table, UHC and HLZ to the right. The place tables in the burger files hold the default values first and the mirrored ones after them: **use the second half**. All of those places worked on the original at the first try, and the points of all four burgers matched. The tables of qp.rs and emc.rs were not checked for this yet.
+The supplied game uses the mirrored burger kitchen: bread cart at the left, then toaster, prep table, UHC and HLZ to the right. The place tables in the burger files hold the default values first and the mirrored ones after them: **use the second half**. All of those places worked on the original at the first try, and the points of all four burgers matched.
+
+qp.rs and emc.rs hold only the default places. Mirror them yourself: x becomes 256 - x for everything on the tables and in the bins. The goals on a box or sheet were read from the hints of the supplied game; they are in qp.gd and emc.gd. Their points matched after every step.
 
 ## Batches for the remaining activities
 
 1. 10:1, 4:1 and Teriyaki Patty (done in Build 10)
 2. Canadian Bacon and Fish Portions (done in Build 11)
 3. Cheeseburger, Big Mac, Teriyaki McBurger and Filet-O-Fish (done in Build 12)
-4. Quarter Pounder, Double Quarter Pounder and Egg McMuffin
-5. Front Counter and Drive-Thru
+4. Quarter Pounder, Double Quarter Pounder and Egg McMuffin (done in Build 13)
+5. Front Counter and Drive-Thru (done in Build 14)
+
+All twenty are done. For batch 5 the order of the questions, the 90 seconds, 5 points for a missed question and 20 for running out of time matched the supplied game. There the clock keeps standing at 0 and the customer is still served; the 20 come off at the end.
 
 ## Corrections applied in Build 10
 

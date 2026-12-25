@@ -1,0 +1,75 @@
+7042800 41 ['0xbffc1', '0xbffd1', '0x23f504', '0x24dc99', '0x24dcb9', '0x24dcd9'] b'\x00@\x00\xe0\x00\x9a\x00/dscpd/dscpd_09\x00/dscpd/dscpd_11\x00\x00\x00\x00\x00\x00\x00\x00\x00\x10'
+--- script 0 0x20a3a80
+0 op 11 7 0 
+1 op 9 1 0 "Let's say hello"
+2 op 10 1 0 
+3 op 2 0 0 
+4 op 0 1 0 'Hello, welcome!'
+5 op 8 0 0 
+6 op 9 2 0 "Let's take orders"
+7 op 10 2 0 
+8 op 2 1 0 
+9 op 0 1 0 'May I take your order?'
+10 op 8 0 0 
+11 op 0 2 0 "I'd like Big Mac, medium\nfries, medium Coca-Cola."
+12 op 8 0 0 
+13 op 0 1 0 'Will that be all for today?'
+14 op 8 0 0 
+15 op 0 2 0 'Yes.'
+16 op 8 0 0 
+17 op 9 3 0 'Get the order ready.'
+18 op 10 3 0 
+19 op 2 3 0 
+20 op 0 1 0 'Please drive to the front.'
+21 op 8 0 0 
+22 op 2 4 0 
+23 op 4 2 0 
+24 op 5 3 0 
+--- script 1 0x20a39c8
+0 op 7 0 1 
+1 op 10 3 0 
+2 op 2 5 0 
+3 op 4 3 0 
+4 op 5 4 0 
+--- script 2 0x20a39f0
+0 op 7 0 3 
+1 op 2 6 0 
+2 op 10 3 0 
+3 op 4 4 0 
+4 op 5 5 0 
+--- script 3 0x20a3940
+0 op 7 0 4 
+1 op 4 5 0 
+2 op 5 6 0 
+--- script 4 0x20a3b48
+0 op 10 4 0 
+1 op 9 4 0 "Let's take the payment"
+2 op 7 0 5 
+3 op 0 1 0 'Hello, welcome!'
+4 op 8 0 0 
+5 op 10 5 0 
+6 op 2 2 0 
+7 op 0 1 0 'Your total comes to XX\nyen.'
+8 op 8 0 0 
+9 op 7 0 6 
+10 op 0 1 0 "XX yen, that's perfect."
+11 op 8 0 0 
+12 op 7 0 7 
+13 op 8 0 0 
+14 op 10 6 0 
+15 op 9 5 0 "Let's hand over the order"
+16 op 2 7 0 
+17 op 0 1 0 'Sorry for the wait. Your\norder is ready.'
+18 op 8 0 0 
+19 op 7 0 8 
+20 op 10 7 0 
+21 op 9 6 0 "Let's give thanks"
+22 op 2 0 0 
+23 op 0 1 0 'Thank you very much.\nCome again soon.'
+24 op 8 0 0 
+0x224de4c 'Tap START! to begin\nthe training.'
+0x224e284 ''
+0x224e294 'Drive-Thru'
+0x224df28 'Get the order ready.'
+0x224e014 'Get the order ready.'
+0x224e110 'Get the order ready.'

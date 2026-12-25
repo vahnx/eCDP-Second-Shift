@@ -3,6 +3,7 @@ const pw=require('playwright-core'),fs=require('fs'),path=require('path');
 const b=await pw.chromium.launch({channel:'msedge',args:['--mute-audio','--enable-unsafe-swiftshader']}),p=await b.newPage({viewport:{width:1040,height:768},offline:true})
 p.on('pageerror',e=>console.log(e.stack.slice(0,320)));p.on('console',m=>{if(m.type()==='error')console.log(m.text().slice(0,140))})
 await p.addInitScript(()=>{
+ Element.prototype.requestPointerLock=()=>Promise.resolve() // keep emulator clicks from locking the desktop pointer
  window.meters=[]
  const orig=AudioNode.prototype.connect
  AudioNode.prototype.connect=function(d,...args){

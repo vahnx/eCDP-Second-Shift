@@ -5,6 +5,12 @@ const out='work/b3/'
 ;(async()=>{
 const b=await pw.chromium.launch({channel:'msedge',args:['--mute-audio','--enable-unsafe-swiftshader','--disable-background-timer-throttling']})
 const p=await b.newPage({viewport:{width:1040,height:768},offline:true})
+// Keep emulator clicks from locking the desktop pointer during captures.
+await p.addInitScript(() => {
+    Element.prototype.requestPointerLock = function () {
+        return Promise.resolve();
+    };
+});
 p.on('pageerror',e=>console.log('ERR',e.message.slice(0,200)))
 await p.goto(require('url').pathToFileURL('C:/Users/fishf/Documents/Codex/2026-12-24/is-2/outputs/Original.html').href)
 await p.waitForTimeout(6000)
