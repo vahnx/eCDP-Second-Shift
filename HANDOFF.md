@@ -1,4 +1,4 @@
-# Stack Shift / eCDP · Continue from Build 10
+# Stack Shift / eCDP · Continue from Build 11
 
 ## Start here
 
@@ -13,9 +13,10 @@ Read outputs\README.md for controls and scope. Read outputs\source\main.gd, audi
 - Original opens the translated main menu. Tap eCDP Exercise twice, Self Study twice, French Fries twice, then check five cards and start. Other menu entries are mostly still art. Self Check runs a separate 10-question fries quiz. My History shows locally saved completions and best scores. No original crew login, progression or DS save import.
 - French Fries and Hashbrowns are playable from the Self Study list to FINISH!, Your Score, Try Again (procedure cards) and Finish (eCDP Exercise). Fries lives in main.gd. Hashbrowns is a data table of steps in **hash.gd**; new activities can follow that pattern. Fries controls changed from Build 02: stir four times ending at the top, shake each carton ten times, fast-forward runs 60 clock seconds a second.
 - main.gd earn(), fault() and final_score() hold the shared scoring. My History keeps runs and best score for both activities.
+- **Build 11 added Canadian Bacon and Fish Portions** on a general step table, act.gd, with one table each in bacon.gd and fish.gd. Use it for the next activities; see "Adding an activity with act.gd".
 - **Build 10 added 10:1, 4:1 and Teriyaki Patty**, and the four penalties for letting go in fries and hashbrowns. KINDS at the top of sau.gd holds what differs between the four grill patties; main.gd makes one instance for each.
 - **Build 09 added Sausage Patty** (sau.gd), the first activity at the grill and freezer.
-- **Build 08 made the Self Study list scroll and added English Muffins** (muf.gd). study_list in main.gd holds all 20 entries; give an entry a key there, plus choices, reviews, kitchens, stations and My History, to make it playable. Nine are: the first ten except Canadian Bacon.
+- **Build 08 made the Self Study list scroll and added English Muffins** (muf.gd). study_list in main.gd holds all 20 entries; give an entry a key there, plus choices, reviews, kitchens, stations and My History, to make it playable. Eleven are: the first ten and Fish Portions.
 - **Build 07 added Lot & Lobby** (lot.gd): 18 places to clean in three connected areas, and the SOC Guide chapter ①Cleaning Store with its Advice pages (state "guide"). 
 - **Build 06 added Eggs** (egg.gd, a step table like hash.gd). kitchens in main.gd maps a state to its step table; add the next activity there, in reviews, stations, the study menu and My History.
 - **Build 05 scores hints like the original.** hint_cost and carton_cost in main.gd and cost in hash.gd hold the prices. Misplacing things is free. A perfect fries run needs each carton filled and racked in one stroke.
@@ -38,7 +39,7 @@ $godot = (Get-Item "$old\work\godot\*console.exe").FullName
 $env:NODE_PATH = (Resolve-Path "$ref\work\node_modules").Path
 ~~~
 
-- $old\outputs\Build02 holds the preserved EXE, APK, web folder, source ZIP, README and license. $old\outputs\source is the older Build 01. Do not edit either. Build 10 in the current D: outputs folder is the working copy, archived in archive\Build10, with its source in archive\Build10-source. archive\Build09 holds the build before it (source in its ZIP and in Git). archive\Build08 and archive\Build08-source hold the build before it. archive\Build07 and archive\Build07-source hold the build before it. archive\Build06-source is the source before Lot & Lobby. Build 03 is in archive\Build03, and its source with the untouched original pictures is in archive\Build03-source-before-languages, which work/b4 reads. Keep both. Archive each new verified build separately before the next export.
+- $old\outputs\Build02 holds the preserved EXE, APK, web folder, source ZIP, README and license. $old\outputs\source is the older Build 01. Do not edit either. Build 11 in the current D: outputs folder is the working copy, archived in archive\Build11, with its source in archive\Build11-source. archive\Build10 and archive\Build10-source hold the build before it. archive\Build09 holds the build before it (source in its ZIP and in Git). archive\Build08 and archive\Build08-source hold the build before it. archive\Build07 and archive\Build07-source hold the build before it. archive\Build06-source is the source before Lot & Lobby. Build 03 is in archive\Build03, and its source with the untouched original pictures is in archive\Build03-source-before-languages, which work/b4 reads. Keep both. Archive each new verified build separately before the next export.
 - $ref\outputs\Original.html is the playable original reference including the user's snapshot. Use locally only as a comparison tool. $ref\outputs\StackShift.html is the earlier launcher. $ref\outputs\StackShift contains the earlier web prototype, content.json, audio.json and site. $ref\work has parsing and testing scripts. $old\work has Godot portable editor, matching templates, local signing setup and earlier captures. Keep private keys and credentials out of code, logs and deliverables.
 - Supplied game, translation and save are in C:\Users\fishf\Downloads\Kurutore eCDP (Japan) (Not for Resale) (T-En by KabanFriends v1.1.2) (i). Use an explicit trusted path only if needed. No need to open or copy them for normal builds. Rights to game content and translation have not been cleared for redistribution.
 - ecdp-rust is Buck9874/ecdp-rust at reported commit 8550f32861b17b748f8ed83928aa6f380e8683bb. It is the main reference for rules, as RUST-REFERENCE.md explains (the user's decision, passed on by another session). No published license was found: do not run, vendor, copy or translate its code. Its claim of 20 passing games was not verified here. Use the supplied game for pictures, and when something looks wrong or disagrees with an earlier measurement. Avoid automatic ROM discovery or third-party extraction tools.
@@ -49,20 +50,23 @@ $env:NODE_PATH = (Resolve-Path "$ref\work\node_modules").Path
 & $godot --headless --path outputs/source --import
 & $godot --headless --path outputs/source -- --test
 # After changes, update README and Android version code/name, then export from Git Bash:
-# sh work/b10/test.sh   (the same tests with a time limit; after a failed assert Godot never quits by itself)
-# sh work/build10.sh   (all three into work/b10/stage)
-node .\work\b10\web_fries_one.cjs fr   # en, fr or ja; expect 100
-node .\work\b10\web_hash.cjs ja   # expect 100
-node .\work\b10\web_egg.cjs en   # expect 100; add the word drop to expect 94
-node .\work\b10\web_muf.cjs en   # expect 100; add the word drop to expect 90
-node .\work\b10\web_grill.cjs en ten   # ten, four or teri; expect 100; add the word drop to expect 92
-node .\work\b10\web_sau.cjs en   # expect 100; add the word drop to expect 92
-node .\work\b10\web_lot.cjs en   # expect 100, takes about 3 minutes; add the word guide for the SOC Guide
+# sh work/b11/test.sh   (the same tests; stops at the first failed assert, where Godot would wait forever; about 3 seconds)
+# sh work/b11/test.sh 60 work/b11/stage/StackShift.exe   (the same in the exported build)
+# sh work/b11/shots.sh   (every screen in three languages, 40 seconds)
+# sh work/build11.sh   (all three into work/b11/stage; 1 to 2 minutes, run it in the background)
+node .\work\b11\web_table.cjs en bacon   # bacon or fish; expect 100; add the word drop to expect 94 (bacon) or 98 (fish)
+node .\work\b11\web_fries_one.cjs fr   # en, fr or ja; expect 100
+node .\work\b11\web_hash.cjs ja   # expect 100
+node .\work\b11\web_egg.cjs en   # expect 100; add the word drop to expect 94
+node .\work\b11\web_muf.cjs en   # expect 100; add the word drop to expect 90
+node .\work\b11\web_grill.cjs en ten   # ten, four or teri; expect 100; add the word drop to expect 92
+node .\work\b11\web_sau.cjs en   # expect 100; add the word drop to expect 92
+node .\work\b11\web_lot.cjs en   # expect 100, takes about 3 minutes; add the word guide for the SOC Guide
 ~~~
 
 The older work/build.ps1 and work/browser.cjs still match Build 02 controls. That build script writes outputs\StackShift.exe, StackShift.apk, web\index.html and companion files, then StackShift-source.zip. It uses the local portable Godot, Windows x64 and single-thread Web release exports, Android debug export, Microsoft JDK 17 and Android SDK build-tools 35.0.0. It overwrites the working release files. It checks the APK signature and starts the Windows executable headlessly. Check all three exit codes, logs and timestamps because native command failure may not stop PowerShell. Keep the signing setup local. Debug signing is for personal testing. Never install over an existing phone app or clear its data without authorization.
 
-Expected source test output includes "PASS fries, hashbrowns, lot & lobby, eggs, muffins and sausage patties to 100, scrolling list, SOC guide, penalties, score screen, modern, sound, quiz, languages, history round trip". Inspect errors as well as the PASS line. Godot release assertions can be compiled out, so run editor tests too. Build 02 passed editor and packaged headless runs. APK signing verified, no Android runtime test. Web requires HTTP serving. browser.cjs uses locally installed Playwright Core and Edge, binds to loopback, plays touch taps plus mouse drags and saves work\test0.png through test16.png. Inspect the captures, as visual failures may still exit zero. Build 02 ended on test15 completion and test16 My History with one run. There was no full desktop interactive or audio fidelity test.
+Expected source test output includes "PASS fries, hashbrowns, lot & lobby, eggs, muffins, all four grill patties, canadian bacon and fish portions to 100, scrolling list, SOC guide, penalties, score screen, modern, sound, quiz, languages, history round trip". Inspect errors as well as the PASS line. Godot release assertions can be compiled out, so run editor tests too. Build 02 passed editor and packaged headless runs. APK signing verified, no Android runtime test. Web requires HTTP serving. browser.cjs uses locally installed Playwright Core and Edge, binds to loopback, plays touch taps plus mouse drags and saves work\test0.png through test16.png. Inspect the captures, as visual failures may still exit zero. Build 02 ended on test15 completion and test16 My History with one run. There was no full desktop interactive or audio fidelity test.
 
 ## What was measured on the supplied game (Build 03)
 
@@ -190,6 +194,25 @@ Built in Build 10. Captures of their first cards and steps are work/b9/cap/O_ten
 - The falling grains under the shaker are drawn by us.
 - Verified: editor and packaged Windows tests; in the staged web build 10:1 100 (en) and 92 when letting go of the two stacks (fr), 4:1 100 (fr), Teriyaki 100 (ja), Sausage Patty 100 (en), English Muffins 100 (fr), Eggs 100 (ja), fries 100 (fr), Hashbrowns 100 (ja), Lot & Lobby 100 (en); 2355 screens with no text problems; APK signature. Not verified: an Android device, or playing the Windows build by hand.
 
+## Build 11
+
+- Rules, points and hint costs are from bacon.rs and fish.rs. On the supplied game a perfect run gave the same points after every step up to 100. Hint costs and letting go were not measured there.
+- work/b11: act.js, bacon.js, fish.js and q.sh (captures), assets.py (art), translate_cards.py (menu pictures and cards, plus strings.dat), shots.gd and shots.sh (1007 screens per language), web_*.cjs, web_table.cjs, test.sh, wall.py and parts.py (contact sheets) and work/build11.sh. add_words.py, patch_main.py and docs.py were one time changes and are already applied. Use these, not the b10 ones.
+- Points and mistakes in memory: Canadian Bacon 0x24c7dc, Fish Portions 0x24df5c, mistakes 4 bytes further. Checkpoints are work/b3/bacon_* and fish_*.state.gz; keep them private.
+- My History makes its rows from study_list and lowers them as more are added. There is room for all 20.
+- Approximate: the length of the animations, baskets that do not turn while they move, and the missing pink success ring.
+- Verified: editor and packaged Windows tests, including every hint cost and letting go in both new activities; in the staged web build Canadian Bacon and Fish Portions 100 in en, fr and ja, 94 and 98 when letting go of two slices or of the full basket (en), Lot & Lobby, Eggs and 10:1 100 (fr), Sausage Patty, English Muffins and 4:1 100 (ja), fries, Hashbrowns and Teriyaki 100 (en); 3021 screens with no text problems; APK signature. Not verified: an Android device, playing the Windows build by hand, or review by a native French or Japanese reader.
+- web_all.sh plays all of these, three lanes at a time, in about 4 minutes; run it in the background.
+
+### Adding an activity with act.gd
+
+1. **Rules.** Read its file in ecdp-rust and write the table: one line per state, places as at(x, y) and box(x, y, w, h) with the numbers from Rust. The fields are explained at the top of act.gd; bacon.gd and fish.gd are examples. A step that needs something new gets a new kind in act.gd.
+2. **Captures.** Write the sample gestures as steps like work/b11/bacon.js. `openAct(name, row, cards)` takes the menu picture and cards and saves the start; row counts from 0. `act(name, from, steps)` plays from a checkpoint and takes pictures before, during (legs) and after (film) each step. Pipe it into `sh work/b11/q.sh 8791`, at most two instances side by side, and keep each call under 110 seconds. Set ADR to the points cell to log points. To find that cell, compare the save states of a few checkpoints with known points, 4 bytes at a time. A pink ring covers the picture for 15 frames after each success: use hold:18 before a film.
+3. **Art.** assets.py: patch() puts empty places together from several captures, loose() cuts out an item by comparing it with the empty place and prints its grab point. solid=False keeps gaps see-through (baskets, turner).
+4. **Words.** Add them to work/b4/words.py and a line to CARDS in translate_cards.py.
+5. **Wiring in main.gd:** reviews, study_list, choices, ends, stations (picture names per label), bars and skips if needed, a variable, kitchens, and the lists in test_languages. Input, drawing and My History follow by themselves.
+6. **Tests.** Add the strokes, points and costs to test_tables, the names to shots.gd and the strokes to web_table.cjs.
+
 ## Android layout plan
 
 Direction discussed with the user on 2026-12-24. Nothing here is built yet. The user is still open on how far Original should be enhanced, so show them layouts before building.
@@ -212,11 +235,10 @@ Order: try the current portrait APK on the user's phone (are small drag targets 
 Do one batch per chat, one at a time, because they all edit main.gd. The batches are from RUST-REFERENCE.md:
 
 1. Remaining activities:
-   - Canadian Bacon and Fish Portions
    - Cheeseburger, Big Mac, Teriyaki McBurger and Filet-O-Fish
    - Quarter Pounder, Double Quarter Pounder and Egg McMuffin
    - Front Counter and Drive-Thru
-2. Wire more of the supplied sound effects into all nine activities (FINISH!, misses, timers). Only menu taps have sound now.
+2. Wire more of the supplied sound effects into all eleven activities (FINISH!, misses, timers). Only menu taps have sound now.
 3. Have a native reader check the French and Japanese in work/b4/words.py.
 4. Try the APK on a real Android device. No device has been connected for any build so far.
 

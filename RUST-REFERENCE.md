@@ -44,6 +44,7 @@ Code is in `ecdp-rust/src/scenes/selfstudy/`. Sample gestures for a perfect run 
 - `in_rect(x, y, w, h)` is centred on x, y, not measured from the corner.
 - Times are frames, 60 a second.
 - `c.add(points, miss)` ends a step: it adds the points and takes the penalty waiting in `miss`.
+- `press`, `press_at` and most tongs states call `c.wrong()` themselves when the finger goes down beside the target, so that costs points too. A `!c.touching` branch without `c.wrong()` means letting go is free there.
 - `c.hint(...)` returns true when a hint appears after 300 idle frames. `c.wrong()` makes the hint appear at once, which is how letting go costs points.
 - Final score is points minus misses, limited to 40-100 (common.rs, game.rs).
 
@@ -59,11 +60,15 @@ In the supplied game's layout, in our pixels:
 | 10:1 Patty | 160, 536 | 138, 452 |
 | 4:1 Patty | 80, 536 | 62, 452 |
 | Teriyaki Patty | 240, 536 | 280, 452 |
+| Canadian Bacon | 160, 586 | 138, 500 |
+| Fish Portions | 256, 472 | 280, 448 |
+
+bacon.rs and fish.rs do hold both layouts: `variant` 0 is the default one and **1 is the one of the supplied game**. Their numbers for 1 worked on the supplied game at the first try, so look for a `variant` in a file before searching for positions. In both, every point came out the same as in Rust.
 
 ## Batches for the remaining activities
 
 1. 10:1, 4:1 and Teriyaki Patty (done in Build 10)
-2. Canadian Bacon and Fish Portions
+2. Canadian Bacon and Fish Portions (done in Build 11)
 3. Cheeseburger, Big Mac, Teriyaki McBurger and Filet-O-Fish
 4. Quarter Pounder, Double Quarter Pounder and Egg McMuffin
 5. Front Counter and Drive-Thru
