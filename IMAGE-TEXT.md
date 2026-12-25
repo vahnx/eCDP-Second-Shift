@@ -9,6 +9,7 @@ Done in Build 04 for English, French and Japanese. To change wording, edit `work
 | Self Study list | Only the upper screen and the Back button come from study and the choice pictures. The rows are live text on list, list_sel, list_knob, list_top and list_end (no words except Back, which is covered, and the OK stamp) |
 | Sausage films | s_open0–10, s_close0–10, s_cook0–14, s_lay0–7, s_p*, s_q* are 512 × 384 pictures of the lower screen without words |
 | Patty films | t_* (10:1), f_* (4:1), k_* (Teriyaki) with open names like the sausage films, also without words |
+| Burgers | c_* (Cheeseburger), g_* (Big Mac), y_* (Teriyaki McBurger), o_* (Filet-O-Fish) and u_* (shared stations): no words, except choice and card0–4, which exist per language and are made by `work/b12/translate_cards.py` |
 | Bacon and fish | b_* (Canadian Bacon) and p_* (Fish Portions) with other names: stations, films and loose parts, without words |
 | Live text | `strings.dat`, `quiz.dat` |
 

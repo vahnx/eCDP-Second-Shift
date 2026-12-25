@@ -65,11 +65,15 @@ In the supplied game's layout, in our pixels:
 
 bacon.rs and fish.rs do hold both layouts: `variant` 0 is the default one and **1 is the one of the supplied game**. Their numbers for 1 worked on the supplied game at the first try, so look for a `variant` in a file before searching for positions. In both, every point came out the same as in Rust.
 
+## The burger kitchen is mirrored too
+
+The supplied game uses the mirrored burger kitchen: bread cart at the left, then toaster, prep table, UHC and HLZ to the right. The place tables in the burger files hold the default values first and the mirrored ones after them: **use the second half**. All of those places worked on the original at the first try, and the points of all four burgers matched. The tables of qp.rs and emc.rs were not checked for this yet.
+
 ## Batches for the remaining activities
 
 1. 10:1, 4:1 and Teriyaki Patty (done in Build 10)
 2. Canadian Bacon and Fish Portions (done in Build 11)
-3. Cheeseburger, Big Mac, Teriyaki McBurger and Filet-O-Fish
+3. Cheeseburger, Big Mac, Teriyaki McBurger and Filet-O-Fish (done in Build 12)
 4. Quarter Pounder, Double Quarter Pounder and Egg McMuffin
 5. Front Counter and Drive-Thru
 

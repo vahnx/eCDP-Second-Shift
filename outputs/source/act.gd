@@ -13,6 +13,13 @@ extends RefCounted
 # carry_hint: a shown hint is charged on the next step instead. enter: the station scrolls in from this side.
 # film: pictures of the lower screen played for `play` seconds before the step counts. fade: fade out while playing.
 # loop: small pictures shown in turn at a place. dark: the step fades in. left: the item stays here while playing.
+# side: a tap step that the Right (1) or Left (-1) key also finishes. mark: `wait` steps count from the end of this step.
+# kind wait: nothing to do until `time` seconds after the mark, for food that cooks while the player is elsewhere.
+# rows: the item only moves between these two heights. grab: it keeps its distance from the finger. span: how far left it goes.
+# finger: the finger has to reach the goal, not the item. near: how close a finger still counts as holding after an animation.
+# turn: pictures of an item that turns over between two places, as [axis, start, end, pictures]. safe: touching here is free.
+# flick: a quick stroke to the right lets the item slide on by itself. height: it starts as high as the last one was left.
+# glider: [picture, grab point, from, to] moves while playing.
 # show: where the hint points, if that is not the goal. still: a loose picture that belongs to the background.
 
 var g
@@ -28,6 +35,11 @@ var pos = Vector2.ZERO
 var item = Vector2.ZERO
 var kept = 0.0 # seconds the item was held in place
 var playing = -1.0
+var shift = Vector2.ZERO # from the finger to the item, for steps with grab
+var sliding = false # flicked, so it moves by itself
+var trail = [] # the last sixth of a second of a stroke
+var clock = 0.0
+var marked = 0.0
 
 static func at(x,y):
 	return Vector2(x*2,y*2+384)
@@ -42,6 +54,9 @@ func _init(game,table):
 
 func start():
 	step = 0
+	sliding = false
+	marked = 0.0
+	clock = 0.0
 	hinted = false
 	held = false
 	active = false
@@ -53,11 +68,16 @@ func begin():
 	kept = 0.0
 	playing = -1.0
 	moved = false
+	shift = Vector2.ZERO
+	var last = item.y
 	item = now().get("from",Vector2.ZERO)
+	if now().has("height") and last>384:
+		item.y = clampf(last,410,744)
+	sliding = sliding and now().has("flick")
 	if not now().has("from"):
 		held = false
 	elif held:
-		held = steps[step-1].kind=="take" or reach().has_point(pos)
+		held = steps[step-1].kind=="take" or close().has_point(pos)
 		if held:
 			active = true
 			grip(pos)
@@ -70,7 +90,14 @@ func now():
 func grip(p):
 	# The item follows the finger.
 	moved = true
-	item = p
+	var s = now()
+	item = p+shift
+	if s.has("rows"):
+		item.y = clampf(p.y,s.rows[0],s.rows[1])
+	item.x = maxf(item.x,s.get("span",-INF))
+
+func close():
+	return Rect2(now().near.position+item,now().near.size) if now().has("near") else reach()
 
 func reach():
 	# Where the item can be picked up.
@@ -94,6 +121,8 @@ func arrive():
 
 func advance():
 	var s = now()
+	if s.has("mark"):
+		marked = clock
 	g.earn(s.get("pts",0))
 	if not s.has("carry_hint"):
 		if hinted:
@@ -107,10 +136,18 @@ func advance():
 		begin()
 
 func right_key():
-	pass
+	side_key(1)
+
+func left_key():
+	side_key(-1)
+
+func side_key(way):
+	if now().get("side",0)==way and playing<0:
+		arrive()
 
 func process(dt):
 	time += dt
+	clock += dt
 	if playing>=0:
 		playing += dt
 		if playing>=now().play:
@@ -121,6 +158,15 @@ func process(dt):
 		if time>=(s.time if s.kind=="count" else s.time/60.0+0.25):
 			advance()
 		return
+	if s.kind=="wait":
+		if clock-marked>=s.time:
+			advance()
+		return
+	if sliding:
+		moved = true
+		item.x += 1200*dt
+		check(item)
+		return
 	if s.kind=="hold" and held and s.area.has_point(pos):
 		kept += dt
 		quiet = 0.0
@@ -128,7 +174,7 @@ func process(dt):
 			arrive()
 		return
 	quiet += dt
-	if quiet>g.HINT_AFTER:
+	if quiet>g.HINT_AFTER and not (held and s.has("flick")):
 		hinted = true
 
 func wrong():
@@ -137,12 +183,15 @@ func wrong():
 
 func press(p):
 	pos = p
-	active = playing<0 and not now().kind in ["count","clock"]
+	active = playing<0 and not sliding and not now().kind in ["count","clock","wait"]
 	held = false
 	if not active:
 		held = now().get("keep",false) and playing>=0 # touching again during the animation
 		return
 	var s = now()
+	trail = [[clock,p]]
+	if s.has("safe") and s.safe.has_point(p):
+		return
 	if s.kind=="tap" or s.kind=="take":
 		if s.area.has_point(p):
 			held = s.kind=="take"
@@ -151,8 +200,10 @@ func press(p):
 			wrong()
 	elif reach().has_point(p):
 		held = true
+		if s.has("grab"):
+			shift = Vector2(item.x-p.x,0)
 		grip(p)
-		check(p)
+		check(p if s.has("finger") else item)
 	else:
 		wrong()
 
@@ -170,11 +221,13 @@ func move(p):
 		else:
 			return
 	active = true
+	trail.append([clock,p])
 	# Look along the way too, so a quick stroke does not jump over a small goal.
 	var n = maxi(1,int(old.distance_to(p)/12))
 	for i in n:
-		grip(old.lerp(p,(i+1.0)/n))
-		if check(item):
+		var q = old.lerp(p,(i+1.0)/n)
+		grip(q)
+		if check(q if s.has("finger") else item):
 			return
 
 func check(p):
@@ -196,9 +249,14 @@ func release(p):
 			held = false
 			active = false
 			return
+		if now().has("flick"):
+			while trail.size()>1 and clock-trail[0][0]>1.0/6:
+				trail.pop_front()
+			var way = p-trail[0][1]
+			sliding = way.x>20 and absf(way.y)<20
 		if now().has("slip") or now().kind=="hold":
 			wrong()
-		else:
+		elif not sliding:
 			g.message(now().hint)
 		if now().kind=="hold":
 			item = now().from
@@ -215,7 +273,12 @@ func place():
 	return Vector2(item.x,minf(item.y,now().get("low",768)))
 
 func thing(s,where,offset=Vector2.ZERO):
+	if not s.has("spr"):
+		return
 	var look = s.spr if moved else s.get("rest",s.spr)
+	if moved and s.has("turn"):
+		var t = s.turn
+		look = t[3][int(round(clampf(inverse_lerp(t[1],t[2],item[t[0]]),0,1)*(t[3].size()-1)))]
 	if look:
 		var key = look[0]
 		if look.size()>2: # several pictures shown in turn
@@ -254,6 +317,8 @@ func draw():
 		g.draw_rect(Rect2(0,365,512*kept/s.time,6),g.gold)
 	elif quiet>g.HINT_AFTER or g.ttl>0:
 		g.banner(s.hint)
+		if not s.has("area"):
+			return
 		var goal = s.get("show",s.area.get_center())
 		if s.has("from") and not held and fmod(time,3.0)<1.5:
 			goal = reach().get_center()
@@ -266,5 +331,7 @@ func draw_play(s):
 		sprite(s.film[0]+str(mini(s.film[1]-1,int(f*s.film[1]))),Vector2(0,384))
 	if s.has("left"): # the item stays here meanwhile
 		sprite(s.spr[0],s.left-s.spr[1])
+	if s.has("glider"):
+		sprite(s.glider[0],s.glider[2].lerp(s.glider[3],f)-s.glider[1])
 	if s.has("fade"):
 		g.draw_rect(Rect2(0,0,512,768),Color(0,0,0,clampf(f*1.6-0.6,0,1)))

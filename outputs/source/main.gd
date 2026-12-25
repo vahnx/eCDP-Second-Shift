@@ -1,11 +1,11 @@
 extends Node2D
 
 const hooks = [Vector2(418,498),Vector2(418,416),Vector2(322,498),Vector2(322,416)]
-const reviews = {"fries":["fries","p1","p2","p3","p4","p5"],"hash":["hc0","hc1","hc2","hc3","hc4"],"egg":["ec0","ec1","ec2","ec3","ec4"],"lot":["lc0","lc1","lc2"],"muf":["mc0","mc1","mc2","mc3","mc4"],"sau":["sc0","sc1","sc2","sc3","sc4","sc5"],"ten":["t_card0","t_card1","t_card2","t_card3","t_card4","t_card5"],"four":["f_card0","f_card1","f_card2","f_card3","f_card4","f_card5"],"teri":["k_card0","k_card1","k_card2","k_card3","k_card4","k_card5"],"bacon":["b_card0","b_card1","b_card2","b_card3"],"fish":["p_card0","p_card1","p_card2","p_card3","p_card4"]}
+const reviews = {"fries":["fries","p1","p2","p3","p4","p5"],"hash":["hc0","hc1","hc2","hc3","hc4"],"egg":["ec0","ec1","ec2","ec3","ec4"],"lot":["lc0","lc1","lc2"],"muf":["mc0","mc1","mc2","mc3","mc4"],"sau":["sc0","sc1","sc2","sc3","sc4","sc5"],"ten":["t_card0","t_card1","t_card2","t_card3","t_card4","t_card5"],"four":["f_card0","f_card1","f_card2","f_card3","f_card4","f_card5"],"teri":["k_card0","k_card1","k_card2","k_card3","k_card4","k_card5"],"bacon":["b_card0","b_card1","b_card2","b_card3"],"fish":["p_card0","p_card1","p_card2","p_card3","p_card4"],"cheese":["c_card0","c_card1","c_card2","c_card3","c_card4"],"big":["g_card0","g_card1","g_card2","g_card3","g_card4"],"mcteri":["y_card0","y_card1","y_card2","y_card3","y_card4"],"filet":["o_card0","o_card1","o_card2","o_card3","o_card4"]}
 # The Self Study list, in the order of the supplied game. Entries without a key are not playable yet.
-const study_list = [["fries","French Fries"],["hash","Hashbrowns"],["lot","Lot & Lobby"],["egg","Eggs"],["muf","English Muffins"],["sau","Sausage Patty"],["bacon","Canadian Bacon"],["ten","10:1 Patty"],["four","4:1 Patty"],["teri","Teriyaki Patty"],["","Egg McMuffin"],["","Cheeseburger"],["","Big Mac"],["","Quarter Pounder"],["","Double Quarter Pounder"],["","Teriyaki McBurger"],["","Filet-O-Fish"],["fish","Fish Portions"],["","Front Counter"],["","Drive-Thru"]]
-const choices = {"fries":"choice","hash":"choice_hash","egg":"choice_egg","lot":"choice_lot","muf":"choice_muf","sau":"choice_sau","ten":"t_choice","four":"f_choice","teri":"k_choice","bacon":"b_choice","fish":"p_choice"}
-const ends = {"fries":"fries_end","hash":"h_end","egg":"e_end","muf":"m_end","sau":"s_end","ten":"t_end","four":"f_end","teri":"k_end","bacon":"b_end","fish":"p_end"}
+const study_list = [["fries","French Fries"],["hash","Hashbrowns"],["lot","Lot & Lobby"],["egg","Eggs"],["muf","English Muffins"],["sau","Sausage Patty"],["bacon","Canadian Bacon"],["ten","10:1 Patty"],["four","4:1 Patty"],["teri","Teriyaki Patty"],["","Egg McMuffin"],["cheese","Cheeseburger"],["big","Big Mac"],["","Quarter Pounder"],["","Double Quarter Pounder"],["mcteri","Teriyaki McBurger"],["filet","Filet-O-Fish"],["fish","Fish Portions"],["","Front Counter"],["","Drive-Thru"]]
+const choices = {"fries":"choice","hash":"choice_hash","egg":"choice_egg","lot":"choice_lot","muf":"choice_muf","sau":"choice_sau","ten":"t_choice","four":"f_choice","teri":"k_choice","bacon":"b_choice","fish":"p_choice","cheese":"c_choice","big":"g_choice","mcteri":"y_choice","filet":"o_choice"}
+const ends = {"fries":"fries_end","hash":"h_end","egg":"e_end","muf":"m_end","sau":"s_end","ten":"t_end","four":"f_end","teri":"k_end","bacon":"b_end","fish":"p_end","cheese":"c_end","big":"g_end","mcteri":"y_end","filet":"o_end"}
 const KNOB = 13.25 # the scroll knob moves this far for one row
 const PASS = 90 # 89 shows Try Again, 90 shows GoodJob in the supplied game
 const targets = {"slide":Vector2(488,496),"vat":Vector2(402,644),"lower":Vector2(438,730),"fast":Vector2(470,426),"shake":Vector2(402,554),"lift":Vector2(401,625),"resume":Vector2(470,426),
@@ -43,15 +43,18 @@ const stations = {
  "Frier-1\n(Potatoes)":"vat dip lower fast clock shake lift resume alarm drain transfer hang right h_vat h_oil h_timer h_ff h_alarm h_hung",
  "Bagging Table":"tray tip dump returning arches salt scoop mix loaded fries_end h_table0 h_table h_pile h_s1 h_s2 h_s3 h_end",
  "Egg Cooker\n(Egg Table)":"e_closed e_open e_1 e_2 e_3 e_4 e_5 e_6 e_shut e_timer e_tray e_stop e_cooked e_rings e_p1 e_p2 e_p3 e_p4 e_p5 e_p6 b_0 b_1 b_2 b_3 b_4 b_5 b_6 b_7 b_8 b_9 b_10 b_11 b_12 b_13",
- "HLZ":"b_uhc b_uhc2 b_end",
+ "HLZ":"b_uhc b_uhc2 b_end o_5 o_6 o_6o o_7o o_8 o_8o o_9 c_hlz g_hlz y_hlz o_hlz c_end g_end y_end o_end",
+ "Bread Cart":"u_rack",
+ "Rapid Toaster\n(Rapid Steamer)":"u_toast u_go1 c_out g_out y_out o_out o_open o_in o_lit o_go1",
+ "Prep Table":"u_prep c_prep g_prep y_prep o_prep c_go2 g_go2 y_go2 o_go2 c_1 c_1o c_2 c_2o c_4 c_4o c_5 c_6 g_1 g_1o g_2 g_2o g_3 g_3o g_4o g_6 g_7 g_8 y_1 y_1o y_2 o_1 o_1o o_2",
  "Reach-In Freezer":"p_1 p_2 p_3 p_4 p_5 p_10 p_11 p_12 p_13 p_14 p_15 p_16",
  "Frier-2\n(McNuggets)":"p_6 p_7 p_8 p_9 p_back p_ff p_clock",
- "UHC (UHC Table)":"e_cab e_end m_uhc m_uhc2 m_end s_uhc s_uhc2 s_end t_uhc t_uhc2 t_end f_uhc f_uhc2 f_end k_uhc k_uhc2 k_end p_uhc p_uhc2 p_end",
+ "UHC (UHC Table)":"e_cab e_end m_uhc m_uhc2 m_end s_uhc s_uhc2 s_end t_uhc t_uhc2 t_end f_uhc f_uhc2 f_end k_uhc k_uhc2 k_end p_uhc p_uhc2 p_end c_7 c_8 c_8o c_9o c_11 c_11o c_12 c_uhc2 g_9 g_10 g_10o g_11o g_12o g_13 g_13o g_14 g_14o g_15 g_uhc2 y_5 y_6 y_6o y_7o y_8 y_8o y_9o y_10 y_10o y_11 y_uhc2 o_uhc",
  "Clamshell Grill":"s_shut s_open s_grill s_raw s_shut2 s_c0 s_c1 s_c2 s_c3 s_c4 s_d0 s_d1 s_d2 s_d3 s_d4 s_e0 t_raw t_e0 t_c0 t_c1 t_c2 t_c3 t_c4 t_d0 t_d1 t_d2 t_d3 t_d4 t_n0 f_raw f_e0 f_c0 f_c1 f_c2 f_c3 f_d0 f_d1 f_d2 f_d3 f_n0 k_raw k_e0 k_c0 k_c1 k_c2 k_c3 k_c4 k_d0 k_d1 k_d2 k_d3 k_d4",
  "Grillside Freezer":"s_frz",
  "Muffin Toaster":"m_0 m_1 m_2 m_3 m_shut m_knob m_low m_tray m_tray2 m_mid m_toast m_oiled m_crown m_heel m_in m_in2 m_a0 m_a1 m_a2 m_a3 m_a4 m_a5 m_a6 m_b1 m_b2 m_b3 m_b4 m_b5 m_b6 m_c1 m_c2 m_c3 m_c4 m_c5 m_c6 m_d0 m_d1 m_d2 m_d3 m_d4 m_d5 m_d6 m_d7 m_f1 m_f2 m_f3 m_f4 m_f5 m_f6 m_f7"
 }
-const bars = {"slide":"Please slide basket to right.","fast":"Press Fast Forward.","resume":"Press Fast Forward.","right":"Press right on the D-pad.","s_open":"Press right on the D-pad.","p_4":"Please slide basket to left.","p_5":"Please slide basket to left.","p_14":"Please slide basket to left.","p_15":"Please slide basket to left.","p_back":"Please slide basket to right.","p_ff":"Press Fast Forward."}
+const bars = {"slide":"Please slide basket to right.","fast":"Press Fast Forward.","resume":"Press Fast Forward.","right":"Press right on the D-pad.","s_open":"Press right on the D-pad.","p_4":"Please slide basket to left.","p_5":"Please slide basket to left.","p_14":"Please slide basket to left.","p_15":"Please slide basket to left.","p_back":"Please slide basket to right.","p_ff":"Press Fast Forward.","u_go1":"Press right on the D-pad.","o_go1":"Press right on the D-pad.","c_go2":"Press left on the D-pad.","g_go2":"Press left on the D-pad.","y_go2":"Press left on the D-pad.","o_go2":"Press left on the D-pad."}
 const skips = {"fast":Color("717171"),"resume":Color("717171"),"h_timer":Color("717171"),"clock":Color("ba1869"),"h_ff":Color("ba1869"),"p_ff":Color("717171"),"p_clock":Color("ba1869")}
 const languages = {"en":"English","fr":"Français","ja":"日本語"}
 const ink = Color("152743")
@@ -80,7 +83,11 @@ var fours = preload("res://sau.gd").new(self,"four")
 var teriyakis = preload("res://sau.gd").new(self,"teri")
 var bacons = preload("res://act.gd").new(self,preload("res://bacon.gd").table())
 var fishes = preload("res://act.gd").new(self,preload("res://fish.gd").table())
-var kitchens = {"hash":browns,"egg":eggs,"lot":lots,"muf":muffins,"sau":sausages,"ten":tens,"four":fours,"teri":teriyakis,"bacon":bacons,"fish":fishes} # activities that run from their own step table
+var cheeseburgers = preload("res://act.gd").new(self,preload("res://burger.gd").table("c"))
+var bigs = preload("res://act.gd").new(self,preload("res://burger.gd").table("g"))
+var mcteris = preload("res://act.gd").new(self,preload("res://burger.gd").table("y"))
+var filets = preload("res://act.gd").new(self,preload("res://burger.gd").table("o"))
+var kitchens = {"hash":browns,"egg":eggs,"lot":lots,"muf":muffins,"sau":sausages,"ten":tens,"four":fours,"teri":teriyakis,"bacon":bacons,"fish":fishes,"cheese":cheeseburgers,"big":bigs,"mcteri":mcteris,"filet":filets} # activities that run from their own step table
 var selected = false
 var study_top = 0 # first visible row of the Self Study list
 var page = 0
@@ -249,6 +256,8 @@ func _input(e):
 		go("salt")
 	elif kitchens.has(state) and e.is_action_pressed("ui_right"):
 		kitchens[state].right_key()
+	elif kitchens.has(state) and e.is_action_pressed("ui_left") and kitchens[state].has_method("left_key"):
+		kitchens[state].left_key()
 	elif e.is_action_pressed("ui_cancel"):
 		back()
 	elif e is InputEventMouseButton and e.button_index == MOUSE_BUTTON_LEFT:
@@ -1040,7 +1049,7 @@ func test_languages():
 	for entry in study_list:
 		words.append(entry[1])
 	words.append("This training is not ready yet")
-	for s in browns.steps+eggs.steps+muffins.steps+sausages.steps+tens.steps+fours.steps+teriyakis.steps+bacons.steps+fishes.steps:
+	for s in browns.steps+eggs.steps+muffins.steps+sausages.steps+tens.steps+fours.steps+teriyakis.steps+bacons.steps+fishes.steps+cheeseburgers.steps+bigs.steps+mcteris.steps+filets.steps:
 		if s.has("hint"):
 			words.append(s.hint)
 	var blocks = [lots.FIRST,lots.ANOTHER,lots.AREA_DONE,lots.ALL_DONE,lots.CHAPTER,lots.READ,"SOC Guide"]
@@ -1067,7 +1076,7 @@ func test_languages():
 		for q in questions:
 			assert(q.size()==5)
 			assert(font.get_multiline_string_size(q[0],HORIZONTAL_ALIGNMENT_CENTER,448,25).y<=175,q[0])
-		for key in reviews["bacon"]+reviews["fish"]+["b_choice","p_choice","main","pink","exercise","self","study","choice","choice_hash","choice_egg","choice_lot","choice_muf","t_choice","t_card0","t_card1","t_card2","t_card3","t_card4","t_card5","f_choice","f_card0","f_card1","f_card2","f_card3","f_card4","f_card5","k_choice","k_card0","k_card1","k_card2","k_card3","k_card4","k_card5","choice_sau","sc0","sc1","sc2","sc3","sc4","sc5","mc0","mc1","mc2","mc3","mc4","lc0","lc1","lc2","fries","p1","p2","p3","p4","p5","hc0","hc1","hc2","hc3","hc4","ec0","ec1","ec2","ec3","ec4","finish_word","result","pass","fail"]:
+		for key in reviews["bacon"]+reviews["fish"]+reviews["cheese"]+reviews["big"]+reviews["mcteri"]+reviews["filet"]+["c_choice","g_choice","y_choice","o_choice","b_choice","p_choice","main","pink","exercise","self","study","choice","choice_hash","choice_egg","choice_lot","choice_muf","t_choice","t_card0","t_card1","t_card2","t_card3","t_card4","t_card5","f_choice","f_card0","f_card1","f_card2","f_card3","f_card4","f_card5","k_choice","k_card0","k_card1","k_card2","k_card3","k_card4","k_card5","choice_sau","sc0","sc1","sc2","sc3","sc4","sc5","mc0","mc1","mc2","mc3","mc4","lc0","lc1","lc2","fries","p1","p2","p3","p4","p5","hc0","hc1","hc2","hc3","hc4","ec0","ec1","ec2","ec3","ec4","finish_word","result","pass","fail"]:
 			assert(ResourceLoader.exists("res://"+code+"/"+key+".png"),key)
 			assert(picture(key).get_size()==load("res://en/"+key+".png").get_size(),key)
 		# Pictures without words are shared, so they come from the English folder.
@@ -1966,15 +1975,15 @@ func table_steps(kind,strokes,pts,cost,slip):
 			else:
 				trace(strokes[i])
 			_process(s.get("play",0.0)+0.01)
-			assert(state=="finish" or m.step==i+1,"%s %d" % [kind,i])
+			assert(state=="finish" or m.step==i+1 or m.steps[i+1].kind=="wait" and m.step==i+2,"%s %d" % [kind,i])
 			assert(points==pts[i] and faults==(cost[i] if wait>0 else 0),"%s %d" % [kind,i])
 			assert(not s.has("carry_hint") or m.hinted==(wait>0))
 		# Pressing next to the goal or the item shows the hint.
 		go(kind)
 		m.step = i
 		m.begin()
-		tap(500,760)
-		assert(m.hinted and m.step==i)
+		tap(250 if s.has("side") else 500,760)
+		assert(m.hinted and m.step==i,"%s %d" % [kind,i])
 		if s.has("from"):
 			go(kind)
 			m.step = i
@@ -2000,9 +2009,120 @@ func table_run(kind,strokes,late):
 			trace(a)
 		if state!="finish":
 			for i in 50: # animations, countdowns and the clock
-				_process(0.1 if kitchens[kind].playing>=0 or kitchens[kind].now().kind in ["count","clock"] else 0.0)
+				_process(0.1 if kitchens[kind].playing>=0 or kitchens[kind].now().kind in ["count","clock","wait"] else 0.0)
 		seen.append(points)
 	return seen
+
+func burger_strokes():
+	# For each burger: a stroke per step, [row, whole run, points after each stroke, costs of a hint everywhere], points, costs.
+	# The points after each stroke were read from the supplied game.
+	var right = [248,96]
+	var left = [8,96]
+	var start = [203,43,226,43,248,43]
+	var toast = [[40,43,80,25,104,8],right,[67,186],left,null,[107,91,180,91,248,91]]
+	var out = {}
+	var c = [[23,62,56,80,86,96],[65,62,80,80,86,96],[122,120,180,120,236,120],[154,82,186,100,156,112],[154,43,166,90,180,124],[196,74,186,100,180,126],[232,120,240,120,248,120],
+		[83,43],[201,35,136,70,86,93],[83,61],[110,93,90,150,74,189],[124,144,96,138,74,132],[74,132],[74,138,156,138,248,138],[40,138,156,138,246,138]]
+	var full = [[203,43],start]+toast+[[40,91,56,110,74,122]]+c
+	out.cheese = [full,[11,full.slice(1).filter(func(a): return a!=null),[5,10,10,15,15,20,25,30,35,40,45,50,55,60,65,70,76,82,88,94,100,100],60],
+		[5,0,5,0,5,0,0,5,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,0],[1,0,3,0,3,0,0,3,3,3,3,2,5,3,3,2,3,3,3,5,5,4,3,0]]
+	var g = [[146,14,130,40,109,66],[109,66,130,68,157,70],[154,82,100,100,78,112],[78,85,100,100,126,112],[156,132,196,132,236,132],[235,73,216,100,200,134],[154,43,166,90,180,128],[196,74,211,100,222,134],
+		[228,132,238,132,248,132],[83,43],[201,35,136,70,86,93],[83,61],[110,93,95,150,89,189],[89,189,66,185,42,182],[46,128,60,128,90,128],[41,134,66,130,86,126],[42,132],[90,133,166,133,248,133],[40,133,156,133,246,133]]
+	full = [[203,149],[203,149,226,149,248,149],[40,149,80,80,104,8],right,[93,12],left,null,[107,91,180,91,248,91],[40,91,90,120,128,140]]+g
+	out.big = [full,[12,full.slice(1).filter(func(a): return a!=null),[5,10,10,15,15,20,25,25,31,31,37,42,47,52,57,62,67,72,77,77,83,83,89,95,100,100],61],
+		[5,0,5,0,5,0,0,5,5,0,6,0,6,5,5,5,5,5,5,5,5,0,6,0,6,6,5,0],[1,0,3,0,3,0,0,3,3,0,5,0,5,2,3,3,3,2,3,3,2,0,5,0,5,5,2,0]]
+	var y = [[186,14,200,40,226,74],[235,73,216,100,228,138],[226,128,238,128,248,128],[128,43],[201,35,156,70,131,93],[128,61],[155,93,150,110,192,131],[236,35,216,80,192,127],[192,127,180,127,160,127],
+		[173,127,130,160,102,188],[98,126,98,134,98,142],[74,132],[74,138,156,138,248,138],[40,138,156,138,246,138]]
+	full = [[203,93],[203,93,226,93,248,93],[40,93,80,50,104,8],right,[194,170],left,null,[107,91,180,91,248,91],[40,91,130,110,232,123]]+y
+	out.mcteri = [full,[15,full.slice(1).filter(func(a): return a!=null),[5,10,10,15,15,20,25,30,35,41,47,53,59,65,71,77,83,89,95,100,100],62],
+		[5,0,5,0,5,0,0,5,5,5,5,6,6,6,6,6,6,6,6,6,6,5,0],[1,0,3,0,3,0,0,3,3,3,3,3,4,4,3,5,5,5,5,5,2,2,0]]
+	var o = [[126,181],[80,179],right,[189,186],left,null,[126,141],[150,144,200,144,248,144],[40,144,110,130,182,122],[224,14,200,40,176,62],[196,74,211,100,226,126],[230,120,240,120,248,120],[122,136,180,136,248,136],
+		[128,69],[162,140,140,130,131,119],[128,87],[155,119,110,150,74,180],[124,144,96,138,74,132],[74,132],[74,138,156,138,246,138]]
+	full = [[203,43],start,[40,43,100,100,150,120],[150,110,150,144]]+o
+	full[12] = [40,91,110,130,182,122] # on its own this step starts at the usual height
+	out.filet = [full,[16,[start,[40,43,100,100,150,144]]+o.filter(func(a): return a!=null),[5,15,20,25,25,30,30,36,42,47,52,57,60,63,67,72,77,83,89,95,100],55],
+		[5,0,5,5,5,5,0,5,0,0,6,6,5,5,5,3,3,4,5,5,6,6,6,5],[1,0,0,2,3,3,0,3,0,0,5,5,3,3,3,1,1,1,3,2,5,5,4,2]]
+	return out
+
+func test_burgers():
+	# What the burgers add to act.gd: both arrow keys, food that waits, letting go, sliding along and flicking.
+	go("cheese")
+	cheeseburgers.step = 3
+	cheeseburgers.begin()
+	cheeseburgers.left_key()
+	assert(cheeseburgers.step==3)
+	cheeseburgers.right_key()
+	assert(cheeseburgers.step==4)
+	trace([67,186])
+	cheeseburgers.right_key()
+	assert(cheeseburgers.step==5)
+	cheeseburgers.left_key()
+	assert(cheeseburgers.step==6)
+	cheeseburgers.marked = cheeseburgers.clock
+	_process(4.0)
+	assert(cheeseburgers.step==6 and not cheeseburgers.hinted)
+	tap(214,566)
+	assert(cheeseburgers.step==6 and not cheeseburgers.hinted)
+	_process(0.2)
+	assert(cheeseburgers.step==7)
+	# The buns stay at the height where they were let go, and the sheet stays where it was left.
+	trace([107,91,150,150,248,150])
+	assert(cheeseburgers.step==8 and cheeseburgers.item==Vector2(80,684))
+	cheeseburgers.step = 11
+	cheeseburgers.begin()
+	press(Vector2(244,624))
+	move_pointer(Vector2(300,700))
+	release(Vector2(300,700))
+	assert(cheeseburgers.step==11 and cheeseburgers.item==Vector2(204,624) and not cheeseburgers.hinted)
+	press(Vector2(304,624))
+	move_pointer(Vector2(20,624))
+	assert(cheeseburgers.item.x==136)
+	move_pointer(Vector2(480,624))
+	assert(cheeseburgers.step==12)
+	release(Vector2(480,624))
+	# Touching the waiting tongs is free, closing the tray is not asked for again.
+	cheeseburgers.step = 18
+	cheeseburgers.begin()
+	tap(220,570)
+	assert(cheeseburgers.step==18 and not cheeseburgers.hinted)
+	# A flick sends the sandwich over both tables. A slow stroke, or one to the left, does not.
+	cheeseburgers.step = 22
+	cheeseburgers.begin()
+	press(Vector2(140,660))
+	move_pointer(Vector2(200,660))
+	_process(0.3)
+	release(Vector2(200,660))
+	assert(not cheeseburgers.sliding)
+	press(Vector2(200,660))
+	move_pointer(Vector2(150,660))
+	release(Vector2(150,660))
+	assert(not cheeseburgers.sliding)
+	press(Vector2(150,660))
+	move_pointer(Vector2(200,664))
+	release(Vector2(200,664))
+	assert(cheeseburgers.sliding and cheeseburgers.step==22)
+	for i in 80:
+		if state=="cheese":
+			_process(0.016)
+	assert(state=="finish" and not cheeseburgers.hinted)
+	# Both squirts of Big Mac sauce can be done without lifting the finger, and one hint covers the two.
+	go("big")
+	bigs.step = 9
+	bigs.begin()
+	points = 0
+	faults = 0
+	bigs.wrong()
+	press(Vector2(292,412))
+	move_pointer(Vector2(218,516))
+	_process(0.41)
+	assert(bigs.step==10 and bigs.held and bigs.hinted and faults==0)
+	move_pointer(Vector2(314,524))
+	_process(0.41)
+	release(Vector2(314,524))
+	assert(bigs.step==11 and points==6 and faults==5)
+	back()
+	activity = "fries"
+	return true
 
 func test_tables():
 	var slices = [[168,120,180,110,156,84],[168,122,170,112,124,84],[168,124,165,112,92,84]]
@@ -2018,10 +2138,16 @@ func test_tables():
 	var hang = [[46,74,60,80,10,84],[216,96,190,85,160,77],[128,128,128,90,128,44],[140,32]]
 	assert(table_steps("fish",[[184,152],fill,[184,152],fill,[184,152],fill]+vat+[null,[168,168],[160,134],[160,120]]+back_again+grips+hang,
 		[4,4,4,4,4,4,0,6,6,0,0,6,6,6,0,4,5,5,5,5,5,5,0,4,4,4],[1,2,1,2,1,2,0,5,4,0,0,3,5,6,0,2,4,4,4,4,4,4,0,2,2,2],[13,15,24]))
+	var way = burger_strokes()
+	for kind in way:
+		var a = way[kind]
+		assert(table_steps(kind,a[0],a[2],a[3],[]))
 	var runs = {
 		"bacon":[6,[[48,180,90,160,120,144],[168,120]]+slices+turns+piles+last,[12,18,24,30,42,49,56,69,76,83,83,89,95,100],38],
 		"fish":[17,[fill,fill,fill]+vat+[[168,168],[160,134,5.1]]+back_again+grips+hang,[8,16,24,24,30,36,36,42,54,54,58,63,68,73,78,83,88,88,92,96,100],3+5+4+3+5+2+24+2+2+2]
 	}
+	for kind in way:
+		runs[kind] = way[kind][1]
 	for kind in runs:
 		var a = runs[kind]
 		go("exercise")
@@ -2170,6 +2296,7 @@ func run_tests():
 	assert(test_sau())
 	assert(test_patties())
 	assert(test_tables())
+	assert(test_burgers())
 	go("home")
 	tap(230,540)
 	for i in 5:
@@ -2204,7 +2331,7 @@ func run_tests():
 	for problem in problems:
 		push_error(problem)
 	assert(problems.is_empty())
-	print("PASS fries, hashbrowns, lot & lobby, eggs, muffins, all four grill patties, canadian bacon and fish portions to 100, scrolling list, SOC guide, penalties, score screen, modern, sound, quiz, languages, history round trip")
+	print("PASS fries, hashbrowns, lot & lobby, eggs, muffins, all four grill patties, canadian bacon, fish portions and four burgers to 100, scrolling list, SOC guide, penalties, score screen, modern, sound, quiz, languages, history round trip")
 	get_tree().quit()
 
 
