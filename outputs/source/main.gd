@@ -48,6 +48,13 @@ var state = "home"
 var activity = "fries"
 var points = 0
 var faults = 0
+# The original never charges for a misplaced item. It charges when it has to show a hint, after
+# five idle seconds, and takes the points when that step is finished.
+const HINT_AFTER = 5.0
+const hint_cost = {"fill":1,"rack":1,"slide":1,"vat":1,"lower":1,"alarm":1,"drain":1,"tray":2,"tip":2,"hang":2,"salt":3,"mix":5}
+var quiet = 0.0
+var hinted = false
+var carton_cost = {} # each charged once, when the third carton is racked
 var browns = preload("res://hash.gd").new(self)
 var selected = false
 var page = 0
@@ -129,6 +136,10 @@ func picture(key):
 	return tex[key]
 
 func go(next):
+	quiet = 0.0
+	# A hint shown before the first pour, or before sliding the empty basket back, still counts.
+	if not (state=="freezer" and next=="fill" or state=="returning" and next=="hang"):
+		hinted = false
 	state = next
 	if next in ["packed","result","done"]:
 		var key = {"packed":"pickup","result":"quiz","done":activity}[next]
@@ -153,6 +164,7 @@ func go(next):
 	if next in ["freezer","hash"]:
 		points = 0
 		faults = 0
+		carton_cost.clear()
 	if next=="hash":
 		browns.start()
 	if next == "freezer":
@@ -163,6 +175,9 @@ func go(next):
 	queue_redraw()
 
 func earn(n):
+	if hinted:
+		fault(hint_cost.get(state,0))
+	hinted = false
 	points += n
 
 func fault(n):
@@ -207,6 +222,10 @@ func _input(e):
 		move_pointer(e.position)
 
 func _process(dt):
+	if not (state=="drain" and held and grab==5 and pos.y<594):
+		quiet += dt
+		if quiet>HINT_AFTER:
+			hinted = true
 	age += dt
 	if pour_time>0:
 		pour_time -= dt
@@ -267,6 +286,11 @@ func press(p):
 		grab = 7
 	elif state=="bag" and p.distance_to(Vector2(251+carton*34,730))<48:
 		grab = 8
+		if strokes==0:
+			if hinted:
+				carton_cost["idle"] = 10
+			hinted = false
+			quiet = 0.0
 		last_x = 0
 	elif state == "rack":
 		for i in 4:
@@ -283,6 +307,7 @@ func press(p):
 	queue_redraw()
 
 func move_pointer(p):
+	var before = strokes
 	if state=="hash":
 		browns.move(p)
 	if grab==6 and p.x<248 and p.y>558:
@@ -307,6 +332,11 @@ func move_pointer(p):
 			last_y = maxf(p.y,last_y)
 		else:
 			last_y = minf(p.y,last_y)
+	if grab==8 and before<20 and strokes>=20:
+		if hinted:
+			carton_cost["slow"] = 5
+		hinted = false
+		quiet = 0.0
 	pos = p
 	queue_redraw()
 
@@ -397,12 +427,11 @@ func release(p):
 		"rack":
 			if drag>=0 and p.distance_to(hooks[hung.size()])<56:
 				hung.append(drag)
+				quiet = 0.0
 				if hung.size()==4:
 					earn(6)
 					go("slide")
 			else:
-				if drag>=0 and p.distance_to(origin)>24:
-					fault(1)
 				message(hints[state])
 		"slide","vat","lower","fast","shake","lift":
 			if state=="shake" and drag==5 and strokes>=6 and p.y>592:
@@ -420,8 +449,6 @@ func release(p):
 				earn({"slide":3,"vat":3,"lower":3,"shake":3,"lift":6}.get(state,0))
 				go({"slide":"vat","vat":"lower","lower":"fast","fast":"clock","shake":"lift","lift":"resume"}[state])
 			else:
-				if state=="vat" and drag==5 and p.distance_to(origin)>24:
-					fault(1)
 				message(hints[state])
 		"resume":
 			if p.distance_to(Vector2(466,426))<58:
@@ -429,8 +456,6 @@ func release(p):
 		"alarm":
 			if p.distance_to(Vector2(438,731))<55:
 				earn(3)
-				if age>5:
-					fault(1)
 				go("drain")
 		"drain":
 			drain_time = 0
@@ -456,23 +481,24 @@ func release(p):
 				"salt":
 					if drag==6 and crossed>=5:
 						next="mix"
-					elif drag==6 and p.distance_to(origin)>24:
-						fault(3)
 				"mix":
 					if drag==7 and strokes>=7 and p.y<656: next="bag"
 				"bag":
-					if drag==8 and strokes>=20: next="filled"
-				"filled":
-					if origin.distance_to(Vector2(143,629))<94 and p.x>=272 and p.y>=562 and p.y<710:
-						if carton==3:
-							next="finish"
+					if drag==8 and strokes>=20:
+						if on_rack(p):
+							next = rack_carton()
 						else:
-							carton += 1
-							next="bag"
+							carton_cost["let go"] = 2
+							next = "filled"
+				"filled":
+					if origin.distance_to(Vector2(143,629))<94 and on_rack(p):
+						next = rack_carton()
 			if next!="":
 				earn({"tray":3,"tip":3,"hang":4,"salt":13,"mix":12}.get(state,0))
 				if next=="finish":
 					earn(21)
+					for cost in carton_cost.values():
+						fault(cost)
 				go(next)
 			else:
 				message(hints[state])
@@ -507,11 +533,21 @@ func release(p):
 			if p.y>690 and p.x>225:
 				go("home")
 
+func on_rack(p):
+	return p.x>=272 and p.y>=562 and p.y<710
+
+func rack_carton():
+	if carton==3:
+		return "finish"
+	carton += 1
+	return "bag"
+
 func pour(p):
 	var i = roundi((p.x-146)/78.0)
 	if i>=0 and i<4 and p.y>503 and p.y<640 and fills[i]<2:
 		var before = fills.min()
 		fills[i] += 1
+		quiet = 0.0
 		poured = i
 		pour_time = 0.42
 		bag = Vector2(minf(427,238+i*78),470)
@@ -520,9 +556,6 @@ func pour(p):
 		if fills.min()==2:
 			go("rack")
 	else:
-		# Setting the bag down away from a basket costs a point in the original.
-		if p.distance_to(origin)>24:
-			fault(1)
 		bag = Vector2(clampf(p.x,90,427),clampf(p.y,470,540))
 		message(hints["fill"])
 
@@ -782,7 +815,7 @@ func _draw():
 		box(8,8,62,42,ink)
 		text_line("‹",41,32,Color.WHITE,8,62)
 	if state in hints:
-		if (age>3 or hold>0.55 or ttl>0) and not (held and state in ["lift","shake","drain","salt","bag","mix"]):
+		if (quiet>HINT_AFTER or held and hold>0.55 or ttl>0) and not (held and state in ["lift","shake","drain","salt","bag","mix"]):
 			banner(hints[state])
 			if state in targets:
 				pulse(targets[state])
@@ -803,7 +836,10 @@ func draw_finish():
 			var center = Vector2(251+carton*34,729)
 			if grab==8:
 				part("filled1",116,580,66,90,pos-Vector2(33,45))
-				banner(filled("Fill  %d / 10",mini(10,strokes/2)))
+				if strokes<20:
+					banner(filled("Fill  %d / 10",mini(10,strokes/2)))
+				else:
+					banner(hints["filled"])
 			else:
 				pulse(center)
 		elif held:
@@ -911,22 +947,58 @@ func test_languages():
 	assert(lang=="en")
 	return true
 
+func shake_carton(n):
+	press(Vector2(251+carton*34,727))
+	move_pointer(Vector2(160,630))
+	for j in n:
+		move_pointer(Vector2(110,630))
+		move_pointer(Vector2(160,630))
+
 func test_faults():
-	# Values seen in the supplied game: bag set down in space 1, late alarm 1, failed salting 3.
+	# Dropping things in the wrong place is free. Waiting for a hint is not.
 	go("freezer")
 	drag_test(Vector2(316,691),Vector2(275,470))
-	assert(state=="fill" and faults==1 and points==0)
+	assert(state=="fill" and faults==0 and points==0)
+	_process(5.1)
+	for n in 4:
+		drag_test(bag,Vector2(145+n*78,560))
+	assert(points==3 and faults==1)
 	go("alarm")
-	age = 4.5
+	_process(4.5)
 	tap(438,733)
 	assert(state=="drain" and faults==1)
 	go("alarm")
-	age = 6.0
+	_process(5.2)
 	tap(438,733)
 	assert(faults==2)
+	press(Vector2(405,640))
+	move_pointer(Vector2(404,546))
+	_process(5.1)
+	release(Vector2(404,546))
+	assert(state=="transfer" and faults==2)
 	go("salt")
 	drag_test(Vector2(415,725),Vector2(120,560))
-	assert(state=="salt" and faults==5)
+	assert(state=="salt" and faults==2)
+	# The reference run predicted at 19: fast cartons 0, idle 10, slow filling 5, letting go 2.
+	for want in [0,10,5,2,17]:
+		go("freezer")
+		go("tray")
+		go("bag")
+		for i in 3:
+			if want in [10,17] and i==1:
+				_process(5.2)
+			shake_carton(9)
+			if want in [5,17]:
+				_process(5.2)
+			move_pointer(Vector2(110,630))
+			move_pointer(Vector2(160,630))
+			if want in [2,17]:
+				release(Vector2(158,630))
+				assert(state=="filled")
+				drag_test(Vector2(155,635),Vector2(388,632))
+			else:
+				release(Vector2(388,632))
+		assert(state=="finish" and faults==want)
 	for pair in [[100,17,83],[100,10,90],[47,17,40],[117,17,100]]:
 		points = pair[0]
 		faults = pair[1]
@@ -995,17 +1067,22 @@ func test_hash():
 	_process(0.6)
 	tap(256,630)
 	assert(state=="exercise")
-	# Observed: sleeve short of its slot costs 3, tongs let go early cost 4.
+	# Misses are free here too. Each hint has its own price.
 	go("hash")
 	browns.step = 16
 	browns.begin()
 	sleeve_test(0)
 	drag_test(Vector2(92,680),Vector2(356,632))
-	assert(faults==3 and state=="hash")
-	browns.step = 17
+	assert(faults==0 and state=="hash")
+	browns.process(5.1)
+	drag_test(Vector2(92,680),Vector2(412,632))
+	assert(faults==3 and browns.step==20)
+	browns.step = 13
 	browns.begin()
-	drag_test(Vector2(208,736),Vector2(160,664))
-	assert(faults==7 and browns.step==17)
+	browns.process(5.1)
+	drag_test(Vector2(180,590),Vector2(6,540))
+	drag_test(Vector2(420,570),Vector2(403,497))
+	assert(faults==4 and browns.step==15)
 	back()
 	assert(state=="study")
 	activity = "fries"
@@ -1086,9 +1163,7 @@ func run_tests():
 		for j in 10:
 			move_pointer(Vector2(110,630))
 			move_pointer(Vector2(160,630))
-		release(Vector2(158,630))
-		assert(state=="filled")
-		drag_test(Vector2(155,635),Vector2(388,632))
+		release(Vector2(388,632)) # one stroke: letting go first costs 2
 	assert(state=="finish" and points==100 and faults==0)
 	_process(3.1)
 	assert(state=="done" and final_score()==100)

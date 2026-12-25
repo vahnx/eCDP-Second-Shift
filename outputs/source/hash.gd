@@ -1,6 +1,6 @@
 extends RefCounted
 # Hashbrowns, second Self Study activity. Each step is data; main.gd forwards input and drawing.
-# Points and the penalties marked "seen" were measured on the supplied game (see HANDOFF.md).
+# Points and the cost of each hint were measured on the supplied game (see HANDOFF.md).
 # kind: drag (item to goal), slide (item to screen edge), tap, clock, drain, edge, wait
 
 const vat_goal = Vector2(400,625)
@@ -13,6 +13,8 @@ var g
 var steps = []
 var step = 0
 var time = 0.0
+var quiet = 0.0
+var hinted = false
 var held = false
 var origin = Vector2.ZERO
 var pos = Vector2.ZERO
@@ -24,40 +26,42 @@ var previous = ""
 func _init(game):
 	g = game
 	steps = [
-		{"kind":"drag","img":"h_bag","hit":Rect2(300,624,136,144),"goal":Vector2(165,590),"r":95,"pts":5,"hint":"Drag the hashbrowns into the basket"},
+		{"kind":"drag","img":"h_bag","hit":Rect2(300,624,136,144),"goal":Vector2(165,590),"r":95,"pts":5,"cost":1,"hint":"Drag the hashbrowns into the basket"},
 		{"kind":"wait","img":"h_bag","time":1.1,"pts":5},
 		{"kind":"slide","img":"h_freezer","spr":"h_basket","at":Vector2(100,490),"hit":Rect2(112,484,112,190),"dir":1,"hint":"Slide basket to the right."},
-		{"kind":"drag","img":"h_vat","enter":1,"spr":"h_basket2","at":Vector2(0,510),"hit":Rect2(6,500,134,200),"goal":vat_goal,"r":85,"pts":5,"hint":"Lower into the right side of the vat"},
-		{"kind":"tap","img":"h_oil","goal":timer,"pts":5,"hint":"Tap the far right timer"},
+		{"kind":"drag","img":"h_vat","enter":1,"spr":"h_basket2","at":Vector2(0,510),"hit":Rect2(6,500,134,200),"goal":vat_goal,"r":85,"pts":5,"cost":3,"hint":"Lower into the right side of the vat"},
+		{"kind":"tap","img":"h_oil","goal":timer,"pts":5,"cost":2,"hint":"Tap the far right timer"},
 		{"kind":"tap","img":"h_timer","goal":Vector2(470,426),"hint":"Tap Fast Forward"},
 		{"kind":"clock","img":"h_ff"},
-		{"kind":"tap","img":"h_alarm","goal":timer,"pts":5,"late":5.0,"hint":"Tap the flashing timer"},
-		{"kind":"drain","img":"h_vat","spr":"h_fried","at":Vector2(330,500),"hit":Rect2(334,520,128,170),"goal":Vector2(404,620),"pts":10,"hint":"Touch and hold basket for 5-10s."},
+		{"kind":"tap","img":"h_alarm","goal":timer,"pts":5,"cost":1,"hint":"Tap the flashing timer"},
+		{"kind":"drain","img":"h_vat","spr":"h_fried","at":Vector2(330,500),"hit":Rect2(334,520,128,170),"goal":Vector2(404,620),"pts":10,"cost":3,"hint":"Touch and hold basket for 5-10s."},
 		{"kind":"slide","img":"h_vat","spr":"h_fried","at":Vector2(330,500),"hit":Rect2(334,500,128,190),"dir":1,"hint":"Slide basket to the right."},
-		{"kind":"tap","img":"h_table0","enter":1,"spr":"h_fried2","at":Vector2(0,470),"goal":Vector2(254,415),"pts":5,"hint":"Start the holding timer"},
-		{"kind":"drag","img":"h_table","spr":"h_fried2","at":Vector2(0,470),"hit":Rect2(6,460,134,190),"goal":Vector2(175,625),"r":85,"pts":5,"hint":"Tip the basket into the left tray"},
+		{"kind":"tap","img":"h_table0","enter":1,"spr":"h_fried2","at":Vector2(0,470),"goal":Vector2(254,415),"pts":5,"cost":2,"hint":"Start the holding timer"},
+		{"kind":"drag","img":"h_table","spr":"h_fried2","at":Vector2(0,470),"hit":Rect2(6,460,134,190),"goal":Vector2(175,625),"r":85,"pts":5,"cost":2,"hint":"Tip the basket into the left tray"},
 		{"kind":"wait","img":"h_table","spr":"h_tip","at":Vector2(90,490),"time":0.7},
-		{"kind":"slide","img":"h_pile","spr":"h_empty","at":Vector2(110,520),"hit":Rect2(118,520,120,186),"dir":-1,"hint":"Slide the empty basket left"},
-		{"kind":"drag","img":"h_vat","enter":-1,"spr":"h_empty2","at":Vector2(390,490),"hit":Rect2(386,490,126,186),"goal":Vector2(403,500),"r":80,"pts":4,"hint":"Hang the basket on the bar"},
+		{"kind":"slide","img":"h_pile","spr":"h_empty","at":Vector2(110,520),"hit":Rect2(118,520,120,186),"dir":-1,"carry":true,"hint":"Slide the empty basket left"},
+		{"kind":"drag","img":"h_vat","enter":-1,"spr":"h_empty2","at":Vector2(390,490),"hit":Rect2(386,490,126,186),"goal":Vector2(403,500),"r":80,"pts":4,"cost":1,"hint":"Hang the basket on the bar"},
 		{"kind":"edge","img":"h_hung","goal":Vector2(478,570),"hint":"Press right on the D-pad."}
 	]
 	for i in 3:
 		var img = "h_s"+str(i+1)
 		steps.append_array([
-			{"kind":"drag","img":img,"n":i,"part":"sleeve","spr":"h_sleeve","at":Vector2(250+i*32-14,688),"hit":Rect2(240+i*32,680,350-240-i*32,88),"goal":sleeve_goal,"r":72,"pts":2,"hint":"Move a sleeve beside the hashbrowns"},
-			{"kind":"drag","img":img,"n":i,"part":"tongs","spr":"h_tongs","at":Vector2(180,690),"hit":Rect2(176,684,72,84),"goal":grip_goal,"r":44,"pts":5,"miss":4,"hint":"Pick one up with the tongs and bring it to the sleeve"},
-			{"kind":"drag","img":img,"n":i,"part":"grip","spr":"h_grip","at":Vector2(70,590),"hit":Rect2(56,580,120,120),"goal":Vector2(96,725),"r":70,"pts":5,"hint":"Pull the tongs down"},
-			{"kind":"drag","img":img,"n":i,"part":"full","spr":"h_full","at":Vector2(60,590),"hit":Rect2(48,580,96,130),"goal":rack_goal,"r":44,"pts":5,"miss":3,"hint":"Place the hashbrown at the back of the rack"}
+			{"kind":"drag","img":img,"n":i,"part":"sleeve","spr":"h_sleeve","at":Vector2(250+i*32-14,688),"hit":Rect2(240+i*32,680,350-240-i*32,88),"goal":sleeve_goal,"r":72,"pts":2,"cost":1,"hint":"Move a sleeve beside the hashbrowns"},
+			{"kind":"drag","img":img,"n":i,"part":"tongs","spr":"h_tongs","at":Vector2(180,690),"hit":Rect2(176,684,72,84),"goal":grip_goal,"r":56,"pts":5,"cost":4,"hint":"Pick one up with the tongs and bring it to the sleeve"},
+			{"kind":"drag","img":img,"n":i,"part":"grip","spr":"h_grip","at":Vector2(70,590),"hit":Rect2(56,580,120,120),"goal":Vector2(96,725),"r":70,"pts":5,"cost":3,"hint":"Pull the tongs down"},
+			{"kind":"drag","img":img,"n":i,"part":"full","spr":"h_full","at":Vector2(60,590),"hit":Rect2(48,580,96,130),"goal":rack_goal,"r":44,"pts":5,"cost":3,"hint":"Place the hashbrown at the back of the rack"}
 		])
 	steps[16].enter = 1
 
 func start():
 	step = 0
 	previous = ""
+	hinted = false
 	begin()
 
 func begin():
 	time = 0.0
+	quiet = 0.0
 	held = false
 	active = false
 	drained = 0.0
@@ -69,8 +73,10 @@ func now():
 func advance():
 	var s = now()
 	g.earn(s.get("pts",0))
-	if s.kind=="tap" and time>s.get("late",INF):
-		g.fault(1) # seen
+	if not s.has("carry"):
+		if hinted:
+			g.fault(s.get("cost",0))
+		hinted = false
 	previous = s.img
 	step += 1
 	if step==steps.size():
@@ -84,6 +90,10 @@ func right_key():
 
 func process(dt):
 	time += dt
+	if not (now().kind=="drain" and lifted()):
+		quiet += dt
+		if quiet>g.HINT_AFTER:
+			hinted = true
 	var s = now()
 	if s.kind=="wait" and time>=s.time or s.kind=="clock" and time>=165/60.0+0.25:
 		advance()
@@ -122,8 +132,6 @@ func release(p):
 			elif p.distance_to(s.goal)<=s.r and (s.get("part","")!="tongs" or gripped):
 				advance()
 			else:
-				if p.distance_to(origin)>24:
-					g.fault(s.get("miss",1))
 				g.message(s.hint)
 		"slide":
 			if had and (p.x-origin.x)*s.dir>64:
@@ -188,7 +196,7 @@ func draw():
 	if s.kind=="drain" and lifted():
 		g.banner(g.filled("Drain   %.1f / 5 s",drained))
 		g.draw_rect(Rect2(0,365,512*drained/5,6),g.gold)
-	elif s.has("hint") and not held and (time>3 or g.ttl>0):
+	elif s.has("hint") and not held and (quiet>g.HINT_AFTER or g.ttl>0):
 		g.banner(s.hint)
 		g.pulse(s.hit.get_center() if s.has("hit") and fmod(time,3.0)<1.5 else s.get("goal",Vector2(490 if s.get("dir",1)>0 else 22,560)))
 
