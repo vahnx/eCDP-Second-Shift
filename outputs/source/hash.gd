@@ -149,8 +149,8 @@ func draw():
 	var shift = 0
 	if s.has("enter") and time<0.25 and previous!="":
 		shift = int(512*(1-smoothstep(0.0,0.25,time)))*s.enter
-		g.draw_texture(g.picture(previous),Vector2(shift-512*s.enter,0))
-	g.draw_texture(g.picture(s.img),Vector2(shift,0))
+		g.scene(previous,Vector2(shift-512*s.enter,0))
+	g.scene(s.img,Vector2(shift,0))
 	if s.has("n"):
 		# This sleeve has left the stack: show the stack from the next frame.
 		g.part(["h_s2","h_s3","h_end"][s.n],240,684,112,84,Vector2(240+shift,684))
@@ -186,7 +186,7 @@ func draw():
 	if s.kind=="clock":
 		g.clock(maxi(0,165-int(time*60)))
 	if s.kind=="drain" and lifted():
-		g.banner("Drain   %.1f / 5 s" % drained)
+		g.banner(g.filled("Drain   %.1f / 5 s",drained))
 		g.draw_rect(Rect2(0,365,512*drained/5,6),g.gold)
 	elif s.has("hint") and not held and (time>3 or g.ttl>0):
 		g.banner(s.hint)

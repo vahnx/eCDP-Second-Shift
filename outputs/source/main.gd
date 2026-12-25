@@ -32,6 +32,15 @@ const hints = {
  "bag":"Drag a carton to the fries and shake sideways",
  "filled":"Place the full carton in the rack"
 }
+# Station pictures carry no words. scene() writes these on top through strings.dat.
+const stations = {
+ "Potato Freezer":"freezer three four full rack slide h_bag h_freezer",
+ "Frier-1\n(Potatoes)":"vat dip lower fast clock shake lift resume alarm drain transfer hang right h_vat h_oil h_timer h_ff h_alarm h_hung",
+ "Bagging Table":"tray tip dump returning arches salt scoop mix loaded fries_end h_table0 h_table h_pile h_s1 h_s2 h_s3 h_end"
+}
+const bars = {"slide":"Please slide basket to right.","fast":"Press Fast Forward.","resume":"Press Fast Forward.","right":"Press right on the D-pad."}
+const skips = {"fast":Color("717171"),"resume":Color("717171"),"h_timer":Color("717171"),"clock":Color("ba1869"),"h_ff":Color("ba1869")}
+const languages = {"en":"English","fr":"Français","ja":"日本語"}
 const ink = Color("152743")
 const pink = Color("e81b76")
 const gold = Color("ffcb48")
@@ -83,8 +92,15 @@ var packed = []
 var round_no = 0
 var items = ["Double Stack","Spicy Wrap","Veggie Melt","Curly Fries","Lemon Soda","Berry Shake"]
 var font = ThemeDB.fallback_font
+var pixel = preload("res://pixel.ttf") # original style lettering, also covers Japanese
+var labels = {}
+var filled_in = {} # text built from a translated pattern, only kept while testing
+var problems = {} # missing or overflowing text found while testing
 
 func _ready():
+	for title in stations:
+		for key in stations[title].split(" "):
+			labels[key] = title
 	add_child(sound)
 	set_language(TranslationServer.get_locale().split("_")[0])
 	testing = "--test" in OS.get_cmdline_user_args()
@@ -94,7 +110,7 @@ func _ready():
 		run_tests()
 
 func set_language(code):
-	lang = code if code in ["fr","ja"] else "en"
+	lang = code if languages.has(code) else "en"
 	tex.clear()
 	var path = "res://"+lang+"/strings.dat"
 	strings = JSON.parse_string(FileAccess.get_file_as_string(path)) if FileAccess.file_exists(path) else {}
@@ -103,7 +119,7 @@ func set_language(code):
 	if ResourceLoader.exists("res://"+lang+"/font.ttf"):
 		font = load("res://"+lang+"/font.ttf")
 	else:
-		font = ThemeDB.fallback_font
+		font = pixel if lang=="ja" else ThemeDB.fallback_font
 	queue_redraw()
 
 func picture(key):
@@ -330,7 +346,7 @@ func release(p):
 			elif p.y>593 and p.y<675:
 				go("sound")
 			elif p.y>690:
-				set_language(["en","fr","ja"][(["en","fr","ja"].find(lang)+1)%3])
+				set_language(languages.keys()[(languages.keys().find(lang)+1)%languages.size()])
 		"main","exercise","study":
 			if state=="main" and Rect2(14,396,228,151).has_point(p):
 				go("history")
@@ -573,11 +589,46 @@ func draw_score():
 		part("digits",36*int(digits[i]),0 if good else 72,36,72,Vector2(276-36*(digits.length()-i),172))
 	draw_texture(picture("pass" if good else "fail"),Vector2(170,172))
 
-func text_line(s,y,size=24,c=Color.WHITE,x=0,w=512):
-	var value = strings.get(s,s)
-	while size>12 and font.get_string_size(value,HORIZONTAL_ALIGNMENT_LEFT,-1,size).x>w-10:
+func filled(pattern,values):
+	# Translate the pattern first, then put the numbers in.
+	var value = translated(pattern)%values
+	if testing:
+		filled_in[value] = true
+		if lang!="en" and not strings.has(pattern):
+			problems[lang+" missing: "+pattern] = true
+	return value
+
+func text_line(s,y,size=24,c=Color.WHITE,x=0,w=512,f=font):
+	var value = translated(s)
+	while size>12 and f.get_string_size(value,HORIZONTAL_ALIGNMENT_LEFT,-1,size).x>w-10:
 		size -= 1
-	draw_string(font,Vector2(x,y),value,HORIZONTAL_ALIGNMENT_CENTER,w,size,c)
+	if testing:
+		check_text(s,value,size,w,f)
+	draw_string(f,Vector2(x,y),value,HORIZONTAL_ALIGNMENT_CENTER,w,size,c)
+
+func check_text(s,value,size,w,f):
+	if f.get_string_size(value,HORIZONTAL_ALIGNMENT_LEFT,-1,size).x>w-4:
+		problems[lang+" too wide: "+value] = true
+	if lang!="en" and not strings.has(s) and not filled_in.has(s) and RegEx.create_from_string("[A-Za-z]{2}").search(s):
+		problems[lang+" missing: "+s] = true
+
+func scene(key,at=Vector2.ZERO):
+	draw_texture(picture(key),at)
+	if labels.has(key):
+		if testing and lang!="en" and not strings.has(labels[key]):
+			problems[lang+" missing: "+labels[key]] = true
+		var lines = translated(labels[key]).split("\n")
+		for i in lines.size():
+			if testing:
+				filled_in[lines[i]] = true
+			text_line(lines[i],at.y+(55 if lines.size()==1 else 42+i*25),22,Color.BLACK,at.x+132,244,pixel)
+	if bars.has(key):
+		text_line(bars[key],at.y+350,22,Color("fba2cb"),at.x,512,pixel)
+	if skips.has(key):
+		text_line("Fast Fwd",at.y+447,16,skips[key],at.x+437,68,pixel)
+	if key in ["shake","lift"]:
+		text_line("min",at.y+334,20,Color.WHITE,at.x+253,46,pixel)
+		text_line("sec",at.y+334,20,Color.WHITE,at.x+358,52,pixel)
 
 func box(x,y,w,h,color):
 	var style = StyleBoxFlat.new()
@@ -610,11 +661,12 @@ func _draw():
 		"home":
 			part("main",0,0,512,384,Vector2.ZERO)
 			box(104,320,304,52,ink)
+			filled_in["STACK SHIFT"] = testing # the name stays the same everywhere
 			text_line("STACK SHIFT",356,29,gold)
 			button("Original",43,410,426,76,true)
 			button("Modern",43,502,426,76)
 			button("Sound Test",43,594,426,76)
-			text_line({"en":"English","fr":"FR   /   English fallback","ja":"JA   /   English fallback"}[lang],733,21)
+			draw_string(pixel if lang=="ja" else font,Vector2(0,733),languages[lang],HORIZONTAL_ALIGNMENT_CENTER,512,21)
 		"main","exercise","study":
 			var key = {"main":"pink","exercise":"self","study":"choice" if activity=="fries" else "choice_hash"}[state] if selected else state
 			draw_texture(picture(key),Vector2.ZERO)
@@ -628,7 +680,7 @@ func _draw():
 		"hash":
 			browns.draw()
 		"finish":
-			draw_texture(picture("fries_end" if activity=="fries" else "h_end"),Vector2.ZERO)
+			scene("fries_end" if activity=="fries" else "h_end")
 			var pop = smoothstep(0.0,0.35,age)
 			var word = Vector2(300,80)*Vector2(1,pop)
 			draw_texture_rect(picture("finish_word"),Rect2(Vector2(130,574)-Vector2(0,word.y/2),word),false)
@@ -639,7 +691,7 @@ func _draw():
 		"resume","alarm","drain","transfer","tray","tip","dump","returning","hang","right","salt","mix","bag","filled":
 			draw_finish()
 		"slide","vat","lower","fast","shake","lift","clock","finish_clock":
-			draw_texture(picture("clock" if state=="finish_clock" else state),Vector2.ZERO)
+			scene("clock" if state=="finish_clock" else state)
 			if state in ["clock","finish_clock"]:
 				var t = maxi(0,145-int(age*60)) if state=="finish_clock" else maxi(145,175-int(age*60))
 				draw_rect(Rect2(190,285,210,78),Color.BLACK)
@@ -648,7 +700,7 @@ func _draw():
 				if state in ["lift","shake"]:
 					part("drain",340,530,110,138,Vector2(340,530))
 					part("lift",352,552,76,107,Vector2(352,clampf(pos.y-14,506,555)))
-					banner("Shake  %d / 3" % mini(3,strokes/2))
+					banner(filled("Shake  %d / 3",mini(3,strokes/2)))
 				draw_arc(pos,28,0,TAU,32,gold,6)
 				draw_line(origin,pos,gold,3)
 		"quiz":
@@ -657,6 +709,7 @@ func _draw():
 			draw_multiline_string(font,Vector2(32,210),questions[question][0],HORIZONTAL_ALIGNMENT_CENTER,448,25)
 			for i in 4:
 				var id = order[i]
+				filled_in[questions[question][id]] = testing
 				button(questions[question][id],24,390+i*72,464,61,picked>=0 and id==1)
 				if id==picked and picked!=1:
 					draw_circle(Vector2(44,421+i*72),9,pink)
@@ -664,7 +717,7 @@ func _draw():
 				button("Next",265,695,223,56,true)
 		"sound":
 			text_line("SOUND TEST",92,27,gold)
-			text_line(entries()[track][0],205,48)
+			draw_string(font,Vector2(0,205),entries()[track][0],HORIZONTAL_ALIGNMENT_CENTER,512,48)
 			text_line("%03d   /   %03d" % [track+1,entries().size()],264,22)
 			draw_rect(Rect2(50,330,412,6),Color("405672"))
 			if playing:
@@ -680,14 +733,16 @@ func _draw():
 			button("Loop on" if loop else "Loop off",266,695,222,56,loop)
 		"modern":
 			text_line("MODERN   /   PICKUP",52,24,gold)
-			text_line("Order %d   /   5" % (round_no+1),100,21)
+			text_line(filled("Order %d   /   5",round_no+1),100,21)
 			for i in 3:
 				text_line(items[ticket[i]],154+i*43,28)
 			text_line("In the bag",303,19,gold)
 			var names = PackedStringArray()
 			for id in packed:
 				names.append(strings.get(items[id],items[id]))
-			text_line("  ·  ".join(names) if names.size() else "—",350,22)
+			var packed_names = "  ·  ".join(names) if names.size() else "—"
+			filled_in[packed_names] = testing
+			text_line(packed_names,350,22)
 			for i in 6:
 				button(items[i],16+244*(i%2),390+90*(i/2),236,78)
 			button("Clear",166,695,162,56)
@@ -703,6 +758,8 @@ func _draw():
 				var detail = "%d %s" % [records.get_value(k,"runs",0),translated("completed")]
 				if records.has_section_key(k,"best"):
 					detail += "    ·    %s %d / %d" % [translated("Best"),records.get_value(k,"best",0),[100,100,10,5][i]]
+				if testing:
+					filled_in[detail] = true
 				text_line(detail,y+80,22)
 		"result","packed":
 			part("fries",351,136,90,90,Vector2(211,124))
@@ -715,12 +772,12 @@ func _draw():
 		var previous = {"tray":"transfer","hang":"returning","salt":"right"}[state]
 		var direction = -1 if state=="hang" else 1
 		var shift = int(512*smoothstep(0.0,0.23,age))
-		draw_texture(picture(previous),Vector2(-shift*direction,0))
-		draw_texture(picture("arches" if state=="salt" else state),Vector2((512-shift)*direction,0))
+		scene(previous,Vector2(-shift*direction,0))
+		scene("arches" if state=="salt" else state,Vector2((512-shift)*direction,0))
 	if state=="vat" and age<0.27:
 		var offset = int(512*smoothstep(0.0,0.27,age))
-		draw_texture(picture("slide"),Vector2(-offset,0))
-		draw_texture(picture("vat"),Vector2(512-offset,0))
+		scene("slide",Vector2(-offset,0))
+		scene("vat",Vector2(512-offset,0))
 	if state in hints or state=="hash":
 		box(8,8,62,42,ink)
 		text_line("‹",41,32,Color.WHITE,8,62)
@@ -740,31 +797,31 @@ func draw_finish():
 		key = "arches"
 	elif state=="drain" and grab==5 and pos.y<594:
 		key = "transfer"
-	draw_texture(picture(key),Vector2.ZERO)
+	scene(key)
 	if state in ["bag","filled"]:
 		if state=="bag":
 			var center = Vector2(251+carton*34,729)
 			if grab==8:
 				part("filled1",116,580,66,90,pos-Vector2(33,45))
-				banner("Fill  %d / 10" % mini(10,strokes/2))
+				banner(filled("Fill  %d / 10",mini(10,strokes/2)))
 			else:
 				pulse(center)
 		elif held:
 			part("filled1",116,580,66,90,pos-Vector2(33,45))
 	if state in ["bag","filled"]:
 		box(168,16,176,47,ink)
-		text_line("Carton %d / 3" % carton,48,22,gold,168,176)
+		text_line(filled("Carton %d / 3",carton),48,22,gold,168,176)
 	if state=="drain" and grab==5:
-		banner("Drain   %.1f / 5 s" % drain_time)
+		banner(filled("Drain   %.1f / 5 s",drain_time))
 		draw_rect(Rect2(0,365,512*drain_time/5,6),gold)
 	elif grab==6:
 		part("salt",395,697,40,60,pos-Vector2(20,30))
-		banner("Salt   %d / 3" % mini(3,(crossed+1)/2))
+		banner(filled("Salt   %d / 3",mini(3,(crossed+1)/2)))
 		for j in 9:
 			draw_circle(pos+Vector2(sin(j*2.0)*15,30+fmod(age*110+j*9,40)),2,Color.WHITE)
 	elif grab==7:
 		part("scoop",103,587,96,67,pos-Vector2(48,30))
-		banner("Stir   %d / 4" % mini(4,(strokes+1)/2))
+		banner(filled("Stir   %d / 4",mini(4,(strokes+1)/2)))
 	elif state=="right":
 		button("›",433,535,65,67,true)
 	elif held and state in ["transfer","tip","returning","hang"]:
@@ -772,7 +829,7 @@ func draw_finish():
 		draw_arc(pos,22,0,TAU,36,pink,4)
 
 func draw_station():
-	draw_texture(picture("freezer"),Vector2.ZERO)
+	scene("freezer")
 	if state=="freezer" and grab<0:
 		if age>2:
 			pulse(Vector2(317,700))
@@ -823,6 +880,36 @@ func drag_test(a,b):
 	press(a)
 	move_pointer(b)
 	release(b)
+
+func test_languages():
+	# Every live word exists in every language and fits; every translated picture matches the English size.
+	var words = stations.keys()+bars.values()+hints.values()+items
+	for s in browns.steps:
+		if s.has("hint"):
+			words.append(s.hint)
+	for code in languages:
+		set_language(code)
+		assert(lang==code and questions.size()==10)
+		for word in words:
+			assert(code=="en" or strings.has(word),word)
+			for line in translated(word).split("\n"):
+				assert(font.get_string_size(line,HORIZONTAL_ALIGNMENT_LEFT,-1,12).x<=502,line)
+				for i in line.length():
+					assert(font.has_char(line.unicode_at(i)) or code!="ja",line)
+		for title in stations:
+			for line in translated(title).split("\n"):
+				assert(pixel.get_string_size(line,HORIZONTAL_ALIGNMENT_LEFT,-1,16).x<=234,line)
+		for q in questions:
+			assert(q.size()==5)
+			assert(font.get_multiline_string_size(q[0],HORIZONTAL_ALIGNMENT_CENTER,448,25).y<=175,q[0])
+		for key in ["main","pink","exercise","self","study","choice","choice_hash","fries","p1","p2","p3","p4","p5","hc0","hc1","hc2","hc3","hc4","finish_word","result","pass","fail"]:
+			assert(ResourceLoader.exists("res://"+code+"/"+key+".png"),key)
+			assert(picture(key).get_size()==load("res://en/"+key+".png").get_size(),key)
+		# Pictures without words are shared, so they come from the English folder.
+		assert(picture("vat")==load("res://en/vat.png"))
+	set_language("xx")
+	assert(lang=="en")
+	return true
 
 func test_faults():
 	# Values seen in the supplied game: bag set down in space 1, late alarm 1, failed salting 3.
@@ -1010,6 +1097,7 @@ func run_tests():
 	tap(256,550)
 	assert(state=="review" and page==0 and activity=="fries")
 	assert(test_faults())
+	assert(test_languages())
 	assert(test_hash())
 	go("home")
 	tap(230,540)
@@ -1042,7 +1130,10 @@ func run_tests():
 	var loaded = check.load(temp)
 	assert(loaded==OK and check.get_value("quiz","best")==10 and check.get_value("pickup","best")==5)
 	DirAccess.remove_absolute(ProjectSettings.globalize_path(temp))
-	print("PASS fries and hashbrowns to 100, penalties, score screen, modern, sound, quiz, history round trip")
+	for problem in problems:
+		push_error(problem)
+	assert(problems.is_empty())
+	print("PASS fries and hashbrowns to 100, penalties, score screen, modern, sound, quiz, languages, history round trip")
 	get_tree().quit()
 
 
