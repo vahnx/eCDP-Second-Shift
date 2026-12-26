@@ -1,6 +1,6 @@
 # Menu items for the remastered version: research
 
-Gathered 2026-12-24. Research only: nothing here is built or agreed scope. Meant for the remastered / remake version, not Original, which stays as the supplied game has it.
+Gathered 2026-12-24. Research only, except that McFlurry and Shaker Fries were built into Modern in Build 28, and McPizza after it as Personal Pizza (see HANDOFF.md). Meant for the remastered / remake version, not Original, which stays as the supplied game has it.
 
 ## How far to trust this
 
@@ -87,6 +87,9 @@ Suggested order: nuggets, shaker fries, McFlurry, McRib, pizza. The first two re
 - A former crew member: at first assembled in the store from crust, sauce, cheese and toppings, later delivered premade and frozen. **B** [18]
 - Oven: McDonald's own quick-cook oven with superheated air, frozen to done in under 6 minutes. McDonald's Canada later gave about 11 minutes as preparation time. Most likely baking against total time. **A** for both numbers, the explanation is ours [16][17]
 - Canadian personal size as one customer remembers it: about 8 inches, prebaked crust, belt oven, cut in four, small square box with the arches. **B** [19]
+- **Photos looked at on 2026-12-25** (for reference only, not copied): the Canadian personal box of 1992 from above ([Threads](https://www.threads.com/@consumertc/post/DWg0NYhkYeg/heres-an-original-mc-donalds-individual-sized-pizza-box-from-this-is-the)) and a 1992 box from the side ([Flickr](https://www.flickr.com/photos/jasonliebigstuff/25952906490)). Brown cardboard, a green and white checkered diamond, a red sign "Pizza" whose Zs are the arches on their side, a small logo below, "Made Fresh, Oven-Baked" on one edge, and squares to tick on another: Cheese, Pepperoni, Deluxe, Special. **A**
+- Canadian ad of 1992 and a press photo ([blogTO](https://www.blogto.com/eat_drink/2025/03/mcpizza-canada/)): pale cheese with brown spots, golden crust, family pizzas in a dark pan on a red holder. The ad names pepperoni, sausage, onions, mushrooms, green peppers, ham and pineapple; personal size as Pepperoni, Ham and Pineapple, or Deluxe, ready in under five minutes. The game keeps 5:30. **A**
+- No photo of the oven or of crew making it was found.
 - Family size: about 14 inches, brought to the table on a raised rack. **B** [17]
 - Kitchens got a warming bin. Family boxes did not fit many drive-thru windows, so drivers were asked to park and wait. **A** [16][17]
 
@@ -101,7 +104,7 @@ Suggested order: nuggets, shaker fries, McFlurry, McRib, pizza. The first two re
 **Facts**
 - Boneless pork patty shaped like ribs, barbecue sauce, onions, pickles, roll of about 5.5 inches. First sold 1981, removed 1985, back 1989, now seasonal. Japan last had it in 2019. **B** [20]
 - Crew steps from a worker's video: grill until browned, warm the sauce, soak the patties in sauce, drain on a rack, hold; per order put on a toasted bun with slivered onions, pickles and sauce. **A** [21] Other workers said that video did parts of it wrong. **C**
-- Counts, cook time and the exact order of toppings: not found.
+- Cook time, topping order and counts were found on 2026-12-26: see [work/b30/mcrib/RESEARCH.md](work/b30/mcrib/RESEARCH.md). It also says that the disputed video is an older one from 2020, not the one above.
 
 **Reuse:** the teriyaki burger already dips a patty and lets it drip (burger.gd), and sau.gd has the grill. Probably the best value among the sandwiches.
 
@@ -126,7 +129,7 @@ All fit burger.gd with new pictures.
 | McDouble | Mustard, ketchup, diced onion, 2 pickles, 1 cheese, two 10:1 | B [23] |
 | Double Cheeseburger | As McDouble with 2 cheese | B [23] |
 | Arch Deluxe (1996 to 2000) | Bakery roll, beef, bacon, cheese, lettuce, tomato, onion, ketchup, mustard-mayonnaise sauce | B [24] |
-| Snack Wrap (2006; back in the US July 2025) | Tortilla, chicken, lettuce, shredded cheese, ranch or other sauce | B [25] |
+| Snack Wrap (2006; back in the US July 2025) | Tortilla, chicken, lettuce, shredded cheese, ranch or other sauce. Crew steps, sauces and packaging: work/b32/wraps/RESEARCH.md | B [25] |
 | Hula Burger (1963 test) | Bun with a pineapple slice instead of meat | B [5] |
 | McLean Deluxe (1991 to 1996) | Lean beef held together with carrageenan | B [24] |
 
@@ -154,13 +157,15 @@ The original is a Japanese trainer from around 2010, so these fit its world best
 | Cone | 3 swirls, about 3 oz; another card says 3 inches high | B/C [3][12] |
 | Sundae | 85 g soft serve (Dutch cards), then topping | C [12] |
 | Shake | Made on a combined shake and soft serve machine in many stores | C [14] |
-| Apple pie | Fried from 1968; most US stores baked them from 1992. No crew times found | B [5] |
+| Apple pie | Fried from 1968; most US stores baked them from 1992. Crew steps and times (sources disagree): work/b32/pies/RESEARCH.md | B [5] |
 | Coffee | Brew at 195 to 205 °F, keep 30 minutes | B [3] |
-| Hotcakes | A crew member from about 1996 used a batter dispenser on the grill; later they came premade | C [28] |
+| Hotcakes | Made from batter by the crew, later premade. Full research of 2026-12-26: [work/b30/hotcakes/RESEARCH.md](work/b30/hotcakes/RESEARCH.md) | C [28] |
 | McGriddles | Maple griddle cakes with egg, cheese and bacon or sausage; US from June 2003, also in Japan | B [29] |
 | Donuts | Krispy Kreme delivered them fresh; ended 2 July 2025, about 2,400 US stores | C [30] |
 
 Donuts were delivered, not made in the store, so a donut activity would be about display and packing. A frying or glazing station would be invented.
+
+**Also researched on 2026-12-26:** [Happy Meal packing](work/b30/happy/RESEARCH.md) and [the drive-thru](work/b30/rush/RESEARCH.md).
 
 ## Policies that could become questions or rules
 

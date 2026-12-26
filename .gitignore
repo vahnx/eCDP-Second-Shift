@@ -74,3 +74,19 @@ node_modules/
 
 # Windows shortcuts only work on this PC
 *.lnk
+
+# Build 28: pictures of the Modern activities
+/work/b28/remake/shots/
+
+# Personal Pizza: the same
+/work/b29/pizza/shots/
+/work/b29/l.out
+/work/b29/t.out
+
+# Build 30: local captures and comparison copies
+/work/b30/*/shots/
+/work/b31/before/
+/work/b32/before/
+/work/b31/*/shots/
+/work/b32/*/shots/
+/work/b32/wall.png

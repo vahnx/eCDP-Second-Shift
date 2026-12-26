@@ -1,4 +1,4 @@
-# eCDP Remastered · Continue from Build 27
+# eCDP Remastered · Continue from Build 29
 
 **The goal, confirmed by the user on 2026-12-25: Original is a replica of the DS game, screen for screen.** Our own additions are only the languages, plus Modern and Sound Test on Home. The replica is not finished: see "What the replica still lacks". Do not end a plan or a list of next steps without it, and do not invent replacement screens.
 
@@ -14,6 +14,9 @@ Read outputs\README.md for controls and scope. Read outputs\source\main.gd, audi
 
 ## Current state
 
+- **Build 30, in progress: McRib, Hotcakes, Happy Meal and Drive-Thru Rush in Modern**, English drafts for the user to play: see "Build 30".
+- **Build 29 adds Personal Pizza to Modern**: see "Build 29".
+- **Build 28 gives Modern (the remake) its own menu and two activities, McFlurry and Shaker Fries**: see "Build 28".
 - **Build 27 corrects the English of both quizzes and two words in the SOC Guide**: see "Build 27".
 - **Build 26 has the page and Advice texts of the SOC Guide in French and Japanese**: see "Build 26".
 - **Build 25 has the new Sound Test** (deck.gd): see "Sound Test redesign".
@@ -40,7 +43,7 @@ Read outputs\README.md for controls and scope. Read outputs\source\main.gd, audi
 - **Build 06 added Eggs** (egg.gd, a step table like hash.gd). kitchens in main.gd maps a state to its step table; add the next activity there, in reviews, stations, the study menu and My History.
 - **Build 05 scores hints like the original.** hint_cost and carton_cost in main.gd and cost in hash.gd hold the prices. Misplacing things is free. A perfect fries run needs each carton filled and racked in one stroke.
 - **Build 04 translated every picture.** English, French and Japanese were confirmed by the user on 2026-12-24, who also allowed copying wording from the stackshift-localization project (read only, never edit it). IMAGE-TEXT.md explains where each word lives and how to change it.
-- Modern has a five-order pickup game with six invented menu choices. Sound Test (deck.gd) plays both supplied archives with approximate event/sample playback; see "Sound Test redesign". In-game sounds are sparse. No new music is needed.
+- Modern has its own menu since Build 28; Pickup is its five-order game with six invented menu choices. Sound Test (deck.gd) plays both supplied archives with approximate event/sample playback; see "Sound Test redesign". In-game sounds are sparse. No new music is needed.
 - Node2D draws at 512 × 768, two stacked screens. The menus and stations rely on captured English frames and cropped regions, with native GDScript input, game state, timing and some animations. This is a partial reconstruction. Static highlights, rough sprite cutouts and approximated gesture thresholds remain. No claim of frame-accurate behavior.
 - main.gd contains go, press, move_pointer, release, _process, _draw, draw_station, draw_finish and run_tests. History is a ConfigFile at user://practice.cfg. Tests use separate storage. Main input uses mouse events, relying on Godot touch emulation. audio.gd reads events.dat and samples.dat. check.dat holds the questions, as UTF-8 JSON. The language button on Home opens a list of 18 (see "Eighteen languages"); en, fr and ja have their own pictures. Matching PNGs, strings.dat, check.dat and an optional font.ttf live under each locale with English fallback. Use scene() for station pictures so their labels are drawn, and filled() for text with numbers in it. New text needs an entry in work/b4/words.py (fr, ja) and in work/b16 (the other 15), or the tests fail.
 - work\base.gd and work\extend.py, polish.py, cartons.py, readme.py are historical transformations. **Do not rerun them to build.** They can overwrite current edits. work\package.py only zips the source, license and README. The source ZIP omits work scripts, the engine, credentials and original reference.
@@ -432,6 +435,66 @@ Order: try the current portrait APK on the user's phone (are small drag targets 
 - `sh work/b26/look.sh es pt it` measures and draws only the named languages; without names it does all five.
 - Verified: editor tests; all pages and Advices measured in the three languages (all at the full size, 24); a script found none still in English; work/b28/check.py clean; about 60 pages and Advices of each language looked at. Not checked: exported builds, a browser round.
 
+## Rule for new Modern games and activities: translate last
+
+Agreed with the user on 2026-12-25.
+
+1. Build it in English only and let the user play it.
+2. Tweak it until the user is happy with it.
+3. Then translate all its text into the other 17 languages in one go, before the build counts as finished.
+
+- While it is being built, the tests should only list missing Modern text, not fail on it. Built with Personal Pizza: `drafts` in main.gd names the activities still being tweaked, and the tests print "NOT TRANSLATED YET".
+- For a finished build empty `drafts`, so missing text fails the tests again (try it early with `FINAL=--final sh work/b29/test.sh`). work/release.sh refuses a build with drafts. Never release with untranslated text.
+- Original is always strict: its new or changed text is translated at once.
+- McFlurry and Shaker Fries are already translated. If their wording changes, redo only those lines in work/b28/remake/words.py.
+
+## Build 28
+
+- Asked for by the user on 2026-12-25: new games for the remake, from MENU-RESEARCH.md, a McFlurry one among them, in the original's graphics. **They confirmed that new things go into Modern only and Original stays true to the DS game.** Original's files are untouched; main.gd only got hooks (remakes, state "modern" for the menu, "pickup" for the old exercise).
+- **shift.gd** is the base for Modern activities: cards, three customers (the first is a free lesson), the trainer with the order, sliding stations, mistakes, help after five idle seconds (2 points), serving. **flurry.gd** and **shaker.gd** hold the steps, touches, drawing and their own tests; **modern.gd** is the menu. For a new activity: copy the shape of shaker.gd, add it to LIST in modern.gd and to remakes, drafts, kitchens and songs in main.gd, the back table there, and make an r_small_ icon.
+- Art: work/b28/remake/assets.py edits copies of DS stations (drinks station, prep table, drive-thru bag) and draws the machines, spoons, scoops, packets and icons at DS size into outputs/source/en/r_*.png. The cartons of Shaker Fries are the DS's 3D props from fries3d.dat. The cup is drawn by code.
+- Facts from the research: 2 or 3 shots, 6 seconds of blending up and down, the 1990s spoon against today's metal mixer and wooden spoon, the machine that is cleaning. Ours: points, flavours, gestures, and the crew shaking the bag instead of the customer.
+- Records are in practice.cfg under flurry and shaker, apart from the crew records of Original. The spoon choice is settings/classic_spoon.
+- Words: work/b28/remake/words.py, run last of the word scripts. By Claude, not checked by native readers.
+- Tools: work/build28.sh, work/b28/test.sh, `sh work/b28/remake/look.sh [language ...]` (pictures of every step, and text that is missing or does not fit; 18 languages in about 45 seconds).
+
+- Also in this build: the wording listed below as "After Build 27, not exported yet".
+- Verified: editor and packaged Windows tests, 18 languages without text problems, the first order of both activities played in the browser build with real pointer input (work/b28/web_steps.cjs), APK signature. Not checked: a real Android device, the Windows build by hand, sounds by ear (they were chosen by number).
+
+## Build 29: Personal Pizza
+
+- Asked for by the user on 2026-12-25, and translated the same day at the user's word. `drafts` is empty and the version in export_presets.cfg is 29. Moved into outputs and archived as archive/Build29 on 2026-12-26, at the user's word. Not checked: a real Android device, sounds by ear. The final web export starts in a browser without errors. **Web version on other devices:** the user asked for it on 2026-12-26; privately with Tailscale Serve from outputs/web, port 8447 (8443 to 8446 and 443 belong to other games). The user runs the command in an administrator terminal. Not an artifact: index.pck is 92 MB, over the limit.
+- Words: work/b29/pizza/words.py, 33 texts in 17 languages, run last of all word scripts. It also changes "Put it on the tray" in fr, de, es, it and ar to name the order, because "it" had the wrong gender for the bag and the box. By Claude, not checked by native readers.
+- **The box and the cheese follow photos** (the first draft did not, and had a red box). The user sent another photo (open box with a Canadian cheese pizza, and the lid) and said this is what it looked like: smooth pale cheese with brown blisters, sauce showing at the edge, four slices, printing on the sides of the lid. The bake time stays 5:30; the user does not know the real one. Links and what they show: MENU-RESEARCH.md, "McPizza". Drawn by us after the photos, nothing copied. No photo of the oven or the kitchen was found, so the oven is still ours. If an export crashes while importing into a new copy (it did once, for Web, at the fonts), mirror outputs/source/.godot into that copy and run it again.
+- `python work/b29/pizza/langs.py` makes a sheet of the same steps in several languages.
+- **pizza.gd**, on the base shift.gd: crust on the pan, sauce, cheese, toppings on their marks, oven with 5:30 on the timer, Fast Forward, two cuts, box, tray. First order Pepperoni, then two of Cheese, Sausage, Deluxe, Ham & Pineapple.
+- Facts from MENU-RESEARCH.md: the early version assembled in the store, the toppings, under 6 minutes, four slices, small square box. **Ours, as nothing was found:** number of pieces, exactly 5:30, look of the oven and its window, gestures, points. The research has both a quick oven with hot air (US) and a belt oven (Canada); ours is both in one. Left out: family size and "please park" at the Drive-Thru.
+- Mistakes: wrong topping 5, wrong order of sauce, cheese and toppings 4, letting go before the crust is covered 3 (85 % is enough, and what is spread stays), off the cutting line 4, stopping halfway 3, help 2.
+- The pizza is painted pixel by pixel by the game (shade and paint), so it always shows what the player did. Other art: work/b29/pizza/assets.py, all our own drawing except the DS's Fast Forward button.
+- The menu of Modern now has four rows, closer together, with smaller icons (r_small_*.png, also made by that script).
+- Tools: work/b29/test.sh, `sh work/b29/pizza/look.sh` (pictures of every step), work/b29/pizza/wall.py, `sh work/build29.sh [Web] [Windows] [Android]`. work/b29/patch_main.py is already applied.
+
+## Build 30 (in progress): McRib, Hotcakes, Happy Meal, Drive-Thru Rush
+
+- Asked for by the user on 2026-12-26, with deep research for each. Built at the same time in four chats and merged into outputs/source the same day. **English only: the user has not played them yet.** All four are in `drafts`, 199 texts wait for translation, and the version in export_presets.cfg is still 29. No build exported.
+- **mcrib.gd, hotcakes.gd, happy.gd, rush.gd**, on shift.gd. How each plays, points, fact against invention, files and what is unchecked: work/b30/NAME/NOTES.md. Sources: work/b30/NAME/RESEARCH.md.
+- Drive-Thru Rush uses McFlurry, Shaker Fries and Personal Pizza, and draws with the code of McFlurry and Personal Pizza: after changing those run `sh work/b30/rush/check.sh`. How to add McRib, Hotcakes and Happy Meal to it is in its NOTES.md.
+- Modern's menu has two pages now, four rows each (sheet, PREV and NEXT in modern.gd). The hooks came from work/b30/patch.py, already applied.
+- Fixed: the McFlurry test failed about one time in four, because it relied on which machine head the run before had used. Only the test was wrong.
+- Tools: work/b30/test.sh (whole project), `sh work/b30/sync.sh NAME pull|test|push` (a separate copy for each activity, for several chats at once: each changes only NAME's own files), work/b30/NAME/look.sh (pictures of every step), work/b30/menu.gd (the menu).
+- Verified: editor tests on the merged project, four times; pictures of the steps. Not checked: played by hand or on a touch screen, sounds by ear, exported builds.
+
+### Second batch: Chicken McNuggets, Drinks & Coffee, Donuts
+
+- Asked for by the user on 2026-12-26, one chat for each. The hooks are in main.gd and modern.gd (work/b31/patch.py, already applied); until a chat pushes its file, the activity is a "Coming soon" card.
+- `sh work/b31/sync.sh NAME pull|test|push` with NAME nuggets, drinks or donuts; `sh work/b31/test.sh` tests the whole project. Notes and sources: work/b31/NAME/. Modern's menu has three pages now.
+
+### Third batch: Snack Wraps, Apple Pies
+
+- Asked for by the user on 2026-12-26, one chat for each. The hooks are in main.gd and modern.gd (work/b32/patch.py, already applied); until a chat pushes its file, the activity is a "Coming soon" card.
+- `sh work/b32/sync.sh NAME pull|test|push` with NAME wraps or pies; `sh work/b32/test.sh` tests the whole project. Notes and sources: work/b32/NAME/. Modern's menu has four pages now.
+- **Both pushed on 2026-12-26**, English only, in `drafts`; the user has not played them yet. The whole-project tests pass with both. Not checked: played by hand or on a phone, sounds by ear, exported builds.
+
 ## To do: translate EVERYTHING (asked for by the user, 2026-12-25)
 
 **No English may be left in any of the 18 languages.** English, French, Japanese, Spanish, Portuguese and Italian are complete as far as known. In the other 12 (zh, zh-TW, hi, ar, bn, ru, ur, id, de, ko, tr, pl) one part is left:
@@ -441,6 +504,13 @@ Order: try the current portrait APK on the user's phone (are small drag targets 
 3. ~~The titles of the 24 films.~~ Done, see above.
 
 Then look for anything else in English: the PROBLEM lines of the shots.sh scripts list missing texts of the screens, but not pages that fall back to English, so compare those with the English files. Names that stay the same everywhere are listed in IMAGE-TEXT.md.
+
+## To do: graphics quality setting, Original or Remastered (asked for by the user, 2026-12-26)
+
+For the remastered game: a **Graphics quality** option that switches between **Original** and **Remastered**. Not started.
+
+- Remastered: the better graphics (see "Ideas for the remastered / remake variant").
+- Original: also needs a simpler, lower-quality version of the graphics we make ourselves, so they match the look of the DS game. Any new remastered art therefore needs a matching Original version.
 
 ## What the replica still lacks
 
@@ -466,7 +536,7 @@ Also open: native readers for the wording (work/b4/words.py, work/b16/lang, work
 
 Possibilities for later, not agreed scope and not part of the milestones above. Do not start on them without the user asking.
 
-- Better graphics.
+- Better graphics. See "To do: graphics quality setting" above.
 - Menu items the original lacks, modern and old: Grinch shaker fries, modern McFlurries, McDonald's donuts, 1990s McDonald's pizza. Facts, crew steps and sources are in MENU-RESEARCH.md.
 - Modern serving items such as wooden spoons and paper straws.
 - Maybe anime cutscenes, in the spirit of the 2016 "Join the Crew" (Crew ni Narō) recruitment drive.

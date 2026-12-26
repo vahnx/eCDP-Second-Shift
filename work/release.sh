@@ -4,6 +4,7 @@
 cd "$(dirname "$0")/.." || exit 1
 N=$1; S=work/b$N/stage; A=archive/Build$N
 [ -f $S/eCDP-Remastered.exe ] && [ -f $S/eCDP-Remastered.apk ] && [ -f $S/web/index.pck ] || { echo "stage incomplete"; exit 1; }
+grep -q "^const drafts = \[\]" work/b$N/copies/Windows/main.gd || { echo "drafts in main.gd are not translated yet"; exit 1; }
 [ -e $A ] && { echo "$A exists"; exit 1; }
 cp $S/eCDP-Remastered.exe $S/eCDP-Remastered.apk $S/eCDP-Remastered.apk.idsig outputs/ && cp $S/web/* outputs/web/ || exit 1
 python work/package.py work/b$N/copies/Windows | head -1
