@@ -33,6 +33,7 @@ node_modules/
 *.log
 
 # Generated test screenshots and test exports
+/screenshots/
 /work/*/shots/
 /work/*/web/
 /work/b10/w*.png
