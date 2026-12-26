@@ -1,8 +1,8 @@
-# eCDP Remastered · Continue from Build 29
+# eCDP: Second Shift · Continue from Build 29
 
 **The goal, confirmed by the user on 2026-12-25: Original is a replica of the DS game, screen for screen.** Our own additions are only the languages, plus Modern and Sound Test on Home. The replica is not finished: see "What the replica still lacks". Do not end a plan or a list of next steps without it, and do not invent replacement screens.
 
-**Renamed from Stack Shift on 2026-12-24, at the user's request.** The builds are now eCDP-Remastered.exe, eCDP-Remastered.apk and eCDP-Remastered-source.zip. archive\ and the scripts for older builds keep the old name. The Android ID stays org.stackshift.practice, so updates install over the existing app. Scores on the PC are kept in a folder named after the game.
+**Renamed to eCDP: Second Shift on 2026-12-26.** New exports use eCDP-Second-Shift.exe, eCDP-Second-Shift.apk and eCDP-Second-Shift-source.zip. Build 29 and earlier archived exports retain their original names. The Android ID stays org.stackshift.practice, so updates install over the existing app. Scores on the PC are kept in a folder named after the game. On Windows, copy `practice.cfg` from `%APPDATA%\Godot\app_userdata\eCDP Remastered` into `%APPDATA%\Godot\app_userdata\eCDP- Second Shift` if the new folder has no save yet.
 
 ## Start here
 
@@ -10,7 +10,7 @@
 
 Work in D:\Work\CheesyFrog Technologies\Projects\Games\eCDP-PC. The active Godot 4.4.1 project is **outputs\source\project.godot**. Edit it in place. The user was concerned about losing progress. Continue the existing implementation. Keep the working releases, sibling localization work and original material intact. No publishing, external uploads, emulator installation or emulation in the product. The player must never need a ROM or save. The target is an independent native reconstruction for Windows and Android with HTML export. Preserve Original, Modern and Sound Test. Keep all language assets replaceable.
 
-Read outputs\README.md for controls and scope. Read outputs\source\main.gd, audio.gd, project.godot and export_presets.cfg. The source folder is the authority. The old Codex workspace contains Build 01 and tools. The ecdp-rust subdirectory is someone else's project, used as reference only. The root is a Git repository since Build 09, pushed at the user's request to the private GitHub repository vahnx/eCDP-Remastered. Keep it private: it holds original game artwork and sound. Builds, archives, snapshots and ecdp-rust are left out by .gitignore. Archive copies are still made for every build.
+Read outputs\README.md for controls and scope. Read outputs\source\main.gd, audio.gd, project.godot and export_presets.cfg. The source folder is the authority. The old Codex workspace contains Build 01 and tools. The ecdp-rust subdirectory is someone else's project, used as reference only. The root is a Git repository since Build 09, pushed at the user's request to the private GitHub repository vahnx/eCDP-Second-Shift. Keep it private: it holds original game artwork and sound. Builds, archives, snapshots and ecdp-rust are left out by .gitignore. Archive copies are still made for every build.
 
 ## Current state
 

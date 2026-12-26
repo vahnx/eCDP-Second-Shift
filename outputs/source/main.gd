@@ -1253,8 +1253,8 @@ func _draw():
 			part("main",0,0,512,384,Vector2.ZERO)
 			film.menu_top()
 			box(104,320,304,52,ink)
-			filled_in["eCDP REMASTERED"] = testing # the name stays the same everywhere
-			text_line("eCDP REMASTERED",356,29,gold,104,304)
+			filled_in["eCDP: Second Shift"] = testing # the name stays the same everywhere
+			text_line("eCDP: Second Shift",356,29,gold,104,304)
 			button("Original",43,410,426,76,true)
 			button("Modern",43,502,426,76)
 			button("Sound Test",43,594,426,76)

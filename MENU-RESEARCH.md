@@ -1,4 +1,4 @@
-# Menu items for the remastered version: research
+# eCDP: Second Shift menu research
 
 Gathered 2026-12-24. Research only, except that McFlurry and Shaker Fries were built into Modern in Build 28, and McPizza after it as Personal Pizza (see HANDOFF.md). Meant for the remastered / remake version, not Original, which stays as the supplied game has it.
 

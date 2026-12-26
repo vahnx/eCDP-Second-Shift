@@ -1,7 +1,7 @@
 config_version=5
 [application]
 config/icon="res://icon.svg"
-config/name="eCDP Remastered"
+config/name="eCDP: Second Shift"
 run/main_scene="res://main.tscn"
 config/quit_on_go_back=false
 boot_splash/image="res://splash.png"
