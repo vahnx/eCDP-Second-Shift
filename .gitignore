@@ -91,3 +91,12 @@ node_modules/
 /work/b31/*/shots/
 /work/b32/*/shots/
 /work/b32/wall.png
+
+# Development pictures and captures: kept on this PC, not needed to play or build
+/work/**/*.png
+/work/**/*.jpg
+/work/**/*.jpeg
+/work/**/*.webp
+/work/**/*.gif
+/work/**/*.bmp
+/work/**/*.mp4

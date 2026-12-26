@@ -3,9 +3,6 @@
 /stage/
 /out/*
 !/out/basket.glb
-!/out/basket.png
-!/out/comparison.png
-!/out/comparison.mp4
 /godot_test/.godot/
 *.log
 __pycache__/
