@@ -1,5 +1,7 @@
 extends Node2D
 
+var launcher = preload("res://launcher.gd").new(self)
+
 const hooks = [Vector2(418,498),Vector2(418,416),Vector2(322,498),Vector2(322,416)]
 const reviews = {"fries":["fries","p1","p2","p3","p4","p5"],"hash":["hc0","hc1","hc2","hc3","hc4"],"egg":["ec0","ec1","ec2","ec3","ec4"],"lot":["lc0","lc1","lc2"],"muf":["mc0","mc1","mc2","mc3","mc4"],"sau":["sc0","sc1","sc2","sc3","sc4","sc5"],"ten":["t_card0","t_card1","t_card2","t_card3","t_card4","t_card5"],"four":["f_card0","f_card1","f_card2","f_card3","f_card4","f_card5"],"teri":["k_card0","k_card1","k_card2","k_card3","k_card4","k_card5"],"bacon":["b_card0","b_card1","b_card2","b_card3"],"fish":["p_card0","p_card1","p_card2","p_card3","p_card4"],"cheese":["c_card0","c_card1","c_card2","c_card3","c_card4"],"big":["g_card0","g_card1","g_card2","g_card3","g_card4"],"mcteri":["y_card0","y_card1","y_card2","y_card3","y_card4"],"filet":["o_card0","o_card1","o_card2","o_card3","o_card4"],"qp":["q_card0","q_card1","q_card2","q_card3","q_card4"],"dq":["d_card0","d_card1","d_card2","d_card3","d_card4"],"emc":["z_card0","z_card1","z_card2","z_card3","z_card4"],"counter":["v_fc_card0","v_fc_card1","v_fc_card2","v_fc_card3","v_fc_card4"],"drive":["v_dt_card0","v_dt_card1","v_dt_card2","v_dt_card3","v_dt_card4"]}
 # The Self Study list, in the order of the supplied game. Entries without a key are not playable yet.
@@ -188,6 +190,8 @@ func _ready():
 		records.load(STATS)
 	crew.ensure()
 	set_language(records.get_value("settings","language",match_locale(OS.get_locale())))
+	get_window().size_changed.connect(_resize_launcher)
+	_resize_launcher()
 	if testing:
 		run_tests()
 	else:
@@ -416,6 +420,12 @@ func go(next):
 	elif noises.FRIES.has(next):
 		bell(noises.FRIES[next])
 	state = next
+	if state == "home":
+		launcher.adapt()
+	elif get_window().content_scale_aspect == Window.CONTENT_SCALE_ASPECT_EXPAND:
+		get_window().content_scale_aspect = Window.CONTENT_SCALE_ASPECT_KEEP
+		if state != "sound":
+			get_window().content_scale_size = launcher.PORTRAIT
 	if next in ["packed","done"]:
 		var key = {"packed":"pickup","done":activity}[next]
 		records.set_value(key,"runs",records.get_value(key,"runs",0)+1)
@@ -541,6 +551,10 @@ func _notification(what):
 	if what == NOTIFICATION_WM_GO_BACK_REQUEST:
 		back()
 
+func _resize_launcher():
+	if state == "home":
+		launcher.adapt()
+
 func _input(e):
 	if state=="right" and e.is_action_pressed("ui_right"):
 		go("salt")
@@ -550,6 +564,8 @@ func _input(e):
 		kitchens[state].left_key()
 	elif e.is_action_pressed("ui_cancel"):
 		back()
+	elif state=="home" and launcher.key(e):
+		return
 	elif state=="sound" and deck.key(e):
 		return
 	elif e is InputEventMouseButton and e.button_index == MOUSE_BUTTON_LEFT:
@@ -579,7 +595,7 @@ func _process(dt):
 	if state in ["opening","film"]:
 		film.process(dt)
 		queue_redraw()
-	if state in ["home","main","exercise"]:
+	if state in ["main","exercise"]:
 		film.idle += dt*60
 		queue_redraw()
 	if not (state=="drain" and held and grab==5 and pos.y<594):
@@ -644,7 +660,11 @@ func press(p):
 	hold = 0
 	held = true
 	grab = -1
-	if state in ["history","chart"]:
+	if state=="home":
+		launcher.keyboard_focus = -1
+		launcher.pressed_tile = launcher.tile_at(p)
+		queue_redraw()
+	elif state in ["history","chart"]:
 		crew.press(p)
 	elif state=="check":
 		check.press(p)
@@ -821,16 +841,10 @@ func release(p):
 				sound.play(0,1,1)
 				go("modern" if activity in remakes else "chart" if from_chart else "exercise")
 		"home":
-			if p.y>409 and p.y<491:
-				sound.play(0,1,1)
-				go("main" if film.seen else "opening")
-			elif p.y>501 and p.y<583:
-				sound.play(0,1,1)
-				go("modern")
-			elif p.y>593 and p.y<675:
-				go("sound")
-			elif p.y>690:
-				go("langs")
+			var tile_index = launcher.tile_at(p)
+			if tile_index >= 0 and tile_index == launcher.pressed_tile:
+				launcher.activate(tile_index)
+			launcher.pressed_tile = -1
 		"langs":
 			if p.y>690:
 				if p.x<170:
@@ -1250,17 +1264,7 @@ func _draw():
 		kitchens[state].draw()
 	match state:
 		"home":
-			part("main",0,0,512,384,Vector2.ZERO)
-			film.menu_top()
-			box(104,320,304,52,ink)
-			filled_in["eCDP: Second Shift"] = testing # the name stays the same everywhere
-			text_line("eCDP: Second Shift",356,29,gold,104,304)
-			button("Original",43,410,426,76,true)
-			button("Modern",43,502,426,76)
-			button("Sound Test",43,594,426,76)
-			box(136,694,240,54,Color("273f60"))
-			globe(Vector2(166,721),13,Color.WHITE)
-			draw_string(font,Vector2(190,729),languages[lang],HORIZONTAL_ALIGNMENT_CENTER,156,21)
+			launcher.draw()
 		"langs":
 			globe(Vector2(256,48),26,gold)
 			for i in languages.size():
@@ -1410,6 +1414,10 @@ func tap(x,y):
 	press(Vector2(x,y))
 	release(Vector2(x,y))
 
+func tap_launcher(index):
+	var point = launcher.button_rect(index).get_center()
+	tap(point.x,point.y)
+
 func drag_test(a,b):
 	press(a)
 	move_pointer(b)
@@ -1466,7 +1474,7 @@ func test_languages():
 	# The language list: every box picks its language, and the choice is kept.
 	for i in languages.size():
 		go("home")
-		tap(256,720)
+		tap_launcher(3)
 		assert(state=="langs")
 		var c = language_box(i).get_center()
 		tap(c.x,c.y)
@@ -3288,7 +3296,7 @@ func test_soc():
 
 func test_opening():
 	# Both logos and the film the first time, and a tap that ends it.
-	tap(242,450)
+	tap_launcher(0)
 	assert(state=="opening" and film.mode=="logo1")
 	for part in ["logo2","attract"]:
 		for i in 80:
@@ -3304,7 +3312,7 @@ func test_opening():
 	assert(state=="main" and tunes.song==4 and not film.player.is_playing())
 	back()
 	assert(state=="home")
-	tap(242,450)
+	tap_launcher(0)
 	assert(state=="main")
 	return true
 
@@ -3366,7 +3374,7 @@ func test_modern():
 	for i in remakes.size():
 		var row = modern.row(i).get_center()
 		go("home")
-		tap(230,540)
+		tap_launcher(1)
 		assert(state=="modern")
 		modern.sheet = i/modern.ROWS
 		tap(256,row.y)
@@ -3387,7 +3395,7 @@ func test_modern():
 	assert((records.get_section_keys("crew0") if records.has_section("crew0") else [])==before)
 	tap(40,725)
 	assert(state=="home")
-	tap(230,540)
+	tap_launcher(1)
 	modern.sheet = 0
 	for i in modern.sheets()-1:
 		tap(modern.NEXT.get_center().x,modern.NEXT.get_center().y)
@@ -3521,7 +3529,7 @@ func run_tests():
 		tap(419,720)
 	assert(state=="packed" and score==5)
 	tap(340,720)
-	tap(200,630)
+	tap_launcher(2)
 	assert(test_deck())
 	go("exercise")
 	for b in 2:
