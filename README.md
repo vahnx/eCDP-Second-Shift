@@ -2,7 +2,7 @@
 
 Original game built in. The new modern version also includes: McFlurry, Shaker Fries, Personal Pizza, McRib, Hotcakes, Happy Meal, Chicken McNuggets, Drinks & Coffee, Li’l Donuts, Snack Wraps, and Apple Pies!
 
-An unofficial fan project for Windows and Android, in 18 languages. The translations have not been checked by native readers.
+An unofficial fan project for Windows, Android and Nintendo DS. The Windows and Android versions are in 18 languages; the translations have not been checked by native readers. The Nintendo DS version has the modern game only, in English.
 
 ## Trailer
 
@@ -18,6 +18,7 @@ An unofficial fan project for Windows and Android, in 18 languages. The translat
 
 - **Windows (64-bit):** [eCDP-Second-Shift-Windows-x64.exe](https://github.com/vahnx/eCDP-Second-Shift/releases/download/preview-2026-12-26/eCDP-Second-Shift-Windows-x64.exe). Double-click it to play. The file is unsigned, so Windows may show a warning.
 - **Android:** [eCDP-Second-Shift-Android.apk](https://github.com/vahnx/eCDP-Second-Shift/releases/download/preview-2026-12-26/eCDP-Second-Shift-Android.apk). Open it on your device and allow installs from that source if asked.
+- **Nintendo DS (preview):** [eCDP-Second-Shift-DS.nds](https://github.com/vahnx/eCDP-Second-Shift/releases/download/preview-nds-2026-12-26/eCDP-Second-Shift-DS.nds). Open it in a DS emulator such as [melonDS](https://melonds.kuribo64.net), or copy it to a DS flash card. Tested in emulators, not on a real DS.
 
 [All releases](https://github.com/vahnx/eCDP-Second-Shift/releases)
 
@@ -47,6 +48,10 @@ godot --headless --path outputs/source --export-debug Android ../eCDP-Second-Shi
 
 Copy `outputs/eCDP-Second-Shift.apk` to your Android device, tap it in Files, and follow the install prompt.
 
-GitHub contains the Godot project and its assets. The built EXE and APK are on the [Releases page](https://github.com/vahnx/eCDP-Second-Shift/releases).
+### Nintendo DS
+
+The DS version is a separate C++ program in [`ds`](ds), built with [BlocksDS](https://blocksds.skylyrac.net). [Build and test commands](ds/README.md)
+
+GitHub contains the Godot project, the DS source and their assets. The built EXE, APK and NDS files are on the [Releases page](https://github.com/vahnx/eCDP-Second-Shift/releases).
 
 [Controls and rebuild notes](outputs/README.md)
