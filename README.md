@@ -1,14 +1,19 @@
 # eCDP: Second Shift
 
-## Quick start
+## Download
+
+- **Windows (64-bit):** [eCDP-Second-Shift-Windows-x64.exe](https://github.com/vahnx/eCDP-Second-Shift/releases/download/preview-2026-12-26/eCDP-Second-Shift-Windows-x64.exe). Double-click it to play. The file is unsigned, so Windows may show a warning.
+- **Android:** [eCDP-Second-Shift-Android.apk](https://github.com/vahnx/eCDP-Second-Shift/releases/download/preview-2026-12-26/eCDP-Second-Shift-Android.apk). Open it on your device and allow installs from that source if asked.
+
+[All releases](https://github.com/vahnx/eCDP-Second-Shift/releases)
+
+## Run or build from source
 
 ### Windows, macOS, and Linux
 
 1. Install the standard edition for your operating system. [Godot 4.4.1 downloads](https://godotengine.org/download/archive/4.4.1-stable/)
 2. Clone this repository or download and unzip it. In the Godot Project Manager, click **Import** and select [`outputs/source/project.godot`](outputs/source/project.godot).
 3. Wait for the first import to finish. In the editor, click **Run Project** (▶) or press **F5**.
-
-If you already have the local Windows Build 29, double-click `eCDP-Remastered.exe` to play directly. The macOS and Linux instructions use the Godot editor.
 
 ### Android
 
@@ -26,8 +31,8 @@ godot --headless --path outputs/source --export-debug Android ../eCDP-Second-Shi
 
 #### Install the APK
 
-Copy `outputs/eCDP-Second-Shift.apk` to your Android device, tap it in Files, and follow the install prompt. If you already have the local Build 29 APK, you can install `outputs/eCDP-Remastered.apk` the same way.
+Copy `outputs/eCDP-Second-Shift.apk` to your Android device, tap it in Files, and follow the install prompt.
 
-GitHub contains the Godot project and its assets. The EXE and APK are local builds.
+GitHub contains the Godot project and its assets. The built EXE and APK are on the [Releases page](https://github.com/vahnx/eCDP-Second-Shift/releases).
 
 [Controls and rebuild notes](outputs/README.md)

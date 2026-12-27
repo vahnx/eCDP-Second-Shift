@@ -1,6 +1,6 @@
 # eCDP: Second Shift
 
-This personal build uses Godot 4.4.1 and game material from the supplied eCDP with KabanFriends English v1.1.2. Keep the build and source private. No distribution rights to the supplied assets are implied. The historic simulation is for entertainment only.
+This unofficial fan project uses Godot 4.4.1 and game material from the supplied eCDP with KabanFriends English v1.1.2. No distribution rights to the supplied assets are implied. The historic simulation is for entertainment only.
 
 ## Play
 
