@@ -99,7 +99,7 @@ func d(): return now().drinks[mini(cur,now().drinks.size()-1)]
 func colds(): return now().drinks.filter(func(q): return q.hot==0).size()
 
 func words():
-	var all = [title(),RECIPE,LIGHT,BARE,BREWING,"BREW","CREAM","SUGAR"]+ICES.values()+BUTTONS+ASKS.values()+TELL.values()+OOPS+TALK+LETTERS
+	var all = [title(),RECIPE,LIGHT,BARE,BREWING,"BREW","CREAM","SUGAR","DECAF"]+ICES.values()+BUTTONS+ASKS.values()+TELL.values()+OOPS+TALK
 	for k in DRINKS: all.append(DRINKS[k][0])
 	for k in COFFEES: all.append(COFFEES[k][0])
 	for c in CARDS: all.append_array(c)
@@ -829,7 +829,7 @@ func ticket():
 			g.draw_rect(Rect2(286,y+1,218,pitch-3),Color("ffe4f0"))
 		g.draw_texture(g.picture("r_drinks_mini_hot" if q.hot else "r_drinks_mini_cold"),Vector2(290,y+pitch/2-22),Color(1,1,1,0.45 if done_ else 1.0))
 		var c = Color("a0a0a8") if done_ else INK
-		say(LETTERS[q.size],Rect2(324,y+4,30,pitch-10),30,c if done_ else PINK,1,"c",false,round_font())
+		say(LETTERS[q.size],Rect2(324,y+4,30,pitch-10),30,c if done_ else PINK,1,"c",true,round_font())
 		say(DRINKS[q.kind][0] if not q.hot else COFFEES[q.kind][0],Rect2(356,y+pitch/2-30,146,32),20,c,1,"l")
 		if q.hot:
 			if hinting() and not done_: say(g.filled(RECIPE,[COFFEES[q.kind][1],COFFEES[q.kind][2]]),Rect2(356,y+pitch/2,146,26),16,PINK,1,"l",true)

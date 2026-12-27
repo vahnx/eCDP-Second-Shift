@@ -1,0 +1,456 @@
+## mcrib
+McRib
+Pattys im Schrank   %d
+Tropft ab...
+Jetzt aufs Brötchen legen
+Ohne Zwiebeln
+Ohne Gurken
+Extra Zwiebeln
+Extra Gurken
+Einen McRib, bitte!
+Einen McRib ohne Zwiebeln, bitte!
+Einen McRib ohne Gurken, bitte!
+Einen McRib mit extra Zwiebeln, bitte!
+Einen McRib mit extra Gurken, bitte!
+Nimm die gefrorenen Pattys. Leg sie auf die Markierungen, Rippen nach unten
+Tippe auf den McRib-Knopf
+Sie sind fertig! Tippe auf den McRib-Knopf
+Nimm den Spatel und fahr über alle sechs
+Schieb das Blech nach rechts
+Kipp das Blech in die warme Soße
+Nimm die Gabel und drück die Pattys unter die Soße
+Schieb die Wanne nach oben in den Schrank
+Leg beide Brötchenhälften in den Toaster
+Schieb die Brötchen nach rechts
+Leg das Brötchen in die Schachtel, auf jede Seite eine Hälfte
+Nimm Zwiebeln und streu sie auf die obere Hälfte
+Leg die Gurken nebeneinander auf die Zwiebeln
+Heb ein Patty an, lass es abtropfen und leg es aufs Brötchen
+Das ist nicht der McRib-Knopf
+Erst Zwiebeln, dann Gurken
+Das sind zu viele Zwiebeln
+Die Gurken dürfen nicht überlappen
+Lass es erst über der Wanne abtropfen
+Noch ein paar Zwiebeln
+In der Wanne sind noch Pattys. Fang mit dem Brötchen an
+Die Wanne ist leer. Brate sechs neue
+Überall Soße
+Zwiebeln und zwei Gurken
+Ein warmes, getoastetes Brötchen
+Sechs braten, Rippen nach unten
+Mit Soße bedecken
+In der Schachtel belegen
+## hotcakes
+Hotcakes
+Glatt   %d / 100
+Teig   %d / %d
+Gewendet   %d / %d
+Vom Grill   %d / %d
+Schütte die Hotcake-Mischung in die Schüssel
+Halte den Hahn gedrückt. Lass los, wenn das Wasser die rote Linie erreicht
+Gieß das ganze Wasser in die Schüssel
+Rühr, bis keine Klümpchen mehr da sind. Nicht schlagen
+Gieß den Teig in den Portionierer
+Tippe auf den Timer, um ihn zu starten
+Halte den Portionierer still über eine Markierung, bis sie voll ist
+Warte, bis die Oberseite voller Blasen ist
+Wisch unter einem Hotcake nach oben, um ihn zu wenden
+Warte, bis die andere Seite goldbraun ist
+Wisch noch einmal nach oben, um ihn herunterzunehmen
+Schieb die Hotcakes nach rechts
+Leg die Hotcakes in die Schale
+Leg die Hackwurst dazu
+Wisch nach unten, um den Deckel zu schließen
+Leg Sirup, Butter und Besteck in die Tüte
+Zieh das Siegelgerät nach unten
+Schieb die Schale zur Theke
+Zu viel Wasser! Versuch es noch einmal
+Da sind noch Klümpchen drin
+Füll die ganze Markierung
+Warte auf die Blasen
+Die andere Seite ist noch nicht fertig
+Zu dunkel! Wende ihn früher
+Zu dunkel! Nimm ihn früher herunter
+Hotcakes wenden
+Hotcakes abnehmen
+Heiß und goldbraun
+Drei pro Bestellung
+Sirup und Butter
+Drei Runden Teig gießen
+Bei Blasen wenden
+Einpacken, versiegeln, servieren
+Hotcakes, bitte!
+Hotcakes & Hackwurst
+Hotcakes mit Hackwurst, bitte!
+Hotcakes für zwei
+Zweimal Hotcakes, bitte!
+## happy
+Happy Meal
+Dieses Kind ist 2: Nimm das Spielzeug für unter 3
+Unter 3
+Eingepackt   %d / %d
+Ein Happy Meal, bitte!
+Ein Happy Meal mit Nuggets, bitte!
+Ein Happy Meal für mein zweijähriges Kind, bitte!
+Hamburger
+4 Nuggets
+Pommes
+Apfelstücke
+Joghurt
+Soße
+Milch
+Apfelsaft
+Wasser
+Spielzeug für 2 Jahre
+1: Roboter
+2: Dinosaurier
+3: Rakete
+Leg eine flache Box auf die Matte
+Drück die Seite nach innen, um die Box zu öffnen
+Gedrückt halten, bis der Boden flach ist
+Leg alles aus der Bestellung in die Box
+Wisch nach oben, um die Griffe zusammenzubringen
+Drück beide Laschen hinein, um die Box zu verschließen
+Stell das Getränk neben die Box
+Schieb das Menü zur Theke
+Halte, bis der Boden flach ist
+Es fehlt etwas
+Verschließ beide Seiten, sonst geht sie wieder auf
+Das richtige Spielzeug
+Essen heiß, Getränk kalt
+Nichts vergessen
+Erst die Box falten
+Einpacken, dann schließen
+Getränk dazustellen
+## rush
+Ansturm am Drive-in
+Erst eine Übung. Fehler zählen nicht!
+Dieses Auto kam außer der Reihe. Sieh auf sein Bild!
+Entschuldigung, das dauert noch etwas. Bitte parken Sie, wir bringen es Ihnen!
+Die Pizza ist fertig!
+Wird gemixt...
+Schicht
+Tippe, um fortzufahren
+Tippe auf das bestellte Päckchen
+Wisch hin und her, um die Tüte zu schütteln
+Die Pizza ist fertig! Tippe auf ihren Knopf
+Tippe auf das Essen für dieses Auto
+Prüf die Bestellung, dann schieb die Tüte zum Auto
+Die Pizza dauert. Tippe auf P, um das Auto zu parken
+Der Rest ist fertig. Tippe unten auf das geparkte Auto
+Tippe unten auf den Fenster-Knopf
+Mach dich bereit für das nächste Auto
+Es fehlt etwas!
+Parken ist nicht nötig. Das geht schnell
+Die Parkplätze sind voll
+Das hat niemand bestellt
+Der Ofen ist belegt
+Dieses Auto hat zu lange gewartet!
+Bestellen
+Zahlen
+Fenster
+Platz
+Jetzt kommt der Ansturm!
+8 Autos in 5 Minuten
+Arbeite vor, während sie zahlen
+Vergleich mit dem Bild
+Schichtende
+Die Zeit ist um!
+Bediente Autos
+Pünktlich
+Ø Zeit
+Schnell am Fenster
+Nichts vergessen
+Frisch und heiß
+So geht es
+Mach, was bestellt wurde
+Tüte füllen und prüfen
+Zum Auto schieben
+Achte auf die Uhr
+35 Sekunden am Fenster
+2 Minuten ab Bestellung
+Dauert es? Parken lassen!
+Coca-Cola
+Tippe unten auf den McFlurry-Knopf
+Tippe unten auf den Schüttelpommes-Knopf
+Tippe unten auf den Pizza-Knopf
+## nuggets
+Chicken McNuggets
+Schütteln   %d / %d
+Abtropfen   %d
+McNuggets   %d / %d
+%d McNuggets
+Barbecue
+Süßsauer
+Scharfer Senf
+Honig
+4 McNuggets, bitte!
+6 McNuggets, bitte!
+10 McNuggets, bitte!
+20 McNuggets, bitte!
+Klopf den gefrorenen Beutel auf den Tisch. Tippe 3-mal darauf
+Halte den Beutel über den Korb, bis er leer ist
+Schüttle den Korb hin und her
+Kipp den Korb auf das Gitterblech
+Schieb das Blech nach oben ins leere NUGG-Fach
+Tippe auf den Timer über deinem Blech
+Tippe auf die Schachtel in der richtigen Größe
+Zähl die McNuggets in die Schachtel
+Die Zahl stimmt! Wisch den Deckel nach unten
+Zu viele. Tippe auf die Schachtel, um einen herauszunehmen
+Nimm die Soße hinten vom Tisch
+Schieb die Bestellung zur Theke
+Das ist die andere Fritteuse
+Lass sie 5 Sekunden abtropfen
+Das ist das andere Fach
+Zu wenige. Zähl noch einmal
+Zu viele. Zähl noch einmal
+Im Schrank sind noch welche
+Das Blech ist leer. Mach eine neue Ladung
+Heiß und knusprig
+Die richtige Anzahl
+Die richtige Soße
+3 Minuten 30 Sekunden frittieren
+5 Sekunden abtropfen lassen
+Höchstens 20 Minuten warmhalten
+## drinks
+Getränke & Kaffee
+%d Sahne, %d Zucker
+Wenig Eis: auf halber Höhe zur Linie stoppen
+Kein Eis! Schieb den Becher nach rechts
+Kaffee fertig in   %s
+BRÜHEN
+SAHNE
+ZUCKER
+Mit Eis
+Wenig Eis
+Ohne Eis
+COLA
+DIET
+TEE
+ANDERE
+Eine Cola und einen Double Double, bitte!
+Zwei kalte Getränke, bitte!
+Ein kaltes Getränk und einen Kaffee, bitte!
+Ein kaltes Getränk und zwei Kaffee, bitte!
+Diese Kanne ist über 30 Minuten alt. Gieß sie in die Spüle
+Leg einen neuen Filter in den Korb
+Jetzt den Beutel Kaffee
+Wisch nach oben, um den Korb einzuschieben
+Tippe auf BRÜHEN
+Nimm die richtige Bechergröße
+Halte die Schaufel über den Becher, bis das Eis an der Linie ist
+Gut. Schieb den Becher nach rechts
+Tippe auf das Getränk zum Zapfen. Tippe noch einmal, bevor es überschäumt
+Lass den Schaum sinken...
+Jetzt bis zur Linie auffüllen
+Setz den klaren Deckel auf
+Setz den Kaffeedeckel auf
+Drück den Knopf für dieses Getränk
+Stell den Becher in den Träger
+Gib für jedes kalte Getränk einen Strohhalm dazu
+Tippe auf SAHNE
+Tippe auf ZUCKER
+Schieb den Becher zum Kaffee
+Der Kaffee ist fast fertig
+Halte eine Kanne über den Becher. Weiter links gießt sie schneller
+Nimm ein Stäbchen und rühr hin und her
+Schieb den Träger zur Theke
+Der Kaffee ist noch frisch
+Zuerst kommt der Filter
+Der ist entkoffeiniert
+Sieh auf die Größe in der Bestellung
+Zu viel Eis
+Sieh auf das Eis in der Bestellung
+Übergeschäumt! Stopp früher
+Das ist der falsche Deckel
+Das ist der falsche Knopf
+Das ist einer zu viel
+Diese Kanne ist über 30 Minuten alt
+Frischer Kaffee ist fertig!
+Der Kaffee kann brühen, während du das kalte Getränk machst
+S
+L
+Cola Light
+Root Beer
+Sprite
+Eistee
+Fruitopia
+Schwarzer Kaffee
+Normaler Kaffee
+Double Double
+Triple Triple
+Kalt, mit der richtigen Menge Eis
+In jedem Becher das richtige Getränk
+Frischer, heißer Kaffee
+Kalte Getränke
+Eis bis zur Linie
+Knopf auf dem Deckel drücken
+Schaum sinken lassen
+Sahne und Zucker
+Double Double: je 2
+Triple Triple: je 3
+Normal: je 1
+DECAF
+## donuts
+Li’L Donuts
+Zwei Li’L Donuts, bitte!
+Sechs Li’L Donuts, bitte!
+Drei Donuts, aber einen in einer eigenen Tüte, bitte!
+Boston Cream
+Ahorn-Karamell
+Erdbeergelee
+Streusel
+Doppelt glasiert
+Apple Fritter
+Vanillecreme
+Karamell
+Schokolade
+Ahorn
+Rosa Glasur
+Zucker
+Rund
+Ringe
+Streusel
+Vanille
+Dieser wird gefüllt: Nimm einen runden Donut
+Der Streusel-Donut hat ein Loch: Nimm einen Ring
+Leg jeden Donut in sein eigenes Fach
+Ein Donut: Nimm eine kleine Tüte
+Mehr als einer: Nimm eine große Tüte
+Leg jeden bestellten Donut in eine kleine Tüte
+Wisch nach unten, um die Tüte zu schließen
+Füll Boston Cream mit Vanillecreme. Im Grünen loslassen
+Füll Ahorn-Karamell mit Karamell. Im Grünen loslassen
+Füll ihn mit Erdbeergelee. Im Grünen loslassen
+Tauch Boston Cream in die Schokolade
+Tauch Ahorn-Karamell in die Ahornglasur
+Wälz den Erdbeergelee-Donut im Zucker
+Tauch den Streusel-Donut in die rosa Glasur
+Zieh die Schokolade im Zickzack über Boston Cream
+Zieh die Vanille im Zickzack über Ahorn-Karamell
+Drück den Donut in die Streusel
+Sieh auf die Liste
+Zu viel! Nimm einen neuen Donut
+Noch etwas mehr Füllung
+Das ist nicht sein Fach
+Kleine Tüte für einen, große für mehrere
+Die richtigen Sorten
+Oben frisch und sauber
+Füllen, glasieren, verzieren
+In die Auslage legen
+Bestelltes einpacken
+## wraps
+Snack Wraps
+Einer fertig. Jetzt der nächste
+%s   %d / %d g
+Wrap %d / %d
+Ranch
+Scharfer Pfeffer
+Honig-Senf
+Chipotle-BBQ
+Salat
+Knusprig
+Gegrillt
+1 Snack Wrap, bitte!
+2 Snack Wraps, bitte!
+Leg eine Tortilla in den Dämpfer
+Wisch den Deckel nach unten
+Tippe auf den Dämpfer, wenn die Nadel im Grünen ist
+Schieb die warme Tortilla nach rechts
+Nimm die Soße und zieh eine Linie in der Mitte
+Halte Salat über die Tortilla. Im Grünen loslassen
+Jetzt den Käse. Im Grünen loslassen
+Leg das Hähnchen darauf
+Wisch den unteren Rand der Tortilla nach oben
+Tippe auf die Füllung, um etwas herauszunehmen
+Wisch die linke Seite über die Füllung
+Zieh sie nach links zurück, damit es fest wird
+Roll nach rechts, nicht zu schnell
+Wisch das Papier von links darüber
+Tippe auf den Aufkleber für dieses Hähnchen
+Schieb den Wrap nach rechts
+Noch kalt. Warte auf Grün
+Zu lange, sie ist trocken. Nimm eine neue
+Soße, Salat, Käse, dann Hähnchen
+Zu voll! Nimm etwas heraus
+Zu schnell! Er ging auf
+Er ging auf. Roll ihn ganz zu Ende
+Eine weiche, warme Tortilla
+Richtige Soße, richtiges Hähnchen
+Fest gerollt
+Salat: 16 Gramm
+Käse: 10 Gramm
+Zu voll geht nicht zu
+## pies
+Apfeltaschen
+Abkühlen   %s
+%d Apfeltaschen
+Gebacken
+Frittiert
+Demnächst
+Team
+Tippe zum Fortfahren
+FISCH
+TASCHEN
+Zwei Apfeltaschen, bitte!
+Zwei frittierte Apfeltaschen, bitte! Wie früher.
+Drei frittierte Apfeltaschen, bitte! Wie früher.
+Ich brauche um 2:30 Uhr 6 Apfeltaschen für mein Team!
+Leg in jede Ecke eine gefrorene Tasche, damit das Papier hält
+Schieb das Blech nach oben in den Ofen
+Tippe auf den Knopf für 4 Taschen
+Es klingelt! Tippe auf die Ofentür
+Zieh das Blech heraus und schieb es nach rechts
+Die Taschen müssen abkühlen. Tippe auf die Kartons, um sie zu falten
+Lass die Taschen abkühlen...
+Schieb jede Tasche in einen Karton
+Es ist 11:00 Uhr und Taschen sind 3 Stunden gut. Welcher Aufkleber?
+Schieb die Kartons nach rechts
+Leg die neuen Taschen nach hinten, auf die rechte Seite
+Diese Tasche ist abgelaufen. Zieh sie in den Müll
+Nimm die ältesten zuerst. Lies die Aufkleber
+Zieh die Taschen für diese Bestellung in den Korb
+Tippe auf die Papierhüllen, um sie zu öffnen
+Vorsicht, heiß! Schieb jede Tasche in eine Hülle
+Wähl ein Blech mit 4 oder 8 Taschen, es kommt gleich in den Ofen
+Tippe auf den Ofen, wenn er klingelt. Ist das Blech abgekühlt, tippe darauf, um die Kartons zu füllen
+Tippe auf eine Tasche, um sie zu servieren. Abgelaufene kommen in den Müll
+Die Uhr läuft schnell! Die Liste zeigt, wer kommt. Back im Voraus
+Ein Gast wartet. Tippe auf die älteste gute Tasche
+Der Ofen klingelt. Nimm die Taschen heraus
+Diese sind abgekühlt. Tippe auf das Blech
+Eine Tasche ist abgelaufen. Zieh sie in den Müll
+Back noch mehr. Sieh auf die Liste
+Lass Abstand zwischen den Taschen
+Auf dem Knopf steht, wie viele Taschen auf dem Blech sind
+Lass sie erst abkühlen
+Taschen sind 3 Stunden gut
+Neue Taschen kommen hinter die alten
+Diese Tasche ist noch gut
+Diese Tasche ist abgelaufen
+Die ältere kommt zuerst
+Das ist die Fritteuse für Fisch
+Die Taschen sind verbrannt!
+Ein Gast ging ohne Apfeltasche
+Das Team musste warten
+Alte Taschen blieben im Wärmer liegen
+Es blieben zu viele Taschen übrig
+Der Ofen ist voll
+Sie backen noch
+Auf dem Gestell ist kein Platz
+Der Wärmer ist voll
+Es wartet noch niemand
+Vor 1992 wurden die Taschen frittiert!
+Tippe zuerst auf ein Blech mit Taschen
+Heiß, mit knuspriger Kruste
+Nie abgelaufen
+Kein Schlangestehen
+Gebackene Taschen
+Abstand auf dem Blech lassen
+10 Minuten abkühlen lassen
+3 Stunden gut
+Im Voraus backen
+4 Taschen brauchen 9 Minuten
+8 Taschen brauchen 12 Minuten
+Die älteste gute zuerst

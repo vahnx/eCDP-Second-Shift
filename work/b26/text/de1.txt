@@ -1,0 +1,441 @@
+0 Frisch und heiß|Genau richtig gesalzen|Volle Tüten
+1 Temperatur: 168°C|Zeit: 2 min 55 s ± 5 s, volles Becken
+2 Das Öl ist sehr heiß!|Stell vor dem Füllen des Korbs den Timer auf „Pommes frites“.
+3 -(mit Tüte)|Klein: 75 g|Mittel: 143 g|Groß: 181 g
+4 Prüfe das Gewicht mit der Pommes-Waage.|Halte genug Tüten, Schachteln und Salz bereit.|Prüfe, ob das Öl bis zur Linie reicht.
+5 Nimm die McDonald's-Seife. Wasch die Hände gründlich und trockne sie mit Papier ab.
+6 Wasch dir mindestens einmal pro Stunde die Hände.
+7 Hol die Pommes heraus. Öffne den Beutel oben.
+8 Geh vorsichtig mit gefrorenen Pommes um: Sie brechen leicht.|Sie lagern im Gefrierschrank. Nimm nur heraus, was du gerade brauchst.
+9 Friere aufgetaute Pommes nie wieder ein.|Wirf Reste bei Ladenschluss weg.|Wirf auch Pommes mit Eiskristallen weg.
+10 Setz den Beutel auf den Trichter und schütte die Pommes langsam hinein.
+11 Pommes sind zerbrechlich. Schütte sie vorsichtig ein, ohne den Beutel zu schütteln.|Halte dich an alle Schritte, damit die Qualität stimmt.
+12 Leere den nächsten Beutel in Gegenrichtung ein und schließe den Trichter.
+13 Leere die Beutel abwechselnd von beiden Seiten in den Trichter.|Falte angebrochene Beutel zu und leg sie zurück in den Gefrierschrank. Leere wegwerfen.
+14 Stell die Menge pro Korb ein.
+15 Stell den Mengenschalter auf die gewünschte Menge.
+16 Setz den Korb in die obere Führung. Er wird in festen Abständen gefüllt.
+17 Entferne alte Pommes aus dem Korb.|Benutze keine Körbe mit losen oder kaputten Drähten.
+18 Stell das Tablett auf den Tisch und reihe vier Körbe auf.
+20 Füll immer zwei Körbe zugleich, von links nach rechts.
+21 Verteile die Pommes gleichmäßig auf die Körbe.|Sie sind zerbrechlich: Beutel nicht schütteln.|Führe sie beim Einfüllen sanft mit der Hand.
+22 Wenig Betrieb: sechs Körbe pro Beutel.|Normaler Betrieb und Stoßzeit: vier Körbe pro Beutel.|Pommes, die aufs Tablett fallen, kommen in den Korb.
+23 Häng die Körbe in der gezeigten Reihenfolge ins Gestell.
+24 Folge den Schritten, damit die Pommes einwandfrei bleiben.|Falte angebrochene Beutel zu und leg sie zurück in den Gefrierschrank. Leere wegwerfen.
+25 Nimm den Korb vorn aus dem Spender.
+26 Nimm den unteren Korb auf der Seite der Fritteuse.
+27 Liegt die Packstation rechts, setz die Körbe in der gezeigten Reihenfolge ein.
+28 Verteile die Körbe abwechselnd im Becken, damit das Öl heiß bleibt.|Warte zwischen zwei Körben mindestens 30 s.
+29 Setz den Korb ins Becken und starte den Timer.
+30 Wenn der Timer klingelt (nach 30 s), heb den Korb an und schüttle ihn 3-4 Mal.
+31 Durch das Schütteln kleben die Pommes nicht zusammen und garen gleichmäßiger.
+32 Schieb die Pommes auf dem Tablett mit der flachen Seite der Schaufel zur Pommes-Ablage.
+34 Schalte den Timer aus, wenn er klingelt. Nimm den Korb heraus und lass ihn 5-10 s abtropfen.
+35 Schüttle den Korb sanft über dem Becken, ohne ihn anzuschlagen.|Prüfe die Farbe: goldbraun.
+36 Ist das Öl abgetropft, starte den Haltezeit-Timer.
+37 Prüfe das Aussehen der Pommes und starte den Haltezeit-Timer.
+38 Schütte die Pommes jetzt auf das Packtablett.
+39 Mische keine alten und neuen Pommes.
+41 Setz den Korb wieder über das Becken, damit er abtropft.
+42 Setz den leeren Korb über das Becken: Das Öl tropft hinein und nicht auf den Boden.|Häng den Korb danach ins Gestell.
+43 Salze sofort und mische alles.
+44 Streu das Salz in drei Bögen.|Salz schadet dem Öl: Halte es vom Becken fern.
+45 Wende die Pommes nach dem Salzen mit der Schaufel, ohne sie zu zerbrechen!
+46 Halte in einer Hand die Schaufel, in der anderen die Tüte oder Schachtel.
+47 Pack bei wenig Betrieb nur ab, was gebraucht wird.|Lass die Pommes auf dem Tablett, nicht in der Ablage.
+48 Normaler Betrieb und Stoßzeit: Stell L, M und S in die Ablage.|Lass die zwei vorderen Reihen frei.
+49 Steck die schmale Seite der Schaufel in die Tüte. Drück die Schachtel an den Seiten und am Boden, um sie zu öffnen.
+50 Halte Schaufel und Tüte mit einer Hand.
+51 Halte den Griff mit Daumen und Zeigefinger. Die anderen Finger halten die Tüte hinten und stützen die Schaufel.
+52 Neige die Schaufel hin und her, bis die Pommes senkrecht stehen, und füll sie in die Tüte.
+53 Drück die Pommes nicht mit Gewalt hinein.
+54 Halte Schaufel und Schachtel getrennt. Zerdrück die Schachtel nicht.
+55 Stell die abgepackten Pommes in die Ablage.
+57 Serviere sie innerhalb von 7 Minuten.
+58 Ist die Haltezeit um, wirf die Pommes sofort weg.
+59 Setz Korb 1 ins Öl.
+60 Hier liegt die Packstation rechts.|Nutze diese Methode bei wenig Betrieb.
+61 Wenn der Timer klingelt, heb den Korb an, lass ihn abtropfen und starte die Haltezeit.
+62 Lass ihn 5-10 s abtropfen.
+63 Setz Korb 2 ein und leere dann Korb 1 auf das Packtablett.
+65 Setz Korb 1 ein. Heb ihn nach 30 s an, schüttle ihn und setz Korb 2 ein.
+66 Nutze diese Methode, wenn viel los ist.
+67 Setz Korb 3 nach 30 s ein und Korb 4 nach weiteren 30 s.
+68 Wenn der Timer klingelt, nimm die Körbe der Reihe nach heraus, ab Korb 1.
+69 Nimm den Korb heraus, lass ihn 5-10 s abtropfen und starte die Haltezeit.|Auf das Tablett schütten, salzen, mischen, abpacken.
+70 Wiederhole das bis zum Ende der Stoßzeit.
+71 Heiß und frisch|Außen knusprig|Goldbraun
+72 Temperatur: 182°C|Zeit: 2 min 45 s ± 5 s
+73 Das Öl ist sehr heiß!|Halte genug Tüten bereit.|Prüfe, ob das Öl bis zur Linie reicht.
+75 Leg die Hash Browns wie gezeigt in die Körbe (Packstation rechts).
+76 Füll die Körbe abseits vom Öl, damit keine Krümel hineinfallen.
+77 Leg das Gitter auf den Korb.|In einen Korb passen bis zu acht Hash Browns, einer pro Fach.
+78 Setz den Korb ins Öl und starte den Timer.
+79 Ist schon ein Korb im Becken, warte mindestens 30 s.
+80 Wenn der Timer klingelt, nimm den Korb heraus und lass ihn 5-10 s abtropfen.
+81 Schüttle den Korb vorsichtig über dem Becken, ohne ihn anzuschlagen.
+82 Starte nach dem Abtropfen den Haltezeit-Timer.
+83 Prüfe das Aussehen und starte dann den Haltezeit-Timer.
+84 Leg sie auf das Packtablett. Der leere Korb kommt über das Becken.
+85 Neige den Korb seitlich und leere ihn auf das Packtablett.|Mische keine alten und neuen Produkte.
+86 Nimm sie bei Bedarf mit der Zange heraus.|Setz den leeren Korb über das Becken: Das Öl tropft hinein und nicht auf den Boden.
+88 Pack so viele Hash Browns ab, wie du brauchst.
+90 Öffne die Tüte mit der Zange und steck den Hash Brown hinein.|Stoßzeit: Stell die Tüten von vorn nach hinten und von rechts nach links auf.
+92 Serviere sie innerhalb von 10 Minuten.
+93 Was zuerst kommt, geht zuerst raus.|Ist die Haltezeit um, wirf sie sofort weg.
+94 An dieser Station gibt es heißes Öl. Trag Handschuhe und sei sehr vorsichtig.
+95 Trag beim Umgang mit Öl Handschuhe, Schürze und Gesichtsschutz.|Fass heißes Öl nicht an und wirf nichts hinein.
+96 Füll das Öl ein, bevor du die Fritteuse einschaltest.|Kalibriere sie und prüfe den Sicherheitsschalter.
+97 Schalte vor der Fritteuse die Abzugshaube ein.|Reinige die Fettwanne im Abzug.
+98 -1. Kohlereste\2. Luft   3. Salz\4. Hitze\5. Reiniger\6. Wasser
+99 Diese sechs Feinde verkürzen die Lebensdauer des Öls.|Schlechtes Öl senkt die Qualität.
+100 Übe, das Öl abzuschöpfen und nachzufüllen.
+101 Bleiben Kohlereste im Becken, verdirbt das Öl. Es muss öfter gewechselt werden, und das ist teuer.
+102 Deck das Becken ab, wenn du es nicht brauchst, etwa bei wenig Betrieb.|Wisch den Bereich mit einem trockenen Tuch.
+103 Sinkt das Öl unter die Linie, füll nach.|Halte das Öl immer an der Linie.
+104 Bei zu wenig Öl ist das Produkt nicht bedeckt und gart schlecht.|Bei zu viel Öl wird es nicht ganz gar.
+105 Lass das Öl am Rand des Beckens hineinlaufen, damit es nicht spritzt.
+106 Weißt du, warum die Frittierstation sauber sein muss?
+107 Sie ist der sichtbarste Ort im Restaurant und muss immer sauber sein.
+108 Reinige Spiegel, Glas und Ablagen mit einem trockenen Tuch.
+109 Benutze keine Putzgeräte im Lebensmittelbereich. Eine schmutzige Packstation senkt die Qualität.
+110 Wisch Salz und Öl mit einem trockenen Tuch von Tabletts und Ablagen.
+111 Verschüttetes Öl oder Salz macht die Pommes fettig oder zu salzig.
+112 Fällt eine Pommes auf den Boden, heb sie mit einer Zange auf.
+113 Wasch dir nach dem Putzen die Hände.
+114 Feg den Boden. Leg zum Putzen die Schürze ab und wasch dir danach die Hände.
+115 Wisch verschüttetes Öl sofort auf, damit niemand ausrutscht und nichts brennt.
+116 Schaumkelle|Trockenes Tuch|Öl zum Nachfüllen|Zange für Hash Browns|Tüten für Hash Browns
+117 Frag deinen Manager, wie der Vorrat bei euch geregelt ist.
+118 Pommes-Schaufel|Salz|Salzstreuer|Tüten und Schachteln
+119 Verlass in der Stoßzeit nie deinen Platz. Sag dem Team, wenn etwas aufgefüllt werden muss.|Fehlt eine Zutat, stockt die Produktion.
+120 Kennst du die Regel „zuerst rein, zuerst raus“?
+121 Nimm zuerst, was zuerst eingelagert wurde.
+122 Vorsicht beim Tragen der Ölkanister!
+123 Geh in die Knie und heb mit beiden Armen.|Heb nicht aus dem Rücken.
+124 Gepflegte Uniform|Saubere Schuhe
+125 Trag dein Namensschild|Trag Kappe oder Visor|Binde lange Haare zusammen|Trag eine saubere Uniform
+149 Reinige die Toiletten alle 30 Minuten.
+150 Reinige und desinfiziere Toiletten, Urinale und Wickeltische.|Nimm den McDonald's-Sanitärreiniger und Einwegtücher.
+151 Reinige sie in der Stoßzeit alle 15 Minuten.
+152 Trag Einweghandschuhe.
+153 Benutze nur die Geräte für die Toiletten.|Nimm Einwegpapier, etwa Toilettenpapier.
+154 Reinige Spiegel und Waschbecken.
+155 Reinige Wände, Trennwände, Türen und Geräte.
+156 Reinige Toiletten, Urinale und Spülkästen.
+157 Reinige Böden und Türen, um Gerüche zu beseitigen.
+158 Beseitige Gerüche mit dem McDonald's-Sanitärreiniger.|Mehr dazu steht im „C&S-Leitfaden“.
+159 Prüfe den Abfalleimer der Tablettstation. Drück den Müll zusammen oder leere den Eimer.
+160 Prüfe ihn alle 30 Minuten und drück den Müll bei Bedarf zusammen.|Wechsle den Beutel, bevor er überläuft.
+161 Wisch Reste und Flecken vom Rand des Deckels.
+162 Heb Müll vom Boden auf. Feg Staub und kleine Reste zusammen.
+163 Feg kleinen Müll auf: Strohhalme, Kippen und Papier.
+164 Beseitige verschüttetes Essen.
+165 Entferne Essensflecken mit heißem Wasser.
+166 Wisch die Simse.
+167 Wisch die Simse regelmäßig.
+168 Bring den Müll zum Container.
+169 Zieh die Beutel nicht über den Boden.|Lass keine Beutel sichtbar auf dem Parkplatz stehen.
+170 Halte den Containerplatz sauber und geschlossen. Wirf keine Beutel über das Tor.|Wasch dir danach die Hände.
+171 Räum den Schnee weg, wenn welcher liegt.
+172 Entferne Eis und Schnee bei Bedarf mit Salz und Schaufel vom Gehweg.
+173 Kontrolliere den Spielbereich.|Sorge dafür, dass er sauber ist.
+174 Kontrolliere den PlayPlace mehrmals am Tag.|Achte auf Flecken, Müll und Schmutz.
+176 Leere und reinige die Eimer und setz neue Beutel ein.
+177 Sperr den Bereich beim Putzen bei Bedarf ab.
+178 Bei einem Problem kannst du den Eingang sperren.|Der PlayPlace kann auch im Restaurant liegen.
+179 Wie du mit Lebensmitteln umgehst, bestimmt ihre Qualität und Sicherheit.
+180 Falscher Umgang mit Lebensmitteln enttäuscht die Gäste und senkt den Umsatz.
+181 McDonald's arbeitet nach HACCP.|HACCP: Gefahrenanalyse und kritische Kontrollpunkte.
+182 Mit guten Kontrollen servieren wir Essen ohne Bakterien, Viren oder Schadstoffe.
+183 Was gefährdet die Lebensmittelsicherheit?
+184 Schädliche Bakterien und Viren|Chemikalien (falsch benutzte Reiniger)|Fremdkörper: Glas, Metall
+185 Das sind Mikroorganismen. Sie sind überall: im Essen, im Wasser, in der Luft und in deinem Körper.
+186 Nicht alle sind schädlich, aber einige verursachen Lebensmittelvergiftungen.
+187 Wie hält man schädliche Bakterien von Lebensmitteln fern?
+188 Hände richtig waschen|Desinfizieren|Mit rohen Zutaten richtig umgehen
+189 Sauber halten|Kühl halten|Bakterien abtöten
+190 Bakterien vermehren sich in falsch gelagertem oder weggeworfenem Essen.
+191 Halte dich beim Zubereiten und Lagern an die richtigen Schritte.
+192 Lagere Kaltes kalt und Warmes warm, damit keine Bakterien wachsen.
+193 Gemeint ist die Kerntemperatur der Produkte im UHC oder im Nugget-Wärmeschrank.
+194 Eier: 74°C|10:1-Patty: 69°C
+195 Rohe Zutaten wie 10:1-Pattys und Eier gut durchzugaren tötet schädliche Bakterien.
+196 Zwischen 4 und 60°C (Gefahrenzone) vermehren sich Bakterien in Fleisch, Eiern und Gemüse schnell.
+197 Der Wärmeschrank hat 60°C.|Beachte die Zweithaltbarkeit jedes Produkts.
+198 Lagere Gekühltes unter 4°C.
+199 Lagere Gefrorenes bei -18°C oder kälter.
+200 Bist du krank, melde dich und bleib zu Hause: Erkältung, Durchfall, Übelkeit oder andere Anzeichen einer Infektion.
+201 Die Gefahr, andere Menschen und das Essen anzustecken, ist hoch.
+202 Fühlst du dich bei der Arbeit unwohl, sag es deinem Manager.
+203 Sag sofort Bescheid: Die Gefahr, Keime zu verbreiten, ist hoch.
+204 Fass kein Essen an, wenn du Schnitte oder Wunden an den Händen hast.
+205 In Wunden wachsen Bakterien. Sie gelangen ins Essen und verursachen Vergiftungen.
+206 Halte deine Nägel kurz.
+207 Lange Nägel lassen sich schlecht reinigen.|Bakterien sitzen unter den Nägeln und zwischen den Fingern und gelangen ins Essen.
+208 Binde lange Haare unter Kappe oder Visor zusammen.
+209 Sonst können Haare ins Essen fallen.|Ein ungepflegtes Aussehen missfällt den Gästen.
+210 Wasch dir vor der Arbeit die Hände mit McDonald's-Seife.
+211 Mit Seife und der richtigen Methode verschwinden Bakterien und Viren zuverlässig.
+212 Bakterien oder Viren an deinen Händen gelangen auf alles, was du anfasst, zum Beispiel Tische.
+213 Das ist Kreuzkontamination.|Lebensmittelsicherheit beginnt mit sauberen Händen.
+215 Wer sich oft und richtig die Hände wäscht, sorgt für sicheres Essen.
+216 -1. Kappe/Visor und Schürze\2. Saubere Kleidung\3. Bis zum Ellbogen waschen
+217 -4. Genug Seife\5. Reiben\6. Abspülen\7. Mit Papier trocknen
+218 Reib die Handflächen aneinander.
+219 Verschränk die Finger und reib dazwischen.
+220 Reib den Handrücken mit der anderen Handfläche.
+221 Reib die Fingerrücken mit den Handflächen.
+222 Umfass den Daumen mit der anderen Hand und reib vom Ansatz her.
+223 Der Daumen der greifenden Hand reibt den anderen Daumen.
+224 Reib gründlich unter den Nägeln.
+225 Eine Nagelbürste hilft hier.
+226 Wasch sorgfältig vom Handgelenk bis zum Ellbogen.
+227 Unter fließendem Wasser abspülen und mit Papier trocknen.|Fünf Sekunden mit einem 18-oz-Becher spülen, der mindestens zu 80% voll ist.
+228 Mindestens einmal pro Stunde|Nach Toilette oder Putzen|Vor der Arbeit|Vor dem Anfassen von Essen
+229 Nach einer Pause|Nach dem Anfassen von Müll|Nach dem Aufheben vom Boden|Nach dem Berühren des Gesichts
+230 Schädliche Mikroorganismen gelangen von rohem auf gegartes Essen.
+231 Rohe 10:1-Pattys, Eier und Wurstpattys können gefährliche Bakterien tragen.
+232 Sie können auch auf Essen gelangen, das nicht gegart wird.
+233 Bakterien von Rohem gelangen über Hände, Werkzeuge und Geräte auf anderes Essen.
+234 Das Bild zeigt, wie es passiert.
+235 Jemand fasst Rohes an und dann ein Gerät. Eine andere Person berührt das Gerät und danach anderes Essen.
+236 Wisch oder wasch dir sofort die Hände, wenn du Rohes angefasst hast.
+237 Mit Chemikalien verunreinigtes Essen ist nicht sicher.
+238 Lagere Essen mindestens 15 cm über dem Boden.|Beachte die Hinweise auf den Reinigern.
+239 Falsch benutzte oder gelagerte Chemikalien können Essen verunreinigen.
+240 Lagere Chemikalien getrennt vom Essen.|Beschrifte sie, um Fehler zu vermeiden.|Nimm nur die Reiniger des Restaurants.
+241 Benutze in der Nähe von Essen nur das Alkoholspray von McDonald's.
+242 Metall- oder Plastikteile im Essen sind sehr gefährlich.
+243 Melde Schäden sofort deinem Manager: lose Schrauben, kaputte Körbe, Risse im Plastik ...
+244 Sorge dafür, dass keine Fremdkörper ins Essen gelangen.
+245 Pack Essen vor dem Lagern ein.|Stell Kartons mit Essen nicht auf den Boden.
+246 Schneide die Ränder der Kartons nicht ab.|Deck die Pattys im Grill-Gefrierschrank mit Folie ab.
+247 Das ist die Zeit vom Herausnehmen aus der Kühlung bis zur Verwendung.
+248 Einmal geöffnet, bleibt eine Zutat nur begrenzte Zeit frisch.
+249 Danach erfüllt die Zutat die McDonald's-Standards nicht mehr und muss weg.
+251 Rohes Ei an der Schale kann verunreinigt sein und krank machen. Halte dich genau an die Schritte.
+252 Leg antibakterielle Feuchttücher bereit und wechsle sie mindestens stündlich oder wenn sie trocken oder schmutzig sind.
+253 Eierkocher: 132-138°C
+254 Bei falscher Einstellung bleibt das Essen roh oder wird zu lange gegart.|Darum ist die Temperatur jedes Geräts so wichtig.
+255 Eierkocher\Standard: 2 min\Verlängert: 2 min 30 s
+256 Nimm die Sicherheits-Checkliste und die Zeit vom Vortag als Richtwert.
+257 Frag deinen Manager, bevor du eine Zeit änderst. Er oder sie prüft die Gartemperaturen und passt sie an.
+258 Die UHC-Tabelle zeigt, wie viel vorbereitet werden muss.
+259 Prüfe darin den Vorrat an Zutaten. Er richtet sich nach dem Umsatz des Restaurants.
+260 Sie zeigt, was je nach Betrieb (wenig, normal, Stoßzeit) vorbereitet wird.
+261 Ohne die UHC-Tabelle ist zu viel oder zu wenig da, und das Restaurant verliert Geld.
+262 Vermeide Kreuzkontamination.
+263 Wirf die Schale sofort in den Behälter neben dem Eierkocher. Leg sie nie zurück in den Eierkarton.
+264 Rohes Ei an der Schale kann die ganzen Eier verunreinigen.
+265 Der gelbe Hutzler-Spatel ist nur für rohe Eier. Er hat einen eigenen eckigen Behälter.
+266 Stich das Eigelb mit dem gelben Hutzler-Spatel auf.|Nimm den Eierwender für kanadischen Speck und zum Herausnehmen der Eier.
+267 Leg den Spatel zurück in den eckigen Behälter und reinige ihn alle vier Stunden.
+268 Drück die Spatelspitze auf die heiße Platte, um sie zu sterilisieren.
+269 Halte die Eier innen auf mindestens 60°C.
+270 Über 60°C wachsen keine schädlichen Bakterien.
+271 Richtig gegart|Schöne Form|Warm und saftig
+272 132-138°C|Standard: 2 min|Verlängert: 2 min 30 s
+273 Die Eier müssen Raumtemperatur haben.|Füll lauwarmes Wasser in die Kanne.
+274 Sprüh Öl auf den Eierkocher.
+275 Sprüh 2-3 Mal auf jeden Ring, aus 10 cm Höhe.
+276 Schlag die Eier einzeln in die Mitte der Ringe.
+277 Schlag das Ei auf einer flachen Stelle an und öffne es über der Ringmitte.|Schale in den Behälter daneben, keine Splitter ins Ei.
+278 Entferne Schalensplitter mit der sterilen Pinzette.|Wirf Eier weg, die seltsam aussehen.
+279 Wisch dir die Hände mit einem antibakteriellen Feuchttuch ab.
+280 Dreh das Eigelb wie gezeigt mit dem gelben Hutzler-Spatel.
+281 Nimm für rohe Eier nur den gelben Hutzler-Spatel, um Verunreinigung zu vermeiden.
+282 Setz die Spatelspitze auf jedes Eigelb und dreh sie um 180°, damit es flach wird.
+283 Schließ den Deckel, gieß lauwarmes Wasser in den Trichter und starte den Timer.
+284 Ist das Wasser zu kalt, entsteht zu wenig Dampf und die Eier garen schlecht.
+286 Bereite ein UHC-Tablett mit sauberem Papier vor.
+287 Nimm immer saubere Tabletts und sauberes Papier.|Das Papier hält warm und schützt vor Verunreinigung.
+288 Nimm die Eier aus dem Eierkocher.
+289 Öffne beim zweiten Signal sofort den Deckel und dann der Reihe nach die Ringe.
+290 Leg die Eier mit dem Eierwender auf das UHC-Tablett.|Höchstens 18 Eier pro Tablett (3 Spalten, 6 Reihen).
+291 Das Eigelb muss gestockt sein und darf nicht laufen.|Das Ei bleibt saftig, aber ohne flüssige Stellen.
+292 Die Ränder müssen ganz sein, und das Ei darf nicht wackeln.
+294 Stell das Tablett in den UHC und starte den Timer.
+295 Stell das Tablett an seinen Platz im UHC und starte den Timer.|Haltezeit: 20 min.|UHC-Temperatur: 79°C.
+296 Reinige den Eierkocher und räum ihn weg.
+297 Reinige Eiergeräte, UHC-Tabletts und Werkzeuge mindestens alle vier Stunden.
+298 Leicht uneben|Knusprig|Gut getoastet
+299 Zeit für 5 Muffins\(mit dem Auge prüfen)|HEMT-12: 50-55 s|MT12: 85-90 s
+300 Trenn die Muffinhälften.
+301 Halte den Muffin mit beiden Händen und drück die Hälften vorsichtig mit den Daumen auseinander.|Nicht drehen, sonst reißt er.
+302 Leg sie auf den großen Spatel.
+303 Schnittfläche nach oben: Deckel am Griff, Boden vorn.
+304 Schieb den großen Spatel in den Toaster.
+305 Schieb den beladenen Spatel in den Toaster und zieh den Hebel, um ihn herauszuziehen.|Lagere die Spatel unter dem Toaster.
+307 Nimm die Muffins aus dem Toaster.
+308 Wenn der Toaster klingelt, zieh den Hebel, um ihn zu stoppen.
+309 Hol die Muffins mit dem Spatel aus dem Toaster.|Prüfe, ob alle Hälften da sind.
+310 Besprüh die Muffins mit Speiseöl.
+311 Dreimal auf die getoastete Seite des Deckels sprühen: Das gibt Buttergeschmack.
+312 Leg die Muffins auf das UHC-Tablett.
+313 Leg sie vom Spatel auf das Tablett, die getoastete Seite des Bodens nach oben.
+314 Leg den Deckel mit der getoasteten Seite nach unten bündig auf den Boden.|Höchstens 5 pro UHC-Tablett (1 Spalte, 5 Reihen).
+316 Stell sie in den UHC und starte den Timer.
+317 Stell das Tablett an seinen Platz im UHC und starte den Timer.|Haltezeit: höchstens 20 min.|UHC-Temperatur: 79°C.
+318 Wirf übrige Muffins nach der Haltezeit oder am Ende des Frühstücks weg.
+319 Leicht uneben|Außen elastisch, innen weich.
+320 Beginne das Vor-Q-ing, solange die Griddle Cakes noch gefroren sind.
+321 Lass sie nach dem Q-ing 8 min abkühlen, bevor du den McGriddle belegst.|In den großen Q-ing-Behälter passen bis zu 3 Portionen (6 Stück).
+322 Mach beim Frühstück bei Bedarf mehr Vor-Q-ing.|Für gute Qualität nie mehr als eine volle Charge.
+323 Nimm so viele Cakes aus dem Gefrierschrank, wie du brauchst.
+324 Bring die Beutel nach dem Frühstück zurück in den Kühlraum. Verbrauche sie am nächsten Tag zuerst.
+325 Leg Papier in den großen Q-ing-Behälter und reihe die Griddle Cakes auf.
+326 Leg sie einzeln mit dem M-Logo nach unten hinein und schließ den Deckel.|Das Papier reicht für das ganze Frühstück; ersetze es, wenn es reißt.
+327 Stell den großen Behälter in den Q-ing-Ofen.
+328 Wenn es klingelt, öffne die Tür und nimm die Griddle Cakes mit der Zange aus dem Behälter.
+329 Nimm sie vorsichtig heraus, damit das Papier nicht an ihnen klebt.
+330 Ersetze das Papier, wenn es reißt.
+331 Leg sie in den Auftaubehälter oder auf das Alu-Tablett.|Nimm die Zange und deck sie nicht ab.
+332 Dieser Behälter ist nur für Griddle Cakes. Reinige ihn vor jeder Benutzung.
+333 Auftaubehälter: 20 Portionen (40 Stück), 2 Spalten, 20 Reihen|Alu-Tablett: 18 Portionen (36 Stück), 2 Spalten, 18 Reihen
+334 Diese Behälter und Tabletts können heiß sein.
+335 Falte das UHC-Papier in der Mitte, schreib die Haltezeit darauf und leg es auf den Behälter.
+336 Oben: die Uhrzeit 8 min nach dem letzten Griddle Cake. Unten: diese Zeit plus drei Stunden.
+337 Benutze hier keinen Bleistift, sondern einen Kugelschreiber. So wird nichts verunreinigt.
+338 Lass sie nach dem Aufschreiben oben auf dem Bunker oder unter dem UHC abkühlen.
+339 Leg sie abgekühlt mit der Zange in einen eckigen Behälter mit Gitter, ohne Deckel.
+340 1/2-Behälter: höchstens 24 Portionen (48 Stück), 6 Spalten, 8 Reihen|1/3-Behälter: höchstens 12 Portionen (24 Stück), 6 Spalten, 4 Reihen
+341 Das Papier mit der Haltezeit kommt mit in den eckigen Behälter.
+342 Reißt das Papier, schreib ein neues.
+343 Nimm die Cakes nicht direkt aus dem Auftaubehälter oder vom Alu-Tablett.|Beachte die notierte Haltezeit.
+344 Richtig heiß|Saftig|Gut durchgegart
+345 Gefrorene Wurstpattys sind roh und können Bakterien tragen.
+346 Halte dich gegen Kreuzkontamination an die Hygieneregeln.
+347 Leg antibakterielle Feuchttücher an den Grill-Gefrierschrank und wechsle sie mindestens stündlich oder wenn sie trocken oder schmutzig sind.
+348 Deckplatte: 218°C|Grill: 177°C
+349 Bei falscher Einstellung bleiben die Pattys roh oder werden zu lange gegart.|Darum ist die Grilltemperatur so wichtig.
+350 Wurstpatty: 82 s
+351 Du stellst alles am vorderen Bedienfeld des Grills ein.
+352 Der automatische Klappgrill stellt den Plattenabstand nach dem gewählten Produkt selbst ein.
+353 Deckplatte: 218°C|Grill: 177°C|Zeit: etwa 82 s\(Wurstpattys)
+354 Leg Feuchttücher bereit.|Frag deinen Manager nach den Hygieneregeln.
+355 Öffne die Platte und nimm die Wurstpattys aus dem Grill-Gefrierschrank.
+356 Leg die Pattys von vorn nach hinten und von links nach rechts auf.
+357 Schließ die Platte und wisch dir die Hände mit einem Feuchttuch ab.
+358 Leg 4 Pattys auf das UHC-Tablett, von vorn nach hinten und von links nach rechts.
+359 Höchste Entnahmezeit: 18 s.|Höchstens 24 Pattys pro UHC-Tablett (4 Spalten, 6 Reihen).
+360 Schieb den Spatel unter das Patty und halte es mit dem grauen Hutzler-Spatel fest.|Nimm sie einzeln ab und staple vier.
+361 Mit stumpfer Klinge brechen die Pattys und trocknen beim Warmhalten aus.
+362 Neige den Spatel, damit der Saft abläuft. Drück leicht mit dem grauen Hutzler-Spatel und leg die Pattys auf ein UHC-Tablett mit Papier.
+363 Leg keine alten und neuen Pattys auf dasselbe Tablett.
+364 Stell das Tablett in den UHC und starte den Timer.
+365 Stell das Tablett an seinen Platz im UHC und starte den Timer.|Haltezeit: höchstens 60 min.|UHC-Temperatur: 79°C.
+366 Wenn der UHC klingelt und „00“ zeigt, wirf die Pattys weg. Stell den Timer nicht neu. So bleibt die Qualität hoch.
+367 Halte die Pattys auf mindestens 60°C.
+368 Reinige den Grill, drück die Standby-Taste und wisch dir die Hände mit einem Feuchttuch ab.
+369 Wisch dir nach der Standby-Taste die Hände ab, um Kreuzkontamination zu vermeiden.
+373 Eierkocher: 135°C (4 s)|Grill: 177°C (3 s)
+374 Nimm immer saubere Tabletts und sauberes Papier.
+375 Nimm den kanadischen Speck aus dem Kühlschrank.
+376 Nimm nur so viel heraus, wie du in 30 Minuten verbrauchst.
+377 Leg den Speck auf den kühlen Bereich des Eierkochers oder Grills.
+378 Leg ihn 5-10 cm von der Vorderkante entfernt hin.|Höchstens sechs Scheiben.
+379 Wende den kanadischen Speck.
+380 Liegen alle sechs Scheiben, wende sie.|Wende sie nach 3-4 s in derselben Reihenfolge mit dem Eierwender oder Fleischspatel.
+381 Nimm den kanadischen Speck in Dreierstapeln ab.
+382 Nimm ihn ab, wenn alle sechs Scheiben gewendet sind.|Eierwender oder Fleischspatel, gleiche Reihenfolge.
+383 Leg eine Scheibe auf die nächste, bis zu drei.|Leg sie auf ein UHC-Tablett mit Papier.
+386 Stell das Tablett an seinen Platz im UHC und starte den Timer.|Haltezeit: höchstens 30 min.|UHC-Temperatur: 79°C.
+387 Wenn der UHC klingelt und „00“ zeigt, wirf den Speck weg. Stell den Timer nicht neu. So bleibt die Qualität hoch.
+388 Der Grill ist heiß. Sei vorsichtig.|Kühle eine Verbrennung sofort mit kaltem Wasser.
+389 Trag Handschuhe, um dich nicht zu verbrennen.
+390 Trag bei der Endreinigung Handschuhe und nimm den McDonald's-Hochtemperaturreiniger.
+391 Reinige den Grill nach jeder Charge.
+392 -1. Schab den Grill von vorn nach hinten ab.\2. Zieh den Grillwischer von oben nach unten über die Grillfolie.
+393 -3. Schieb das Öl mit dem Grillwischer von hinten in die Fettrinne.\4. Wisch die Ränder von Folie und Platte mindestens alle 15 min ab.
+394 -5. Wisch die Werkzeuge mit einem feuchten Tuch ab und räum sie weg.\6. Drück die Standby-Taste, um die Platte zu schließen.
+395 Für den Vorrat gilt die 24/2-Regel.
+396 Papierwaren: Vorrat für 24 h. Gefrorenes im Grill-Gefrierschrank: für 2 h.|Frag deinen Manager nach den Regeln.
+397 Verlass in der Stoßzeit nie deinen Platz. Sag dem Team, wenn etwas fehlt, damit der Grill nicht stillsteht.
+398 Fehlt eine Zutat, leidet der schnelle Service.
+399 Reinige die Ersatzklingen von Spatel und Grillschaber.
+400 Mit stumpfer Klinge brechen die Wurstpattys beim Abnehmen.
+401 Ein gebrochenes Patty verliert Saft, trocknet beim Warmhalten aus und verliert an Qualität.
+402 Reinige Spatel und Grillschaber fünfmal am Tag.
+403 Öffnung|Vor dem Mittagessen|Nach dem Mittagessen|Vor dem Abendessen|Nach dem Abendessen
+404 Reinige und sterilisiere Geräte und Werkzeuge.
+405 Reinige und desinfiziere UHC-Tabletts, Werkzeuge und Halter mindestens alle vier Stunden.
+406 So wird das Wachstum von Bakterien an den Geräten gestoppt.
+407 Wisch den Boden rund um den Grill.
+408 Wisch die Böden mindestens fünfmal am Tag.
+409 Wechsle die Grillfolie jeden Tag.
+410 Wenn Essen kleben bleibt.|Wenn die Folie reißt.|Wenn die schwarzbraune Beschichtung abgenutzt ist.
+411 Kohlereste auf der Folie mindern die Hitze und schaden Geschmack und Aussehen der Pattys.
+412 Wisch Ober- und Vorderseite des Grills häufig ab.
+413 Nimm ein sauberes, steriles Tuch.|Die Fläche muss frei von Fett und Fingerabdrücken sein.
+414 Ist die Fettrinne zu 3/4 voll, leere sie in den Spezialeimer.
+415 Lass es dir vorher von deinem Trainer zeigen.
+416 Die Fettrinne ist schwer. Verschütte nichts und verbrenn dich nicht.
+417 Wisch verschüttetes Fett sofort auf.|Trag Handschuhe, um dich nicht zu verbrennen.
+418 Bei falscher Temperatur bleiben die Pattys roh oder werden zu lange gegart.
+419 Ein 10:1-Patty muss innen 69°C erreichen. Darum ist die richtige Grilltemperatur für jedes Produkt so wichtig.
+420 Pass die Garzeit an, damit das 10:1-Patty innen heiß genug wird.|Leg antibakterielle Feuchttücher an den Grill-Gefrierschrank.
+421 10:1-Patty: 38 s|Teriyaki-Patty: 80 s|4:1-Patty: Frag deinen Manager
+422 Sie sind rosa und lassen sich leicht trennen.
+423 Die Qualität sinkt, wenn:\・sie zu lange im Grill-Gefrierschrank liegen;\・die Tür des Gefrierschranks offen bleibt.
+424 Die Qualität sinkt auch, wenn:\・die Temperatur nicht zwischen -23 und -18°C liegt.
+425 Wirf rohe Pattys weg, die braun, hellrot oder weiß sind.|Wirf Pattys weg, die sich schlecht trennen lassen oder viel Eis haben.
+426 Deckplatte: 218°C|Grill: 177°C|Zeit: etwa 38 s
+427 Lass deinen Manager das gewählte Produkt prüfen.
+429 Leg die 10:1-Pattys von links nach rechts auf.|Sind die Ränder nach dem Garen rot, benutze sie nicht.
+430 Stell das UHC-Tablett an den Grill.|Nimm immer saubere Tabletts und sauberes Papier.|Das Papier hält warm und schützt vor Verunreinigung.
+431 Würze die Pattys, wenn die Platte aufgeht.
+432 Das Gewürz darf nicht unter der Linie des Streuers liegen.|Sonst kommt womöglich doppelt so viel heraus.
+433 Vordere zwei Reihen: Halte die Löcher des Streuers parallel zu den Pattys. Hinten: Streuer neigen und würzen.
+434 Verschiebst du die hinteren Pattys auch nur ein wenig, wird ungleich gewürzt.
+435 Leg die Pattys von vorn nach hinten auf das UHC-Tablett.
+436 Nimm sie sofort nach dem Garen ab. Sonst trocknen sie aus und verlieren Geschmack.
+437 Nimm sie mit Fleischspatel und grauem Hutzler-Spatel einzeln ab und staple vier.
+438 Lass den Saft nicht ablaufen.|Wisch den Saft mit einem Feuchttuch vom Spatel, bevor du ihn wieder benutzt.
+439 Halte die Entnahmezeit ein. Sie läuft vom Öffnen der Platte, bis das letzte Patty auf dem UHC-Tablett liegt.
+440 Höchste Entnahmezeit: 18 s.|Höchstens 16 Pattys pro UHC-Tablett (4 Spalten, 4 Reihen).
+442 Nimm zwei Spatel, damit du das Essen nicht mit den Händen berührst.
+443 Stell das Tablett an seinen Platz im UHC und starte den Timer.|Haltezeit: höchstens 15 min.|UHC-Temperatur: 85°C.
+445 Sind die Ränder der 10:1-Pattys nach dem Garen rot, benutze sie nicht.
+446 Deckplatte: 218°C|Grill: 177°C|Zeit: Frag deinen Manager
+449 Leg die 4:1-Pattys von vorn nach hinten auf.
+450 Halte dich an das Legeschema.|Höchstens sechs Pattys auf einmal.
+452 Leg Papier auf das 1/3-UHC-Tablett und häng es an den Grill.
+454 Würze die 4:1-Pattys wie gezeigt, wenn die Platte aufgeht.
+455 Fass die Deckplatte nicht an.|Würze von vorn nach hinten im Uhrzeigersinn.
+456 Leg die 4:1-Pattys von vorn nach hinten auf das UHC-Tablett.
+457 Nimm sie zu dritt ab, von vorn nach hinten.|Lass den Saft nicht ablaufen.|Sei vorsichtig, damit sie nicht brechen.
+458 Wisch den Spatel nach jeder Benutzung ab und steck ihn in seinen Halter.|Beachte die Rotation und räum ihn an seinen Platz.
+459 Entnahmezeit: 15 s (sechs Pattys).|Höchstens 12 Pattys pro Tablett (3 Spalten, 4 Reihen).
+462 Halte die 4:1-Pattys auf mindestens 60°C.
+464 Reinige den Grill mit Schaber und Grillwischer.|Entferne Kohlereste mit einem Grilltuch.
+466 Schneide den Rand an. 4:1-Pattys sind dick und können noch rot sein. Prüfe, ob sie innen gar sind.
+467 Wird in der Stoßzeit das Fleisch knapp, mach die nächste Charge, bevor der UHC leer ist.
+468 Fass die Deckplatte nicht an.|Würze von vorn nach hinten in einem umgekehrten S (Zickzack).
+470 Dabei gart man mehrere Chargen 10:1-Pattys direkt nacheinander.
+471 So ist immer genug Fleisch im UHC.|Frag deinen Manager, wann das sinnvoll ist.
+472 Prüfe den Vorrat.
+473 Öffne die Platte.
+474 Leg Charge A auf und schließ die Platte.
+475 Du hast 10 s, um die 10:1-Pattys aufzulegen.
+476 Leg Charge B auf und schließ die Platte.
+478 Würze Charge A und nimm sie ab.
+479 Würze die Pattys, nimm sie ab und staple sie auf dem UHC-Tablett.
+480 Würze Charge B und nimm sie ab.
+481 Stell das Tablett in den UHC.
+482 Starte den UHC-Timer.
+483 Deckplatte: 218°C|Grill: 177°C|Zeit: etwa 80 s
+484 Gewähltes Produkt:\TERIYAKI (automatischer Grill)
+486 Höchstens 9 Pattys auf einmal, gelegt wie die 10:1-Pattys.|Feuchttücher sind nicht nötig: Teriyaki-Soße tötet Bakterien.
+487 Schließ die Platte und bereite ein UHC-Tablett mit sauberem Papier vor.
+488 Leg die Pattys von vorn nach hinten auf das UHC-Tablett, wenn die Platte aufgeht.
+489 Nimm Fleischspatel und grauen Hutzler-Spatel.|Nimm die Pattys einzeln ab und staple vier.
+490 Wisch den Saft mit einem Feuchttuch vom Spatel, bevor du ihn wieder benutzt.|Höchstens 16 Pattys pro UHC-Tablett (4 Spalten, 4 Reihen).
+492 Stell das Tablett an seinen Platz im UHC und starte den Timer.|Haltezeit: höchstens 60 min.|UHC-Temperatur: 85°C.
+494 Reinige den Grill und drück die Standby-Taste, um die Platte zu schließen.
+495 Höchstens 8 Pattys auf einmal, gelegt wie die 10:1-Pattys.|Feuchttücher sind nicht nötig: Teriyaki-Soße tötet Bakterien.
+498 Die Arbeit jedes Einzelnen zählt für die Zufriedenheit der Gäste.
+499 Unser Ziel: frisches Essen aus Zutaten, die bei der richtigen Temperatur gelagert wurden.
+500 Tempo ist wichtig: Langsamer Service lässt Gäste warten. Aber die Burger sollen auch gut aussehen.
+501 Alle fassen das Essen an: Jeder ist für seine Sicherheit verantwortlich.
+502 -(Burger)|Warm|Frisch|Appetitlich|Sicher

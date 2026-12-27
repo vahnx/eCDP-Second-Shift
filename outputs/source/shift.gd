@@ -244,7 +244,7 @@ func round_font():
 
 func say(s,box,size=22,color=INK,rows=1,align="c",live=false,f=null):
 	# Text wrapped into a box in px, in any language.
-	if g.testing and not live and g.lang!="en" and not g.strings.has(s) and not g.draft(s):
+	if g.testing and s!="" and not live and g.lang!="en" and not g.strings.has(s) and not g.draft(s):
 		g.problems[g.lang+" missing: "+s] = true
 	if f==null:
 		f = g.pixel

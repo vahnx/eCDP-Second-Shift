@@ -105,7 +105,7 @@ var drives = preload("res://service.gd").new(self,"drive")
 var modern = preload("res://modern.gd").new(self)
 var pickup = preload("res://pickup.gd").new(self)
 const remakes = ["flurry","shaker","pizza","mcrib","hotcakes","happy","rush","nuggets","drinks","donuts","wraps","pies"] # in the order of LIST in modern.gd
-const drafts = ["mcrib","hotcakes","happy","rush","nuggets","drinks","donuts","wraps","pies"] # Modern activities still being tweaked, in English only: their missing translations are listed, not failed on.
+const drafts = [] # Modern activities still being tweaked, in English only: their missing translations are listed, not failed on.
 # Empty this for a finished build, or test with --final, and missing text fails again.
 var untranslated = {} # what was listed
 var kitchens = {"flurry":preload("res://flurry.gd").new(self),"shaker":preload("res://shaker.gd").new(self),"pizza":preload("res://pizza.gd").new(self),"mcrib":preload("res://mcrib.gd").new(self),"hotcakes":preload("res://hotcakes.gd").new(self),"happy":preload("res://happy.gd").new(self),"rush":preload("res://rush.gd").new(self),"nuggets":preload("res://nuggets.gd").new(self),"drinks":preload("res://drinks.gd").new(self),"donuts":preload("res://donuts.gd").new(self),"wraps":preload("res://wraps.gd").new(self),"pies":preload("res://pies.gd").new(self),"hash":browns,"egg":eggs,"lot":lots,"muf":muffins,"sau":sausages,"ten":tens,"four":fours,"teri":teriyakis,"bacon":bacons,"fish":fishes,"cheese":cheeseburgers,"big":bigs,"mcteri":mcteris,"filet":filets,"qp":quarters,"dq":doubles,"emc":mcmuffins,"counter":counters,"drive":drives} # activities that run from their own step table
@@ -297,6 +297,9 @@ func wrapped(s,w,size,f):
 				now = ""
 			now += piece
 		out.append(now.strip_edges())
+	if rtl():
+		for i in range(1,out.size()): # a line that begins with a Latin word still reads from the right
+			out[i] = "\u200f"+out[i]
 	return out
 
 func width(line,size,f):
@@ -1429,13 +1432,16 @@ func test_languages():
 	for code in languages:
 		if not code in drawn:
 			shared_language(code,words,blocks)
+	var wrapping = wrapped_words()
 	for code in drawn:
 		set_language(code)
 		assert(lang==code and check_questions())
 		for word in words:
 			assert(code=="en" or strings.has(word),word)
+			if wrapping.has(word):
+				fit(translated(word).replace("\n"," " if code!="ja" else ""),240,3,68/3.0,22,12,pixel)
 			for line in translated(word).split("\n"):
-				assert(font.get_string_size(line,HORIZONTAL_ALIGNMENT_LEFT,-1,12).x<=502,line)
+				assert(wrapping.has(word) or font.get_string_size(line,HORIZONTAL_ALIGNMENT_LEFT,-1,12).x<=502,line)
 				for i in line.length():
 					assert(font.has_char(line.unicode_at(i)) or code!="ja",line)
 		for s in blocks:
@@ -1479,6 +1485,14 @@ func check_questions():
 				assert(q.count(q[i])==1,str(q))
 	return true
 
+func wrapped_words():
+	# Modern wraps its texts in the box above the counter (trainer in shift.gd); the words of Original stand on one line.
+	var out = {}
+	for k in remakes:
+		for s in kitchens[k].words():
+			out[s] = true
+	return out
+
 func shared_language(code,words,blocks):
 	# A language without pictures of its own: no phrase missing, every letter in its font, and every text on a picture fits.
 	set_language(code)
@@ -1492,8 +1506,11 @@ func shared_language(code,words,blocks):
 	for c in letters:
 		for f in ([pixel] if c in "①■" else [font,pixel,rounded]): # headings and menus never use those two
 			assert(c in "\n\u2066\u2069" or f.has_char(c.unicode_at(0)),code+" cannot write "+c)
+	var wrapping = wrapped_words()
 	for word in words:
-		if not stations.has(word):
+		if wrapping.has(word):
+			fit(translated(word).replace("\n"," " if not code in ["zh","zh-TW"] else ""),240,3,68/3.0,22,12,pixel)
+		elif not stations.has(word):
 			assert(width(translated(word).replace("\n"," "),12,font)<=502,word)
 	for key in art:
 		assert(load("res://blank/"+key+".png").get_size()==load("res://en/"+key+".png").get_size(),key)

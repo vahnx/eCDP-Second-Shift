@@ -1,0 +1,456 @@
+## mcrib
+McRib
+Dolaptaki köfteler   %d
+Süzülüyor...
+Şimdi ekmeğe koyun
+Soğansız
+Turşusuz
+Bol soğan
+Bol turşu
+Bir McRib lütfen!
+Soğansız bir McRib lütfen!
+Turşusuz bir McRib lütfen!
+Bol soğanlı bir McRib lütfen!
+Bol turşulu bir McRib lütfen!
+Donmuş köfteleri alın. Kaburgalar altta, işaretlere koyun
+McRib düğmesine dokunun
+Pişti! McRib düğmesine dokunun
+Spatulayı alıp altısının da üzerinden geçin
+Tepsiyi sağa kaydırın
+Tepsiyi ılık sosa boşaltın
+Çatalı alıp köfteleri sosun altına itin
+Kabı yukarı, dolaba itin
+Ekmeğin iki yarısını kızartıcıya koyun
+Ekmekleri sağa kaydırın
+Ekmeği kutuya koyun, her yana bir yarı
+Soğan alıp üst yarıya serpin
+Turşuları soğanın üstüne yan yana koyun
+Bir köfteyi kaldırın, süzülsün, sonra ekmeğe koyun
+Bu, McRib düğmesi değil
+Önce soğan, sonra turşu
+Bu kadar soğan fazla
+Turşular üst üste gelmemeli
+Önce kabın üstünde süzülsün
+Biraz daha soğan
+Kapta köfte var. Ekmekle başlayın
+Kap boş. Altı tane daha pişirin
+Her yeri soslu
+Soğan ve iki turşu
+Sıcak, kızarmış ekmek
+Altı köfte pişir, kaburgalar altta
+Sosla kapla
+Kutunun içinde hazırla
+## hotcakes
+Hotcakes
+Pürüzsüz   %d / 100
+Hamur   %d / %d
+Çevrilen   %d / %d
+Alınan   %d / %d
+Hotcake karışımını kaseye dökün
+Musluğu basılı tutun. Su kırmızı çizgiye gelince bırakın
+Suyun tamamını kaseye dökün
+Topak kalmayana kadar karıştırın. Çırpmayın
+Hamuru dağıtıcıya dökün
+Zamanlayıcıyı başlatmak için dokunun
+Dağıtıcıyı bir işaretin üstünde dolana kadar sabit tutun
+Üstü kabarcıklarla kaplanana kadar bekleyin
+Çevirmek için hotcake’in altından yukarı kaydırın
+Diğer yüzü kızarana kadar bekleyin
+Almak için tekrar yukarı kaydırın
+Hotcake’leri sağa kaydırın
+Hotcake’leri kaba koyun
+Sosisi ekleyin
+Kapağı kapatmak için aşağı kaydırın
+Şurup, tereyağı ve çatal bıçağı torbaya koyun
+Kapatma makinesini aşağı çekin
+Kabı tezgâha kaydırın
+Çok fazla su! Tekrar deneyin
+Hâlâ topak var
+İşaretin tamamını doldurun
+Kabarcıkları bekleyin
+Diğer yüzü henüz pişmedi
+Çok koyu! Daha erken çevirin
+Çok koyu! Daha erken alın
+Hotcake çevir
+Hotcake al
+Sıcak ve altın renginde
+Her siparişte üç tane
+Şurup ve tereyağı
+Üç tur hamur dök
+Kabarınca çevir
+Paketle, kapat, servis et
+Hotcakes lütfen!
+Hotcakes ve sosis
+Sosisli hotcakes lütfen!
+İki kişilik hotcakes
+İki porsiyon hotcakes lütfen!
+## happy
+Happy Meal
+Bu çocuk 2 yaşında: 3 yaş altı oyuncağını alın
+3 yaş altı
+Konulan   %d / %d
+Bir Happy Meal lütfen!
+Nugget’lı bir Happy Meal lütfen!
+İki yaşındaki çocuğum için bir Happy Meal lütfen!
+Hamburger
+4 nugget
+Patates
+Elma dilimleri
+Yoğurt
+Sos
+Süt
+Elma suyu
+Su
+2 yaş oyuncağı
+1: Robot
+2: Dinozor
+3: Roket
+Altlığa düz bir kutu koyun
+Kutuyu açmak için yanından itin
+Tabanı düzleşene kadar basılı tutun
+Siparişteki her şeyi kutuya koyun
+Sapları birleştirmek için yukarı kaydırın
+Kutuyu kilitlemek için iki yan ucu içeri itin
+İçeceği kutunun yanına koyun
+Menüyü tezgâha kaydırın
+Tabanı düzleşene kadar tutun
+Bir şey eksik
+İki yanı da kilitleyin, yoksa yine açılır
+Doğru oyuncak
+Sıcak yemek, soğuk içecek
+Eksik bir şey yok
+Önce kutuyu katla
+Doldur, sonra kapat
+İçeceği ekle
+## rush
+Arabaya Servis Yoğunluğu
+Önce bir ders. Hatalar sayılmaz!
+Bu araba sırası dışında geldi. Resmine bakın!
+Üzgünüz, biraz daha sürecek. Lütfen park edin, biz getireceğiz!
+Pizza hazır!
+Karıştırılıyor...
+Vardiya
+Devam etmek için dokunun
+Siparişteki pakete dokunun
+Torbayı çalkalamak için sola ve sağa kaydırın
+Pizza hazır! Düğmesine dokunun
+Bu arabanın yiyeceğine dokunun
+Siparişe bakın, sonra torbayı arabaya kaydırın
+Pizza biraz sürer. Arabayı park etmek için P’ye dokunun
+Gerisi hazır. Aşağıda park etmiş arabaya dokunun
+Aşağıdaki pencere düğmesine dokunun
+Sıradaki araba için hazırlanın
+Bir şey eksik!
+Park etmesine gerek yok. Çabuk hazırlanır
+Park yerleri dolu
+Bunu kimse sipariş etmedi
+Fırın dolu
+Bu araba çok bekledi!
+Sipariş
+Ödeme
+Pencere
+Park
+İşte yoğunluk başlıyor!
+5 dakikada 8 araba
+Onlar öderken hazırlan
+Resimle eşleştir
+Vardiya bitti
+Süre doldu!
+Servis edilen araba
+Zamanında
+Ortalama süre
+Pencerede hızlı servis
+Unutulan bir şey yok
+Taze ve sıcak
+Nasıl Çalışılır
+Ne isterlerse hazırla
+Torbayı doldur, kontrol et
+Arabaya kaydır
+Saate Dikkat
+Pencerede 35 saniye
+Siparişten sonra 2 dakika
+Uzun mu sürüyor? Park ettir!
+Coca-Cola
+Aşağıdaki McFlurry düğmesine dokunun
+Aşağıdaki Çalkala Patates düğmesine dokunun
+Aşağıdaki pizza düğmesine dokunun
+## nuggets
+Chicken McNuggets
+Salla   %d / %d
+Süzülüyor   %d
+McNuggets   %d / %d
+%d McNuggets
+Barbekü
+Tatlı ekşi
+Acı hardal
+Bal
+4 McNuggets lütfen!
+6 McNuggets lütfen!
+10 McNuggets lütfen!
+20 McNuggets lütfen!
+Donmuş paketi masaya vurun. Pakete 3 kez dokunun
+Paketi boşalana kadar sepetin üstünde tutun
+Sepeti iki yana sallayın
+Sepeti tel tepsiye boşaltın
+Tepsiyi yukarı, boş NUGG rafına itin
+Tepsinizin üstündeki zamanlayıcıya dokunun
+Doğru boydaki kutuya dokunun
+McNuggets’ları sayarak kutuya koyun
+Sayı doğru! Kapağı aşağı kaydırın
+Fazla oldu. Birini almak için kutuya dokunun
+Sosu masanın arkasından alın
+Siparişi tezgâha kaydırın
+Bu diğer fritöz
+5 saniye süzülsün
+Bu diğer raf
+Az oldu. Tekrar sayın
+Fazla oldu. Tekrar sayın
+Dolapta hâlâ var
+Tepsi boş. Yeni parti pişirin
+Sıcak ve çıtır
+Doğru sayı
+Doğru sos
+3 dakika 30 saniye pişir
+5 saniye süz
+En fazla 20 dakika beklet
+## drinks
+İçecekler ve Kahve
+%d krema, %d şeker
+Az buz: çizginin yarısında durun
+Buz yok! Bardağı sağa kaydırın
+Kahveye kalan   %s
+DEMLE
+KREMA
+ŞEKER
+Buzlu
+Az buzlu
+Buzsuz
+KOLA
+DIET
+ÇAY
+DİĞER
+Bir kola ve bir double double lütfen!
+İki soğuk içecek lütfen!
+Bir soğuk içecek ve bir kahve lütfen!
+Bir soğuk içecek ve iki kahve lütfen!
+Bu demlik 30 dakikayı geçmiş. Lavaboya dökün
+Hazneye yeni bir filtre koyun
+Şimdi kahve paketi
+Hazneyi yerine itmek için yukarı kaydırın
+DEMLE düğmesine dokunun
+Doğru boyda bardak alın
+Buz çizgiye gelene kadar küreği bardağın üstünde tutun
+Güzel. Bardağı sağa kaydırın
+Doldurmak için içeceğe dokunun. Köpük taşmadan tekrar dokunun
+Köpük insin...
+Şimdi çizgiye kadar tamamlayın
+Şeffaf kapağı takın
+Kahve kapağını takın
+Bu içeceğin düğmesine basın
+Bardağı taşıyıcıya koyun
+Her soğuk içecek için bir pipet ekleyin
+KREMA düğmesine dokunun
+ŞEKER düğmesine dokunun
+Bardağı kahveye kaydırın
+Kahve neredeyse hazır
+Demliği bardağın üstünde tutun. Sola gittikçe hızlı akar
+Bir çubuk alıp iki yana karıştırın
+Taşıyıcıyı tezgâha kaydırın
+O kahve hâlâ taze
+Önce filtre konur
+O kafeinsiz
+Siparişteki boya bakın
+Çok fazla buz
+Siparişteki buza bakın
+Köpük taştı! Daha erken durun
+Bu yanlış kapak
+Bu yanlış düğme
+Bu bir tane fazla
+Bu demlik 30 dakikayı geçmiş
+Taze kahve hazır!
+Siz soğuk içeceği yaparken kahve demlenebilir
+S
+L
+Diyet Kola
+Root Beer
+Sprite
+Buzlu çay
+Fruitopia
+Sade kahve
+Normal kahve
+Double Double
+Triple Triple
+Soğuk, doğru miktarda buzla
+Her bardakta doğru içecek
+Taze, sıcak kahve
+Soğuk İçecekler
+Buz çizgiye kadar
+Kapaktaki düğmeye bas
+Köpüğün inmesini bekle
+Krema ve Şeker
+Double Double: 2’şer tane
+Triple Triple: 3’er tane
+Normal: 1’er tane
+KAFEİNSİZ
+## donuts
+Li’L Donuts
+İki Li’L Donuts lütfen!
+Altı Li’L Donuts lütfen!
+Üç donut, ama biri ayrı torbada lütfen!
+Boston Cream
+Akçaağaç karamel
+Çilek jöleli
+Renkli şekerli
+Çift glazürlü
+Apple Fritter
+Muhallebi
+Karamel
+Çikolata
+Akçaağaç
+Pembe glazür
+Şeker
+Yuvarlak
+Halka
+Renkli şeker
+Vanilya
+Bunun içi dolu: yuvarlak donut alın
+Renkli şekerlinin deliği var: halka alın
+Her donut’ı kendi rafına koyun
+Bir donut: küçük torba alın
+Birden fazla: büyük torba alın
+Siparişteki her donut’ı küçük bir torbaya koyun
+Torbayı kapatmak için aşağı kaydırın
+Boston Cream’i muhallebiyle doldurun. Yeşilde bırakın
+Akçaağaç karameli karamelle doldurun. Yeşilde bırakın
+Çilek jölesiyle doldurun. Yeşilde bırakın
+Boston Cream’i çikolataya batırın
+Akçaağaç karameli akçaağaç glazürüne batırın
+Çilek jöleliyi şekere bulayın
+Halkayı pembe glazüre batırın
+Boston Cream’in üstüne zikzak çikolata sıkın
+Akçaağaç karamelin üstüne zikzak vanilya sıkın
+Halkayı renkli şekere bastırın
+Listeye bakın
+Çok fazla! Yeni bir donut alın
+Biraz daha dolgu
+Bu onun rafı değil
+Bir tane için küçük, fazlası için büyük torba
+Doğru çeşitler
+Üstü taze ve düzgün
+Doldur, kapla, süsle
+Vitrine diz
+Siparişi torbala
+## wraps
+Snack Wraps
+Biri bitti. Sıra diğerinde
+%s   %d / %d g
+Wrap %d / %d
+Ranch
+Acı biberli
+Ballı hardal
+Chipotle barbekü
+Marul
+Çıtır
+Izgara
+1 Snack Wrap lütfen!
+2 Snack Wraps lütfen!
+Buharlayıcıya bir tortilla koyun
+Kapağı aşağı kaydırın
+İbre yeşildeyken buharlayıcıya dokunun
+Sıcak tortillayı sağa kaydırın
+Sosu alıp ortaya bir çizgi çekin
+Marulu tortillanın üstünde tutun. Yeşilde bırakın
+Şimdi peynir. Yeşilde bırakın
+Tavuğu üstüne koyun
+Tortillanın altını yukarı kaydırın
+Biraz almak için dolguya dokunun
+Sol kenarı dolgunun üstüne kaydırın
+Sıkılaştırmak için sola geri çekin
+Sağa doğru sarın, çok hızlı değil
+Kâğıdı soldan üstüne kaydırın
+Bu tavuğun etiketine dokunun
+Wrap’i sağa kaydırın
+Hâlâ soğuk. Yeşili bekleyin
+Çok uzun sürdü, kurudu. Yenisini alın
+Sos, marul, peynir, sonra tavuk
+Çok dolu! Biraz alın
+Çok hızlı! Açıldı
+Açıldı. Sonuna kadar sarın
+Yumuşak, sıcak tortilla
+Doğru sos ve tavuk
+Sıkıca sarılmış
+Marul: 16 gram
+Peynir: 10 gram
+Çok dolu olursa kapanmaz
+## pies
+Elmalı Turtalar
+Soğuyor   %s
+%d elmalı turta
+Fırında
+Kızarmış
+Sıradakiler
+Ekip
+Devam için dokunun
+BALIK
+TURTA
+İki elmalı turta lütfen!
+İki kızarmış elmalı turta lütfen! Eskisi gibi.
+Üç kızarmış elmalı turta lütfen! Eskisi gibi.
+Saat 2:30 için ekibime 6 turta lazım!
+Kâğıdı tutması için her köşeye donmuş bir turta koyun
+Tepsiyi yukarı, fırına itin
+4 turta düğmesine dokunun
+Zil çaldı! Fırının kapağına dokunun
+Tepsiyi çıkarıp sağa kaydırın
+Turtalar soğumalı. Katlamak için kutulara dokunun
+Turtalar soğusun...
+Her turtayı bir kutuya kaydırın
+Saat 11:00 ve turtalar 3 saat iyi kalır. Hangi etiket?
+Kutuları sağa kaydırın
+Yeni turtaları arkaya, sağa koyun
+Bu turtanın süresi geçti. Çöpe sürükleyin
+Önce en eskileri alın. Etiketleri okuyun
+Bu siparişin turtalarını sepete sürükleyin
+Açmak için kâğıt kılıflara dokunun
+Dikkat, sıcak! Her turtayı bir kılıfa kaydırın
+4 ya da 8 turtalık bir tepsi seçin, fırına girer
+Çalınca fırına dokunun. Tepsi soğuyunca kutuları doldurmak için dokunun
+Servis için bir turtaya dokunun. Süresi geçenler çöpe gider
+Saat hızlı işliyor! Liste kimin geleceğini gösterir. Önceden pişirin
+Müşteri bekliyor. En eski iyi turtaya dokunun
+Fırın çalıyor. Turtaları çıkarın
+Bunlar soğudu. Tepsiye dokunun
+Bir turtanın süresi geçti. Çöpe sürükleyin
+Biraz daha pişirin. Listeye bakın
+Turtaların arasında boşluk bırakın
+Düğme, tepside kaç turta olduğunu söyler
+Önce soğusunlar
+Turtalar 3 saat iyi kalır
+Yeni turtalar eskilerin arkasına
+O turta hâlâ iyi
+O turtanın süresi geçti
+Önce eski olan
+Bu, balık fritözü
+Turtalar yandı!
+Bir müşteri turtasız gitti
+Ekip beklemek zorunda kaldı
+Isıtıcıda eski turtalar kaldı
+Çok fazla turta arttı
+Fırın dolu
+Hâlâ pişiyorlar
+Rafta yer yok
+Isıtıcı dolu
+Henüz bekleyen yok
+1992’den önce turtalar kızartılırdı!
+Önce bir turta tepsisine dokunun
+Sıcak, çıtır kabuklu
+Süresi hiç geçmemiş
+Sırada bekleme yok
+Fırın Turtaları
+Tepside boşluk bırak
+10 dakika soğut
+3 saat iyi kalır
+Önceden Pişir
+4 turta 9 dakika sürer
+8 turta 12 dakika sürer
+Önce en eski iyi turta

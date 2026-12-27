@@ -1,0 +1,456 @@
+## mcrib
+McRib
+Kotlety w szafce   %d
+Ocieka...
+Teraz połóż go na bułce
+Bez cebuli
+Bez ogórków
+Więcej cebuli
+Więcej ogórków
+Poproszę McRiba!
+Poproszę McRiba bez cebuli!
+Poproszę McRiba bez ogórków!
+Poproszę McRiba z dodatkową cebulą!
+Poproszę McRiba z dodatkowymi ogórkami!
+Weź mrożone kotlety. Połóż je na znakach, żeberkami w dół
+Dotknij przycisku McRib
+Gotowe! Dotknij przycisku McRib
+Weź łopatkę i przejedź po wszystkich sześciu
+Przesuń tacę w prawo
+Zsuń kotlety z tacy do ciepłego sosu
+Weź widelec i zanurz kotlety w sosie
+Wsuń pojemnik w górę, do szafki
+Włóż obie połówki bułki do tostera
+Przesuń bułki w prawo
+Włóż bułkę do pudełka, po jednej połówce z każdej strony
+Weź cebulę i posyp nią górną połówkę
+Połóż ogórki na cebuli, obok siebie
+Podnieś kotlet, daj mu ociec i połóż go na bułce
+To nie jest przycisk McRib
+Najpierw cebula, potem ogórki
+To za dużo cebuli
+Ogórki nie mogą na siebie zachodzić
+Najpierw daj mu ociec nad pojemnikiem
+Jeszcze trochę cebuli
+W pojemniku są jeszcze kotlety. Zacznij od bułki
+Pojemnik jest pusty. Usmaż sześć nowych
+Sos na całym kotlecie
+Cebula i dwa ogórki
+Ciepła, opieczona bułka
+Usmaż sześć, żeberkami w dół
+Zanurz je w sosie
+Złóż wszystko w pudełku
+## hotcakes
+Hotcakes
+Gładkie   %d / 100
+Ciasto   %d / %d
+Obrócone   %d / %d
+Zdjęte   %d / %d
+Wsyp mieszankę na hotcakes do miski
+Przytrzymaj kran. Puść, gdy woda sięgnie czerwonej linii
+Wlej całą wodę do miski
+Mieszaj, aż znikną grudki. Nie ubijaj
+Wlej ciasto do dozownika
+Dotknij minutnika, aby go włączyć
+Trzymaj dozownik nieruchomo nad znakiem, aż się wypełni
+Poczekaj, aż bąbelki pokryją wierzch
+Przesuń w górę pod plackiem, aby go obrócić
+Poczekaj, aż druga strona się zarumieni
+Przesuń w górę jeszcze raz, aby go zdjąć
+Przesuń placki w prawo
+Włóż placki na tackę
+Dodaj kiełbasę
+Przesuń w dół, aby zamknąć pokrywkę
+Włóż syrop, masło i sztućce do torebki
+Pociągnij zgrzewarkę w dół
+Przesuń tackę do lady
+Za dużo wody! Spróbuj jeszcze raz
+Są jeszcze grudki
+Wypełnij cały znak
+Poczekaj na bąbelki
+Druga strona nie jest jeszcze gotowa
+Za ciemny! Obróć go wcześniej
+Za ciemny! Zdejmij go wcześniej
+Obróć placki
+Zdejmij placki
+Gorące i złociste
+Trzy w każdym zamówieniu
+Syrop i masło
+Wylej trzy tury ciasta
+Obróć, gdy pojawią się bąbelki
+Zapakuj, zgrzej i podaj
+Poproszę hotcakes!
+Hotcakes z kiełbasą
+Poproszę hotcakes z kiełbasą!
+Hotcakes dla dwojga
+Poproszę dwie porcje hotcakes!
+## happy
+Happy Meal
+To dziecko ma 2 lata: weź zabawkę dla dzieci poniżej 3 lat
+Poniżej 3
+Zapakowane   %d / %d
+Poproszę Happy Meal!
+Poproszę Happy Meal z nuggetsami!
+Poproszę Happy Meal dla mojego dwulatka!
+Hamburger
+4 nuggetsy
+Frytki
+Kawałki jabłka
+Jogurt
+Sos
+Mleko
+Sok jabłkowy
+Woda
+Zabawka dla 2 lat
+1: Robot
+2: Dinozaur
+3: Rakieta
+Połóż płaskie pudełko na macie
+Wciśnij bok, aby otworzyć pudełko
+Naciśnij i trzymaj, aż dno będzie płaskie
+Włóż wszystko z zamówienia do pudełka
+Przesuń w górę, aby złączyć uchwyty
+Wciśnij oba boczne języczki, aby zamknąć pudełko
+Postaw napój obok pudełka
+Przesuń zestaw do lady
+Trzymaj, aż dno będzie płaskie
+Czegoś brakuje
+Zamknij oba boki, bo znów się otworzy
+Właściwa zabawka
+Gorące jedzenie, zimny napój
+Niczego nie brakuje
+Najpierw złóż pudełko
+Zapakuj, potem zamknij
+Dodaj napój
+## rush
+Ruch w McDrive
+Najpierw lekcja. Błędy się nie liczą!
+Ten samochód podjechał poza kolejnością. Spójrz na jego obrazek!
+Przepraszamy, to jeszcze chwilę potrwa. Proszę zaparkować, przyniesiemy zamówienie!
+Pizza gotowa!
+Miksowanie...
+Zmiana
+Dotknij, aby kontynuować
+Dotknij saszetki z zamówienia
+Przesuwaj w lewo i w prawo, aby potrząsnąć torebką
+Pizza gotowa! Dotknij jej przycisku
+Dotknij jedzenia dla tego samochodu
+Sprawdź zamówienie i przesuń torbę do samochodu
+Pizza trochę potrwa. Dotknij P, aby zaparkować samochód
+Reszta gotowa. Dotknij na dole zaparkowanego samochodu
+Dotknij na dole przycisku okienka
+Przygotuj się na następny samochód
+Czegoś brakuje!
+Nie trzeba parkować. To szybkie danie
+Miejsca postojowe są zajęte
+Nikt tego nie zamówił
+Piec jest zajęty
+Ten samochód czekał za długo!
+Zamów
+Płać
+Okienko
+Postój
+Zaczyna się ruch!
+8 samochodów w 5 minut
+Przygotuj coś, gdy płacą
+Porównaj z obrazkiem
+Koniec zmiany
+Czas minął!
+Obsłużone samochody
+Na czas
+Średni czas
+Szybko przy okienku
+Nic nie zapomniane
+Świeże i gorące
+Jak pracować
+Zrób, co zamówiono
+Napełnij torbę i sprawdź
+Przesuń ją do samochodu
+Pilnuj czasu
+35 sekund przy okienku
+2 minuty od zamówienia
+Długo trwa? Zaparkuj!
+Coca-Cola
+Dotknij na dole przycisku McFlurry
+Dotknij na dole przycisku Frytki shaker
+Dotknij na dole przycisku pizzy
+## nuggets
+Chicken McNuggets
+Potrząśnij   %d / %d
+Ociekanie   %d
+McNuggets   %d / %d
+%d McNuggets
+Barbecue
+Słodko-kwaśny
+Musztarda
+Miód
+Poproszę 4 McNuggets!
+Poproszę 6 McNuggets!
+Poproszę 10 McNuggets!
+Poproszę 20 McNuggets!
+Uderz mrożoną paczką o stół. Dotknij jej 3 razy
+Trzymaj paczkę nad koszem, aż będzie pusta
+Potrząśnij koszem na boki
+Wysyp zawartość kosza na kratkę
+Wsuń kratkę w górę, na pustą półkę NUGG
+Dotknij minutnika nad swoją kratką
+Dotknij pudełka o właściwym rozmiarze
+Odlicz McNuggets do pudełka
+Liczba się zgadza! Przesuń wieczko w dół
+Za dużo. Dotknij pudełka, aby wyjąć jeden
+Weź sos z tyłu stołu
+Przesuń zamówienie do lady
+To druga frytownica
+Niech ocieka przez 5 sekund
+To druga półka
+Za mało. Policz jeszcze raz
+Za dużo. Policz jeszcze raz
+W szafce jeszcze coś zostało
+Kratka jest pusta. Usmaż nową partię
+Gorące i chrupiące
+Właściwa liczba
+Właściwy sos
+Smaż 3 minuty 30 sekund
+Odsącz przez 5 sekund
+Trzymaj najwyżej 20 minut
+## drinks
+Napoje i kawa
+Śmietanka %d, cukier %d
+Mało lodu: zatrzymaj w połowie drogi do linii
+Bez lodu! Przesuń kubek w prawo
+Kawa gotowa za   %s
+PARZ
+ŚMIETANA
+CUKIER
+Z lodem
+Mało lodu
+Bez lodu
+COLA
+DIET
+HERBATA
+INNE
+Poproszę colę i double double!
+Poproszę dwa zimne napoje!
+Poproszę zimny napój i kawę!
+Poproszę zimny napój i dwie kawy!
+Ten dzbanek ma ponad 30 minut. Wylej go do zlewu
+Włóż nowy filtr do koszyka
+Teraz torebka kawy
+Przesuń w górę, aby wsunąć koszyk
+Dotknij PARZ
+Weź kubek o właściwym rozmiarze
+Trzymaj szufelkę nad kubkiem, aż lód sięgnie linii
+Dobrze. Przesuń kubek w prawo
+Dotknij napoju, aby nalać. Dotknij znowu, zanim piana wykipi
+Poczekaj, aż piana opadnie...
+Teraz dolej do linii
+Załóż przezroczyste wieczko
+Załóż wieczko do kawy
+Naciśnij przycisk tego napoju
+Wstaw kubek do nosidełka
+Dodaj słomkę do każdego zimnego napoju
+Dotknij ŚMIETANA
+Dotknij CUKIER
+Przesuń kubek do kawy
+Kawa jest prawie gotowa
+Trzymaj dzbanek nad kubkiem. Bardziej w lewo leje szybciej
+Weź mieszadełko i mieszaj na boki
+Przesuń nosidełko do lady
+Ta kawa jest jeszcze świeża
+Najpierw filtr
+Ta jest bezkofeinowa
+Sprawdź rozmiar w zamówieniu
+Za dużo lodu
+Sprawdź lód w zamówieniu
+Wykipiało! Zatrzymaj wcześniej
+To niewłaściwe wieczko
+To niewłaściwy przycisk
+To o jeden za dużo
+Ten dzbanek ma ponad 30 minut
+Świeża kawa gotowa!
+Kawa może się parzyć, gdy robisz zimny napój
+S
+L
+Cola Light
+Root Beer
+Sprite
+Mrożona herbata
+Fruitopia
+Czarna kawa
+Zwykła kawa
+Double Double
+Triple Triple
+Zimny, z właściwą ilością lodu
+Właściwy napój w każdym kubku
+Świeża, gorąca kawa
+Zimne napoje
+Lód do linii
+Naciśnij przycisk na wieczku
+Poczekaj, aż piana opadnie
+Śmietanka i cukier
+Double Double: po 2
+Triple Triple: po 3
+Zwykła: po 1
+BEZKOF.
+## donuts
+Li’L Donuts
+Poproszę dwa Li’L Donuts!
+Poproszę sześć Li’L Donuts!
+Poproszę trzy donuty, ale jeden w osobnej torebce!
+Boston Cream
+Klon i karmel
+Truskawkowy
+Z posypką
+Podwójny lukier
+Apple Fritter
+Krem
+Karmel
+Czekolada
+Klonowy
+Różowy lukier
+Cukier
+Okrągłe
+Z dziurką
+Posypka
+Wanilia
+Ten ma nadzienie: weź okrągłego donuta
+Ten z posypką ma dziurkę: weź donuta z dziurką
+Połóż każdego donuta na jego półce
+Jeden donut: weź małą torebkę
+Więcej niż jeden: weź dużą torebkę
+Włóż każdego donuta z zamówienia do małej torebki
+Przesuń w dół, aby zamknąć torebkę
+Napełnij Boston Cream kremem. Puść na zielonym
+Napełnij Klon i karmel karmelem. Puść na zielonym
+Napełnij go dżemem truskawkowym. Puść na zielonym
+Zanurz Boston Cream w czekoladzie
+Zanurz Klon i karmel w lukrze klonowym
+Obtocz truskawkowego w cukrze
+Zanurz donuta z dziurką w różowym lukrze
+Zrób zygzak z czekolady na Boston Cream
+Zrób zygzak z wanilii na Klon i karmel
+Wciśnij donuta w posypkę
+Sprawdź listę
+Za dużo! Weź nowego donuta
+Jeszcze trochę nadzienia
+To nie jest jego półka
+Mała torebka na jeden, duża na więcej
+Właściwe smaki
+Świeże i ładnie ozdobione
+Napełnij, polukruj, ozdób
+Ułóż w gablocie
+Zapakuj zamówione
+## wraps
+Snack Wraps
+Jeden gotowy. Teraz następny
+%s   %d / %d g
+Wrap %d / %d
+Ranch
+Ostry pieprz
+Miód i musztarda
+Chipotle BBQ
+Sałata
+Chrupiący
+Grillowany
+Poproszę 1 Snack Wrap!
+Poproszę 2 Snack Wraps!
+Włóż tortillę do parownika
+Przesuń pokrywę w dół
+Dotknij parownika, gdy wskazówka jest na zielonym
+Przesuń ciepłą tortillę w prawo
+Weź sos i narysuj linię pośrodku
+Trzymaj sałatę nad tortillą. Puść na zielonym
+Teraz ser. Puść na zielonym
+Połóż kurczaka na wierzchu
+Przesuń dolny brzeg tortilli w górę
+Dotknij nadzienia, aby trochę wyjąć
+Przesuń lewy brzeg nad nadzienie
+Pociągnij z powrotem w lewo, aby ścisnąć
+Zwijaj w prawo, nie za szybko
+Przesuń papier z lewej strony na wrap
+Dotknij naklejki dla tego kurczaka
+Przesuń wrap w prawo
+Jeszcze zimna. Poczekaj na zielone
+Za długo, wyschła. Weź nową
+Sos, sałata, ser, potem kurczak
+Za pełny! Wyjmij trochę
+Za szybko! Otworzył się
+Otworzył się. Zwiń go do końca
+Miękka, ciepła tortilla
+Właściwy sos i kurczak
+Ciasno zwinięty
+Sałata: 16 gramów
+Ser: 10 gramów
+Za pełny się nie zamknie
+## pies
+Ciastka z jabłkami
+Stygnie   %s
+Ciastka z jabłkami: %d
+Pieczone
+Smażone
+Wkrótce
+Zespół
+Dotknij, aby przejść dalej
+RYBA
+CIASTKA
+Poproszę dwa ciastka z jabłkami!
+Poproszę dwa smażone ciastka z jabłkami! Jak za dawnych lat.
+Poproszę trzy smażone ciastka z jabłkami! Jak za dawnych lat.
+Potrzebuję 6 ciastek dla mojego zespołu na 2:30!
+Połóż mrożone ciastko w każdym rogu, aby przytrzymać papier
+Wsuń blachę w górę, do pieca
+Dotknij przycisku dla 4 ciastek
+Dzwonek! Dotknij drzwiczek pieca
+Wyciągnij blachę i przesuń ją w prawo
+Ciastka muszą ostygnąć. Dotknij kartoników, aby je złożyć
+Niech ciastka ostygną...
+Wsuń każde ciastko do kartonika
+Jest 11:00, a ciastka są dobre przez 3 godziny. Która naklejka?
+Przesuń kartoniki w prawo
+Połóż nowe ciastka z tyłu, po prawej
+To ciastko jest po terminie. Przeciągnij je do kosza na śmieci
+Najpierw bierz najstarsze. Czytaj naklejki
+Przeciągnij ciastka z zamówienia do koszyka
+Dotknij papierowych kopert, aby je otworzyć
+Uwaga, gorące! Wsuń każde ciastko do koperty
+Wybierz blachę, 4 lub 8 ciastek, a trafi do pieca
+Dotknij pieca, gdy zadzwoni. Gdy blacha ostygnie, dotknij jej, aby napełnić kartoniki
+Dotknij ciastka, aby je podać. Te po terminie wyrzuć do śmieci
+Zegar biegnie szybko! Lista pokazuje, kto przyjdzie. Piecz z wyprzedzeniem
+Klient czeka. Dotknij najstarszego dobrego ciastka
+Piec dzwoni. Wyjmij ciastka
+Te już ostygły. Dotknij blachy
+Jedno ciastko jest po terminie. Przeciągnij je do śmieci
+Upiecz więcej. Spójrz na listę
+Zostaw odstęp między ciastkami
+Przycisk mówi, ile ciastek jest na blasze
+Najpierw niech ostygną
+Ciastka są dobre przez 3 godziny
+Nowe ciastka kładź za starymi
+To ciastko jest jeszcze dobre
+To ciastko jest po terminie
+Starsze idzie pierwsze
+To frytownica do ryb
+Ciastka się spaliły!
+Klient odszedł bez ciastka
+Zespół musiał czekać
+Stare ciastka zostały w podgrzewaczu
+Zostało za dużo ciastek
+Piec jest pełny
+Jeszcze się pieką
+Na stojaku nie ma miejsca
+Podgrzewacz jest pełny
+Nikt jeszcze nie czeka
+Przed 1992 rokiem ciastka były smażone!
+Najpierw dotknij blachy z ciastkami
+Gorące, z chrupiącą skórką
+Nigdy po terminie
+Bez czekania w kolejce
+Pieczone ciastka
+Zostaw odstępy na blasze
+Studź 10 minut
+Dobre przez 3 godziny
+Piecz z wyprzedzeniem
+4 ciastka: 9 minut
+8 ciastek: 12 minut
+Najpierw najstarsze dobre

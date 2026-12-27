@@ -1,0 +1,429 @@
+503 Siparişin KVS'de çıkmasından HLZ'ye ulaşmasına kadar: 35-50 sn.
+504 Sipariş KVS'de çıktığı andan itibaren her saniye önemlidir.
+505 Satış arttıkça montaj da hızlanmalıdır.
+506 Yerinizden ayrılmayın.|Başlatıcı KVS ile ilgilenir.
+507 Sipariş çıkınca ekmekleri kızartıcıya veya buharlayıcıya koyup kâğıdı ya da kutuyu hazırlayın.
+508 Kızarmış ekmekleri kâğıda veya kutuya koyar, montajcıya verir ve siparişi KVS'den siler.
+509 Başlatıcı montaja devam eder; ilki HLZ'ye ulaşmadan sonraki ekmeği kızartmaz.
+510 Bir kişi aynı anda en çok iki ürün hazırlar.|Başlatıcı kızartırken hattı da izler.
+511 Montajcı ürünü birleştirir, sıcak ve taze burgerler yapar.
+512 İki kişidirler. Biri sos ve garnitürleri koyar. Diğeri eti alıp yerleştirir ve burgeri sarar.
+513 Sipariş KVS'de çıkar çıkmaz başlar.
+514 KVS, başlatıcıya hangi ekmeklerin kızaracağını veya buharlanacağını söyler.
+515 Özel siparişler (grill order) de KVS'de görünür.
+516 Başlatıcı, montajcıyı uyarmak için kâğıda veya kutuya grill etiketi yapıştırır.
+517 Montajcı burgeri kâğıdından ve ekmeğinden tanır.
+518 UHC stoku azalınca fritöz ve ızgara ekibine haber verir.
+519 Antibakteriyel ıslak mendilleri hazırlayın.|Güvenlik kurallarını müdüre sorun.
+520 Ürünlerin bekletme süresini takip ediyor musunuz?
+521 İyi malzeme ve uyulan bekletme süresi taze yiyecek demektir.
+522 Çiğ sosis ve yumurtadan bulaşmayı önlemek için doğru maşa ve spatulaları kullanın.
+523 Adımlara uyulursa alerjisi olan müşteriler de rahatça yiyebilir.
+524 Sarı Hutzler spatula yalnızca yumurta sarısı içindir, montajda kullanılmaz.
+525 Malzemeleri yerleştirirken rotasyona uyun.
+526 “İlk giren ilk çıkar” kuralına uyun.\(Yeniler eskilerin arkasına konur.)
+527 Tarihlere bakın ve önce süresi en erken dolanı kullanın.
+528 Yanlış dizilirse eski ürünler kullanılmadan bozulur: israf ve para kaybı olur.
+529 Kaliteyi kontrol edin, uymayanı atın.|Her restoranın saklama kuralları vardır: müdüre sorun.
+530 Tezgâhın açık olduğunu kontrol edin.
+531 Normal menüye geçerken tezgâhı açın.
+532 Malzemeleri tezgâhta uzun süre bırakmayın. Süresi dolanı atın.
+533 Her malzemenin ikincil raf ömrü ne kadar?
+534 -Doğranmış marul\Dilim peynir
+535 -Dilim pastırma\Griddle cake (3 sa 8 dk)
+536 -Tartar sos\Üç gün:\Sezar sos
+537 Sosu oda sıcaklığına getirmektir. İyi bir burger buna bağlıdır.
+538 Ilıtılmazsa burger soğur.|Her şişeye gün etiketi yapıştırın.
+539 Hava dolaşsın diye şişeler arasında boşluk bırakın.|Tezgâhın altındaki yerinde saklayın.
+540 Gün etiketini noktalı çizginin içine yapıştırın.
+541 Etiketi plastiksiz yere yapıştırın.|Sos 3 saat sonra kullanılır. Şişedeki tarihe de uyun.
+542 Ürünlerin ikincil raf ömrünü takip edin.
+543 Tezgâhtaki soğuk ürünlerin süresini 8 veya 10 kanallı zamanlayıcıyla takip edin.
+544 Tezgâhtaki malzemeler nasıl döndürülür?
+545 Yenileri çıkarmadan önce eskileri bitirin.|Yenileri temiz ve steril kaplarda getirin.
+546 Eski ve yeni malzemeleri karıştırmayın.
+547 Bekletme süresine neden uymak gerekir?
+548 Stoku UHC tablosundan kontrol edin. Bir şey azalırsa ızgaraya haber verin.
+550 Her ürün UHC'de ne kadar bekler?
+551 Bekletme\Sosis köftesi: 60 dk\Yumurta: 20 dk\Kanada pastırması: 30 dk\Muffin: 20 dk
+552 Bekletme\Nugget: 20 dk\Balık: 30 dk\Premier tavuk: 30 dk
+553 Et, kızartma ve yumurtaları en az 60°C'de tutun.
+554 -(montaj)|Taze malzeme|Doğru montaj
+555 Bu, doğru hazırlanmış bir Egg McMuffin'dir.
+556 Kâğıdı hazırlayın. Üstüne muffinin altını koyun.
+557 Alt ekmek ortada, kesik yüzü yukarı. Üst ekmek arkasında, kesik yüzü yukarı.
+558 Bir dilim peynir koyun.
+559 Peyniri muffinin altına koyun.
+560 UHC'den bir yuvarlak yumurta koyun.
+561 Yumurtayı maşasıyla peynirin üstüne koyun.|Önce en eski yumurtaları kullanın.
+562 UHC'den bir dilim Kanada pastırması koyun.
+563 Pastırmayı maşasıyla yumurtanın üstüne koyun.|Önce en eskisini kullanın.
+564 Son olarak üst ekmeği koyun.
+565 Kesik yüzü aşağıda, pastırmanın üstüne koyun.
+566 Ürünü sarıp HLZ'ye kaydırın.
+568 Üç hot cake koyun.
+569 Çözülmüş üç hot cake'i kutuya koyun.|Düzgün üst üste dizip kapağı kapatın.
+570 Hot cake'leri Q-ing fırınına koyun.
+571 Bir sipariş: kapağa paralel. İki sipariş üst üste konabilir.
+572 Hot cake'leri ısıtın.
+573 Bu, hazır burgerdir.
+575 Tezgâh neden temiz ve dezenfekte olmalı?
+576 Alanı antibakteriyel mendille silin.|Temiz alan çapraz bulaşmayı önler.
+577 Yeterli malzeme ve ambalaj hazırlayın.
+578 Böylece montajcılar almak için durmak zorunda kalmaz.
+579 -(normal menü)|Taze malzeme|Doğru montaj
+580 Çiğ 10:1 köfte ve yumurtadan bulaşmayı önlemek için doğru maşa ve spatulaları kullanın.
+581 -Doğranmış marul\Dilim peynir\Kuru soğan\Halka soğan
+582 -Dilim pastırma\Teriyaki sos
+583 -Tartar sos\Big Mac sosu
+584 -Tatlı limon sosu\Sezar sos\Southern dolgusu
+585 -Hardal\Ketçap\Turşu
+586 Bekletme\10:1 köfte: 15 dk\4:1 köfte: 15 dk\Teriyaki: 60 dk\Nugget: 20 dk
+587 Bekletme\Balık: 30 dk\Premier tavuk: 30 dk\Karides: 30 dk
+588 Sıcacık|Eşit kızarmış|Ezilmemiş
+589 Ayarları kontrol edin.|Atılacak ekmekler için bir kutu hazırlayın.
+590 Kızartıcı (üst 3, alt B)\En uzun süre: 15 sn\Ana plaka: 293 ± 3°C\Yardımcı plaka: 204 ± 3°C
+591 En uzun buhar: 8 ± 1 sn|Buharlayıcı: 130-150°C
+592 Ekmekleri seçin, kızartıcıya koyun ve kâğıdı veya kutuyu çıkarın.
+593 Türler: normal, quarter pounder ve Big Mac.|Aynı anda en çok iki ekmek.
+594 Normal ve quarter pounder ekmeği\Alt ekmek ön yuvaya, üst ekmek arka yuvaya.
+595 Big Mac ekmeği\Alt ve orta önde, üst arkada. Kesik yüz orta plakaya bakar. Orta ekmek tek yüzden kızarır.
+597 Grill siparişi: grill etiketi de yapıştırın.
+598 Kutuya veya kâğıdın ortasına yapıştırın.
+599 Bitince ekmekleri kâğıda veya kutuya koyun.
+600 Normal ekmek\Üst ekmek kâğıdın ortasında, alt ekmek HLZ tarafında.
+601 Big Mac ekmeği\Kızarmış yüz yukarı: alt ekmek kutunun dibinde, üst ekmek kapakta, orta ekmek onun üstünde.
+602 Montajcı önceki siparişteyse montaja başlatıcı başlar.
+603 Montajcı burgeri alınca siparişi silin.
+604 Tezgâhta tek kişi mi var? Tüm burgerler HLZ'ye konunca silin.
+605 Ekmekleri seçip buhar tepsisine 1-2 tane koyun.
+606 Türler: normal ve quarter pounder|Alt ekmek sap tarafında, üst ekmek diğer tarafta.|Kesik yüz aşağıda.
+607 Tepsiyi buharlayıcıya sürüp Start'a basın.|Kâğıdı veya kutuyu çıkarın.|Çalınca tepsiyi çekip ekmekleri alın.
+611 Sağdaki çizim ürünün nasıl hazırlandığını gösterir.
+612 Kızarmış ekmekleri kendi kâğıdına koyun.
+613 Kesik yüz yukarı: üst ekmek ortada, alt ekmek HLZ tarafında.
+614 Üst ekmeğin ortasına bir ölçü hardal sıkın.
+615 Üst ekmeğin ortasından 2,5 cm yukarıda kolu kuvvetle çekin.
+616 Ortaya, hardalın üstüne bir ölçü ketçap sıkın.
+617 Bir ölçü ıslatılmış soğan koyun.
+618 Soğan aletiyle ketçabın üstüne 3,5 g ıslatılmış soğan koyun.
+619 Soğanın üstüne bir turşu koyun.
+620 Küçükse üst üste gelmeden yan yana iki tane koyun.
+621 Cheeseburger için turşunun üstüne bir dilim peynir koyun.
+622 Peyniri turşunun üstüne koyun.
+623 UHC'den bir 10:1 köfte koyun.
+624 10:1 köfteyi maşasıyla turşunun veya peynirin üstüne koyun.|Önce en eskilerini kullanın.
+625 Alt ekmeği koyun, burger hazır.
+626 Özenle hazırlayın: burger lezzetli görünmelidir.
+627 Burgeri sarıp HLZ'ye kaydırın.
+629 Bu, doğru hazırlanmış bir Teriyaki McBurger'dir.
+630 Kızarmış quarter pounder ekmeğini torba şeklindeki kâğıda koyun.
+631 HLZ tarafında, kesik yüz yukarı: üst ekmek önde, alt ekmek arkada.
+632 Üst ekmeğe bir ölçü tatlı limon sosu sıkın.
+633 Siyah saplı tabanca, üst ekmeğin ortasından 2,5 cm yukarıda: bir ölçü.
+634 Marulu koyun.
+635 Tatlı limon sosunun üstüne 14-16 g marul koyun.
+636 Teriyaki sosuna batırılmış köfteyi koyun.
+637 Köfteyi maşayla teriyaki sosuna batırın. Bir yüzünü telde sıyırıp marulun üstüne koyun.
+638 Önce en eski köfteleri kullanın.
+639 Alt ekmeği koyun, burger hazır.
+641 Bu, doğru hazırlanmış bir Big Mac'tir.
+642 Kızarmış Big Mac ekmeklerini kutusuna koyun.
+643 Kapakta: üst ekmek kesik yüzü yukarı, orta ekmek kızarmış yüzü yukarı.|Alt ekmek HLZ tarafında, kesik yüzü yukarı.
+644 Orta ve alt ekmeğe birer ölçü Big Mac sosu sıkın.
+645 Kırmızı saplı tabanca, 2,5 cm yukarıdan: orta ekmeğin ortasına bir, alt ekmeğin ortasına bir ölçü.
+646 Alt ve orta ekmeğe soğan koyun.
+647 Soğan aletiyle orta ekmeğe 3,5 g, alt ekmeğe 3,5 g koyun: toplam 7 g.
+648 İki ekmeğe de marul koyun.
+649 Orta ve alt ekmeğe 8-10 g marul koyun: toplam 18 g.
+650 Orta ekmeğe iki turşu koyun.
+651 Orta ekmekteki marulun üstüne, üst üste gelmeden koyun.|Küçükse üç tane koyun.
+652 Alt ekmeğe bir dilim peynir koyun.
+653 Peyniri alt ekmekteki marulun üstüne koyun.
+654 Her ekmeğe UHC'den bir 10:1 köfte koyun.
+655 Maşayla alt ekmeğe bir, orta ekmeğe bir 10:1 köfte koyun.|Önce en eskilerini kullanın.
+656 Son olarak dolu orta ekmeği dolu alt ekmeğin, üst ekmeği de hepsinin üstüne koyun.
+657 Kutuyu kapatıp HLZ'ye kaydırın.
+660 Buharlanmış normal ekmekleri kendi kâğıdına koyun.
+662 Üst ekmeğe bir ölçü tartar sos sıkın.
+663 UHC'den bir porsiyon balık koyun.
+664 Balığı maşasıyla tartar sosun üstüne koyun.|Önce en eski porsiyonları kullanın.
+665 Bir dilim peynir koyun.
+666 Yarım dilimi, uzun kenarı balığın uzun kenarına paralel olacak şekilde ortaya koyun.
+667 Alt ekmeği hazırlanan üst ekmeğin üzerine koyun.
+671 Kızarmış quarter pounder ekmeklerini kutusuna koyun.
+672 Alt ekmek HLZ tarafında olmalı.
+673 Üst ekmek kızarmış yüzü yukarı; yanında alt ekmek, kesik yüzü yukarı.
+674 Üst ekmeğe bir ölçü hardal sıkın.
+675 15 ml'lik bir ölçü ketçap sıkın.
+676 Kolu sola kaydırıp sonuna kadar itin.
+677 Ketçabın üstüne 7 g soğan koyun.
+678 Soğanın üstüne 2 turşu koyun.
+679 Üst üste gelmesinler.
+680 Alt ekmeğe bir, üst ekmeğe bir dilim peynir koyun.
+681 Üst ekmekteki peynirin üstüne bir 4:1 köfte koyun.
+683 Peynir dilimlerini çaprazlayarak yerleştirin.
+684 Kutunun alt ekmek tarafını burgerin üstüne kapatın.
+685 Kutuyu ters çevirip yavaşça HLZ'ye kaydırın.
+686 Soğanın üstüne üst üste gelmeden 2 turşu koyun.
+687 Alt ekmeğe bir, turşuların üstüne bir dilim peynir koyun.
+688 Üst ekmekteki peynirin üstüne 2 tane 4:1 köfte koyun.
+689 Üstteki 4:1 köfteyi kaldırıp araya bir dilim peynir koyun.
+690 2. 4:1 köfteyi bu peynirin üstüne koyun.
+691 Alt ekmek tarafını üst ekmek tarafının üzerine koyun.
+692 Kutuyu alt ekmek tarafından kapatın.
+700 Sıcacık|Taze lezzet|Dışı çıtır|İçi yumuşak|Doğru hazırlanmış
+701 Tavuk ve turta: 182°C|Balık: 166°C
+702 Sıcaklıkları günde bir kontrol edin.|Ayar yanlışsa tavuk veya balık çiğ kalır ya da fazla pişer.
+703 Bu yüzden süre ve sıcaklık güvenlik için çok önemlidir.
+704 Doğru iç sıcaklığa ulaşmak için süreyi ayarlayın.
+705 Tavuk: 3 dk 30 sn ± 5 sn|Balık ve karides: 3 dk 35 sn ± 5 sn
+706 Süreleri günde bir kontrol edin.|Ayar değiştirmeden önce müdüre danışın.
+707 Elmalı turta: 5 dk 55 sn ± 7 sn
+708 Ayarlar değiştiyse müdür son kontrolde değiştirmiş olabilir.
+709 Fritözde yanmamaya dikkat edin.|Yağın sıçramasından ve cildinize değmesinden kaçının.
+710 Aynı tür ürünleri birlikte kızartın: balıkla balık, tavukla tavuk.
+711 Yalnızca belirtilen ürünleri kızartın: koku yağa geçer.
+712 Yağ seviyesini sık sık kontrol edin.
+713 Gün boyunca kontrol edin, gerekirse çizgiye kadar ekleyin.
+714 Doğru seviyeyi hep koruyun. Bkz. “Kızartılan Ürünler ⑥ Bakım”.
+715 Sıcak tutmaya özen gösterin.
+716 Ürünü UHC'ye koyunca zamanlayıcıyı mutlaka başlatın.
+717 Böylece müşteri taze ve sıcacık yiyecek alır.
+718 UHC çalıp “00” gösterince ürünü atın. Zamanlayıcıyı sıfırlamayın.
+719 Kızartmadan önce pane harcına dikkat edin.
+720 Sepeti, düşenleri toplayan telli bir tepsiye koyun.|Böylece çiğ pane pişmiş ürüne değmez.
+721 Tepsi, panenin yağa düşüp onu bozmasını da önler.
+722 Porsiyonları sepete koyun.
+723 Fileto sepetini telli tepsiye koyun. İki elle, kısa kenarı aşağıda en çok 8 parça yerleştirin.
+724 1/2 UHC tepsisi için en çok 8, 1/3 tepsi için en çok 6 porsiyon.
+725 Sepetin teli porsiyonların yüzmesini önler.
+726 Sepeti sıçratmadan yağa koyup zamanlayıcıyı başlatın.
+727 Balığı tavuk haznesinde kızartmayın.|Bir haznede aynı anda iki sepet kızartmayın.
+728 Aynı hazneye başka sepet koymadan önce en az 30 sn bekleyin.
+729 Tam batmaları için hafifçe sallayın veya maşa kullanın.|Tamamen batmayanları atın.
+731 Zamanlayıcı çalınca sepeti kaldırıp süzün.
+732 Hazne üzerinde 5-10 sn eğik tutup 3-4 kez hafifçe sallayın.|Sepeti çarpmayın.
+733 Porsiyonları sepetten telli UHC tepsisine alın.
+734 1/2 UHC tepsisi: en çok 14 porsiyon.|1/3 UHC tepsisi: en çok 7 porsiyon.
+735 Sepeti yan yatırıp porsiyonları maşayla telli tepsiye alın.
+736 Eski ve yeni porsiyonları karıştırmayın.|Yağ yere değil hazneye damlasın diye boş sepeti haznenin üzerine koyun.
+739 Tepsiyi UHC'deki yerine koyup zamanlayıcıyı başlatın.|Bekletme: 30 dk.|UHC sıcaklığı: 93°C.
+740 Tavuk köftelerini sepete koyun.
+741 Tavuk sepetini telli tepsiye koyun. İki elle en çok 6 parça yerleştirin.
+743 1/2 UHC tepsisi: en çok 12 parça.|1/3 UHC tepsisi: en çok 6 parça.
+744 Sepeti yan yatırıp köfteleri maşayla telli tepsiye alın.
+746 Nugget'ları sepete koyun.
+747 Telli tepsideki sepete dökün (bir torba = bir tam parti).
+748 Eşit dağılmaları gerekmez ama hepsi yağın içinde olmalı.
+749 1/2 UHC tepsisi: dolu sepet, tam torba. 1/3 tepsi: yarım sepet, yarım torba.
+750 Nugget'lar yerleşsin diye sepeti sallayın. Gerekirse birkaçını elle düzeltin.
+751 Zamanlayıcı çalınca sepeti kaldırıp sallayın ve yeniden yağa koyun.
+752 Sallamak yapışmayı önler ve eşit pişmesini sağlar.
+753 1/2 UHC tepsisi: en çok 50 nugget.|1/3 UHC tepsisi: en çok 25 nugget.
+754 Nugget'ları telli tepsiye alın ve dağılmaları için hafifçe sallayın.
+756 Tepsiyi UHC'deki yerine koyup zamanlayıcıyı başlatın.|Bekletme: 20 dk.|UHC sıcaklığı: 93°C.
+757 Karides porsiyonlarını sepete koyun.
+758 Tavuk veya turta sepetini telli tepsiye koyun.|İki elle en çok 8 porsiyon yerleştirin.
+760 Tavuğu balık haznesinde kızartmayın.|Bir haznede aynı anda iki sepet kızartmayın.
+761 Aynı hazneye başka sepet koymadan önce en az 30 sn bekleyin.|Tamamen batmayan porsiyonları atın.
+763 Elmalı turtaları sepete koyun.
+764 Turta sepetini telli tepsiye koyun.|İki elle en çok 8 turta, iki katlı sepete 16 turta yerleştirin.
+765 Sepetin teli turtaların yüzmesini önler.
+766 Bir haznede aynı anda iki sepet kızartmayın.|Aynı hazneye başka sepet koymadan önce en az 30 sn bekleyin.
+767 Gerekirse turtaları maşayla iyice batırın.|Tamamen batmayanları atın.
+768 Bekletme süresini zamanlayıcıyla ayarlayın.
+769 Turtaların bekletme süresi: 70 dk, artı 20 dk soğuma: toplam 90 dk.
+770 Turtaları sepetten tepsiye alın.
+771 Sepeti eğip turtaları tek tek, altın sarısı yüzü yukarı, temiz bir tepsiye koyun.
+772 Yağ yere değil hazneye damlasın diye boş sepeti haznenin üzerine koyun.
+773 Kutulayıp turta vitrinine koyun.
+774 En uzun bekletme: 90 dk.|Vitrin sıcaklığı: 60 ± 5°C.
+775 Kutunun penceresi arkaya bakmalı. Yoksa hava turtaya değip onu soğutur.
+776 Kızgın yağla çalışırken eldiven, önlük ve yüz siperi takın.|Elinizi yağa sokmayın, içine bir şey atmayın.
+779 Bitmemiş yiyeceğe dikkat edin.|İstasyonları düzenli tutun.|UHC tepsisini temizleyin.
+780 Lekeleri hemen kuru bezle veya antibakteriyel mendille silin.
+781 Kirli alan yiyeceğin kalitesini düşürür.
+782 Stok kurallarını müdüre sorun.|Yoğun saatlerde yerinizden ayrılmayın. Eksilen stoku ekibe söyleyin.
+783 Eksik malzeme üretimi aksatır.|Donmuş tavuk ve balık istasyon dondurucusunda en çok iki saat kalır.
+785 Dizlerinizi bükün ve kollarınızla kaldırın.|Sırtınızla kaldırmayın.
+786 Hızlı|Doğru sipariş|Güler yüzlü hizmet
+787 Stok durumu|Süren kampanyalar|Kampanya ürünleri|Happy Meal oyuncakları|Yeterli bozuk para
+788 Selamlamadan siparişin teslimine kadar: 90 sn'den az.
+789 Selamlamadan sonra en çok 90 sn.
+790 Fiyatı söylemekten siparişi teslime kadar: 60 sn'den az.
+791 Müşterinin sıraya girmesinden siparişini almasına kadar: 3 dk 30 sn'den az.
+792 Tezgâhtaki toplam süre 3 dk 30 sn'yi geçmemeli.|Sıra takılmadan ilerlemeli.
+793 Kasadaki kişi tezgâhta kalır, sonraki müşteriye hazır bekler.
+794 Destek ekibi sıranın ilerlemesi için siparişleri hızla hazırlar.|İki ekip birlikte çalışmalıdır.
+795 Müşteriyi 10 sn içinde gülümseyerek karşılayın.
+796 Adını biliyorsanız kullanın.|Göz teması kurun.
+797 Kendi (uygun) selamınızı bulun ve ara sıra değiştirin.
+798 “İyi günler, Sayın XXX, nasılsınız?”
+799 Müşteriye içten davranın. “Siparişiniz?” bir selamlama değildir.
+800 Selamlarken ürün önermeyin.
+801 Siparişi 20-25 sn'den kısa sürede alın.
+802 Siparişi 25 sn içinde alın.
+803 -1. Müşterinin sözünü kesmeyin.
+804 Sipariş bitene kadar dinleyin.|Sabırla bekleyin.
+805 -2. Siparişin doğru olduğundan emin olun.
+806 Bir şeyi kaçırdıysanız: “Affedersiniz, duyamadım.” deyin.|Siparişi POS'a girin.
+807 -3. Öneride bulunun.
+808 Öneri müşteriye yardımcı olur: unutulan bir şey, özel menü veya kampanya.
+809 Doğal olun. İçecek boyu söylenmediyse: “Orta boy olur mu?”
+810 Her seferinde yalnızca bir ürün önerin.
+811 -4. Siparişi onaylatın.
+812 Boyu, aromayı ve ürünü onaylatın. Doğru sipariş için çok önemlidir.
+813 Kahvede süt veya şeker isteyip istemediğini sorun.
+814 Fiyatı söylemekten ödemenin bitmesine kadar: 10-15 sn'den az.
+815 -1. Toplamı söyleyin.
+816 Siparişin tamamlandığından emin olmak için kısaca bekleyin.|Sonra toplamı söyleyin.
+817 -2. Alınan tutarı tekrarlayın.
+818 Alınan tutarı POS'a girin.|Banknotları açıp inceleyin.|Çalınmaması için tutucuya koyun.
+819 Banknotları çekmeceye koymadan önce para üstünü verin. Böylece hata ve yanlış anlama olmaz.
+820 -3. Para üstünü söyleyin.
+821 Tutarı söyleyin ve banknotları bozukluklardan önce verin.|Önce kendiniz, sonra müşterinin önünde sayın.
+822 Burada yese de paket alsa da fişi hep verin.
+823 -4. “Teşekkür ederim” deyin.
+824 Gerekirse tepsiyi boş bir yere çekin.|Sosları ve ekleri tepsiye veya tezgâha koyun.
+825 Büyük banknotları (5.000 yen üstü) restoran kurallarına göre müdüre kontrol ettirin.
+826 Kupon, Mac kart ve hediye kartlarını girmeyi deneyimli ekipten öğrenin.
+827 Başka mağazaların kuponlarına McDonald's kuponu gibi davranın. Hangi ürünlerde geçtiğini müdüre sorun.
+828 Son burgerin HLZ'ye konmasından servise kadar: 12-16 sn.
+829 Runner siparişi ekrandan kontrol eder.
+830 Müşterinin okuyabileceği yönde örtülü bir tepsi hazırlayın.
+831 Siparişin kalanını toplayıp fişle karşılaştırın.
+832 Paket servis: her içeceğe bir pipet, her yiyeceğe bir peçete.
+833 Siparişi talimata göre hazırlayın.|Önce içecekler, sonra yiyecekler.
+834 Hazırlama sırası\●Soslar, soğuk içecekler\●Shake, sıcak içecekler\●Salatalar, burgerler\●Turtalar, patatesler\●Soğuk tatlılar
+835 Buz için yalnızca buz küreğini kullanın.|Buza elle dokunmayın.
+836 Buzlu çay: buz alttan 2. çizgiye kadar.
+837 Gazlı içecek: buz alttan 1. çizgiye kadar.
+838 Tüm içeceklere kapak takın ve güvenle yerleştirin.
+839 Bardak ve kapak içeceğe göre değişir. Eğitmeninize sorun.|Gerekirse kapakta içeceği gösteren düğmeye basın.
+840 Bardağı nemlenmiş soğuk içecekleri vermeyin: çok beklemişlerdir.
+841 Nemli ve yumuşak bardak çok önce doldurulmuştur.
+842 Patatesler çıtır, tuzlu, altın sarısı olmalı ve 7 dakika içinde servis edilmeli.
+843 Süresi geçmiş ürünü asla vermeyin.
+844 Siparişi yalnızca tüm ürünler aynı anda hazırsa toplayın.
+845 Eksik siparişleri HLZ'de veya kızartma alanında bırakmayın.|Sosların yerini deneyimli ekibe sorun.
+846 Dondurmayı hep külahın kâğıdıyla verin.
+847 Ürünleri tepsiye böyle dizin veya uygun boy torba seçin.
+848 Fişle karşılaştırın.|Soğuk sosları, çatal ve kaşıkları hazırlayın.|Ürünlerin kalitesini kontrol edin.
+849 Torba kullanıyorsanız vermeden önce üstünü gösterildiği gibi katlayın.
+850 Üstünü iki kez katlayın.|M logosu müşteriye bakmalı.
+851 Paket servis: gösterildiği gibi dizin.
+852 Patatesler torbada dik durur.|Süt gibi ürünlerin tarihine bakın.|Siparişten tezgâhtaki kişi sorumludur.
+853 Bir sundae: kaşıkla torbada. Üç veya fazlası: tepside.
+854 İptal veya yanlış sipariş: açılmamış olsa da ürünleri yeniden kullanmayın.
+855 Her şeyi düzgün dizin. Burgerlerle turtalar arasındaki patates sıcak kalır ve düşmez.
+856 Hash brown veya patatesi soğuk içecek ya da shake ile yan yana koymayın.
+857 Ağırlık kartı patateslere değmemeli. Sık sık kontrol edin ve temizini kullanın.
+858 Önce sosları koyun.|Kampanyalarda hediyeyi unutmayın.
+859 Siparişi gülümseyerek verin.
+860 Hiçbir müşteri gülümseme görmeden gitmesin.|Gülümsemeniz fiyata dâhildir.
+861 Tepsiyi müşteriye doğru yumuşakça kaydırın.
+862 Torbadaki M logosu müşteriye bakmalı.
+863 Sıcak içeceği kapağından değil, bardağın ortasından tutun.
+864 Müşterinin bardağı almaya hazır olduğundan emin olun.
+865 Müşteriye içtenlikle teşekkür edin ve yine bekleyin.
+866 Geldiği için teşekkür edin ve yine davet edin.|Göz teması kurup gülümseyin.
+867 -(soğuk tatlılar)|Güvenli ürün|Kremamsı, erimemiş|İştah açıcı|Doğru miktar
+868 Karışım tankı: 1-4°C
+869 Shake ve dondurma karışımı 1 ile 4°C arasında olmalı.|Makinenin haznesindeki sıcaklığı kontrol edin.
+870 Külah dondurma|McFlurry\Ağırlık: müdüre sorun.
+871 Makinelerin verimini kontrol etmek önemlidir.|Shake ve soğuk tatlıları düzenli olarak tartın.
+872 Sundaes\Ağırlık: müdüre sorun.
+873 10 oz soğuk bardak: 190 ± 5 g|14 oz soğuk bardak: 304 ± 8 g
+874 Bardağı doğru ağzın altındaki tutucuya koyup düğmeye basın.
+875 Kolu sonuna kadar çekin (düğmeli makineler hariç).
+876 Çektikten sonra kolu bırakın (düğmeli modeller hariç).
+877 Bırakılınca kendi kapanır.|Siz kapatmayın, yoksa shake taşar.
+878 Ağızda kalan karışımı temizleyin. McShake dolunca makine kendi durur.
+879 Ağzı bardağın kenarıyla hafifçe silin.|Karışımın ortası beyaz olmalı.
+880 İki elinizi kullanın.|McShake'i gülümseyerek ve pipetle verin.
+881 İyi bir külah dondurma alıştırma ister.|Deneyimli ekipten göstermesini isteyin ve çalışın.
+882 Ellerinizi McDonald's dezenfektanıyla dezenfekte edin.
+883 Dağıtıcıdan bir külah alın.
+884 Külaha elle dokunmadan kâğıdından tutun.
+885 Külahı parmak uçlarıyla tutun: daha kolay döner.
+886 Önce ağızda erimiş karışımı bir bardağa akıtın.
+887 Dondurmayı külahın kenarı boyunca doldurun.
+888 Külahın kenarı genişliğinde bir daire çizerek dökün.
+889 Külahı yavaşça indirirken yatay olarak üç kez döndürün ve ucunu sivri bitirin.
+890 Bir elle külahı indirin, diğeriyle kolu kaldırın: sarmal oluşur.
+891 İki veya daha çok külah için külah tutucuyu kullanın.
+892 İyi bir sundae alıştırma ister.|Deneyimli ekipten göstermesini isteyin ve çalışın.
+893 Makinenin kolunu tamamen indirin.
+895 Bardağı oynatmadan sıkıca tutun.
+896 Neredeyse ağzına kadar doldurun, abartmayın.|Ölçü: %80-90 (yaklaşık dört buçuk tur).
+897 Dondurma fazlaysa sos dağılmaz ve üstü kapağın altında ezilir.
+898 Karışım yukarı ulaşınca bardağı indirirken kolu kaldırın.
+899 Bardağı çevirerek sosu özel aletle eşit yayın.|Kapağı takın.
+900 Bardağı sıkıca tutup iç kenardan dökün. Yanları ve ortayı doldurmak için çevirin.
+901 Bardağı yavaşça indirin. Ölçü: beş buçuk tur, bardağın 9/10'u.
+902 Bardağı düz bir yere koyup kapağı üstten oturtun.
+903 Bardağı parçacık dağıtıcısının altına tutun.
+904 Parçacıkları dökmek için kolu bir yana, sonra diğer yana kaydırın.
+905 Kaşığı klik sesi gelene kadar McFlurry karıştırıcısının miline takın.
+906 Kaşığın ucuna dokunmayın.
+907 Karışım kaşığı sarana kadar bardağı itin.|5-8 sn karıştırın.
+908 Bardağı iki elle tutup pedala 5-8 sn basın.|Yukarı aşağı, sağa sola oynatın.
+909 Makineyi durdurup kaşığı çıkarın.|Bir el bardakta, diğeri kaşıkta.
+910 Kaşığı bardakta bırakın.|Yalnızca sapına dokunun.|Gülümseyerek verin.
+911 Makine ilk porsiyondan önce karışımı dondurmalıdır.
+912 Açılması 15 dakika sürer.
+913 Makineleri uygun fırçalarla ve adımlara göre temizleyip dezenfekte edin.
+914 Açılışta çok önemlidir: adımları iyi öğrenin.
+915 Karışımda süt var. Buzdolabında veya tankta içini 1-4°C'de tutun.
+916 Yakında lavabo varsa su sıçramasını kontrol edin.|Makinenin çevresini kuru tutun.
+917 Soğuk tatlı alanı müşterilerin çok gördüğü bir yerdir.
+918 Temiz ve düzenli tutun.|Temiz pembe bezle düzenli silin.
+919 Tezgâhları, McFlurry karıştırıcılarını, siperleri ve diğer yüzeyleri silin.
+920 Ekipmanı en az dört saatte bir yıkayıp sterilize edin.
+921 Zemini temizleyin, sonra ellerinizi mutlaka yıkayın.
+922 Kimse düşmesin diye dökülenleri hemen silin.
+924 Kâğıt ürünler ve soslar: 24 saatlik stok.|Karışımı yoğun saatlerde ve kapanışta kontrol edin.
+925 Stok kurallarını müdüre sorun.|FIFO: ilk giren ilk çıkar. Hep en eskiyi kullanın.
+926 Malzeme kolilerini dikkatle kaldırın.
+927 Stok durumu|Araç servisi hedefleri|Süren kampanyalar|Kampanya ürünleri|Happy Meal oyuncakları
+928 Aracın kasada durmasından ürünlerin teslimine kadar.
+929 Aracın sıraya girmesinden siparişin teslimine kadar: 3 dk 30 sn'den az.
+930 Müşterinin TE süresi 3 dk 30 sn'yi geçmemeli.|Satışların çoğu araca servisten gelir.
+931 Araç sırası takılmadan ilerlemeli.|İyi izlenim satışı daha da artırır.
+932 Müşteriyi neşeli bir sesle karşılayın.|Dostça ve içten olun.|10 sn'den fazla bekletmeyin.
+934 “Merhaba, bugün bizi seçtiğiniz için teşekkürler.”
+939 Bir şeyi kaçırdıysanız: “Affedersiniz, duyamadım.” deyin.
+942 -5. Fiyatı söyleyin.
+943 Siparişin bittiğinden emin olmak için bekleyin.|Toplamı söyleyin, aracı kasaya yönlendirin ve Store tuşuna basın.
+944 Hangi içeceğin gerektiğine içecek ekranından bakın.
+945 İçecekleri runner'lardan isteyin.|Hazırlama masasına koyun.
+951 Üçten fazla içecek: karton taşıyıcı kullanın.
+952 Bardakları taşıyıcıya iyice oturtun.|İçecekleri hazırlama masasına koyun.
+953 -12-16 sn altında|Son burgerin HLZ'ye konmasından servise kadar: 12-16 sn.
+954 Bir sipariş 12-16 sn'de hazırlanır.
+955 Ürünleri gösterildiği gibi düzgün yerleştirin.
+956 Bekletme süresine ve tarihlere bakın.|Siparişi araç servisi ekranından doğrulayın.
+957 Kontrol edebilmek için eksik torbaları açık bırakın.
+958 Grill siparişlerinin tam doğru olduğunu kontrol edin.
+959 Müşterinin park etmesi gerekip gerekmediğine karar verin.
+960 Araç geldikten 15 sn sonra sipariş hazır değilse park etmesi daha iyidir.
+961 Olabildiğince çabuk park etmesini isteyin.
+962 Müşterinin pencerede gördüğü ilk kişi sizsiniz.
+963 Tavır, dürüstlük, istek, özgüven ve bakımlı görünüm önemlidir. Gülümseme de.
+964 Dostça bir ses, hoparlörden sipariş vermenin zorluğunu telafi eder.
+965 Aracın kasaya gelmesinden ödemeye kadar: 10-15 sn'den az.
+970 Aracın teslim penceresine gelmesinden siparişi vermeye kadar: 10-15 sn.
+971 Hazırlama sırasını araç servisi ekranından kontrol edin.
+972 Siparişe uygun sosları hazırlayıp torbaya koyun.
+973 Kapakta içeceği gösteren düğmeye basın.
+974 Üç veya daha çok içecek: karton taşıyıcı kullanın.
+975 İçecekleri kapağından değil, bardağın ortasından tutun.
+976 Müşteriyi gülümseyerek karşılayıp siparişi verin.
+977 Torbayı vermeden önce üstünü gösterildiği gibi katlayın.
+978 Önce yiyecekleri, müşteri hazır olunca içecekleri verin.
+979 Sipariş verilince ekranı yenileyin.
+980 İstasyonunuzu düzenleyin ve eksikleri tamamlayın.
+981 Böylece gerekeni çabuk bulursunuz.
+982 Geri verilen sipariş, açılmamış olsa da yeniden kullanılamaz veya satılamaz.
+984 Siparişi verin.|Müşteriye teşekkür edip yine davet edin.|Göz teması kurup gülümseyin.

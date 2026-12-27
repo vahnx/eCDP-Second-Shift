@@ -1,0 +1,441 @@
+0 Świeże i gorące|W sam raz posolone|Pełna torebka
+1 Temperatura: 168°C|Czas: 2 min 55 s ± 5 s, pełna kadź
+2 Olej jest bardzo gorący!|Zanim napełnisz kosz, ustaw minutnik na „Frytki”.
+3 -(z torebką)|Małe: 75 g|Średnie: 143 g|Duże: 181 g
+4 Sprawdzaj wagę na wadze do frytek.|Miej dość torebek, pudełek i soli.|Sprawdź, czy olej sięga do linii.
+5 Użyj mydła McDonald's. Dobrze umyj ręce i osusz je papierowym ręcznikiem.
+6 Myj ręce co najmniej raz na godzinę.
+7 Wyjmij frytki. Otwórz worek od góry.
+8 Obchodź się z mrożonymi frytkami ostrożnie: łatwo się łamią.|Trzymamy je w zamrażarce. Wyjmuj tylko tyle, ile akurat potrzeba.
+9 Nie zamrażaj ponownie rozmrożonych frytek.|Resztę wyrzuć po zamknięciu.|Frytki z kryształkami lodu też wyrzuć.
+10 Załóż worek na lej i powoli wsyp frytki.
+11 Frytki są kruche. Wsypuj je ostrożnie, nie potrząsaj workiem.|Przestrzegaj wszystkich kroków, aby zachować jakość.
+12 Następny worek wsyp z przeciwnej strony i zamknij lej.
+13 Wsypuj worki do leja na zmianę z obu stron.|Napoczęte worki zawiń i odłóż do zamrażarki. Puste wyrzuć.
+14 Ustaw ilość frytek na kosz.
+15 Ustaw przełącznik na żądaną ilość.
+16 Załóż kosz na górną prowadnicę. Napełnia się w stałych odstępach.
+17 Usuń z kosza stare frytki.|Nie używaj koszy z luźnymi lub uszkodzonymi drutami.
+18 Postaw tacę na stole i ustaw w rzędzie cztery kosze.
+20 Napełniaj po dwa kosze naraz, od lewej do prawej.
+21 Rozdziel frytki równo między kosze.|Są kruche: nie potrząsaj workiem.|Wsypując, delikatnie prowadź je ręką.
+22 Mały ruch: sześć koszy z worka.|Zwykły ruch i szczyt: cztery kosze z worka.|Frytki, które spadną na tacę, wsyp do kosza.
+23 Zawieś kosze na stojaku w pokazanej kolejności.
+24 Przestrzegaj kroków, aby frytki były w świetnym stanie.|Napoczęte worki zawiń i odłóż do zamrażarki. Puste wyrzuć.
+25 Weź kosz z przodu dozownika.
+26 Weź dolny kosz po stronie frytownicy.
+27 Gdy stanowisko pakowania jest po prawej, wkładaj kosze w pokazanej kolejności.
+28 Wkładaj kosze na zmianę, aby olej trzymał temperaturę.|Między koszami odczekaj co najmniej 30 s.
+29 Włóż kosz do kadzi i włącz minutnik.
+30 Gdy minutnik zadzwoni (po 30 s), podnieś kosz i potrząśnij nim 3-4 razy.
+31 Dzięki potrząsaniu frytki się nie sklejają i smażą się równiej.
+32 Płaską stroną szufelki przesuń frytki z tacy w stronę stojaka na frytki.
+34 Gdy minutnik zadzwoni, wyłącz go. Wyjmij kosz i odsączaj 5-10 s.
+35 Potrząśnij koszem delikatnie nad kadzią, nie uderzaj nim.|Sprawdź kolor: złocisty.
+36 Gdy olej ścieknie, włącz minutnik przechowywania.
+37 Obejrzyj frytki i włącz minutnik przechowywania.
+38 Teraz przesyp frytki na tacę do pakowania.
+39 Nie mieszaj starych frytek z nowymi.
+41 Odstaw kosz nad kadź, aby ociekł.
+42 Postaw pusty kosz nad kadzią: olej ścieknie do niej, a nie na podłogę.|Potem odwieś kosz na stojak.
+43 Od razu posól i wszystko wymieszaj.
+44 Sól trzema łukami z solniczki.|Sól psuje olej: trzymaj ją z dala od kadzi.
+45 Po posoleniu przemieszaj frytki szufelką, ale ich nie połam!
+46 W jednej ręce trzymaj szufelkę, w drugiej torebkę lub pudełko.
+47 Przy małym ruchu pakuj tylko tyle, ile trzeba.|Trzymaj frytki na tacy, nie na stojaku.
+48 Zwykły ruch i szczyt: ustaw na stojaku rozmiary L, M i S.|Dwa przednie rzędy zostaw wolne.
+49 Wsuń wąski koniec szufelki do torebki. Ściśnij boki pudełka i wypchnij dno, aby je otworzyć.
+50 Trzymaj szufelkę i torebkę jedną ręką.
+51 Chwyć uchwyt kciukiem i palcem wskazującym. Pozostałe palce trzymają torebkę od tyłu i podpierają szufelkę.
+52 Przechylaj szufelkę na boki, aż frytki staną pionowo, i wsyp je do torebki.
+53 Nie wciskaj frytek na siłę.
+54 Trzymaj szufelkę i pudełko osobno. Nie zgnieć pudełka.
+55 Postaw zapakowane frytki na stojaku.
+57 Podaj w ciągu 7 minut.
+58 Gdy minie czas przechowywania, od razu wyrzuć frytki.
+59 Włóż kosz 1 do oleju.
+60 Tutaj stanowisko pakowania jest po prawej.|Stosuj tę metodę przy małym ruchu.
+61 Gdy minutnik zadzwoni, podnieś kosz, odsącz i włącz czas przechowywania.
+62 Odsączaj 5-10 s.
+63 Włóż kosz 2, potem wysyp kosz 1 na tacę do pakowania.
+65 Włóż kosz 1. Po 30 s podnieś go, potrząśnij i włóż kosz 2.
+66 Stosuj tę metodę, gdy jest duży ruch.
+67 Po 30 s włóż kosz 3, a po kolejnych 30 s kosz 4.
+68 Gdy minutnik zadzwoni, wyjmuj kosze po kolei, od kosza 1.
+69 Wyjmij kosz, odsączaj 5-10 s i włącz czas przechowywania.|Wysyp na tacę, posól, wymieszaj i zapakuj.
+70 Powtarzaj to do końca szczytu.
+71 Gorące i świeże|Chrupiące z zewnątrz|Złociste
+72 Temperatura: 182°C|Czas: 2 min 45 s ± 5 s
+73 Olej jest bardzo gorący!|Miej dość torebek.|Sprawdź, czy olej sięga do linii.
+75 Włóż hash browns do koszy, jak pokazano (pakowanie po prawej).
+76 Napełniaj kosze z dala od oleju, aby nie wpadły okruchy.
+77 Załóż na kosz kratkę.|W koszu mieści się do ośmiu hash browns, po jednym w przegródce.
+78 Włóż kosz do oleju i włącz minutnik.
+79 Jeśli w kadzi jest już kosz, odczekaj co najmniej 30 s.
+80 Gdy minutnik zadzwoni, wyjmij kosz i odsączaj 5-10 s.
+81 Potrząśnij koszem ostrożnie nad kadzią, nie uderzaj nim.
+82 Po odsączeniu włącz minutnik przechowywania.
+83 Obejrzyj produkt i włącz minutnik przechowywania.
+84 Przełóż je na tacę do pakowania. Pusty kosz odstaw nad kadź.
+85 Przechyl kosz na bok i opróżnij go na tacę.|Nie mieszaj starych produktów z nowymi.
+86 W razie potrzeby wyjmij je szczypcami.|Postaw pusty kosz nad kadzią: olej ścieknie do niej, a nie na podłogę.
+88 Zapakuj tyle hash browns, ile potrzebujesz.
+90 Otwórz torebkę szczypcami i włóż hash brown.|W szczycie ustawiaj torebki od przodu do tyłu i od prawej do lewej.
+92 Podaj w ciągu 10 minut.
+93 Pierwsze weszło, pierwsze wychodzi.|Gdy minie czas przechowywania, od razu je wyrzuć.
+94 Na tym stanowisku jest gorący olej. Noś rękawice i bardzo uważaj.
+95 Przy oleju noś rękawice, fartuch i osłonę twarzy.|Nie dotykaj gorącego oleju i niczego do niego nie wrzucaj.
+96 Wlej olej, zanim włączysz frytownicę.|Skalibruj ją i sprawdź wyłącznik bezpieczeństwa.
+97 Włącz wyciąg przed włączeniem frytownicy.|Czyść tackę na tłuszcz w przewodzie.
+98 -1. Resztki węgla\2. Powietrze   3. Sól\4. Ciepło\5. Detergent\6. Woda
+99 Tych sześciu wrogów skraca życie oleju.|Zły olej obniża jakość.
+100 Naucz się zbierać resztki z oleju i uzupełniać jego poziom.
+101 Gdy w kadzi zostają resztki, olej się psuje i trzeba go częściej wymieniać, a to kosztuje.
+102 Przykryj kadź, gdy jej nie używasz, np. przy małym ruchu.|Wytrzyj okolicę suchą ściereczką.
+103 Gdy olej spadnie poniżej linii, dolej.|Zawsze utrzymuj olej na linii.
+104 Gdy oleju jest za mało, produkt nie jest zakryty i źle się smaży.|Gdy jest za dużo, nie dosmaży się.
+105 Wlewaj olej po krawędzi kadzi, aby nie pryskał.
+106 Czy wiesz, dlaczego stanowisko smażenia musi być czyste?
+107 To najbardziej widoczne miejsce w restauracji: zawsze musi być czyste.
+108 Czyść lustra, szyby i stojaki suchą ściereczką.
+109 Nie używaj sprzętu do sprzątania w strefie żywności. Brudne stanowisko pakowania obniża jakość.
+110 Zetrzyj sól i olej z tac i stojaków suchą ściereczką.
+111 Rozlany olej lub rozsypana sól sprawiają, że frytki są tłuste lub za słone.
+112 Gdy frytka spadnie na podłogę, podnieś ją szczypcami.
+113 Po sprzątaniu umyj ręce.
+114 Zamieć podłogę. Do sprzątania zdejmij fartuch, a potem umyj ręce.
+115 Rozlany olej od razu zetrzyj, aby nikt się nie poślizgnął i nie było pożaru.
+116 Łyżka cedzakowa|Sucha ściereczka|Olej do uzupełniania|Szczypce do hash browns|Torebki na hash browns
+117 Zapytaj menedżera, jak u was zarządza się zapasami.
+118 Szufelka do frytek|Sól|Solniczka|Torebki i pudełka
+119 W szczycie nie opuszczaj stanowiska. Powiedz zespołowi, gdy trzeba coś uzupełnić.|Brak składnika wstrzymuje produkcję.
+120 Znasz zasadę „pierwsze weszło, pierwsze wychodzi”?
+121 Najpierw używaj tego, co odłożono najwcześniej.
+122 Uważaj przy noszeniu kanistrów z olejem!
+123 Ugnij kolana i podnoś obiema rękami.|Nie podnoś plecami.
+124 Zadbany uniform|Czyste buty
+125 Noś identyfikator|Noś czapkę lub daszek|Zwiąż długie włosy|Noś czysty uniform
+149 Sprzątaj toalety co 30 minut.
+150 Myj i dezynfekuj toalety, pisuary i przewijaki.|Używaj środka do toalet McDonald's i jednorazowych ściereczek.
+151 W szczycie sprzątaj co 15 minut.
+152 Noś jednorazowe rękawiczki.
+153 Używaj sprzętu tylko do toalet.|Używaj papieru jednorazowego, np. toaletowego.
+154 Myj lustra i umywalki.
+155 Myj ściany, przegrody, drzwi i sprzęt.
+156 Myj toalety, pisuary i spłuczki.
+157 Myj podłogi i drzwi, aby usunąć zapachy.
+158 Usuwaj zapachy środkiem do toalet McDonald's.|Więcej w „Przewodniku C&S”.
+159 Sprawdź kosz przy stojaku na tace. W razie potrzeby ugnieć śmieci lub go opróżnij.
+160 Sprawdzaj go co 30 minut i w razie potrzeby ugnieć śmieci.|Wymień worek, zanim się przepełni.
+161 Zetrzyj resztki i plamy z krawędzi pokrywy.
+162 Podnoś śmieci z ziemi. Zamiataj kurz i drobne resztki.
+163 Zamiataj drobne śmieci: słomki, niedopałki i papierki.
+164 Sprzątnij rozsypane jedzenie.
+165 Zmyj plamy po jedzeniu gorącą wodą.
+166 Umyj gzymsy.
+167 Myj gzymsy regularnie.
+168 Wynieś śmieci do kontenera.
+169 Nie ciągnij worków po ziemi.|Nie zostawiaj worków na widoku na parkingu.
+170 Miejsce przy kontenerze ma być zamknięte i czyste. Nie rzucaj worków nad bramą.|Po powrocie umyj ręce.
+171 Jeśli leży śnieg, odgarnij go.
+172 W razie potrzeby usuń lód i śnieg z chodnika solą i łopatą.
+173 Obejrzyj plac zabaw.|Zadbaj, by był czysty.
+174 Sprawdzaj PlayPlace często w ciągu dnia.|Szukaj plam, śmieci i brudu.
+176 Opróżnij i umyj kosze, włóż nowe worki.
+177 W razie potrzeby zamknij strefę na czas sprzątania.
+178 W razie problemu możesz zamknąć wejście.|PlayPlace może być wewnątrz restauracji.
+179 To, jak obchodzisz się z żywnością, decyduje o jej jakości i bezpieczeństwie.
+180 Złe obchodzenie się z żywnością zawodzi klientów i obniża sprzedaż.
+181 McDonald's stosuje system HACCP.|HACCP: analiza zagrożeń i krytyczne punkty kontroli.
+182 Dzięki dobrej kontroli podajemy jedzenie bez bakterii, wirusów i szkodliwych substancji.
+183 Co zagraża bezpieczeństwu żywności?
+184 Szkodliwe bakterie i wirusy|Chemikalia (źle użyte środki czystości)|Ciała obce: szkło, metal
+185 To mikroorganizmy. Są wszędzie: w jedzeniu, wodzie, powietrzu, a nawet w twoim ciele.
+186 Nie wszystkie szkodzą, ale niektóre wywołują zatrucia.
+187 Jak chronić żywność przed szkodliwymi bakteriami?
+188 Dokładnie myj ręce|Używaj środków dezynfekcji|Ostrożnie z surowymi składnikami
+189 Dbaj o czystość|Trzymaj w chłodzie|Zabijaj bakterie
+190 Bakterie mnożą się w źle przechowywanej i wyrzuconej żywności.
+191 Przestrzegaj zasad przygotowania i przechowywania żywności.
+192 Zimne trzymaj w zimnie, a ciepłe w cieple, aby bakterie nie rosły.
+193 Chodzi o temperaturę wewnątrz produktów w UHC lub w szafce na nuggetsy.
+194 Jajka: 74°C|Kotlet 10:1: 69°C
+195 Dobre wysmażenie surowych składników, jak kotlety 10:1 i jajka, zabija szkodliwe bakterie.
+196 Między 4 a 60°C (strefa zagrożenia) bakterie w mięsie, jajkach i warzywach szybko się mnożą.
+197 Szafka grzewcza ma 60°C.|Przestrzegaj trwałości wtórnej każdego produktu.
+198 Produkty chłodzone trzymaj poniżej 4°C.
+199 Mrożonki trzymaj w -18°C lub niżej.
+200 Gdy chorujesz, zadzwoń i zostań w domu: przeziębienie, biegunka, nudności lub inne objawy infekcji.
+201 Ryzyko zarażenia innych ludzi i żywności jest duże.
+202 Jeśli źle się poczujesz w pracy, powiedz menedżerowi.
+203 Powiedz od razu: ryzyko przeniesienia zarazków jest duże.
+204 Nie dotykaj żywności, gdy masz rany lub skaleczenia na dłoniach.
+205 W ranach rosną bakterie, które przechodzą na jedzenie i wywołują zatrucia.
+206 Miej krótkie paznokcie.
+207 Długie paznokcie trudno umyć.|Bakterie zbierają się pod paznokciami i między palcami i przechodzą na jedzenie.
+208 Zwiąż długie włosy pod czapką lub daszkiem.
+209 Inaczej włosy mogą wpaść do jedzenia.|Zaniedbany wygląd zraża klientów.
+210 Przed pracą umyj ręce mydłem McDonald's.
+211 Mydło i właściwa metoda skutecznie usuwają bakterie i wirusy.
+212 Bakterie i wirusy z rąk przechodzą na wszystko, czego dotykasz, np. na stoły.
+213 To zakażenie krzyżowe.|Bezpieczeństwo żywności zaczyna się od czystych rąk.
+215 Częste i dokładne mycie rąk zapewnia bezpieczne jedzenie.
+216 -1. Czapka/daszek i fartuch\2. Czyste ubranie\3. Myj aż do łokci
+217 -4. Dość mydła\5. Pocieraj\6. Spłucz\7. Osusz papierem
+218 Pocieraj dłonią o dłoń.
+219 Spleć palce i pocieraj między nimi.
+220 Pocieraj grzbiet dłoni drugą dłonią.
+221 Pocieraj grzbiety palców dłońmi.
+222 Obejmij kciuk drugą dłonią i pocieraj od nasady.
+223 Kciuk obejmującej dłoni pociera drugi kciuk.
+224 Dokładnie wyszoruj pod paznokciami.
+225 Pomaga tu szczoteczka do paznokci.
+226 Umyj starannie od nadgarstka do łokcia.
+227 Spłucz bieżącą wodą i osusz papierem.|Płucz pięć sekund kubkiem 18 oz, pełnym co najmniej w 80%.
+228 Co najmniej raz na godzinę|Po toalecie i po sprzątaniu|Przed pracą|Przed dotknięciem żywności
+229 Po przerwie|Po dotknięciu śmieci|Po podniesieniu czegoś z podłogi|Po dotknięciu twarzy
+230 Szkodliwe mikroorganizmy przechodzą z surowej żywności na gotową.
+231 Surowe kotlety 10:1, jajka i kiełbasa mogą mieć groźne bakterie.
+232 Mogą też przejść na żywność, której się nie smaży.
+233 Bakterie z surowej żywności przenoszą się przez ręce, narzędzia i sprzęt.
+234 Rysunek pokazuje, jak do tego dochodzi.
+235 Ktoś dotyka surowej żywności, a potem sprzętu. Inna osoba dotyka tego sprzętu, a potem innego jedzenia.
+236 Po dotknięciu surowej żywności od razu wytrzyj lub umyj ręce.
+237 Żywność skażona chemikaliami nie jest bezpieczna.
+238 Trzymaj żywność co najmniej 15 cm nad podłogą.|Przestrzegaj instrukcji na detergentach.
+239 Źle użyte lub źle przechowywane chemikalia mogą skazić żywność.
+240 Trzymaj chemikalia osobno, z dala od żywności.|Oznacz je, aby uniknąć pomyłek.|Używaj tylko środków z restauracji.
+241 Przy żywności używaj tylko alkoholu w sprayu McDonald's.
+242 Kawałek metalu lub plastiku w jedzeniu jest bardzo groźny.
+243 Od razu zgłoś menedżerowi usterki: luźne śruby, zepsute kosze, pęknięty plastik...
+244 Dbaj, aby ciała obce nie trafiły do żywności.
+245 Zawiń żywność, zanim ją odłożysz.|Nie stawiaj kartonów z żywnością na podłodze.
+246 Nie obcinaj krawędzi kartonów.|Przykryj folią kotlety w zamrażarce przy grillu.
+247 To czas od wyjęcia składnika z chłodni do jego użycia.
+248 Po otwarciu składnik jest świeży tylko przez pewien czas.
+249 Potem składnik nie spełnia norm McDonald's i trzeba go wyrzucić.
+251 Surowe jajko na skorupce może być skażone i wywołać zatrucie. Ściśle przestrzegaj kroków.
+252 Połóż na stanowisku chusteczki antybakteryjne. Zmieniaj je co najmniej raz na godzinę lub gdy wyschną albo się zabrudzą.
+253 Jajowar: 132-138°C
+254 Przy złym ustawieniu jedzenie jest surowe lub przesmażone.|Dlatego temperatura każdego urządzenia jest tak ważna.
+255 Jajowar\Standard: 2 min\Dłużej: 2 min 30 s
+256 Skorzystaj z listy bezpieczeństwa i z czasu z poprzedniego dnia.
+257 Zanim zmienisz czas, zapytaj menedżera. To on sprawdza i dostosowuje temperatury.
+258 Tabela UHC pokazuje, ile trzeba przygotować.
+259 Sprawdzaj w niej zapas składników. Zależy on od sprzedaży restauracji.
+260 Pokazuje, co przygotować przy danym ruchu (mały, zwykły, szczyt).
+261 Bez tabeli UHC produktów jest za dużo lub za mało i restauracja traci pieniądze.
+262 Unikaj zakażenia krzyżowego.
+263 Skorupkę od razu wyrzuć do pojemnika przy jajowarze. Nigdy nie odkładaj jej do wytłoczki.
+264 Surowe jajko ze skorupki może skazić całe jajka.
+265 Żółta łopatka Hutzler jest tylko do surowych jajek. Ma własny kwadratowy pojemnik.
+266 Przebij żółtka żółtą łopatką Hutzler.|Łopatki do jajek używaj do bekonu kanadyjskiego i do wyjmowania jajek.
+267 Odkładaj łopatkę do kwadratowego pojemnika i myj ją co cztery godziny.
+268 Przyciśnij czubek łopatki do gorącej płyty, aby go wysterylizować.
+269 Jajka muszą mieć w środku co najmniej 60°C.
+270 Powyżej 60°C szkodliwe bakterie nie rosną.
+271 Dobrze ścięte|Ładny kształt|Ciepłe i soczyste
+272 132-138°C|Standard: 2 min|Dłużej: 2 min 30 s
+273 Jajka muszą mieć temperaturę pokojową.|Wlej letnią wodę do dzbanka.
+274 Spryskaj jajowar olejem.
+275 Spryskaj każdy pierścień 2-3 razy z wysokości 10 cm.
+276 Wbijaj jajka po jednym na środek pierścieni.
+277 Stuknij jajkiem o płaską powierzchnię i otwórz je nad środkiem pierścienia.|Skorupki do pojemnika obok, bez kawałków w jajku.
+278 Kawałki skorupki wyjmij sterylną pęsetą.|Wyrzuć jajka o dziwnym kolorze lub wyglądzie.
+279 Wytrzyj ręce chusteczką antybakteryjną, aby uniknąć skażenia.
+280 Obróć żółtko żółtą łopatką Hutzler, jak pokazano.
+281 Do surowych jajek używaj tylko żółtej łopatki Hutzler, aby uniknąć skażenia.
+282 Przyłóż czubek łopatki do każdego żółtka i obróć o 180°, aby je spłaszczyć.
+283 Zamknij pokrywę, wlej letnią wodę do lejka i włącz minutnik.
+284 Gdy woda jest za zimna, pary jest za mało i jajka źle się ścinają.
+286 Przygotuj tacę UHC z czystym papierem.
+287 Zawsze używaj czystych tac i papieru.|Papier trzyma ciepło i chroni przed skażeniem.
+288 Wyjmij jajka z jajowaru.
+289 Po drugim sygnale od razu otwórz pokrywę, a potem po kolei pierścienie.
+290 Przełóż jajka łopatką do jajek na tacę UHC.|Do 18 jajek na tacy (3 kolumny, 6 rzędów).
+291 Żółtko ma być ścięte i nie może płynąć.|Jajko jest soczyste, ale bez płynnych miejsc.
+292 Brzegi muszą być całe, a jajko nie może się trząść.
+294 Wstaw tacę do UHC i włącz minutnik.
+295 Wstaw tacę na jej miejsce w UHC i włącz minutnik.|Przechowywanie: 20 min.|Temperatura UHC: 79°C.
+296 Umyj i odstaw jajowar.
+297 Myj sprzęt do jajek, tace UHC i narzędzia co najmniej raz na cztery godziny.
+298 Lekko nierówne|Chrupiące|Dobrze opieczone
+299 Czas dla 5 muffinów\(sprawdzaj na oko)|HEMT-12: 50-55 s|MT12: 85-90 s
+300 Rozdziel połówki muffina.
+301 Trzymaj muffin obiema rękami i ostrożnie rozdziel połówki kciukami.|Nie skręcaj go, bo się rozerwie.
+302 Ułóż je na dużej łopatce.
+303 Przecięciem do góry: wierzch przy uchwycie, spód z przodu.
+304 Wsuń dużą łopatkę do opiekacza.
+305 Wsuń łopatkę z muffinami do opiekacza i pociągnij dźwignię, aby ją wyjąć.|Łopatki trzymaj pod opiekaczem.
+307 Wyjmij muffiny z opiekacza.
+308 Gdy opiekacz zadzwoni, pociągnij dźwignię, aby go zatrzymać.
+309 Wyjmij muffiny łopatką z opiekacza.|Sprawdź, czy są wszystkie połówki.
+310 Spryskaj muffiny olejem.
+311 Trzy psiknięcia na opieczoną stronę wierzchu dają maślany smak.
+312 Ułóż muffiny na tacy UHC.
+313 Przełóż je z łopatki na tacę, opieczoną stroną spodu do góry.
+314 Połóż wierzch na spodzie, opieczoną stroną w dół, równo z brzegiem.|Najwyżej 5 na tacę UHC (1 kolumna, 5 rzędów).
+316 Wstaw je do UHC i włącz minutnik.
+317 Wstaw tacę na jej miejsce w UHC i włącz minutnik.|Przechowywanie: najwyżej 20 min.|Temperatura UHC: 79°C.
+318 Wyrzuć pozostałe muffiny po tym czasie lub po zakończeniu śniadań.
+319 Lekko nierówne|Sprężyste z zewnątrz, miękkie w środku.
+320 Zacznij wstępny Q-ing, gdy griddle cakes są jeszcze zamrożone.
+321 Po Q-ing studź je 8 min, zanim złożysz McGriddle.|W dużym pojemniku Q-ing mieszczą się do 3 porcji (6 sztuk).
+322 W czasie śniadań powtórz wstępny Q-ing, jeśli trzeba.|Dla jakości nie przekraczaj pełnej partii.
+323 Wyjmij z zamrażarki tyle ciastek, ile potrzebujesz.
+324 Po śniadaniach odnieś worki do chłodni. Następnego dnia użyj ich najpierw.
+325 Połóż papier w dużym pojemniku Q-ing i ułóż griddle cakes.
+326 Układaj je po jednym, logo M do dołu, i zamknij pokrywę.|Papier starcza na całe śniadanie; wymień go, gdy się podrze.
+327 Wstaw duży pojemnik do pieca Q-ing.
+328 Gdy zadzwoni, otwórz drzwiczki i wyjmij griddle cakes szczypcami z pojemnika.
+329 Wyjmuj je ostrożnie, aby papier się do nich nie przykleił.
+330 Wymień papier, gdy się podrze.
+331 Przełóż je do pojemnika do rozmrażania lub na aluminiową tacę.|Użyj szczypiec i nie przykrywaj.
+332 Ten pojemnik jest tylko do griddle cakes. Myj go przed każdym użyciem.
+333 Pojemnik do rozmrażania: 20 porcji (40 sztuk), 2 kolumny, 20 rzędów|Taca aluminiowa: 18 porcji (36 sztuk), 2 kolumny, 18 rzędów
+334 Te pojemniki i tace mogą być gorące.
+335 Złóż papier UHC na pół, zapisz na nim czas przechowywania i połóż go na pojemniku.
+336 U góry: godzina 8 min po ostatnim griddle cake. Na dole: ta godzina plus trzy godziny.
+337 Nie używaj tu ołówka, aby nic nie zanieczyścić. Pisz długopisem.
+338 Po zapisaniu czasu studź je na bunkrze lub pod UHC.
+339 Ostudzone przełóż szczypcami do kwadratowego pojemnika z kratką, bez przykrycia.
+340 Pojemnik 1/2: najwyżej 24 porcje (48 sztuk), 6 kolumn, 8 rzędów|Pojemnik 1/3: najwyżej 12 porcji (24 sztuki), 6 kolumn, 4 rzędy
+341 Papier z czasem idzie razem z ciastkami do kwadratowego pojemnika.
+342 Gdy papier się podrze, zrób nowy.
+343 Nie bierz ciastek prosto z pojemnika do rozmrażania ani z tacy.|Pilnuj zapisanego czasu.
+344 Bardzo gorący|Soczysty|Dobrze wysmażony
+345 Mrożone kotlety z kiełbasy są surowe i mogą mieć bakterie.
+346 Aby uniknąć skażenia, przestrzegaj zasad bezpieczeństwa.
+347 Połóż chusteczki antybakteryjne przy zamrażarce grilla. Zmieniaj je co najmniej raz na godzinę lub gdy wyschną albo się zabrudzą.
+348 Płyta górna: 218°C|Grill: 177°C
+349 Przy złym ustawieniu kotlety są surowe lub przesmażone.|Dlatego temperatura grilla jest tak ważna.
+350 Kotlet z kiełbasy: 82 s
+351 Ustawienia zmienisz na przednim panelu grilla.
+352 Grill automatyczny sam ustawia wysokość płyty dla wybranego produktu.
+353 Płyta górna: 218°C|Grill: 177°C|Czas: około 82 s\(kotlet z kiełbasy)
+354 Przygotuj chusteczki.|Zapytaj menedżera o zasady higieny.
+355 Otwórz płytę i wyjmij kotlety z zamrażarki przy grillu.
+356 Układaj kotlety od przodu do tyłu i od lewej do prawej.
+357 Zamknij płytę i wytrzyj ręce chusteczką.
+358 Przełóż 4 kotlety na tacę UHC, od przodu do tyłu i od lewej do prawej.
+359 Zdejmij je najwyżej w 18 s.|Najwyżej 24 kotlety na tacę UHC (4 kolumny, 6 rzędów).
+360 Wsuń łopatkę pod kotlet i przytrzymaj go szarą łopatką Hutzler.|Zdejmuj po jednym i układaj po cztery.
+361 Przy tępym ostrzu kotlety się łamią i wysychają w czasie przechowywania.
+362 Przechyl łopatkę, aby sok ściekł. Dociśnij szarą łopatką Hutzler i przełóż na tacę UHC z papierem.
+363 Nie mieszaj starych i nowych kotletów na jednej tacy.
+364 Wstaw tacę do UHC i włącz minutnik.
+365 Wstaw tacę na jej miejsce w UHC i włącz minutnik.|Przechowywanie: najwyżej 60 min.|Temperatura UHC: 79°C.
+366 Gdy UHC zadzwoni i pokaże „00”, wyrzuć kotlety. Nie ustawiaj minutnika od nowa. Tak dbamy o jakość.
+367 Kotlety muszą mieć co najmniej 60°C.
+368 Oczyść grill, naciśnij przycisk czuwania i wytrzyj ręce chusteczką.
+369 Aby uniknąć skażenia, wytrzyj ręce po naciśnięciu przycisku czuwania.
+373 Jajowar: 135°C (4 s)|Grill: 177°C (3 s)
+374 Zawsze używaj czystych tac i papieru.
+375 Wyjmij bekon kanadyjski z lodówki.
+376 Wyjmij tylko tyle, ile zużyjesz w 30 minut.
+377 Połóż bekon na chłodnej części jajowaru lub grilla.
+378 Połóż go 5-10 cm od przedniej krawędzi.|Najwyżej sześć plastrów.
+379 Obróć bekon kanadyjski.
+380 Gdy leży sześć plastrów, obróć je.|Po 3-4 s obróć je w tej samej kolejności łopatką do jajek lub do mięsa.
+381 Zdejmuj bekon kanadyjski po trzy plastry.
+382 Zdejmij go, gdy obrócisz wszystkie sześć plastrów.|Łopatką do jajek lub mięsa, w tej samej kolejności.
+383 Kładź plaster na sąsiedni, do trzech.|Przełóż je na tacę UHC z papierem.
+386 Wstaw tacę na jej miejsce w UHC i włącz minutnik.|Przechowywanie: najwyżej 30 min.|Temperatura UHC: 79°C.
+387 Gdy UHC zadzwoni i pokaże „00”, wyrzuć bekon. Nie ustawiaj minutnika od nowa. Tak dbamy o jakość.
+388 Grill jest gorący. Uważaj.|Oparzenie od razu polej zimną wodą.
+389 Noś rękawice, aby się nie oparzyć.
+390 Do końcowego czyszczenia załóż rękawice i użyj środka McDonald's do wysokich temperatur.
+391 Czyść grill po każdej partii.
+392 -1. Zeskrob grill od przodu do tyłu.\2. Przesuń ściągaczkę z góry na dół po folii grilla.
+393 -3. Ściągaczką zgarnij olej od tyłu do rynny na tłuszcz.\4. Wycieraj brzegi folii i płytę co najmniej co 15 min.
+394 -5. Wytrzyj narzędzia wilgotną ściereczką i odłóż je.\6. Naciśnij przycisk czuwania, aby zamknąć płytę.
+395 Zapasy według zasady 24/2.
+396 Papier: zapas na 24 h. Mrożonki w zamrażarce przy grillu: na 2 h.|Zapytaj menedżera o zasady w restauracji.
+397 W szczycie nie opuszczaj stanowiska. Powiedz zespołowi, gdy trzeba coś uzupełnić, aby grill nie stanął.
+398 Brak składnika spowalnia obsługę.
+399 Czyść zapasowe ostrza łopatki i skrobaka.
+400 Tępe ostrze łamie kotlety przy zdejmowaniu z grilla.
+401 Złamany kotlet traci sok, wysycha i ma gorszą jakość.
+402 Czyść łopatkę i skrobak pięć razy dziennie.
+403 Otwarcie|Przed obiadem|Po obiedzie|Przed kolacją|Po kolacji
+404 Myj i sterylizuj sprzęt i narzędzia.
+405 Myj i dezynfekuj tace UHC, narzędzia i uchwyty co najmniej raz na cztery godziny.
+406 To zatrzymuje rozwój bakterii na sprzęcie.
+407 Umyj podłogę wokół grilla.
+408 Myj podłogi co najmniej pięć razy dziennie.
+409 Zmieniaj folię grilla codziennie.
+410 Gdy jedzenie się przykleja.|Gdy folia się podrze.|Gdy czarnobrązowa powłoka się zetrze.
+411 Resztki węgla na folii osłabiają ciepło i pogarszają smak i wygląd kotletów.
+412 Często wycieraj górę i przód grilla.
+413 Używaj czystej, sterylnej ściereczki.|Powierzchnia ma być bez tłuszczu i odcisków palców.
+414 Gdy rynna na tłuszcz jest pełna w 3/4, opróżnij ją do specjalnego wiadra.
+415 Najpierw poproś trenera, aby ci pokazał.
+416 Rynna na tłuszcz jest ciężka. Nie rozlej go i się nie oparz.
+417 Rozlany tłuszcz od razu zetrzyj.|Noś rękawice, aby się nie oparzyć.
+418 Przy złej temperaturze kotlety są surowe lub przesmażone.
+419 Kotlet 10:1 musi mieć w środku 69°C. Dlatego tak ważne jest dobre ustawienie grilla dla każdego produktu.
+420 Dostosuj czas, aby kotlet 10:1 miał w środku właściwą temperaturę.|Połóż chusteczki antybakteryjne przy zamrażarce grilla.
+421 Kotlet 10:1: 38 s|Kotlet teriyaki: 80 s|Kotlet 4:1: zapytaj menedżera
+422 Są różowe i łatwo się rozdzielają.
+423 Jakość spada, gdy:\・zbyt długo leżą w zamrażarce przy grillu;\・drzwi zamrażarki są otwarte.
+424 Jakość spada też, gdy:\・temperatura nie mieści się między -23 a -18°C.
+425 Wyrzuć surowe kotlety, które są brązowe, jaskrawoczerwone lub białe.|Wyrzuć te, które trudno rozdzielić lub mają dużo lodu.
+426 Płyta górna: 218°C|Grill: 177°C|Czas: około 38 s
+427 Poproś menedżera, aby sprawdził wybrany produkt.
+429 Układaj kotlety 10:1 od lewej do prawej.|Jeśli po smażeniu brzegi są czerwone, nie używaj ich.
+430 Postaw tacę UHC przy grillu.|Zawsze używaj czystych tac i papieru.|Papier trzyma ciepło i chroni przed skażeniem.
+431 Gdy płyta się otworzy, przypraw kotlety.
+432 Przyprawa nie może być poniżej linii w dozowniku.|Inaczej może wysypać się podwójna ilość.
+433 Dwa przednie rzędy: przechyl dozownik, otwory równolegle do kotletów. Z tyłu: przechyl go i posyp.
+434 Jeśli choć trochę przesuniesz tylne kotlety, przyprawa rozłoży się nierówno.
+435 Przełóż kotlety na tacę UHC, od przodu do tyłu.
+436 Zdejmij je od razu po usmażeniu. Inaczej wyschną i stracą smak.
+437 Łopatką do mięsa i szarą łopatką Hutzler zdejmuj po jednym i układaj po cztery.
+438 Nie odsączaj soku.|Wytrzyj sok z łopatki chusteczką, zanim znów jej użyjesz.
+439 Pilnuj czasu zdejmowania. Liczy się od otwarcia płyty do chwili, gdy ostatni kotlet trafi na tacę UHC.
+440 Zdejmij je najwyżej w 18 s.|Najwyżej 16 kotletów na tacę UHC (4 kolumny, 4 rzędy).
+442 Używaj dwóch łopatek, aby nie dotykać jedzenia rękami.
+443 Wstaw tacę na jej miejsce w UHC i włącz minutnik.|Przechowywanie: najwyżej 15 min.|Temperatura UHC: 85°C.
+445 Jeśli po smażeniu brzegi kotletów 10:1 są czerwone, nie używaj ich.
+446 Płyta górna: 218°C|Grill: 177°C|Czas: zapytaj menedżera
+449 Układaj kotlety 4:1 od przodu do tyłu.
+450 Trzymaj się schematu układania.|Najwyżej sześć kotletów naraz.
+452 Połóż papier na tacy UHC 1/3 i zawieś ją na grillu.
+454 Gdy płyta się otworzy, przypraw kotlety 4:1, jak pokazano.
+455 Nie dotykaj górnej płyty.|Przyprawiaj od przodu do tyłu, zgodnie z ruchem zegara.
+456 Przełóż kotlety 4:1 na tacę UHC, od przodu do tyłu.
+457 Zdejmuj po trzy, od przodu do tyłu.|Nie odsączaj soku.|Uważaj, aby się nie połamały.
+458 Po każdym użyciu wytrzyj łopatkę i odłóż do uchwytu.|Przestrzegaj rotacji i odkładaj ją na miejsce.
+459 Czas zdejmowania: 15 s (sześć kotletów).|Najwyżej 12 kotletów na tacę (3 kolumny, 4 rzędy).
+462 Kotlety 4:1 muszą mieć co najmniej 60°C.
+464 Oczyść grill skrobakiem i ściągaczką.|Resztki węgla usuń ścierką do grilla.
+466 Natnij brzeg. Kotlety 4:1 są grube i mogą być jeszcze czerwone. Sprawdź, czy nie są surowe w środku.
+467 Gdy w szczycie kończą się kotlety, zrób następną partię, zanim UHC będzie pusty.
+468 Nie dotykaj górnej płyty.|Przyprawiaj od przodu do tyłu odwróconym S (zygzakiem).
+470 To smażenie kilku partii kotletów 10:1 jedna po drugiej.
+471 Dzięki temu w UHC jest dość kotletów.|Zapytaj menedżera, kiedy to stosować.
+472 Sprawdź zapasy.
+473 Otwórz płytę.
+474 Ułóż partię A i zamknij płytę.
+475 Masz 10 s na ułożenie kotletów 10:1.
+476 Ułóż partię B i zamknij płytę.
+478 Przypraw i zdejmij partię A.
+479 Przypraw kotlety, zdejmij je i ułóż w stos na tacy UHC.
+480 Przypraw i zdejmij partię B.
+481 Wstaw tacę do UHC.
+482 Włącz minutnik UHC.
+483 Płyta górna: 218°C|Grill: 177°C|Czas: około 80 s
+484 Wybrany produkt:\TERIYAKI (grill automatyczny)
+486 Najwyżej 9 kotletów naraz, ułożonych jak 10:1.|Chusteczki nie są potrzebne: sos teriyaki zabija bakterie.
+487 Zamknij płytę i przygotuj tacę UHC z czystym papierem.
+488 Gdy płyta się otworzy, przełóż kotlety na tacę UHC, od przodu do tyłu.
+489 Użyj łopatki do mięsa i szarej łopatki Hutzler.|Zdejmuj po jednym i układaj po cztery.
+490 Wytrzyj sok z łopatki chusteczką, zanim znów jej użyjesz.|Najwyżej 16 kotletów na tacę UHC (4 kolumny, 4 rzędy).
+492 Wstaw tacę na jej miejsce w UHC i włącz minutnik.|Przechowywanie: najwyżej 60 min.|Temperatura UHC: 85°C.
+494 Oczyść grill i naciśnij przycisk czuwania, aby zamknąć płytę.
+495 Najwyżej 8 kotletów naraz, ułożonych jak 10:1.|Chusteczki nie są potrzebne: sos teriyaki zabija bakterie.
+498 Praca każdej osoby wpływa na zadowolenie klientów.
+499 Nasz cel: świeże jedzenie ze składników trzymanych we właściwej temperaturze.
+500 Szybkość jest ważna: przy wolnej obsłudze klient czeka. Ale kanapki muszą też dobrze wyglądać.
+501 Wszyscy dotykają jedzenia: każdy odpowiada za jego bezpieczeństwo.
+502 -(kanapka)|Ciepła|Świeża|Apetyczna|Bezpieczna

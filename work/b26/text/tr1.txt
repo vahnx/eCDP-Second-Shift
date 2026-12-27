@@ -1,0 +1,441 @@
+0 Taze ve sıcacık|Tuzu tam kıvamında|Dolu dolu poşetler
+1 Sıcaklık: 168°C|Süre: 2 dk 55 sn ± 5 sn, dolu hazne
+2 Yağ çok sıcaktır!|Sepeti doldurmadan önce zamanlayıcıyı “Patates Kızartması”na ayarlayın.
+3 -(poşetle birlikte)|Küçük: 75 g|Orta: 143 g|Büyük: 181 g
+4 Ağırlığı patates terazisiyle kontrol edin.|Yeterli poşet, kutu ve tuz bulundurun.|Yağın çizgiye ulaştığını kontrol edin.
+5 McDonald's sabununu kullanın. Ellerinizi iyice yıkayıp kâğıt havluyla kurulayın.
+6 Ellerinizi en az saatte bir yıkayın.
+7 Patatesleri çıkarın. Torbanın üstünü açın.
+8 Donmuş patatesler kolay kırılır, dikkatli olun.|Dondurucuda saklanırlar. Yalnızca gerektiği kadar ve gerektiğinde çıkarın.
+9 Çözülen patatesleri yeniden dondurmayın.|Kapanışta kalanları atın.|Buz kristalli patatesleri de atın.
+10 Torbayı hazneye yerleştirip patatesleri yavaşça dökün.
+11 Patatesler kırılgandır. Torbayı sallamadan dikkatle dökün.|Kaliteyi korumak için tüm adımları uygulayın.
+12 Sonraki torbayı ters yönden dökün ve hazneyi kapatın.
+13 Torbaları hazneye sırayla iki yönden dökün.|Yarım torbaları katlayıp dondurucuya geri koyun. Boşları atın.
+14 Sepet başına miktarı ayarlayın.
+15 Miktar düğmesini istenen miktara getirin.
+16 Sepeti üst kılavuza yerleştirin. Belirli aralıklarla dolar.
+17 Sepetteki pişmiş patates artıklarını çıkarın.|Teli gevşek veya hasarlı sepet kullanmayın.
+18 Tepsiyi tezgâha koyup dört sepeti yan yana dizin.
+20 Sepetleri ikişer ikişer, soldan sağa doldurun.
+21 Patatesleri sepetlere eşit paylaştırın.|Kırılgandırlar: torbayı sallamayın.|Dökerken elinizle hafifçe yönlendirin.
+22 Sakin saatler: torba başına altı sepet.|Normal ve yoğun saatler: torba başına dört sepet.|Özel tepsiye düşen patatesler sepete konur.
+23 Sepetleri gösterilen sırayla askıya asın.
+24 Patateslerin kalitesi için adımları uygulayın.|Yarım torbaları katlayıp dondurucuya geri koyun. Boşları atın.
+25 Sepeti dağıtıcının ön tarafından alın.
+26 Fritöz tarafındaki alt sepeti alın.
+27 Paketleme yeri sağdaysa sepetleri gösterilen sırayla koyun.
+28 Yağın sıcaklığını korumak için sepetleri haznede dönüşümlü yerleştirin.|Sepetler arasında en az 30 sn bekleyin.
+29 Sepeti hazneye koyup zamanlayıcıyı başlatın.
+30 Zamanlayıcı çalınca (30 sn sonra) sepeti kaldırıp 3-4 kez sallayın.
+31 Sallayınca patatesler yapışmaz ve daha eşit kızarır.
+32 Küreğin düz tarafıyla tepsideki patatesleri patates rafına doğru itin.
+34 Zamanlayıcı çalınca kapatın. Sepeti çıkarıp yağını 5-10 sn süzün.
+35 Sepeti hazne üzerinde çarpmadan hafifçe sallayın.|Rengi kontrol edin: altın sarısı olmalı.
+36 Yağ süzülünce bekletme zamanlayıcısını başlatın.
+37 Patateslerin görünümünü kontrol edip bekletme zamanlayıcısını başlatın.
+38 Şimdi patatesleri paketleme tepsisine aktarın.
+39 Eski ve yeni patatesleri karıştırmayın.
+41 Süzülmesi için sepeti yeniden haznenin üzerine koyun.
+42 Boş sepeti haznenin üzerine koyun: yağ yere değil hazneye damlar.|Sonra sepeti askıya asın.
+43 Hemen tuzlayın ve hepsini karıştırın.
+44 Tuzu tuzlukla üç yay çizerek serpin.|Tuz yağı bozar: hazneden uzak tutun.
+45 Tuzladıktan sonra patatesleri kırmadan kürekle karıştırın!
+46 Bir elinizle küreği, diğeriyle poşeti veya kutuyu tutun.
+47 Sakin saatlerde yalnızca gerektiği kadar paketleyin.|Patatesleri rafta değil, tepside tutun.
+48 Normal ve yoğun saatlerde rafa L, M ve S boy koyun.|Öndeki iki sırayı boş bırakın.
+49 Küreğin dar ucunu poşete sokun. Kutuyu yanlarından sıkıp altından iterek açın.
+50 Küreği ve poşeti tek elle tutun.
+51 Sapı başparmak ve işaret parmağıyla tutun. Diğer parmaklar poşeti arkadan tutar ve küreği destekler.
+52 Patatesler dikleşsin diye küreği iki yana eğin ve poşete doldurun.
+53 Patatesleri zorla sokmayın.
+54 Küreği ve kutuyu ayrı ellerle tutun. Kutuyu ezmeyin.
+55 Paketlenen patatesleri rafa koyun.
+57 7 dakika içinde servis edin.
+58 Bekletme süresi dolan patatesleri hemen atın.
+59 1. sepeti yağa koyun.
+60 Burada paketleme yeri sağdadır.|Bu yöntemi restoran sakinken kullanın.
+61 Zamanlayıcı çalınca sepeti kaldırın, süzün ve bekletme süresini başlatın.
+62 5-10 sn süzün.
+63 2. sepeti koyduktan sonra 1. sepeti paketleme tepsisine boşaltın.
+65 1. sepeti koyun. 30 sn sonra kaldırıp sallayın ve 2. sepeti koyun.
+66 Bu yöntemi restoran kalabalıkken kullanın.
+67 3. sepeti 30 sn sonra, 4. sepeti bir 30 sn daha sonra koyun.
+68 Zamanlayıcı çalınca sepetleri 1'den başlayarak sırayla çıkarın.
+69 Sepeti çıkarın, 5-10 sn süzün ve bekletme süresini başlatın.|Tepsiye boşaltın, tuzlayın, karıştırın ve paketleyin.
+70 Yoğunluk bitene kadar bunu tekrarlayın.
+71 Sıcak ve taze|Dışı çıtır|Altın sarısı
+72 Sıcaklık: 182°C|Süre: 2 dk 45 sn ± 5 sn
+73 Yağ çok sıcaktır!|Yeterli poşet bulundurun.|Yağın çizgiye ulaştığını kontrol edin.
+75 Hash brown'ları sepetlere gösterildiği gibi koyun (paketleme sağda).
+76 Kırıntı düşmesin diye sepetleri yağdan uzakta doldurun.
+77 Sepete tel kapağı takın.|Bir sepete en çok sekiz hash brown sığar, her bölmeye bir tane.
+78 Sepeti yağa koyup zamanlayıcıyı başlatın.
+79 Haznede başka sepet varsa en az 30 sn bekleyin.
+80 Zamanlayıcı çalınca sepeti çıkarıp 5-10 sn süzün.
+81 Sepeti hazne üzerinde çarpmadan dikkatle sallayın.
+82 Süzüldükten sonra bekletme zamanlayıcısını başlatın.
+83 Ürünün görünümünü kontrol edip bekletme zamanlayıcısını başlatın.
+84 Paketleme tepsisine aktarın. Boş sepet haznenin üzerine döner.
+85 Sepeti yana yatırıp tepsiye boşaltın.|Eski ve yeni ürünleri karıştırmayın.
+86 Gerekirse maşayla çıkarın.|Boş sepeti haznenin üzerine koyun: yağ yere değil hazneye damlar.
+88 Gerektiği kadar hash brown paketleyin.
+90 Poşeti maşayla açıp hash brown'ı koyun.|Yoğun saatlerde önden arkaya, sağdan sola dizin.
+92 10 dakika içinde servis edin.
+93 İlk giren ilk çıkar.|Bekletme süresi dolanları hemen atın.
+94 Bu istasyonda kızgın yağ var. Eldiven takın ve çok dikkatli olun.
+95 Yağla çalışırken eldiven, önlük ve yüz siperi takın.|Kızgın yağa dokunmayın, içine bir şey atmayın.
+96 Fritözü açmadan önce yağı doldurun.|Fritözü kalibre edin ve emniyet şalterini kontrol edin.
+97 Fritözden önce davlumbazı çalıştırın.|Kanaldaki yağ kabını temizleyin.
+98 -1. Karbon artığı\2. Hava   3. Tuz\4. Isı\5. Deterjan\6. Su
+99 Bu altı düşman yağın ömrünü kısaltır.|Bozulan yağ kaliteyi düşürür.
+100 Yağın artıklarını süzmeyi ve yağ eklemeyi öğrenin.
+101 Haznede karbon kalırsa yağ bozulur ve daha sık değişmesi gerekir. Bu da pahalıdır.
+102 Kullanılmayan haznenin üstünü örtün, örneğin sakin saatlerde.|Çevresini kuru bezle silin.
+103 Yağ çizginin altına inerse ekleyin.|Yağı hep çizgide tutun.
+104 Yağ azsa ürünün üstü örtülmez ve iyi kızarmaz.|Yağ çoksa ürün tam pişmez.
+105 Sıçramaması için yağı haznenin kenarından dökün.
+106 Kızartma yerinin neden temiz olması gerektiğini biliyor musunuz?
+107 Restoranın en çok görünen yeridir: her zaman temiz olmalıdır.
+108 Ayna, cam ve rafları kuru bezle silin.
+109 Gıda alanında temizlik aletleri kullanmayın. Kirli paketleme yeri kaliteyi düşürür.
+110 Tepsi ve raflardaki tuzu ve yağı kuru bezle silin.
+111 Dökülen yağ veya tuz patatesleri yağlı ya da fazla tuzlu yapar.
+112 Yere patates düşerse maşayla alın.
+113 Temizlikten sonra ellerinizi yıkayın.
+114 Zemini süpürün. Temizlikte önlüğünüzü çıkarın, sonra ellerinizi yıkayın.
+115 Kayma ve yangını önlemek için dökülen yağı hemen silin.
+116 Kevgir|Kuru bez|Ekleme yağı|Hash brown maşası|Hash brown poşeti
+117 Restoranınızda stokun nasıl yönetildiğini müdürünüze sorun.
+118 Patates küreği|Tuz|Tuzluk|Poşetler ve kutular
+119 Yoğun saatlerde yerinizden ayrılmayın. Eksilen stoku ekibe söyleyin.|Eksik malzeme üretimi aksatır.
+120 “İlk giren ilk çıkar” kuralını biliyor musunuz?
+121 Önce ilk konulanı kullanın.
+122 Yağ bidonlarını taşırken dikkat edin!
+123 Dizlerinizi bükün ve iki kolunuzla kaldırın.|Sırtınızla kaldırmayın.
+124 Düzgün üniforma|Temiz ayakkabı
+125 İsim kartınızı takın|Şapka veya siperlik takın|Uzun saçı toplayın|Temiz üniforma giyin
+149 Tuvaletleri 30 dakikada bir temizleyin.
+150 Klozet, pisuar ve bez değiştirme masalarını temizleyip dezenfekte edin.|McDonald's tuvalet temizleyicisi ve tek kullanımlık bez kullanın.
+151 Yoğun saatlerde 15 dakikada bir temizleyin.
+152 Tek kullanımlık eldiven takın.
+153 Tuvalete özel aletleri kullanın.|Tuvalet kâğıdı gibi tek kullanımlık kâğıt kullanın.
+154 Aynaları ve lavaboları temizleyin.
+155 Duvarları, bölmeleri, kapıları ve donanımı temizleyin.
+156 Klozetleri, pisuarları ve rezervuarları temizleyin.
+157 Kokuları gidermek için zemini ve kapıları temizleyin.
+158 Kokuları McDonald's tuvalet temizleyicisiyle giderin.|Ayrıntılar “C&S Kılavuzu”nda.
+159 Tepsi dolabındaki çöpü kontrol edin. Gerekirse sıkıştırın veya boşaltın.
+160 30 dakikada bir kontrol edin, gerekirse sıkıştırın.|Taşmadan önce torbayı değiştirin.
+161 Kapağın kenarındaki artıkları ve lekeleri silin.
+162 Yerdeki çöpleri toplayın. Tozu ve küçük artıkları süpürün.
+163 Küçük çöpleri süpürün: pipet, izmarit, kâğıt.
+164 Dökülen yiyecekleri temizleyin.
+165 Yiyecek lekelerini sıcak suyla yıkayın.
+166 Çıkıntıları silin.
+167 Çıkıntıları düzenli olarak silin.
+168 Çöpü konteynere götürün.
+169 Torbaları yerde sürüklemeyin.|Otoparkta görünen yerde torba bırakmayın.
+170 Konteyner alanını kapalı ve temiz tutun. Torbaları kapının üstünden atmayın.|Dönünce ellerinizi yıkayın.
+171 Kar varsa kürüyün.
+172 Gerekirse kaldırımdaki buz ve karı tuz ve kürekle temizleyin.
+173 Oyun alanını denetleyin.|Temiz olduğundan emin olun.
+174 PlayPlace'i gün boyunca sık sık denetleyin.|Leke, çöp ve kir arayın.
+176 Çöp kutularını boşaltıp yıkayın, yeni torba takın.
+177 Gerekirse temizlik sırasında alanı kapatın.
+178 Sorun olursa girişi kapatabilirsiniz.|PlayPlace restoranın içinde olabilir.
+179 Yiyeceği nasıl işlediğiniz kalitesini ve güvenliğini etkiler.
+180 Yanlış işlenen yiyecek müşteriyi üzer ve satışı düşürür.
+181 McDonald's HACCP yöntemini uygular.|HACCP: tehlike analizi ve kritik kontrol noktaları.
+182 İyi denetimle bakteri, virüs ve zararlı madde içermeyen yiyecek sunarız.
+183 Gıda güvenliğini ne tehlikeye atar?
+184 Zararlı bakteri ve virüsler|Kimyasallar (yanlış kullanılan temizleyiciler)|Yabancı maddeler: cam, metal
+185 Her yerde bulunan mikroorganizmalardır: yiyecekte, suda, havada, hatta vücudunuzda.
+186 Hepsi zararlı değildir ama bazıları gıda zehirlenmesi yapar.
+187 Zararlı bakterilerin yiyeceğe bulaşması nasıl önlenir?
+188 Elleri doğru yıkamak|Dezenfektan kullanmak|Çiğ gıdaya dikkat etmek
+189 Temiz tutmak|Soğuk tutmak|Bakterileri öldürmek
+190 Bakteriler yanlış saklanan veya atılmış yiyeceklerde çoğalır.
+191 Yiyecek hazırlama ve saklama adımlarını doğru uygulayın.
+192 Bakteri üremesin diye soğuğu soğuk, sıcağı sıcak saklayın.
+193 Bu, UHC'de veya nugget dolabında tutulan yiyeceğin iç sıcaklığıdır.
+194 Yumurta: 74°C|10:1 köfte: 69°C
+195 10:1 köfte ve yumurta gibi çiğ malzemeleri iyi pişirmek zararlı bakterileri öldürür.
+196 4-60°C arasında (tehlikeli bölge) et, yumurta ve sebzede bakteriler hızla çoğalır.
+197 Bekletme dolabı 60°C'dir.|Her ürünün ikincil raf ömrüne uyun.
+198 Soğuk ürünleri 4°C'nin altında saklayın.
+199 Donmuş ürünleri -18°C veya altında saklayın.
+200 Hastaysanız haber verip gelmeyin: nezle, ishal, bulantı veya başka bir enfeksiyon belirtisi.
+201 Başkalarına ve yiyeceğe bulaştırma riski yüksektir.
+202 İşteyken kendinizi kötü hissederseniz müdürünüze söyleyin.
+203 Hemen haber verin: mikrop yayma riski yüksektir.
+204 Elinizde kesik veya yara varsa yiyeceğe dokunmayın.
+205 Yarada üreyen bakteriler yiyeceğe geçer ve zehirlenmeye yol açar.
+206 Tırnaklarınızı kısa tutun.
+207 Uzun tırnaklar iyi yıkanamaz.|Bakteriler tırnak altına ve parmak arasına girer, oradan yiyeceğe geçer.
+208 Uzun saçı şapka veya siperlik altında toplayın.
+209 Yoksa yiyeceğe saç düşebilir.|Bakımsız görünüm müşterinin hoşuna gitmez.
+210 İşe başlamadan önce ellerinizi McDonald's sabunuyla yıkayın.
+211 Sabun ve doğru yöntemle bakteriler ve virüsler iyice temizlenir.
+212 Elinizdeki bakteri veya virüsler, masa gibi dokunduğunuz her şeye geçer.
+213 Buna çapraz bulaşma denir.|Gıda güvenliği temiz ellerle başlar.
+215 Elleri sık ve doğru yıkamak güvenli yiyecek sağlar.
+216 -1. Şapka/siperlik ve önlük\2. Temiz kıyafet\3. Dirseğe kadar yıkama
+217 -4. Yeterli sabun\5. Ovma\6. Durulama\7. Kâğıtla kurulama
+218 Avuç içlerinizi birbirine sürtün.
+219 Parmaklarınızı kenetleyip aralarını ovun.
+220 Bir elin sırtını diğer elin avcuyla ovun.
+221 Parmak sırtlarını avuçlarınızla ovun.
+222 Başparmağı diğer elle kavrayıp dibinden başlayarak ovun.
+223 Kavrayan elin başparmağı diğer başparmağı ovar.
+224 Tırnak altlarını iyice ovun.
+225 Burada tırnak fırçası işe yarar.
+226 Bilekten dirseğe kadar özenle yıkayın.
+227 Akan suyla durulayıp kâğıtla kurulayın.|En az %80 dolu 18 oz bardakla beş saniye durulayın.
+228 En az saatte bir|Tuvalet ve temizlikten sonra|İşe başlamadan önce|Yiyeceğe dokunmadan önce
+229 Moladan sonra|Çöpe dokununca|Yerden bir şey alınca|Yüzünüze dokununca
+230 Zararlı mikroorganizmalar çiğ yiyecekten pişmiş yiyeceğe geçer.
+231 Çiğ 10:1 köfte, yumurta ve sosis tehlikeli bakteriler taşıyabilir.
+232 Pişirilmeyen yiyeceklere de geçebilirler.
+233 Çiğ gıdadaki bakteriler eller, aletler ve yüzeyler yoluyla başka yiyeceklere geçer.
+234 Resim bunun nasıl olduğunu gösterir.
+235 Biri çiğ gıdaya, sonra bir alete dokunur. Bir başkası aynı alete, ardından başka yiyeceğe dokunur.
+236 Çiğ gıdaya dokunduktan sonra ellerinizi hemen silin veya yıkayın.
+237 Kimyasal bulaşmış yiyecek güvenli değildir.
+238 Yiyeceği yerden en az 15 cm yukarıda saklayın.|Deterjan talimatlarına uyun.
+239 Yanlış kullanılan veya saklanan kimyasallar yiyeceğe bulaşabilir.
+240 Kimyasalları yiyecekten uzakta, ayrı saklayın.|Karışmaması için etiketleyin.|Yalnızca restoranın deterjanlarını kullanın.
+241 Yiyecek yanında yalnızca McDonald's alkol spreyini kullanın.
+242 Yiyeceğe karışan metal veya plastik parça çok tehlikelidir.
+243 Hasarı hemen müdüre bildirin: gevşek vida, kırık sepet, çatlak plastik...
+244 Yiyeceğe yabancı madde girmesini önleyin.
+245 Yiyeceği sararak saklayın.|Yiyecek kolilerini yere koymayın.
+246 Karton kolilerin kenarını kesmeyin.|Izgara dondurucusundaki köfteleri plastikle örtün.
+247 Bir malzemenin soğuktan çıkmasıyla kullanılması arasındaki süredir.
+248 Açılan malzeme yalnızca sınırlı bir süre taze kalır.
+249 Bu süre geçince malzeme McDonald's standartlarına uymaz ve atılmalıdır.
+251 Kabuktaki çiğ yumurta kirli olabilir ve zehirlenmeye yol açabilir. Adımlara titizlikle uyun.
+252 İstasyona antibakteriyel ıslak mendil koyun. En az saatte bir veya kuruyup kirlendikçe değiştirin.
+253 Yumurta pişirici: 132-138°C
+254 Ayar yanlışsa yiyecek çiğ kalır veya fazla pişer.|Bu yüzden her cihazın sıcaklığı çok önemlidir.
+255 Yumurta pişirici\Standart: 2 dk\Uzun: 2 dk 30 sn
+256 Süre için güvenlik listesine bakın ve önceki günün süresini esas alın.
+257 Süreyi değiştirmeden önce müdüre danışın. Pişirme sıcaklıklarını o kontrol eder ve ayarlar.
+258 UHC tablosu ne kadar hazırlanacağını gösterir.
+259 Malzeme stokunu tablodan kontrol edin. Miktar restoranın satışına bağlıdır.
+260 Satışa göre (sakin, normal, yoğun) hazırlanacak malzemeleri gösterir.
+261 UHC tablosuna uyulmazsa ürün artar veya eksilir, restoran zarar eder.
+262 Çapraz bulaşmayı önleyin.
+263 Kabuğu hemen pişiricinin yanındaki kaba atın. Asla yumurta tepsisine geri koymayın.
+264 Kabuktaki çiğ yumurta sağlam yumurtaları kirletebilir.
+265 Sarı Hutzler spatula yalnızca çiğ yumurta içindir. Kendi kare kabı vardır.
+266 Yumurta sarısını sarı Hutzler spatulayla delin.|Kanada pastırması ve yumurtaları almak için yumurta spatulasını kullanın.
+267 Spatulayı kare kabına geri koyun ve dört saatte bir yıkayın.
+268 Bulaşmaya karşı spatulanın ucunu sıcak plakaya bastırarak sterilize edin.
+269 Yumurtaların içini en az 60°C'de tutun.
+270 60°C'nin üstünde zararlı bakteriler üremez.
+271 İyi pişmiş|Şekli düzgün|Sıcak ve sulu
+272 132-138°C|Standart: 2 dk|Uzun: 2 dk 30 sn
+273 Yumurtalar oda sıcaklığında olmalıdır.|Sürahiye ılık su koyun.
+274 Yumurta pişiriciye yağ püskürtün.
+275 Her halkaya 10 cm yukarıdan 2-3 kez püskürtün.
+276 Yumurtaları tek tek halkaların ortasına kırın.
+277 Yumurtayı düz bir yüzeye vurup halkanın ortasında açın.|Kabuğu yandaki kaba atın, yumurtada parça kalmasın.
+278 Kabuk parçalarını steril cımbızla alın.|Rengi veya görünümü tuhaf yumurtaları atın.
+279 Bulaşmayı önlemek için ellerinizi antibakteriyel mendille silin.
+280 Yumurta sarısını gösterildiği gibi sarı Hutzler spatulayla çevirin.
+281 Bulaşmayı önlemek için çiğ yumurtada yalnızca sarı Hutzler spatulayı kullanın.
+282 Spatulanın ucunu her sarıya koyup 180° çevirerek düzleştirin.
+283 Kapağı kapatın, huniye ılık su dökün ve zamanlayıcıyı başlatın.
+284 Su çok soğuksa buhar yetmez ve yumurtalar iyi pişmez.
+286 Temiz kâğıtlı bir UHC tepsisi hazırlayın.
+287 Hep temiz tepsi ve kâğıt kullanın.|Kâğıt sıcaklığı korur ve bulaşmayı önler.
+288 Yumurtaları pişiriciden alın.
+289 İkinci uyarıda hemen önce kapağı, sonra sırayla halkaları açın.
+290 Yumurta spatulasıyla alıp UHC tepsisine koyun.|Tepsiye en çok 18 yumurta (3 sütun, 6 sıra).
+291 Sarısı katılaşmış olmalı, akmamalı.|Yumurta sulu kalır ama sıvı yeri olmaz.
+292 Kenarları bütün olmalı ve yumurta titrememeli.
+294 Tepsiyi UHC'ye koyup zamanlayıcıyı başlatın.
+295 Tepsiyi UHC'deki yerine koyup zamanlayıcıyı başlatın.|Bekletme: 20 dk.|UHC sıcaklığı: 79°C.
+296 Yumurta pişiriciyi temizleyip kaldırın.
+297 Yumurta ekipmanını, UHC tepsilerini ve aletleri en az dört saatte bir temizleyin.
+298 Hafif pürüzlü|Çıtır|İyi kızarmış
+299 5 muffin için süre\(gözle kontrol edin)|HEMT-12: 50-55 sn|MT12: 85-90 sn
+300 Muffinin iki yarısını ayırın.
+301 Muffini iki elle tutup başparmaklarla dikkatle ayırın.|Bükmeyin, yoksa yırtılır.
+302 Büyük spatulaya dizin.
+303 Kesik yüz yukarı: üst ekmek sap tarafında, alt ekmek önde.
+304 Büyük spatulayı kızartıcıya sokun.
+305 Dolu spatulayı kızartıcıya sokun ve kolu çekip spatulayı çıkarın.|Spatulaları kızartıcının altında saklayın.
+307 Muffinleri kızartıcıdan çıkarın.
+308 Kızartıcı çalınca kolu çekip durdurun.
+309 Spatulayı kızartıcıya sokup muffinleri alın.|Tüm yarımların orada olduğunu kontrol edin.
+310 Muffinlere yağ püskürtün.
+311 Üst ekmeğin kızarmış yüzüne üç püskürtme tereyağı tadı verir.
+312 Muffinleri UHC tepsisine dizin.
+313 Spatuladan tepsiye, alt ekmeğin kızarmış yüzü yukarı gelecek şekilde aktarın.
+314 Üst ekmeği kızarmış yüzü aşağıda, kenarları hizalı olarak alt ekmeğe koyun.|UHC tepsisine en çok 5 tane (1 sütun, 5 sıra).
+316 UHC'ye koyup zamanlayıcıyı başlatın.
+317 Tepsiyi UHC'deki yerine koyup zamanlayıcıyı başlatın.|En uzun bekletme: 20 dk.|UHC sıcaklığı: 79°C.
+318 Süre dolunca veya kahvaltı bitince kalan muffinleri atın.
+319 Hafif pürüzlü|Dışı esnek, içi yumuşak.
+320 Ön Q-ing'e griddle cake'ler hâlâ donmuşken başlayın.
+321 Q-ing'den sonra McGriddle'a koymadan önce 8 dk soğutun.|Büyük Q-ing kabına en çok 3 porsiyon (6 adet) sığar.
+322 Gerekirse kahvaltı boyunca yeniden ön Q-ing yapın.|Kalite için bir tam partiyi aşmayın.
+323 Dondurucudan gerektiği kadar cake çıkarın.
+324 Kahvaltı bitince torbaları soğuk odaya geri koyun. Ertesi gün önce onları kullanın.
+325 Büyük Q-ing kabına kâğıt serip griddle cake'leri dizin.
+326 M logosu altta kalacak şekilde tek tek dizip kapatın.|Kâğıt kahvaltı boyunca kullanılır; yırtılırsa değiştirin.
+327 Büyük kabı Q-ing fırınına koyun.
+328 Çalınca kapağı açın ve griddle cake'leri maşayla kaptan alın.
+329 Kâğıt griddle cake'lere yapışmasın diye dikkatle alın.
+330 Yırtılan kâğıdı değiştirin.
+331 Çözdürme kabına veya alüminyum tepsiye aktarın.|Maşa kullanın, üstlerini örtmeyin.
+332 Bu kap yalnızca griddle cake içindir. Her kullanımdan önce temizleyin.
+333 Çözdürme kabı: 20 porsiyon (40 adet), 2 sütun, 20 sıra|Alüminyum tepsi: 18 porsiyon (36 adet), 2 sütun, 18 sıra
+334 Bu kaplar ve tepsiler sıcak olabilir.
+335 UHC kâğıdını ikiye katlayın, bekletme saatini yazın ve kabın üzerine koyun.
+336 Üste: son griddle cake'ten 8 dk sonrası. Alta: o saatin üç saat sonrası.
+337 Bulaşmayı önlemek için burada kurşun kalem değil, tükenmez kalem kullanın.
+338 Saati yazdıktan sonra bunkerin üstünde veya UHC'nin altında soğutun.
+339 Soğuyunca maşayla ızgaralı kare kaba koyun, üstünü örtmeyin.
+340 1/2 kap: en çok 24 porsiyon (48 adet), 6 sütun, 8 sıra|1/3 kap: en çok 12 porsiyon (24 adet), 6 sütun, 4 sıra
+341 Saat yazılı kâğıt cake'lerle birlikte kare kaba geçer.
+342 Bu kâğıt yırtılırsa yenisini yazın.
+343 Cake'leri doğrudan çözdürme kabından veya tepsiden almayın.|Yazılı saati takip edin.
+344 Sıcacık|Sulu|İyi pişmiş
+345 Donmuş sosis köfteleri çiğdir ve bakteri taşıyabilir.
+346 Bulaşmaya karşı gıda güvenliği kurallarına uyun.
+347 Izgara dondurucusuna antibakteriyel mendil koyun. En az saatte bir veya kuruyup kirlendikçe değiştirin.
+348 Üst plaka: 218°C|Izgara: 177°C
+349 Ayar yanlışsa köfteler çiğ kalır veya fazla pişer.|Bu yüzden ızgara sıcaklığı çok önemlidir.
+350 Sosis köftesi: 82 sn
+351 Ayarlar ızgaranın ön panelinden yapılır.
+352 Otomatik ızgara, seçilen ürüne göre plaka yüksekliğini kendisi ayarlar.
+353 Üst plaka: 218°C|Izgara: 177°C|Süre: yaklaşık 82 sn\(sosis köftesi)
+354 Islak mendilleri hazırlayın.|Hijyen kurallarını müdüre sorun.
+355 Plakayı açın ve köfteleri ızgara dondurucusundan alın.
+356 Köfteleri önden arkaya, soldan sağa koyun.
+357 Plakayı kapatıp ellerinizi mendille silin.
+358 4 köfteyi önden arkaya, soldan sağa UHC tepsisine alın.
+359 En uzun alma süresi: 18 sn.|UHC tepsisine en çok 24 köfte (4 sütun, 6 sıra).
+360 Spatulayı köftenin altına sokun, gri Hutzler spatulayla tutun.|Tek tek alıp dörtlü istifleyin.
+361 Spatula bıçağı körse köfteler kırılır ve bekletmede kurur.
+362 Suyu süzülsün diye spatulayı eğin. Gri Hutzler ile bastırıp kâğıtlı UHC tepsisine alın.
+363 Eski ve yeni köfteleri aynı tepside karıştırmayın.
+364 Tepsiyi UHC'ye koyup zamanlayıcıyı başlatın.
+365 Tepsiyi UHC'deki yerine koyup zamanlayıcıyı başlatın.|En uzun bekletme: 60 dk.|UHC sıcaklığı: 79°C.
+366 UHC çalıp “00” gösterince köfteleri atın. Zamanlayıcıyı sıfırlamayın. Kalite böyle korunur.
+367 Köfteleri en az 60°C'de tutun.
+368 Izgarayı temizleyin, bekleme düğmesine basın ve ellerinizi mendille silin.
+369 Bulaşmaya karşı bekleme düğmesine bastıktan sonra ellerinizi silin.
+373 Yumurta pişirici: 135°C (4 sn)|Izgara: 177°C (3 sn)
+374 Hep temiz tepsi ve kâğıt kullanın.
+375 Kanada pastırmasını buzdolabından çıkarın.
+376 Yalnızca 30 dakikada kullanacağınız kadar çıkarın.
+377 Pastırmayı pişiricinin veya ızgaranın soğuk bölümüne koyun.
+378 Ön kenardan 5-10 cm içeri koyun.|En çok altı dilim.
+379 Kanada pastırmasını çevirin.
+380 Altı dilimi koyunca çevirin.|3-4 sn sonra aynı sırayla yumurta veya et spatulasıyla çevirin.
+381 Kanada pastırmasını üçer üçer alın.
+382 Altı dilimi de çevirdikten sonra alın.|Yumurta veya et spatulasıyla aynı sırayı izleyin.
+383 Bir dilimi yanındakinin üstüne koyun, en çok üç.|Kâğıtlı UHC tepsisine alın.
+386 Tepsiyi UHC'deki yerine koyup zamanlayıcıyı başlatın.|En uzun bekletme: 30 dk.|UHC sıcaklığı: 79°C.
+387 UHC çalıp “00” gösterince pastırmayı atın. Zamanlayıcıyı sıfırlamayın. Kalite böyle korunur.
+388 Izgara sıcaktır. Dikkatli olun.|Yanarsanız hemen soğuk su tutun.
+389 Yanmamak için eldiven takın.
+390 Son temizlikte eldiven takın ve McDonald's yüksek ısı temizleyicisini kullanın.
+391 Izgarayı her partiden sonra temizleyin.
+392 -1. Izgarayı önden arkaya kazıyın.\2. Lastik sileceği pişirme örtüsünde yukarıdan aşağı çekin.
+393 -3. Yağı arkadan yağ kanalına lastik silecekle itin.\4. Örtünün ve plakanın kenarını en az 15 dk'da bir silin.
+394 -5. Aletleri nemli bezle silip yerine koyun.\6. Plakayı kapatmak için bekleme düğmesine basın.
+395 Stokta 24/2 kuralı geçerlidir.
+396 Kâğıt ürünler: 24 saatlik stok. Izgara dondurucusundaki donmuş ürünler: 2 saatlik.|Restoran kurallarını müdüre sorun.
+397 Yoğun saatlerde yerinizden ayrılmayın. Izgara durmasın diye eksilen stoku ekibe söyleyin.
+398 Malzeme eksikse hızlı servis yapılamaz.
+399 Spatula ve kazıyıcının yedek bıçaklarını temizleyin.
+400 Kör bıçak, köfteleri ızgaradan alırken kırar.
+401 Kırılan köfte suyunu kaybeder, bekletmede kurur ve kalitesi düşer.
+402 Spatulayı ve kazıyıcıyı günde beş kez temizleyin.
+403 Açılış|Öğle yemeğinden önce|Öğle yemeğinden sonra|Akşam yemeğinden önce|Akşam yemeğinden sonra
+404 Ekipman ve aletleri yıkayıp sterilize edin.
+405 UHC tepsilerini, aletleri ve tutucuları en az dört saatte bir temizleyip dezenfekte edin.
+406 Bu, ekipmanda bakteri üremesini durdurur.
+407 Izgara çevresindeki zemini silin.
+408 Zemini günde en az beş kez silin.
+409 Pişirme örtüsünü her gün değiştirin.
+410 Yiyecek yapıştığında.|Örtü yırtıldığında.|Siyah-kahverengi kaplama aşındığında.
+411 Örtüdeki karbon ısıyı azaltır, köftenin tadını ve görünümünü bozar.
+412 Izgaranın üstünü ve önünü sık sık silin.
+413 Temiz ve steril bez kullanın.|Yüzeyde yağ ve parmak izi olmamalı.
+414 Yağ kanalı 3/4 dolunca özel kovaya boşaltın.
+415 Önce eğitmeninizden göstermesini isteyin.
+416 Yağ kanalı ağırdır. Dökmeyin ve kendinizi yakmayın.
+417 Dökülen yağı hemen temizleyin.|Yanmamak için eldiven takın.
+418 Sıcaklık yanlışsa köfteler çiğ kalır veya fazla pişer.
+419 10:1 köftenin içi 69°C'ye ulaşmalıdır. Bu yüzden ızgarayı her ürün için doğru ayarlamak çok önemlidir.
+420 10:1 köfte doğru iç sıcaklığa ulaşsın diye süreyi ayarlayın.|Izgara dondurucusuna antibakteriyel mendil koyun.
+421 10:1 köfte: 38 sn|Teriyaki köfte: 80 sn|4:1 köfte: müdüre sorun
+422 Pembe renktedir ve kolayca ayrılırlar.
+423 Şu durumlarda kalite düşer:\・ızgara dondurucusunda çok uzun kalırlarsa;\・dondurucunun kapağı açık kalırsa.
+424 Şu durumda da kalite düşer:\・sıcaklık -23 ile -18°C arasında değilse.
+425 Kahverengi, parlak kırmızı veya beyaz çiğ köfteleri atın.|Zor ayrılan veya çok buzlu köfteleri atın.
+426 Üst plaka: 218°C|Izgara: 177°C|Süre: yaklaşık 38 sn
+427 Seçilen ürünü müdüre kontrol ettirin.
+429 10:1 köfteleri soldan sağa koyun.|Pişince kenarları kırmızıysa kullanmayın.
+430 UHC tepsisini ızgaranın yanına koyun.|Hep temiz tepsi ve kâğıt kullanın.|Kâğıt sıcaklığı korur ve bulaşmayı önler.
+431 Plaka açılınca köftelere baharat serpin.
+432 Baharat, kutudaki çizginin altında olmamalı.|Altındaysa iki kat baharat dökülebilir.
+433 İlk iki sıra: kutuyu, delikler köftelere paralel olacak şekilde eğin. Arka: eğip serpin.
+434 Arkadaki köfteler biraz bile kayarsa baharat eşit dağılmaz.
+435 Köfteleri önden arkaya UHC tepsisine alın.
+436 Pişer pişmez alın. Fazla pişerse kurur ve tadı kaçar.
+437 Et spatulası ve gri Hutzler ile tek tek alıp dörtlü istifleyin.
+438 Suyunu süzmeyin.|Spatulayı yeniden kullanmadan önce üzerindeki suyu mendille silin.
+439 Alma süresine uyun: plaka açılınca başlar, son köfte UHC tepsisine konunca biter.
+440 En uzun alma süresi: 18 sn.|UHC tepsisine en çok 16 köfte (4 sütun, 4 sıra).
+442 Yiyeceğe elinizle dokunmamak için iki spatula kullanın.
+443 Tepsiyi UHC'deki yerine koyup zamanlayıcıyı başlatın.|En uzun bekletme: 15 dk.|UHC sıcaklığı: 85°C.
+445 Pişince kenarları kırmızı kalan 10:1 köfteleri kullanmayın.
+446 Üst plaka: 218°C|Izgara: 177°C|Süre: müdüre sorun
+449 4:1 köfteleri önden arkaya koyun.
+450 Yerleştirme şemasına uyun.|Aynı anda en çok altı köfte.
+452 1/3 UHC tepsisine kâğıt koyup ızgaraya asın.
+454 Plaka açılınca 4:1 köftelere gösterildiği gibi baharat serpin.
+455 Üst plakaya dokunmayın.|Baharatı önden arkaya, saat yönünde serpin.
+456 4:1 köfteleri önden arkaya UHC tepsisine alın.
+457 Önden arkaya üçer üçer alın.|Suyunu süzmeyin.|Kırmamak için dikkatli olun.
+458 Spatulayı her kullanımdan sonra silip tutucusuna koyun.|Rotasyona uyun ve yerine kaldırın.
+459 Alma süresi: 15 sn (altı köfte).|Tepsiye en çok 12 köfte (3 sütun, 4 sıra).
+462 4:1 köfteleri en az 60°C'de tutun.
+464 Izgarayı kazıyıcı ve lastik silecekle temizleyin.|Karbonu ızgara beziyle çıkarın.
+466 Köftenin kenarını kesin. 4:1 köfte kalındır ve hâlâ kırmızı olabilir. İçinin çiğ olmadığını kontrol edin.
+467 Yoğun saatte köfte azalıyorsa UHC boşalmadan sonraki partiyi pişirin.
+468 Üst plakaya dokunmayın.|Baharatı önden arkaya ters S (zikzak) çizerek serpin.
+470 Birkaç parti 10:1 köfteyi art arda pişirmektir.
+471 Böylece UHC'de yeterli köfte olur.|Ne zaman kullanılacağını müdüre sorun.
+472 Stoku kontrol edin.
+473 Plakayı açın.
+474 A partisini koyup plakayı kapatın.
+475 10:1 köfteleri dizmek için 10 sn'niz var.
+476 B partisini koyup plakayı kapatın.
+478 A partisini baharatlayıp alın.
+479 Köfteleri baharatlayın, alın ve UHC tepsisinde istifleyin.
+480 B partisini baharatlayıp alın.
+481 Tepsiyi UHC'ye koyun.
+482 UHC zamanlayıcısını başlatın.
+483 Üst plaka: 218°C|Izgara: 177°C|Süre: yaklaşık 80 sn
+484 Seçilen ürün:\TERIYAKI (otomatik ızgara)
+486 Aynı anda en çok 9 köfte, 10:1 gibi dizilir.|Mendil gerekmez: teriyaki sosu bakterileri öldürür.
+487 Plakayı kapatın ve temiz kâğıtlı bir UHC tepsisi hazırlayın.
+488 Plaka açılınca köfteleri önden arkaya UHC tepsisine alın.
+489 Et spatulası ve gri Hutzler kullanın.|Tek tek alıp dörtlü istifleyin.
+490 Spatulayı yeniden kullanmadan önce üzerindeki suyu mendille silin.|UHC tepsisine en çok 16 köfte (4 sütun, 4 sıra).
+492 Tepsiyi UHC'deki yerine koyup zamanlayıcıyı başlatın.|En uzun bekletme: 60 dk.|UHC sıcaklığı: 85°C.
+494 Izgarayı temizleyin ve plakayı kapatmak için bekleme düğmesine basın.
+495 Aynı anda en çok 8 köfte, 10:1 gibi dizilir.|Mendil gerekmez: teriyaki sosu bakterileri öldürür.
+498 Herkesin işi müşteri memnuniyetini etkiler.
+499 Hedefimiz: doğru sıcaklıkta saklanan malzemelerle taze yiyecek.
+500 Hız önemlidir: yavaş servis müşteriyi bekletir. Ama burgerler güzel de görünmelidir.
+501 Yiyeceğe herkes dokunur: güvenliğinden herkes sorumludur.
+502 -(burger)|Sıcak|Taze|İştah açıcı|Güvenli

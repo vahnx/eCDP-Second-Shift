@@ -1,0 +1,456 @@
+## mcrib
+McRib
+Carnes en el gabinete   %d
+Escurriendo...
+Ahora ponla en el pan
+Sin cebolla
+Sin pepinillos
+Extra cebolla
+Extra pepinillos
+¡Un McRib, por favor!
+¡Un McRib sin cebolla, por favor!
+¡Un McRib sin pepinillos, por favor!
+¡Un McRib con extra cebolla, por favor!
+¡Un McRib con extra pepinillos, por favor!
+Toma las carnes congeladas. Ponlas en las marcas, costillas abajo
+Toca el botón McRib
+¡Ya están! Toca el botón McRib
+Toma la espátula y pásala por las seis
+Desliza la bandeja a la derecha
+Vuelca la bandeja en la salsa caliente
+Toma el tenedor y hunde las carnes en la salsa
+Empuja el recipiente hacia arriba, al gabinete
+Pon las dos mitades del pan en la tostadora
+Desliza los panes a la derecha
+Pon el pan en la caja, una mitad a cada lado
+Toma cebolla y espárcela en la mitad de arriba
+Pon los pepinillos sobre la cebolla, uno al lado del otro
+Levanta una carne, déjala escurrir y ponla en el pan
+Ese no es el botón McRib
+Primero la cebolla, luego los pepinillos
+Es demasiada cebolla
+Los pepinillos no deben encimarse
+Déjala escurrir primero sobre el recipiente
+Un poco más de cebolla
+Aún quedan carnes en el recipiente. Empieza con el pan
+El recipiente está vacío. Cocina seis más
+Salsa por todas partes
+Cebolla y dos pepinillos
+Un pan caliente y tostado
+Asa seis, costillas abajo
+Cúbrelas de salsa
+Ármalo en la caja
+## hotcakes
+Hotcakes
+Lisa   %d / 100
+Masa   %d / %d
+Volteados   %d / %d
+Retirados   %d / %d
+Vierte la mezcla para hotcakes en el tazón
+Mantén pulsada la llave. Suelta cuando el agua llegue a la línea roja
+Vierte toda el agua en el tazón
+Revuelve hasta que no haya grumos. No la batas
+Vierte la masa en el dosificador
+Toca el temporizador para iniciarlo
+Mantén el dosificador quieto sobre una marca hasta llenarla
+Espera a que las burbujas cubran la parte de arriba
+Desliza hacia arriba bajo un hotcake para voltearlo
+Espera a que el otro lado esté dorado
+Desliza hacia arriba otra vez para retirarlo
+Desliza los hotcakes a la derecha
+Pon los hotcakes en el envase
+Agrega la salchicha
+Desliza hacia abajo para cerrar la tapa
+Pon jarabe, mantequilla y cubiertos en la bolsa
+Baja la selladora
+Desliza el envase al mostrador
+¡Demasiada agua! Inténtalo de nuevo
+Todavía tiene grumos
+Llena toda la marca
+Espera las burbujas
+El otro lado aún no está listo
+¡Muy oscuro! Voltéalo antes
+¡Muy oscuro! Retíralo antes
+Voltear hotcakes
+Retirar hotcakes
+Calientes y dorados
+Tres en cada pedido
+Jarabe y mantequilla
+Vierte tres tandas de masa
+Voltéalos cuando burbujeen
+Empaca, sella y sirve
+¡Hotcakes, por favor!
+Hotcakes y salchicha
+¡Hotcakes con salchicha, por favor!
+Hotcakes para dos
+¡Dos órdenes de hotcakes, por favor!
+## happy
+Cajita Feliz
+Este niño tiene 2 años: toma el juguete para menores de 3
+Menos de 3
+Empacado   %d / %d
+¡Una Cajita Feliz, por favor!
+¡Una Cajita Feliz con nuggets, por favor!
+¡Una Cajita Feliz para mi peque de dos años, por favor!
+Hamburguesa
+4 nuggets
+Papas
+Gajos de manzana
+Yogur
+Salsa
+Leche
+Jugo de manzana
+Agua
+Juguete para 2 años
+1: Robot
+2: Dinosaurio
+3: Cohete
+Pon una caja plana en el tapete
+Empuja el lado hacia adentro para abrir la caja
+Mantén pulsado hasta que el fondo quede plano
+Pon todo lo del pedido en la caja
+Desliza hacia arriba para juntar las asas
+Mete las dos pestañas laterales para cerrar la caja
+Pon la bebida junto a la caja
+Desliza el menú al mostrador
+Mantén pulsado hasta que el fondo quede plano
+Falta algo
+Cierra los dos lados o se abrirá otra vez
+El juguete correcto
+Comida caliente, bebida fría
+No falta nada
+Primero arma la caja
+Llénala y luego ciérrala
+Agrega la bebida
+## rush
+Hora pico en el Auto
+Primero una lección. ¡Los errores no cuentan!
+Este auto llegó fuera de turno. ¡Mira su imagen!
+Perdón, falta un poquito. Estaciónese, por favor, ¡se lo llevamos!
+¡La pizza está lista!
+Batiendo...
+Turno
+Toca para continuar
+Toca el sobre del pedido
+Desliza a izquierda y derecha para agitar la bolsa
+¡La pizza está lista! Toca su botón
+Toca la comida de este auto
+Revisa el pedido y desliza la bolsa al auto
+La pizza tarda. Toca P para estacionar el auto
+Lo demás está listo. Toca abajo el auto estacionado
+Toca abajo el botón de la ventanilla
+Prepárate para el próximo auto
+¡Falta algo!
+No hace falta estacionarlo. Se hace rápido
+Los lugares de espera están llenos
+Nadie pidió eso
+El horno está ocupado
+¡Este auto esperó demasiado!
+Pedido
+Pago
+Ventanilla
+Espera
+¡Aquí viene la hora pico!
+8 autos en 5 minutos
+Adelanta mientras pagan
+Compara con la imagen
+Fin del turno
+¡Se acabó el tiempo!
+Autos atendidos
+A tiempo
+Tiempo medio
+Rápido en la ventanilla
+Nada olvidado
+Fresco y caliente
+Cómo se trabaja
+Prepara lo que piden
+Llena la bolsa y revísala
+Deslízala al auto
+Mira el reloj
+35 segundos en la ventanilla
+2 minutos desde el pedido
+¿Tarda? ¡Que se estacione!
+Coca-Cola
+Toca abajo el botón McFlurry
+Toca abajo el botón Patatas shaker
+Toca abajo el botón de la pizza
+## nuggets
+Chicken McNuggets
+Agitar   %d / %d
+Escurriendo   %d
+McNuggets   %d / %d
+%d McNuggets
+Barbacoa
+Agridulce
+Mostaza picante
+Miel
+¡4 McNuggets, por favor!
+¡6 McNuggets, por favor!
+¡10 McNuggets, por favor!
+¡20 McNuggets, por favor!
+Golpea la bolsa congelada en la mesa. Tócala 3 veces
+Mantén la bolsa sobre la canasta hasta vaciarla
+Agita la canasta de lado a lado
+Vuelca la canasta en la rejilla
+Empuja la rejilla hacia arriba, al estante NUGG vacío
+Toca el temporizador sobre tu rejilla
+Toca la caja del tamaño correcto
+Cuenta los McNuggets en la caja
+¡El número es correcto! Desliza la tapa hacia abajo
+Demasiados. Toca la caja para sacar uno
+Toma la salsa del fondo de la mesa
+Desliza el pedido al mostrador
+Esa es la otra freidora
+Déjalos escurrir 5 segundos
+Ese es el otro estante
+Muy pocos. Cuenta otra vez
+Demasiados. Cuenta otra vez
+Todavía quedan en el gabinete
+La rejilla está vacía. Cocina otra tanda
+Calientes y crujientes
+El número correcto
+La salsa correcta
+Freír 3 minutos 30 segundos
+Escurrir 5 segundos
+Guardar hasta 20 minutos
+## drinks
+Bebidas y café
+%d crema, %d azúcar
+Poco hielo: para a medio camino de la línea
+¡Sin hielo! Desliza el vaso a la derecha
+Café listo en   %s
+COLAR
+CREMA
+AZÚCAR
+Con hielo
+Poco hielo
+Sin hielo
+COLA
+DIET
+TÉ
+OTRA
+¡Una Coca y un double double, por favor!
+¡Dos bebidas frías, por favor!
+¡Una bebida fría y un café, por favor!
+¡Una bebida fría y dos cafés, por favor!
+Esta jarra tiene más de 30 minutos. Viértela en el fregadero
+Pon un filtro nuevo en la canastilla
+Ahora la bolsa de café
+Desliza hacia arriba para meter la canastilla
+Toca COLAR
+Toma el vaso del tamaño correcto
+Mantén la pala sobre el vaso hasta que el hielo llegue a la línea
+Bien. Desliza el vaso a la derecha
+Toca la bebida para servir. Toca otra vez antes de que se derrame
+Deja bajar la espuma...
+Ahora rellena hasta la línea
+Pon la tapa transparente
+Pon la tapa de café
+Pulsa el botón de esta bebida
+Pon el vaso en el portavasos
+Agrega un popote por cada bebida fría
+Toca CREMA
+Toca AZÚCAR
+Desliza el vaso hasta el café
+El café está casi listo
+Mantén una jarra sobre el vaso. Más a la izquierda sirve más rápido
+Toma un palito y revuelve de lado a lado
+Desliza el portavasos al mostrador
+Ese café aún está fresco
+Primero va el filtro
+Ese es descafeinado
+Revisa el tamaño en el pedido
+Demasiado hielo
+Revisa el hielo en el pedido
+¡Se derramó! Para antes
+Esa no es la tapa correcta
+Ese no es el botón correcto
+Ese ya es uno de más
+Esta jarra tiene más de 30 minutos
+¡El café recién hecho está listo!
+El café se puede hacer mientras preparas la bebida fría
+S
+L
+Coca Light
+Root Beer
+Sprite
+Té helado
+Fruitopia
+Café negro
+Café regular
+Double Double
+Triple Triple
+Fría, con el hielo correcto
+La bebida correcta en cada vaso
+Café caliente recién hecho
+Bebidas frías
+Hielo hasta la línea
+Pulsa el botón de la tapa
+Deja bajar la espuma
+Crema y azúcar
+Double Double: 2 de cada uno
+Triple Triple: 3 de cada uno
+Regular: 1 de cada uno
+DESCAF.
+## donuts
+Li’L Donuts
+¡Dos Li’L Donuts, por favor!
+¡Seis Li’L Donuts, por favor!
+¡Tres donas, pero una en su propia bolsa, por favor!
+Boston Cream
+Caramelo y arce
+Jalea de fresa
+Chispas
+Doble glaseado
+Apple Fritter
+Crema pastelera
+Caramelo
+Chocolate
+Arce
+Glaseado rosa
+Azúcar
+Redondas
+Aros
+Chispas
+Vainilla
+Esta lleva relleno: toma una dona redonda
+La de chispas tiene agujero: toma un aro
+Pon cada dona en su propio estante
+Una dona: toma una bolsa pequeña
+Más de una: toma una bolsa grande
+Pon cada dona del pedido en una bolsa pequeña
+Desliza hacia abajo para cerrar la bolsa
+Rellena la Boston Cream con crema. Suelta en lo verde
+Rellena la de caramelo y arce con caramelo. Suelta en lo verde
+Rellénala con jalea de fresa. Suelta en lo verde
+Baña la Boston Cream en el chocolate
+Baña la de caramelo y arce en el glaseado de arce
+Pasa la de jalea de fresa por el azúcar
+Baña la de chispas en el glaseado rosa
+Haz un zigzag de chocolate sobre la Boston Cream
+Haz un zigzag de vainilla sobre la de caramelo y arce
+Presiona la dona en las chispas
+Revisa la lista
+¡Demasiado! Toma una dona nueva
+Un poco más de relleno
+Ese no es su estante
+Bolsa pequeña para una, grande para más
+Los sabores correctos
+Frescas y bien decoradas
+Rellena, glasea y decora
+Ponlas en la vitrina
+Embolsa lo que pidieron
+## wraps
+Snack Wraps
+Uno listo. Ahora el siguiente
+%s   %d / %d g
+Wrap %d / %d
+Ranch
+Pimienta picante
+Miel y mostaza
+BBQ chipotle
+Lechuga
+Crujiente
+A la plancha
+¡1 Snack Wrap, por favor!
+¡2 Snack Wraps, por favor!
+Pon una tortilla en la vaporera
+Desliza la tapa hacia abajo
+Toca la vaporera cuando la aguja esté en lo verde
+Desliza la tortilla caliente a la derecha
+Toma la salsa y traza una línea en el centro
+Mantén la lechuga sobre la tortilla. Suelta en lo verde
+Ahora el queso. Suelta en lo verde
+Pon el pollo encima
+Desliza hacia arriba la parte de abajo de la tortilla
+Toca el relleno para sacar un poco
+Desliza el lado izquierdo sobre el relleno
+Jálalo hacia la izquierda para apretarlo
+Enróllalo a la derecha, no muy rápido
+Desliza el papel por encima desde la izquierda
+Toca la etiqueta de este pollo
+Desliza el wrap a la derecha
+Todavía está fría. Espera lo verde
+Demasiado tiempo, se secó. Toma otra
+Salsa, lechuga, queso y luego pollo
+¡Demasiado lleno! Saca un poco
+¡Muy rápido! Se abrió
+Se abrió. Enróllalo hasta el final
+Una tortilla suave y caliente
+La salsa y el pollo correctos
+Bien enrollado
+Lechuga: 16 gramos
+Queso: 10 gramos
+Muy lleno no cierra
+## pies
+Pasteles de manzana
+Enfriando   %s
+%d pasteles de manzana
+Horneados
+Fritos
+Próximos
+Equipo
+Toca para seguir
+PESCADO
+PASTELES
+¡Dos pasteles de manzana, por favor!
+¡Dos pasteles de manzana fritos, por favor! Como antes.
+¡Tres pasteles de manzana fritos, por favor! Como antes.
+¡Necesito 6 pasteles para mi equipo a las 2:30!
+Pon un pastel congelado en cada esquina para sujetar el papel
+Empuja la bandeja hacia arriba, al horno
+Toca el botón para 4 pasteles
+¡La campana! Toca la puerta del horno
+Saca la bandeja y deslízala a la derecha
+Los pasteles deben enfriarse. Toca las cajitas para armarlas
+Deja enfriar los pasteles...
+Desliza cada pastel en una cajita
+Son las 11:00 y los pasteles duran 3 horas. ¿Qué etiqueta?
+Desliza las cajitas a la derecha
+Pon los pasteles nuevos atrás, a la derecha
+A este pastel ya se le pasó la hora. Arrástralo a la basura
+Toma primero los más viejos. Lee las etiquetas
+Arrastra los pasteles de este pedido a la canasta
+Toca las fundas de papel para abrirlas
+¡Cuidado, caliente! Desliza cada pastel en una funda
+Elige una bandeja de 4 u 8 pasteles y va directo al horno
+Toca el horno cuando suene. Cuando la bandeja se enfríe, tócala para llenar las cajitas
+Toca un pastel para servirlo. Los que pasaron su hora van a la basura
+¡El reloj va rápido! La lista muestra quién viene. Hornea por adelantado
+Un cliente espera. Toca el pastel bueno más viejo
+El horno está sonando. Saca los pasteles
+Estos ya se enfriaron. Toca la bandeja
+A un pastel se le pasó la hora. Arrástralo a la basura
+Hornea más. Mira la lista
+Deja espacio entre los pasteles
+El botón dice cuántos pasteles hay en la bandeja
+Primero déjalos enfriar
+Los pasteles duran 3 horas
+Los pasteles nuevos van detrás de los viejos
+Ese pastel todavía está bueno
+A ese pastel ya se le pasó la hora
+El más viejo va primero
+Esa es la freidora del pescado
+¡Los pasteles se quemaron!
+Un cliente se fue sin pastel
+El equipo tuvo que esperar
+Quedaron pasteles viejos en el calentador
+Sobraron demasiados pasteles
+El horno está lleno
+Todavía se están horneando
+No hay espacio en la rejilla
+El calentador está lleno
+Nadie espera todavía
+¡Antes de 1992 los pasteles eran fritos!
+Toca primero una bandeja de pasteles
+Caliente y con masa crujiente
+Nunca pasado de hora
+Sin hacer fila
+Pasteles horneados
+Deja espacio en la bandeja
+Enfriar 10 minutos
+Duran 3 horas
+Hornea por adelantado
+4 pasteles tardan 9 minutos
+8 pasteles tardan 12 minutos
+Primero el pastel bueno más viejo

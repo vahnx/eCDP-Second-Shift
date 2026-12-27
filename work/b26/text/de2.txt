@@ -1,0 +1,429 @@
+503 Von der Anzeige im KVS bis in die HLZ: 35-50 s.
+504 Ab der Anzeige im KVS zählt jede Sekunde.
+505 Je mehr verkauft wird, desto schneller muss belegt werden.
+506 Verlass deinen Platz nicht.|Der Initiator betreut das KVS.
+507 Kommt eine Bestellung, steck die Buns in Toaster oder Dämpfer und leg Papier oder Box bereit.
+508 Er legt die getoasteten Buns auf das Papier oder in die Box, gibt sie dem Beleger und löscht die Bestellung im KVS.
+509 Der Initiator belegt weiter und toastet das nächste Bun erst, wenn das erste in der HLZ ist.
+510 Eine Person belegt höchstens zwei Produkte zugleich.|Der Initiator toastet und behält die Linie im Blick.
+511 Der Beleger setzt das Produkt zusammen und macht heiße, frische Burger.
+512 Es sind zwei. Einer gibt Soßen und Belag dazu. Der andere holt das Fleisch, legt es auf und wickelt den Burger ein.
+513 Sie beginnt, sobald die Bestellung im KVS erscheint.
+514 Das KVS zeigt dem Initiator, welche Buns getoastet oder gedämpft werden.
+515 Auch Sonderwünsche (Grill Orders) stehen im KVS.
+516 Der Initiator klebt einen Grill-Sticker auf Papier oder Box, um den Beleger zu informieren.
+517 Der Beleger erkennt den Burger an Papier und Bun.
+518 Er sagt dem Team an Fritteuse und Grill, wenn der UHC-Vorrat sinkt.
+519 Leg antibakterielle Feuchttücher bereit.|Frag deinen Manager nach den Sicherheitsregeln.
+520 Achtest du auf die Haltezeiten der Produkte?
+521 Frisches Essen entsteht aus guten Zutaten und eingehaltenen Haltezeiten.
+522 Nimm die richtigen Zangen und Spatel, damit rohe Wurst und Eier nichts verunreinigen.
+523 Wer die Schritte einhält, schützt auch Gäste mit Allergien.
+524 Der gelbe Hutzler-Spatel ist nur zum Drehen des Eigelbs da, nie zum Belegen.
+525 Beachte beim Einlagern die Rotation.
+526 Es gilt „zuerst rein, zuerst raus“.\(Neues kommt hinter Altes.)
+527 Prüfe die Daten und nimm zuerst, was am frühesten abläuft.
+528 Bei falscher Lagerung läuft Altes unbenutzt ab: Das ist Verschwendung und kostet Geld.
+529 Prüfe die Qualität und wirf weg, was nicht passt.|Jedes Restaurant hat eigene Lagerregeln: Frag deinen Manager.
+530 Prüfe, ob der Belegtisch eingeschaltet ist.
+531 Schalte ihn beim Wechsel zum normalen Menü ein.
+532 Lass Zutaten nicht lange auf dem Tisch. Wirf sie weg, wenn ihre Zeit um ist.
+533 Wie lang ist die Zweithaltbarkeit jeder Zutat?
+534 -Geschnittener Salat\Käsescheiben
+535 -Baconscheiben\Griddle Cakes (3 h 8 min)
+536 -Remoulade\Drei Tage:\Caesar-Soße
+537 Das heißt, eine Soße auf Raumtemperatur zu bringen. Davon hängt ein guter Burger ab.
+538 Ohne Temperieren wird der Burger kalt.|Kleb auf jede Flasche den Tagesaufkleber.
+539 Lass Platz zwischen den Flaschen, damit Luft zirkuliert.|Sie gehören in das Fach unter dem Tisch.
+540 Kleb den Tagesaufkleber in die gepunktete Linie.
+541 Kleb ihn auf den Teil ohne Folie.|Die Soße ist nach 3 Stunden bereit. Beachte auch das Datum auf der Flasche.
+542 Achte auf die Zweithaltbarkeit der Produkte.
+543 Miss die Zeit gekühlter Zutaten auf dem Tisch mit einem Timer mit 8 oder 10 Kanälen.
+544 Wie werden die Zutaten auf dem Tisch rotiert?
+545 Brauch zuerst die alten auf, bevor du neue holst.|Bring neue in sauberen, sterilen Behältern.
+546 Mische keine alten und neuen Zutaten.
+547 Warum muss man die Haltezeit einhalten?
+548 Prüfe den Vorrat in der UHC-Tabelle. Sag am Grill Bescheid, wenn etwas knapp wird.
+550 Wie lange hält sich jedes Produkt im UHC?
+551 Haltezeit\Wurstpatty: 60 min\Ei: 20 min\Kanadischer Speck: 30 min\Muffin: 20 min
+552 Haltezeit\Nuggets: 20 min\Fisch: 30 min\Premier-Hähnchen: 30 min
+553 Halte Fleisch, Frittiertes und Eier auf mindestens 60°C.
+554 -(Belegen)|Frische Zutaten|Richtig belegt
+555 So sieht ein richtig belegter Egg McMuffin aus.
+556 Leg das Papier bereit. Leg den Muffinboden darauf.
+557 Boden in die Mitte, Schnittfläche nach oben. Deckel dahinter, Schnittfläche nach oben.
+558 Leg eine Scheibe Käse auf.
+559 Leg den Käse auf den Muffinboden.
+560 Leg ein rundes Ei aus dem UHC auf.
+561 Leg das Ei mit der Eierzange auf den Käse.|Nimm die ältesten Eier zuerst.
+562 Leg eine Scheibe kanadischen Speck aus dem UHC auf.
+563 Leg den Speck mit seiner Zange auf das Ei.|Nimm den ältesten zuerst.
+564 Leg zum Schluss den Deckel auf.
+565 Leg ihn mit der Schnittfläche nach unten auf den Speck.
+566 Wickle das Produkt ein und schieb es in die HLZ.
+568 Leg drei Hot Cakes hinein.
+569 Leg drei aufgetaute Hot Cakes in die Box.|Staple sie gerade und schließ den Deckel.
+570 Stell die Hot Cakes in den Q-ing-Ofen.
+571 Eine Bestellung: parallel zur Tür. Zwei Bestellungen können übereinander stehen.
+572 Erhitze die Hot Cakes.
+573 So sieht das fertige Produkt aus.
+575 Warum muss der Belegtisch sauber und desinfiziert sein?
+576 Wisch den Bereich mit antibakteriellen Feuchttüchern ab.|Ein sauberer Bereich verhindert Kreuzkontamination.
+577 Halte genug Zutaten und Verpackungen bereit.
+578 So müssen die Beleger nicht unterbrechen, um etwas zu holen.
+579 -(normales Menü)|Frische Zutaten|Richtig belegt
+580 Nimm die richtigen Zangen und Spatel, damit rohe 10:1-Pattys und Eier nichts verunreinigen.
+581 -Geschnittener Salat\Käsescheiben\Trockenzwiebeln\Zwiebelringe
+582 -Baconscheiben\Teriyaki-Soße
+583 -Remoulade\Big-Mac-Soße
+584 -Süße Zitronensoße\Caesar-Soße\Southern-Füllung
+585 -Senf\Ketchup\Gurken
+586 Haltezeit\10:1-Patty: 15 min\4:1-Patty: 15 min\Teriyaki: 60 min\Nuggets: 20 min
+587 Haltezeit\Fisch: 30 min\Premier-Hähnchen: 30 min\Garnelen: 30 min
+588 Richtig heiß|Gleichmäßig getoastet|Nicht zerdrückt
+589 Prüfe die Einstellungen.|Stell eine Box für aussortierte Buns bereit.
+590 Toaster (Deckel 3, Boden B)\Höchste Zeit: 15 s\Hauptplatte: 293 ± 3°C\Zusatzplatte: 204 ± 3°C
+591 Höchste Dampfzeit: 8 ± 1 s|Dämpfer: 130-150°C
+592 Wähle die Buns, steck sie in den Toaster und nimm Papier oder Box.
+593 Sorten: normal, Quarter Pounder und Big Mac.|Höchstens zwei Buns zugleich.
+594 Normale und Quarter-Pounder-Buns\Boden in den vorderen Schlitz, Deckel in den hinteren.
+595 Big-Mac-Buns\Boden und Mittelteil vorn, Deckel hinten. Schnittfläche zur Mittelplatte. Das Mittelteil wird nur einseitig getoastet.
+597 Grill Order: Kleb auch einen Grill-Sticker auf.
+598 Kleb ihn auf die Box oder mitten auf das Papier.
+599 Leg die fertigen Buns auf das Papier oder in die Box.
+600 Normale Buns\Deckel in die Mitte des Papiers, Boden zur HLZ hin.
+601 Big-Mac-Buns\Getoastete Seite nach oben: Boden unten in die Box, Deckel in den Boxdeckel, Mittelteil auf den Deckel.
+602 Ist der Beleger noch bei der vorigen Bestellung, beginnt der Initiator mit dem Belegen.
+603 Lösch die Bestellung, wenn der Beleger den Burger nimmt.
+604 Nur eine Person am Tisch? Lösch sie, wenn alle Burger in der HLZ sind.
+605 Wähle die Buns und leg 1-2 auf das Dampfblech.
+606 Sorten: normal und Quarter Pounder|Boden auf der Griffseite, Deckel gegenüber.|Schnittfläche nach unten.
+607 Schieb das Blech in den Dämpfer und drück Start.|Nimm Papier oder Box.|Wenn es klingelt, zieh das Blech heraus und nimm die Buns.
+611 Die Zeichnung rechts zeigt, wie das Produkt belegt wird.
+612 Leg die getoasteten Buns auf ihr Papier.
+613 Schnittfläche nach oben: Deckel in die Mitte, Boden zur HLZ hin.
+614 Gib eine Portion Senf in die Mitte des Deckels.
+615 Drück den Hebel 2,5 cm über der Mitte des Deckels kräftig.
+616 Gib eine Portion Ketchup in die Mitte, auf den Senf.
+617 Gib eine Portion eingeweichte Zwiebeln dazu.
+618 Gib mit dem Zwiebelwerkzeug 3,5 g eingeweichte Zwiebeln auf den Ketchup.
+619 Leg eine Gurke auf die Zwiebeln.
+620 Ist sie klein, leg zwei nebeneinander, ohne dass sie sich überlappen.
+621 Leg beim Cheeseburger eine Scheibe Käse auf die Gurke.
+622 Leg den Käse auf die Gurke.
+623 Leg ein 10:1-Patty aus dem UHC auf.
+624 Leg das 10:1-Patty mit der Zange auf Gurke oder Käse.|Nimm die ältesten Pattys zuerst.
+625 Leg den Boden auf, und der Burger ist fertig.
+626 Beleg sorgfältig: Der Burger soll lecker aussehen.
+627 Wickle den Burger ein und schieb ihn in die HLZ.
+629 So sieht ein richtig belegter Teriyaki McBurger aus.
+630 Leg die getoasteten Quarter-Pounder-Buns in das Tütenpapier.
+631 Zur HLZ hin, Schnittfläche nach oben: Deckel vorn, Boden hinten.
+632 Gib eine Portion süße Zitronensoße auf den Deckel.
+633 Soßenpistole mit schwarzem Griff, 2,5 cm über der Mitte des Deckels: eine Portion.
+634 Leg Salat darauf.
+635 Gib 14-16 g Salat auf die süße Zitronensoße.
+636 Leg das in Teriyaki-Soße getauchte Patty auf.
+637 Tauch das Patty mit der Zange in Teriyaki-Soße. Streif eine Seite am Draht ab und leg es auf den Salat.
+638 Nimm die ältesten Pattys zuerst.
+639 Leg den Boden auf, und der Burger ist fertig.
+641 So sieht ein richtig belegter Big Mac aus.
+642 Leg die getoasteten Big-Mac-Buns in ihre Box.
+643 In den Boxdeckel: Deckel mit der Schnittfläche nach oben und Mittelteil mit der getoasteten Seite nach oben.|Boden zur HLZ hin, Schnittfläche nach oben.
+644 Gib je eine Portion Big-Mac-Soße auf Mittelteil und Boden.
+645 Soßenpistole mit rotem Griff, 2,5 cm darüber: je eine Portion in die Mitte von Mittelteil und Boden.
+646 Gib Zwiebeln auf Boden und Mittelteil.
+647 Gib mit dem Zwiebelwerkzeug 3,5 g auf das Mittelteil und 3,5 g auf den Boden: zusammen 7 g.
+648 Leg Salat auf beide Teile.
+649 Gib je 8-10 g Salat auf Mittelteil und Boden: zusammen 18 g.
+650 Leg zwei Gurken auf das Mittelteil.
+651 Leg sie auf den Salat des Mittelteils, ohne dass sie sich überlappen.|Sind sie klein, nimm drei.
+652 Leg eine Scheibe Käse auf den Boden.
+653 Leg den Käse auf den Salat des Bodens.
+654 Leg auf jedes Teil ein 10:1-Patty aus dem UHC.
+655 Leg mit der Zange ein 10:1-Patty auf den Boden und eines auf das Mittelteil.|Nimm die ältesten zuerst.
+656 Setz zum Schluss das belegte Mittelteil auf den belegten Boden und den Deckel obenauf.
+657 Schließ die Box und schieb sie in die HLZ.
+660 Leg die gedämpften normalen Buns auf ihr Papier.
+662 Gib eine Portion Remoulade auf den Deckel.
+663 Leg eine Fischportion aus dem UHC auf.
+664 Leg den Fisch mit der Zange auf die Remoulade.|Nimm die ältesten Portionen zuerst.
+665 Leg eine Scheibe Käse auf.
+666 Leg eine halbe Scheibe in die Mitte, die lange Seite parallel zur langen Seite des Fischs.
+667 Leg den Boden auf den belegten Deckel.
+671 Leg die getoasteten Quarter-Pounder-Buns in ihre Box.
+672 Der Boden zeigt zur HLZ hin.
+673 Deckel mit der getoasteten Seite nach oben, daneben der Boden mit der Schnittfläche nach oben.
+674 Gib eine Portion Senf auf den Deckel.
+675 Gib eine Portion Ketchup (15 ml) dazu.
+676 Schieb den Hebel nach links und drück ihn ganz durch.
+677 Gib 7 g Zwiebeln auf den Ketchup.
+678 Leg 2 Gurken auf die Zwiebeln.
+679 Sie dürfen sich nicht überlappen.
+680 Leg je eine Scheibe Käse auf Boden und Deckel.
+681 Leg ein 4:1-Patty auf den Käse des Deckels.
+683 Leg die Käsescheiben versetzt auf.
+684 Klapp die Bodenseite der Box über den Burger.
+685 Dreh die Box um und schieb sie sanft in die HLZ.
+686 Leg 2 Gurken auf die Zwiebeln, ohne dass sie sich überlappen.
+687 Leg eine Scheibe Käse auf den Boden und eine auf die Gurken.
+688 Leg 2 4:1-Pattys auf den Käse des Deckels.
+689 Heb das obere 4:1-Patty an und leg eine Scheibe Käse darunter.
+690 Leg das 2. 4:1-Patty auf diesen Käse.
+691 Klapp die Bodenseite auf die Deckelseite.
+692 Schließ die Box von der Bodenseite her.
+700 Richtig heiß|Frischer Geschmack|Außen knusprig|Innen zart|Richtig zubereitet
+701 Hähnchen und Taschen: 182°C|Fisch: 166°C
+702 Prüfe die Temperaturen einmal am Tag.|Bei falscher Einstellung bleibt Hähnchen oder Fisch roh oder wird zu lange gegart.
+703 Darum sind Zeit und Temperatur für die Sicherheit so wichtig.
+704 Pass die Zeit an, damit das Produkt innen heiß genug wird.
+705 Hähnchen: 3 min 30 s ± 5 s|Fisch und Garnelen: 3 min 35 s ± 5 s
+706 Prüfe die Zeiten einmal am Tag.|Frag deinen Manager, bevor du etwas änderst.
+707 Apfeltasche: 5 min 55 s ± 7 s
+708 Hat sich die Einstellung geändert, war es vielleicht der Manager bei der letzten Kontrolle.
+709 Pass auf, dass du dich an der Fritteuse nicht verbrennst.|Vermeide Ölspritzer und Öl auf der Haut.
+710 Frittiere Gleiches zusammen: Fisch mit Fisch, Hähnchen mit Hähnchen.
+711 Frittiere nur die vorgesehenen Produkte: Der Geruch geht ins Öl über.
+712 Prüfe oft den Ölstand.
+713 Prüfe ihn den ganzen Tag über und füll bei Bedarf bis zur Linie nach.
+714 Halte immer den richtigen Ölstand. Siehe „Frittierte Produkte ⑥ Wartung“.
+715 Achte auf das Warmhalten.
+716 Starte immer den UHC-Timer, wenn du ein Produkt hineinstellst.
+717 So bekommt der Gast frisches, heißes Essen.
+718 Wenn der UHC klingelt und „00“ zeigt, wirf das Produkt weg. Stell den Timer nicht neu.
+719 Vorsicht mit der Panade vor dem Frittieren.
+720 Stell den Korb auf ein Tablett mit Gitter, das Krümel auffängt.|So berührt rohe Panade keine fertigen Produkte.
+721 So fällt auch keine Panade ins Öl, die es verderben würde.
+722 Leg die Portionen in den Korb.
+723 Stell den Filetkorb auf das Gittertablett. Leg mit beiden Händen bis zu 8 Stück hinein, kurze Seite nach unten.
+724 Bis zu 8 Portionen für ein 1/2-UHC-Tablett, bis zu 6 für ein 1/3-Tablett.
+725 Das Gitter am Korb verhindert, dass die Portionen aufschwimmen.
+726 Setz den Korb ins Öl, ohne zu spritzen, und starte den Timer.
+727 Frittiere keinen Fisch im Hähnchenbecken.|Nie zwei Körbe zugleich in ein Becken setzen.
+728 Warte mindestens 30 s, bevor du einen weiteren Korb ins selbe Becken setzt.
+729 Schüttle sanft oder nimm die Zange, damit alles ins Öl taucht.|Wirf Portionen weg, die nicht ganz eingetaucht waren.
+731 Wenn der Timer klingelt, heb den Korb an und lass ihn abtropfen.
+732 Neige ihn 5-10 s über dem Becken und schüttle ihn 3-4 Mal sanft.|Schlag den Korb nicht an.
+733 Leg die Portionen vom Korb auf das UHC-Tablett mit Gitter.
+734 1/2-UHC-Tablett: bis zu 14 Portionen.|1/3-UHC-Tablett: bis zu 7 Portionen.
+735 Leg den Korb auf die Seite und leg die Portionen mit der Zange auf das Gittertablett.
+736 Mische keine alten und neuen Portionen.|Setz den leeren Korb über das Becken, damit das Öl hineintropft und nicht auf den Boden.
+739 Stell das Tablett an seinen Platz im UHC und starte den Timer.|Haltezeit: 30 min.|UHC-Temperatur: 93°C.
+740 Leg die Hähnchenpattys in den Korb.
+741 Stell den Hähnchenkorb auf das Gittertablett. Leg mit beiden Händen bis zu 6 Stück hinein.
+743 1/2-UHC-Tablett: bis zu 12 Stück.|1/3-UHC-Tablett: bis zu 6 Stück.
+744 Leg den Korb auf die Seite und leg die Pattys mit der Zange auf das Gittertablett.
+746 Gib die Nuggets in den Korb.
+747 Gib sie in den Korb auf dem Gittertablett (ein Beutel = eine volle Charge).
+748 Sie müssen nicht gleichmäßig verteilt sein, aber alle müssen im Öl liegen.
+749 1/2-UHC-Tablett: voller Korb, ganzer Beutel. 1/3-Tablett: halber Korb, halber Beutel.
+750 Schüttle den Korb, damit die Nuggets richtig liegen. Leg einige bei Bedarf von Hand zurecht.
+751 Wenn der Timer klingelt, heb den Korb an, schüttle ihn und setz ihn wieder ein.
+752 Schütteln verhindert, dass die Stücke zusammenkleben, und gart sie gleichmäßig.
+753 1/2-UHC-Tablett: bis zu 50 Nuggets.|1/3-UHC-Tablett: bis zu 25 Nuggets.
+754 Schütte die Nuggets auf das Gittertablett und schüttle es sanft, um sie zu verteilen.
+756 Stell das Tablett an seinen Platz im UHC und starte den Timer.|Haltezeit: 20 min.|UHC-Temperatur: 93°C.
+757 Leg die Garnelen-Portionen in den Korb.
+758 Stell den Hähnchen- oder Taschenkorb auf ein Gittertablett.|Leg mit beiden Händen bis zu 8 Portionen hinein.
+760 Frittiere kein Hähnchen im Fischbecken.|Nie zwei Körbe zugleich in ein Becken setzen.
+761 Warte mindestens 30 s, bevor du einen weiteren Korb ins selbe Becken setzt.|Wirf Portionen weg, die nicht ganz eingetaucht waren.
+763 Leg die Apfeltaschen in den Korb.
+764 Stell den Taschenkorb auf das Gittertablett.|Leg mit beiden Händen bis zu 8 Taschen hinein, bei zwei Etagen bis zu 16.
+765 Das Gitter am Korb verhindert, dass die Taschen aufschwimmen.
+766 Nie zwei Körbe zugleich in ein Becken setzen.|Warte mindestens 30 s, bevor du einen weiteren Korb ins selbe Becken setzt.
+767 Tauch die Taschen bei Bedarf mit der Zange ganz ein.|Wirf weg, was nicht ganz eingetaucht war.
+768 Stell die Haltezeit mit dem Timer ein.
+769 Haltezeit der Taschen: 70 min, dazu 20 min zum Abkühlen, zusammen 90 min.
+770 Leg die Taschen vom Korb auf das Tablett.
+771 Neige den Korb und leg die Taschen einzeln auf ein sauberes Tablett, die goldbraune Seite nach oben.
+772 Setz den leeren Korb über das Becken, damit das Öl hineintropft und nicht auf den Boden.
+773 Pack sie ein und stell sie in die Taschen-Vitrine.
+774 Haltezeit: höchstens 90 min.|Temperatur der Vitrine: 60 ± 5°C.
+775 Das Fenster der Schachtel zeigt nach hinten. Sonst kommt Luft an die Tasche und sie kühlt aus.
+776 Trag beim Umgang mit heißem Öl Handschuhe, Schürze und Gesichtsschutz.|Fass nicht ins Öl und wirf nichts hinein.
+779 Geh mit unfertigem Essen richtig um.|Halte die Stationen ordentlich.|Reinige das UHC-Tablett.
+780 Wisch Flecken sofort mit einem trockenen Tuch oder einem antibakteriellen Feuchttuch auf.
+781 Ein schmutziger Bereich verschlechtert die Qualität des Essens.
+782 Frag deinen Manager nach den Vorratsregeln.|Verlass in der Stoßzeit nie deinen Platz. Sag dem Team, wenn etwas aufgefüllt werden muss.
+783 Fehlt eine Zutat, stockt die Produktion.|Gefrorenes Hähnchen und gefrorener Fisch: höchstens zwei Stunden im Gefrierschrank der Station.
+785 Geh in die Knie und heb mit den Armen.|Heb nicht aus dem Rücken.
+786 Schnell|Richtig zusammengestellt|Freundlicher Service
+787 Vorrat|Laufende Aktionen|Aktionsprodukte|Happy-Meal-Spielzeug|Genug Wechselgeld
+788 Von der Begrüßung bis zur Übergabe der Bestellung: unter 90 s.
+789 Nicht mehr als 90 s nach der Begrüßung.
+790 Vom Nennen des Preises bis zur Übergabe: unter 60 s.
+791 Vom Anstellen bis zur fertigen Bestellung: unter 3 min 30 s.
+792 Die gesamte Zeit an der Theke darf 3 min 30 s nicht überschreiten.|Die Schlange muss in Bewegung bleiben.
+793 Wer kassiert, bleibt an der Theke und ist bereit für den nächsten Gast.
+794 Die Helfer stellen Bestellungen schnell zusammen, damit es vorangeht.|Beide Teams müssen zusammenarbeiten.
+795 Begrüße den Gast innerhalb von 10 s mit einem Lächeln.
+796 Kennst du den Namen, benutze ihn.|Halte Blickkontakt.
+797 Finde deine eigene (passende) Begrüßung und ändere sie ab und zu.
+798 „Guten Tag, Herr/Frau XXX, wie geht es Ihnen?“
+799 Sei freundlich zu den Gästen. „Ihre Bestellung, bitte?“ ist keine Begrüßung.
+800 Empfiehl nichts, während du begrüßt.
+801 Nimm die Bestellung in unter 20-25 s auf.
+802 Nimm die Bestellung innerhalb von 25 s auf.
+803 -1. Unterbrich den Gast nicht.
+804 Hör zu, bis die Bestellung fertig ist.|Warte geduldig.
+805 -2. Prüfe die Bestellung.
+806 Hast du etwas nicht verstanden, sag: „Entschuldigung, das habe ich nicht verstanden.“|Gib die Bestellung ins POS ein.
+807 -3. Mach einen Vorschlag.
+808 Ein Vorschlag hilft dem Gast: etwas Vergessenes, ein Spezialmenü oder ein Aktionsprodukt.
+809 Bleib natürlich. Fehlt die Getränkegröße, frag: „Ist mittel in Ordnung?“
+810 Schlag immer nur ein Produkt vor.
+811 -4. Bestätige die Bestellung.
+812 Bestätige Größe, Sorte und Produkt. Das ist für eine richtige Bestellung sehr wichtig.
+813 Frag beim Kaffee nach Sahne oder Zucker.
+814 Vom Nennen des Preises bis zum Ende der Zahlung: unter 10-15 s.
+815 -1. Nenn die Summe.
+816 Mach eine kurze Pause, ob die Bestellung fertig ist.|Nenn dann die Summe.
+817 -2. Wiederhole den erhaltenen Betrag.
+818 Gib den Betrag ins POS ein.|Falte die Scheine auf und prüfe sie.|Klemm sie fest, um Diebstahl zu verhindern.
+819 Gib das Wechselgeld, bevor du die Scheine in die Kasse legst. Das verhindert Fehler und Missverständnisse.
+820 -3. Sag, wie viel Wechselgeld es gibt.
+821 Nenn den Betrag und gib Scheine vor Münzen.|Zähl erst für dich und dann vor dem Gast.
+822 Gib immer den Bon aus, ob zum Hieressen oder Mitnehmen.
+823 -4. Sag „Danke“.
+824 Schieb das Tablett bei Bedarf an einen freien Platz.|Leg Soßen und Zubehör auf Tablett oder Theke.
+825 Lass große Scheine (über 5.000 Yen) nach den Regeln deines Restaurants vom Manager prüfen.
+826 Lern von erfahrenen Kollegen, wie Gutscheine, Mac Cards und Geschenkkarten eingegeben werden.
+827 Behandle Gutscheine anderer Läden wie die von McDonald's. Frag deinen Manager, wofür sie gelten.
+828 Vom letzten Burger in der HLZ bis zum Servieren: 12-16 s.
+829 Der Runner prüft die Bestellung am Monitor.
+830 Leg ein Tablett mit Set auf die Theke, für den Gast lesbar.
+831 Stell den Rest zusammen und vergleiche mit dem Bon.
+832 Zum Mitnehmen: ein Strohhalm pro Getränk, eine Serviette pro Speise.
+833 Stell die Bestellung nach Vorschrift zusammen.|Erst die Getränke, dann das Essen.
+834 Reihenfolge\●Soßen, kalte Getränke\●Shakes, heiße Getränke\●Salate, Burger\●Taschen, Pommes\●Eisdesserts
+835 Nimm für Eis nur die Schaufel.|Fass Eis nicht mit den Händen an.
+836 Eistee: Eis bis zur 2. Linie von unten.
+837 Limonade: Eis bis zur 1. Linie von unten.
+838 Setz auf alle Getränke Deckel und stell sie sicher ab.
+839 Becher und Deckel hängen vom Getränk ab. Frag deinen Trainer.|Drück bei Bedarf den passenden Knopf auf dem Deckel.
+840 Gib keine kalten Getränke in feuchten Bechern aus: Sie stehen schon zu lange.
+841 Ist der Becher feucht und weich, wurde er vor zu langer Zeit gefüllt.
+842 Pommes müssen knusprig, gesalzen und goldbraun sein und innerhalb von 7 Minuten serviert werden.
+843 Serviere nie etwas, dessen Zeit abgelaufen ist.
+844 Stell die Bestellung erst zusammen, wenn alles gleichzeitig fertig ist.
+845 Lass keine unvollständigen Bestellungen in der HLZ oder im Frittierbereich.|Frag erfahrene Kollegen, wo die Soßen liegen.
+846 Serviere Softeis immer mit dem Papier an der Waffel.
+847 Ordne die Produkte so auf dem Tablett an oder nimm eine passende Tüte.
+848 Vergleiche mit dem Bon.|Leg gekühlte Soßen, Gabeln und Löffel bereit.|Prüfe die Qualität der Produkte.
+849 Falte die Tüte vor der Übergabe oben wie gezeigt um.
+850 Falte den Rand zweimal um.|Das M-Logo zeigt zum Gast.
+851 Zum Mitnehmen: Ordne alles wie gezeigt an.
+852 Pommes stehen in der Tüte aufrecht.|Prüfe Daten, etwa bei Milch.|Verantwortlich ist, wer an der Theke steht.
+853 Ein Sundae: in die Tüte, mit Löffel. Ab drei Sundaes: auf ein Tablett.
+854 Storniert oder falsch: Benutze die Produkte nicht wieder, auch ungeöffnet.
+855 Ordne alles sauber. Zwischen Burgern und Taschen bleiben Pommes heiß und fallen nicht heraus.
+856 Pack Hash Browns oder Pommes nicht zu kalten Getränken oder Shakes.
+857 Die Haltekarte darf die Pommes nicht berühren. Prüfe sie oft und nimm nur saubere.
+858 Pack die Soßen zuerst ein.|Vergiss bei Aktionen die Beigabe nicht.
+859 Übergib die Bestellung mit einem Lächeln.
+860 Kein Gast geht ohne ein Lächeln.|Dein Lächeln ist im Preis inbegriffen.
+861 Schieb das Tablett sanft zum Gast.
+862 Das M-Logo der Tüte zeigt zum Gast.
+863 Halte heiße Getränke in der Mitte des Bechers, nicht am Deckel.
+864 Achte darauf, dass der Gast bereit ist, den Becher zu nehmen.
+865 Dank dem Gast von Herzen und lade ihn ein, wiederzukommen.
+866 Dank für den Besuch und lade zum Wiederkommen ein.|Halte Blickkontakt und lächle.
+867 -(Eisdesserts)|Sicheres Produkt|Cremig, nicht geschmolzen|Appetitlich|Richtige Menge
+868 Mixtank: 1-4°C
+869 Shake- und Softeis-Mix müssen zwischen 1 und 4°C haben.|Prüfe die Temperatur im Behälter der Maschine.
+870 Softeis|McFlurry\Gewicht: Frag deinen Manager.
+871 Es ist wichtig, die Ausbeute der Maschinen zu prüfen.|Wieg Shakes und Eisdesserts regelmäßig.
+872 Sundaes\Gewicht: Frag deinen Manager.
+873 10-oz-Kaltbecher: 190 ± 5 g|14-oz-Kaltbecher: 304 ± 8 g
+874 Stell den Becher unter die richtige Düse in den Halter und drück den Knopf.
+875 Zieh den Hebel ganz nach vorn, außer bei Maschinen mit Knopf.
+876 Lass den Hebel nach dem Ziehen los (außer bei Modellen mit Knopf).
+877 Er geht von selbst zurück.|Schließ ihn nicht selbst, sonst läuft der Shake über.
+878 Entferne Mixreste von der Düse. Ist der McShake voll, stoppt die Maschine von selbst.
+879 Streif die Düse sanft am Becherrand ab.|Die Mitte des Mix soll weiß sein.
+880 Nimm beide Hände.|Serviere den McShake mit einem Lächeln und einem Strohhalm.
+881 Gutes Softeis braucht Übung.|Lass es dir von erfahrenen Kollegen zeigen und übe.
+882 Desinfiziere dir die Hände mit dem McDonald's-Mittel.
+883 Nimm eine Waffel aus dem Spender.
+884 Halte sie am Papier, ohne sie mit den Händen zu berühren.
+885 Halte die Waffel mit den Fingerspitzen: So dreht sie sich leichter.
+886 Lass geschmolzenen Mix aus der Düse zuerst in einen Becher laufen.
+887 Leg das Eis am Rand der Waffel entlang.
+888 Lass den Mix im Kreis laufen, etwa so groß wie der Waffelrand.
+889 Dreh die Waffel etwa dreimal waagerecht, senk sie dabei langsam und form eine Spitze.
+890 Senk die Waffel mit einer Hand und stell mit der anderen den Hebel hoch: So entsteht die Spirale.
+891 Ab zwei Waffeln nimm den Waffelhalter.
+892 Ein guter Sundae braucht Übung.|Lass es dir von erfahrenen Kollegen zeigen und übe.
+893 Zieh den Hebel der Eismaschine ganz nach unten.
+895 Halte den Becher fest und beweg ihn nicht.
+896 Füll den Becher fast bis oben, aber nicht zu voll.|Richtwert: 80-90% (etwa viereinhalb Drehungen).
+897 Bei zu viel Eis verteilt sich die Soße nicht, und der Deckel zerdrückt die Spitze.
+898 Ist der Mix oben, stell den Hebel hoch und senk dabei den Becher.
+899 Verteile die Soße mit dem Spezialwerkzeug und dreh dabei den Becher.|Setz den Deckel auf.
+900 Lass den Mix an der Innenwand entlang laufen. Halte den Becher fest und dreh ihn, um Rand und Mitte zu füllen.
+901 Senk den Becher langsam. Richtwert: fünfeinhalb Drehungen, 9/10 des Bechers.
+902 Stell den Becher auf eine ebene Fläche und drück den Deckel von oben auf.
+903 Halte den Becher unter den Streuselspender.
+904 Schieb den Griff erst zur einen, dann zur anderen Seite, damit die Streusel herausfallen.
+905 Steck den Löffel in die Welle des McFlurry-Mixers, bis es klickt.
+906 Fass die Löffelspitze nicht an.
+907 Schieb den Becher hoch, bis der Mix den Löffel umgibt.|Mixe 5-8 s.
+908 Halte den Becher mit beiden Händen und tritt 5-8 s auf das Pedal.|Beweg ihn auf und ab, nach links und rechts.
+909 Stopp die Maschine und löse den Löffel.|Eine Hand am Becher, die andere am Löffel.
+910 Lass den Löffel im Becher.|Fass nur den Griff an.|Serviere mit einem Lächeln.
+911 Die Maschine muss den Mix vor der ersten Portion gefrieren.
+912 Sie braucht 15 Minuten zum Anlaufen.
+913 Reinige und desinfiziere die Maschinen mit den richtigen Bürsten und Schritten.
+914 Beim Öffnen ist das besonders wichtig: Lern den Ablauf gut.
+915 Der Mix enthält Milch. Halte ihn im Kühlschrank oder Mixtank innen auf 1-4°C.
+916 Ist ein Waschbecken in der Nähe, achte auf Wasserspritzer.|Halte den Bereich der Maschine trocken.
+917 Der Dessertbereich ist für Gäste besonders gut sichtbar.
+918 Halte ihn sauber und ordentlich.|Wisch regelmäßig mit einem sauberen rosa Tuch.
+919 Wisch Theken, McFlurry-Mixer, Spritzschutz und andere Flächen ab.
+920 Reinige und sterilisiere die Geräte mindestens alle vier Stunden.
+921 Reinige den Boden und wasch dir danach immer die Hände.
+922 Wisch Verschüttetes sofort auf, damit niemand stürzt.
+924 Papierwaren und Soßen: Vorrat für 24 Stunden.|Prüfe den Mix in der Stoßzeit und bei Ladenschluss.
+925 Frag deinen Manager nach den Vorratsregeln.|FIFO heißt „zuerst rein, zuerst raus“. Nimm immer das Älteste.
+926 Heb Kartons mit Zutaten vorsichtig.
+927 Vorrat|Ziele im Drive-in|Laufende Aktionen|Aktionsprodukte|Happy-Meal-Spielzeug
+928 Vom Halt des Autos an der Kasse bis zur Übergabe.
+929 Vom Einfahren in die Spur bis zur fertigen Bestellung: unter 3 min 30 s.
+930 Die TE-Zeit des Gastes darf 3 min 30 s nicht überschreiten.|Der größte Teil des Umsatzes kommt vom Drive-in.
+931 Die Autoschlange muss in Bewegung bleiben.|Ein guter Eindruck bringt noch mehr Umsatz.
+932 Begrüße den Gast mit fröhlicher Stimme.|Sei freundlich und echt.|Lass ihn nicht länger als 10 s warten.
+934 „Hallo, danke für Ihren Besuch!“
+939 Hast du etwas nicht verstanden, sag: „Entschuldigung, das habe ich nicht verstanden.“
+942 -5. Nenn den Preis.
+943 Mach eine kurze Pause, ob die Bestellung fertig ist.|Nenn die Summe, leite das Auto zur Kasse und drück die Taste Store.
+944 Sieh am Getränkemonitor nach, welches Getränk gebraucht wird.
+945 Bitte die Runner um die Getränke.|Stell sie auf den Packtisch.
+951 Mehr als drei Getränke: Nimm einen Pappträger.
+952 Setz die Becher fest in den Träger.|Stell die Getränke auf den Packtisch.
+953 -Unter 12-16 s|Vom letzten Burger in der HLZ bis zum Servieren: 12-16 s.
+954 Eine Bestellung wird in 12-16 s zusammengestellt.
+955 Pack die Produkte ordentlich ein, wie gezeigt.
+956 Prüfe Haltezeiten und Daten.|Vergleiche die Bestellung mit dem Drive-in-Monitor.
+957 Lass unfertige Tüten offen, damit du sie prüfen kannst.
+958 Prüfe, ob die Grill Orders genau stimmen.
+959 Entscheide, ob der Gast parken soll.
+960 Ist die Bestellung 15 s nach Ankunft des Autos nicht fertig, soll es besser parken.
+961 Bitte den Gast, so bald wie möglich zu parken.
+962 Du bist die erste Person, die der Gast am Fenster sieht.
+963 Es zählen Haltung, Ehrlichkeit, Motivation, Selbstvertrauen und ein gepflegtes Äußeres. Und ein Lächeln.
+964 Eine freundliche Stimme gleicht aus, dass man über einen Lautsprecher bestellt.
+965 Von der Ankunft an der Kasse bis zur Zahlung: unter 10-15 s.
+970 Von der Ankunft am Ausgabefenster bis zur Übergabe: 10-15 s.
+971 Prüfe die Reihenfolge am Drive-in-Monitor.
+972 Such die passenden Soßen heraus und leg sie in die Tüte.
+973 Drück den passenden Knopf auf dem Deckel, um das Getränk zu kennzeichnen.
+974 Ab drei Getränken: Nimm einen Pappträger.
+975 Halte Getränke in der Mitte des Bechers, nicht am Deckel.
+976 Begrüße den Gast mit einem Lächeln und übergib die Bestellung.
+977 Falte die Tüte vor der Übergabe oben wie gezeigt um.
+978 Gib erst das Essen und dann die Getränke, wenn der Gast bereit ist.
+979 Aktualisiere den Monitor nach der Übergabe.
+980 Halte deine Station ordentlich und füll Fehlendes nach.
+981 So findest du schnell, was du brauchst.
+982 Zurückgegebene Bestellungen dürfen nicht wieder benutzt oder verkauft werden, auch nicht ungeöffnet.
+984 Übergib die Bestellung.|Dank dem Gast und lade ihn ein, wiederzukommen.|Halte Blickkontakt und lächle.

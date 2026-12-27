@@ -1,0 +1,456 @@
+## mcrib
+McRib
+Steaks au chaud   %d
+Ça goutte...
+Posez-le maintenant sur le pain
+Sans oignons
+Sans cornichons
+Plus d’oignons
+Plus de cornichons
+Un McRib, s’il vous plaît !
+Un McRib sans oignons, s’il vous plaît !
+Un McRib sans cornichons, s’il vous plaît !
+Un McRib avec plus d’oignons, s’il vous plaît !
+Un McRib avec plus de cornichons, s’il vous plaît !
+Prenez les steaks surgelés. Posez-les sur les repères, côtes en bas
+Touchez le bouton McRib
+C’est cuit ! Touchez le bouton McRib
+Prenez la spatule et passez sur les six
+Glissez le plateau vers la droite
+Versez le plateau dans la sauce chaude
+Prenez la fourchette et enfoncez les steaks dans la sauce
+Poussez le bac vers le haut, dans l’armoire
+Mettez les deux moitiés du pain dans le toasteur
+Glissez les pains vers la droite
+Mettez le pain dans la boîte, une moitié de chaque côté
+Prenez des oignons et parsemez-en la moitié du dessus
+Posez les cornichons sur les oignons, côte à côte
+Soulevez un steak, laissez-le goutter, puis posez-le sur le pain
+Ce n’est pas le bouton McRib
+D’abord les oignons, puis les cornichons
+Il y a trop d’oignons
+Les cornichons ne doivent pas se chevaucher
+Laissez-le d’abord goutter au-dessus du bac
+Encore quelques oignons
+Il reste des steaks dans le bac. Commencez par le pain
+Le bac est vide. Cuisez-en six autres
+De la sauce partout
+Oignons et deux cornichons
+Un pain chaud et grillé
+Griller six steaks, côtes en bas
+Les couvrir de sauce
+Assembler dans la boîte
+## hotcakes
+Hotcakes
+Lisse   %d / 100
+Pâte   %d / %d
+Retournés   %d / %d
+Retirés   %d / %d
+Versez la préparation dans le bol
+Maintenez le robinet. Lâchez quand l’eau atteint le trait rouge
+Versez toute l’eau dans le bol
+Mélangez jusqu’à ce qu’il n’y ait plus de grumeaux. Ne fouettez pas
+Versez la pâte dans le doseur
+Touchez le minuteur pour le lancer
+Tenez le doseur immobile sur un repère jusqu’à ce qu’il soit rempli
+Attendez que des bulles couvrent le dessus
+Glissez vers le haut sous un hotcake pour le retourner
+Attendez que l’autre côté soit doré
+Glissez encore vers le haut pour le retirer
+Glissez les hotcakes vers la droite
+Mettez les hotcakes dans la barquette
+Ajoutez la saucisse
+Glissez vers le bas pour fermer le couvercle
+Mettez le sirop, le beurre et les couverts dans le sac
+Abaissez la scelleuse
+Glissez la barquette vers le comptoir
+Trop d’eau ! Réessayez
+Il reste des grumeaux
+Remplissez tout le repère
+Attendez les bulles
+L’autre côté n’est pas encore cuit
+Trop foncé ! Retournez-le plus tôt
+Trop foncé ! Retirez-le plus tôt
+Retourner hotcakes
+Retirer hotcakes
+Chauds et bien dorés
+Trois par commande
+Sirop et beurre
+Verser trois séries de pâte
+Les retourner aux premières bulles
+Emballer, sceller et servir
+Des hotcakes, s’il vous plaît !
+Hotcakes et saucisse
+Des hotcakes avec saucisse, s’il vous plaît !
+Hotcakes pour deux
+Deux portions de hotcakes, s’il vous plaît !
+## happy
+Happy Meal
+Cet enfant a 2 ans : prenez le jouet pour les moins de 3 ans
+- de 3 ans
+Emballé   %d / %d
+Un Happy Meal, s’il vous plaît !
+Un Happy Meal avec nuggets, s’il vous plaît !
+Un Happy Meal pour mon enfant de deux ans, SVP !
+Hamburger
+4 nuggets
+Frites
+Quartiers de pomme
+Yaourt
+Sauce
+Lait
+Jus de pomme
+Eau
+Jouet pour 2 ans
+1 : Robot
+2 : Dinosaure
+3 : Fusée
+Posez une boîte à plat sur le tapis
+Poussez le côté pour ouvrir la boîte
+Appuyez et maintenez jusqu’à ce que le fond soit plat
+Mettez toute la commande dans la boîte
+Glissez vers le haut pour réunir les poignées
+Rentrez les deux languettes pour bloquer la boîte
+Posez la boisson à côté de la boîte
+Glissez le menu vers le comptoir
+Maintenez jusqu’à ce que le fond soit plat
+Il manque quelque chose
+Bloquez les deux côtés, sinon elle se rouvre
+Le bon jouet
+Plats chauds, boisson fraîche
+Rien ne manque
+D’abord plier la boîte
+La remplir, puis la fermer
+Ajouter la boisson
+## rush
+Coup de feu au Drive
+Une leçon d’abord. Les erreurs sont gratuites !
+Cette voiture passe avant son tour. Regardez son image !
+Désolé, il faut encore un peu de temps. Garez-vous, nous vous l’apporterons !
+La pizza est prête !
+Mixage...
+Service
+Touchez pour continuer
+Touchez le sachet de la commande
+Glissez à gauche et à droite pour secouer le sac
+La pizza est prête ! Touchez son bouton
+Touchez les plats de cette voiture
+Vérifiez la commande, puis glissez le sac vers la voiture
+La pizza prend du temps. Touchez P pour garer la voiture
+Le reste est prêt. Touchez la voiture garée en bas
+Touchez le bouton du guichet en bas
+Préparez-vous pour la prochaine voiture
+Il manque quelque chose !
+Inutile de la garer. C’est vite prêt
+Les places d’attente sont pleines
+Personne n’a commandé ça
+Le four est occupé
+Cette voiture a trop attendu !
+Commande
+Paiement
+Guichet
+Place
+Voici le coup de feu !
+8 voitures en 5 minutes
+Avancez pendant qu’ils paient
+Comparez avec l’image
+Service terminé
+C’est l’heure !
+Voitures servies
+À l’heure
+Temps moyen
+Rapide au guichet
+Rien d’oublié
+Chaud et frais
+Comment faire
+Préparer la commande
+Remplir le sac et vérifier
+Le glisser vers la voiture
+Surveillez l’heure
+35 secondes au guichet
+2 minutes après la commande
+C’est long ? Garez la voiture !
+Coca-Cola
+Touchez le bouton McFlurry en bas
+Touchez le bouton Frites à secouer en bas
+Touchez le bouton pizza en bas
+## nuggets
+Chicken McNuggets
+Secouer   %d / %d
+Égouttage   %d
+McNuggets   %d / %d
+%d McNuggets
+Barbecue
+Aigre-douce
+Moutarde forte
+Miel
+4 McNuggets, s’il vous plaît !
+6 McNuggets, s’il vous plaît !
+10 McNuggets, s’il vous plaît !
+20 McNuggets, s’il vous plaît !
+Tapez le sac surgelé contre la table. Touchez-le 3 fois
+Tenez le sac au-dessus du panier jusqu’à ce qu’il soit vide
+Secouez le panier d’un côté à l’autre
+Videz le panier sur la grille
+Poussez la grille sur l’étagère NUGG vide
+Touchez le minuteur au-dessus de votre grille
+Touchez la boîte de la bonne taille
+Comptez les McNuggets dans la boîte
+Le compte est bon ! Rabattez le couvercle
+Il y en a trop. Touchez la boîte pour en retirer un
+Prenez la sauce au fond de la table
+Glissez la commande vers le comptoir
+C’est l’autre friteuse
+Laissez égoutter 5 secondes
+C’est l’autre étagère
+Pas assez. Recomptez
+Trop. Recomptez
+Il en reste dans l’armoire
+La grille est vide. Lancez une nouvelle cuisson
+Chauds et croustillants
+Le bon nombre
+La bonne sauce
+Cuire 3 minutes 30 secondes
+Égoutter 5 secondes
+Garder 20 minutes maximum
+## drinks
+Boissons et café
+%d crème, %d sucre
+Peu de glace : arrêtez à mi-chemin du trait
+Sans glace ! Glissez le gobelet vers la droite
+Café prêt dans   %s
+CAFÉ
+CRÈME
+SUCRE
+Avec glace
+Peu de glace
+Sans glace
+COLA
+DIET
+THÉ
+AUTRE
+Un Coca et un double double, s’il vous plaît !
+Deux boissons fraîches, s’il vous plaît !
+Une boisson fraîche et un café, s’il vous plaît !
+Une boisson fraîche et deux cafés, s’il vous plaît !
+Ce café a plus de 30 minutes. Videz-le dans l’évier
+Mettez un filtre neuf dans le panier
+Maintenant le sachet de café
+Glissez vers le haut pour insérer le panier
+Touchez CAFÉ
+Prenez un gobelet de la bonne taille
+Tenez la pelle au-dessus du gobelet jusqu’à ce que la glace atteigne le trait
+Bien. Glissez le gobelet vers la droite
+Touchez la boisson pour verser. Touchez encore avant que ça déborde
+Laissez la mousse retomber...
+Complétez maintenant jusqu’au trait
+Mettez le couvercle transparent
+Mettez le couvercle à café
+Appuyez sur le bouton de cette boisson
+Mettez le gobelet dans le porte-gobelets
+Ajoutez une paille par boisson fraîche
+Touchez CRÈME
+Touchez SUCRE
+Glissez le gobelet vers le café
+Le café est presque prêt
+Tenez une cafetière au-dessus du gobelet. Plus à gauche, ça coule plus vite
+Prenez un bâtonnet et remuez d’un côté à l’autre
+Glissez le porte-gobelets vers le comptoir
+Ce café est encore frais
+Le filtre d’abord
+Celui-là est décaféiné
+Vérifiez la taille sur la commande
+Trop de glace
+Vérifiez la glace sur la commande
+Ça a débordé ! Arrêtez plus tôt
+Ce n’est pas le bon couvercle
+Ce n’est pas le bon bouton
+C’est un de trop
+Ce café a plus de 30 minutes
+Le café frais est prêt !
+Le café peut couler pendant que vous préparez la boisson fraîche
+S
+L
+Coca Light
+Root Beer
+Sprite
+Thé glacé
+Fruitopia
+Café noir
+Café régulier
+Double Double
+Triple Triple
+Fraîche, avec la bonne dose de glace
+La bonne boisson dans chaque gobelet
+Du café chaud et frais
+Boissons fraîches
+Glace jusqu’au trait
+Appuyer sur le bouton du couvercle
+Laisser retomber la mousse
+Crème et sucre
+Double Double : 2 de chaque
+Triple Triple : 3 de chaque
+Régulier : 1 de chaque
+DÉCA
+## donuts
+P’tits beignes
+Deux P’tits beignes, s’il vous plaît !
+Six P’tits beignes, s’il vous plaît !
+Trois beignes, dont un dans son propre sac, SVP !
+Crème Boston
+Caramel érable
+Gelée de fraise
+Vermicelles
+Double glaçage
+Beignet aux pommes
+Crème
+Caramel
+Chocolat
+Érable
+Glaçage rose
+Sucre
+Ronds
+Anneaux
+Vermicelles
+Vanille
+Celui-ci est fourré : prenez un beigne rond
+Celui aux vermicelles a un trou : prenez un anneau
+Posez chaque beigne sur sa propre étagère
+Un seul beigne : prenez un petit sac
+Plusieurs : prenez un grand sac
+Mettez chaque beigne commandé dans un petit sac
+Glissez vers le bas pour fermer le sac
+Fourrez le Crème Boston de crème. Lâchez dans le vert
+Fourrez le Caramel érable de caramel. Lâchez dans le vert
+Fourrez-le de gelée de fraise. Lâchez dans le vert
+Trempez le Crème Boston dans le chocolat
+Trempez le Caramel érable dans le glaçage à l’érable
+Roulez le Gelée de fraise dans le sucre
+Trempez l’anneau dans le glaçage rose
+Zigzaguez avec le chocolat sur le Crème Boston
+Zigzaguez avec la vanille sur le Caramel érable
+Pressez l’anneau dans les vermicelles
+Vérifiez la liste
+Trop ! Prenez un nouveau beigne
+Encore un peu de garniture
+Ce n’est pas son étagère
+Petit sac pour un, grand sac pour plusieurs
+Les bonnes saveurs
+Frais et bien décorés
+Fourrer, glacer, puis décorer
+Les mettre en vitrine
+Emballer la commande
+## wraps
+Snack Wraps
+Un de fait. Au suivant
+%s   %d / %d g
+Wrap %d / %d
+Ranch
+Poivre épicé
+Miel moutarde
+BBQ chipotle
+Salade
+Croustillant
+Grillé
+1 Snack Wrap, s’il vous plaît !
+2 Snack Wraps, s’il vous plaît !
+Mettez une tortilla dans le cuiseur vapeur
+Rabattez le couvercle
+Touchez le cuiseur quand l’aiguille est dans le vert
+Glissez la tortilla chaude vers la droite
+Prenez la sauce et tracez une ligne au milieu
+Tenez la salade au-dessus de la tortilla. Lâchez dans le vert
+Maintenant le fromage. Lâchez dans le vert
+Posez le poulet dessus
+Repliez le bas de la tortilla vers le haut
+Touchez la garniture pour en retirer
+Rabattez le côté gauche sur la garniture
+Ramenez-le vers la gauche pour bien serrer
+Roulez vers la droite, pas trop vite
+Rabattez le papier depuis la gauche
+Touchez l’étiquette de ce poulet
+Glissez le wrap vers la droite
+C’est encore froid. Attendez le vert
+Trop long, elle a séché. Prenez-en une autre
+Sauce, salade, fromage, puis poulet
+Trop plein ! Retirez-en un peu
+Trop vite ! Il s’est ouvert
+Il s’est ouvert. Roulez-le jusqu’au bout
+Une tortilla souple et chaude
+La bonne sauce et le bon poulet
+Bien serré
+Salade : 16 grammes
+Fromage : 10 grammes
+Trop plein, il ne ferme pas
+## pies
+Chaussons aux pommes
+Refroidit   %s
+%d chaussons aux pommes
+Au four
+Frits
+À venir
+Équipe
+Touchez pour continuer
+POISSON
+CHAUSSONS
+Deux chaussons aux pommes, s’il vous plaît !
+Deux chaussons frits, s’il vous plaît ! Comme autrefois.
+Trois chaussons frits, s’il vous plaît ! Comme autrefois.
+Il me faut 6 chaussons pour mon équipe à 2:30 !
+Posez un chausson surgelé dans chaque coin pour tenir le papier
+Poussez la plaque vers le haut, dans le four
+Touchez le bouton pour 4 chaussons
+Ça sonne ! Touchez la porte du four
+Sortez la plaque et glissez-la vers la droite
+Les chaussons doivent refroidir. Touchez les étuis pour les plier
+Laissez refroidir les chaussons...
+Glissez chaque chausson dans un étui
+Il est 11:00 et les chaussons se gardent 3 heures. Quelle étiquette ?
+Glissez les étuis vers la droite
+Mettez les nouveaux chaussons au fond, à droite
+Ce chausson a dépassé l’heure. Glissez-le dans la poubelle
+Prenez d’abord les plus anciens. Lisez les étiquettes
+Glissez les chaussons de la commande dans le panier
+Touchez les pochettes en papier pour les ouvrir
+Attention, c’est chaud ! Glissez chaque chausson dans une pochette
+Choisissez une plaque, 4 ou 8 chaussons, et elle va au four
+Touchez le four quand il sonne. Une fois la plaque refroidie, touchez-la pour remplir les étuis
+Touchez un chausson pour le servir. Ceux qui ont dépassé l’heure vont à la poubelle
+L’horloge tourne vite ! La liste montre qui arrive. Cuisez à l’avance
+Un client attend. Touchez le plus ancien chausson encore bon
+Le four sonne. Sortez les chaussons
+Ceux-ci ont refroidi. Touchez la plaque
+Un chausson a dépassé l’heure. Glissez-le dans la poubelle
+Cuisez-en d’autres. Regardez la liste
+Laissez un espace entre les chaussons
+Le bouton indique le nombre de chaussons sur la plaque
+Laissez-les d’abord refroidir
+Les chaussons se gardent 3 heures
+Les nouveaux chaussons vont derrière les anciens
+Ce chausson est encore bon
+Ce chausson a dépassé l’heure
+Le plus ancien d’abord
+C’est la friteuse à poisson
+Les chaussons ont brûlé !
+Un client est parti sans chausson
+L’équipe a dû attendre
+De vieux chaussons sont restés au chaud
+Il restait trop de chaussons
+Le four est plein
+Ils cuisent encore
+Il n’y a plus de place sur la grille
+Le présentoir est plein
+Personne n’attend pour l’instant
+Avant 1992, les chaussons étaient frits !
+Touchez d’abord une plaque de chaussons
+Chaud, à la croûte croustillante
+Jamais passé l’heure
+Pas de file d’attente
+Chaussons au four
+Laisser un espace sur la plaque
+Refroidir 10 minutes
+Bons pendant 3 heures
+Cuire à l’avance
+4 chaussons : 9 minutes
+8 chaussons : 12 minutes
+Le plus ancien encore bon d’abord

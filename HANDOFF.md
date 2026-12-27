@@ -1,4 +1,4 @@
-# eCDP: Second Shift · Continue from Build 29
+# eCDP: Second Shift · Continue from Build 33
 
 **The goal, confirmed by the user on 2026-12-25: Original is a replica of the DS game, screen for screen.** Our own additions are only the languages, plus Modern and Sound Test on Home. The replica is not finished: see "What the replica still lacks". Do not end a plan or a list of next steps without it, and do not invent replacement screens.
 
@@ -10,11 +10,12 @@
 
 Work in D:\Work\CheesyFrog Technologies\Projects\Games\eCDP-PC. The active Godot 4.4.1 project is **outputs\source\project.godot**. Edit it in place. The user was concerned about losing progress. Continue the existing implementation. Keep the working releases, sibling localization work and original material intact. No publishing, external uploads, emulator installation or emulation in the product. The player must never need a ROM or save. The target is an independent native reconstruction for Windows and Android with HTML export. Preserve Original, Modern and Sound Test. Keep all language assets replaceable.
 
-Read outputs\README.md for controls and scope. Read outputs\source\main.gd, audio.gd, project.godot and export_presets.cfg. The source folder is the authority. The old Codex workspace contains Build 01 and tools. The ecdp-rust subdirectory is someone else's project, used as reference only. The root is a Git repository since Build 09, pushed at the user's request to the private GitHub repository vahnx/eCDP-Second-Shift. Keep it private: it holds original game artwork and sound. Builds, archives, snapshots and ecdp-rust are left out by .gitignore. Archive copies are still made for every build.
+Read outputs\README.md for controls and scope. Read outputs\source\main.gd, audio.gd, project.godot and export_presets.cfg. The source folder is the authority. The old Codex workspace contains Build 01 and tools. The ecdp-rust subdirectory is someone else's project, used as reference only. The root is a Git repository since Build 09, pushed at the user's request to the GitHub repository vahnx/eCDP-Second-Shift, which is PUBLIC now: check what each push contains. Builds, archives, snapshots and ecdp-rust are left out by .gitignore. Archive copies are still made for every build.
 
 ## Current state
 
-- **Build 30, in progress: McRib, Hotcakes, Happy Meal and Drive-Thru Rush in Modern**, English drafts for the user to play: see "Build 30".
+- **Build 33 translates everything that was still English**: the nine newest Modern activities and the SOC Guide pages: see "Build 33".
+- **Builds 30 to 32 added nine Modern activities, McRib to Apple Pies**: see "Build 30".
 - **Build 29 adds Personal Pizza to Modern**: see "Build 29".
 - **Build 28 gives Modern (the remake) its own menu and two activities, McFlurry and Shaker Fries**: see "Build 28".
 - **Build 27 corrects the English of both quizzes and two words in the SOC Guide**: see "Build 27".
@@ -353,7 +354,7 @@ Order: try the current portrait APK on the user's phone (are small drag targets 
 - **soc.gd is the original's SOC Guide**: category list, item lists, 622 pages with 299 pictures, 672 pages of Advice, and the tile on eCDP Exercise. The old chapter in lot.gd is gone; the pink book of Lot & Lobby and the soc rows of the Recognition Chart open the right place and lead back.
 - **ui.gd is the base of all screens made since then**: sprites from one sheet per feature at the DS's size, positions in DS pixels, lettering. work/b20/pack.py packs the sheets from the supplied game's files.
 - Text: en/soc.dat holds chapters, items and pages. The other languages have a soc.dat with English text to translation; anything missing shows English. work/b20/build_soc.py writes them from titles.txt and text/<language>.txt. **Run it after work/b18/build_check.py.**
-- Missing translations: see "To do: translate EVERYTHING".
+- Translations: see "Build 33".
 - Some page pictures contain Japanese words, as in the original with the English patch.
 - Leaving an item list records the chapter as read for the current crew member.
 - Checks: work/b20/test.sh, shots.sh (18 languages), cmp.py (beside captures of the supplied game), node work/web.cjs b20 en work/b20/web_steps.cjs (plays the staged web build; web.cjs works for every later build). Verified: editor and packaged Windows tests, all 18 languages, the web build in English, French and Japanese, APK signature.
@@ -474,9 +475,9 @@ Agreed with the user on 2026-12-25.
 - The menu of Modern now has four rows, closer together, with smaller icons (r_small_*.png, also made by that script).
 - Tools: work/b29/test.sh, `sh work/b29/pizza/look.sh` (pictures of every step), work/b29/pizza/wall.py, `sh work/build29.sh [Web] [Windows] [Android]`. work/b29/patch_main.py is already applied.
 
-## Build 30 (in progress): McRib, Hotcakes, Happy Meal, Drive-Thru Rush
+## Build 30: McRib, Hotcakes, Happy Meal, Drive-Thru Rush
 
-- Asked for by the user on 2026-12-26, with deep research for each. Built at the same time in four chats and merged into outputs/source the same day. **English only: the user has not played them yet.** All four are in `drafts`, 199 texts wait for translation, and the version in export_presets.cfg is still 29. No build exported.
+- Asked for by the user on 2026-12-26, with deep research for each. Built at the same time in four chats and merged into outputs/source the same day. **Translated in Build 33.**
 - **mcrib.gd, hotcakes.gd, happy.gd, rush.gd**, on shift.gd. How each plays, points, fact against invention, files and what is unchecked: work/b30/NAME/NOTES.md. Sources: work/b30/NAME/RESEARCH.md.
 - Drive-Thru Rush uses McFlurry, Shaker Fries and Personal Pizza, and draws with the code of McFlurry and Personal Pizza: after changing those run `sh work/b30/rush/check.sh`. How to add McRib, Hotcakes and Happy Meal to it is in its NOTES.md.
 - Modern's menu has two pages now, four rows each (sheet, PREV and NEXT in modern.gd). The hooks came from work/b30/patch.py, already applied.
@@ -493,17 +494,20 @@ Agreed with the user on 2026-12-25.
 
 - Asked for by the user on 2026-12-26, one chat for each. The hooks are in main.gd and modern.gd (work/b32/patch.py, already applied); until a chat pushes its file, the activity is a "Coming soon" card.
 - `sh work/b32/sync.sh NAME pull|test|push` with NAME wraps or pies; `sh work/b32/test.sh` tests the whole project. Notes and sources: work/b32/NAME/. Modern's menu has four pages now.
-- **Both pushed on 2026-12-26**, English only, in `drafts`; the user has not played them yet. The whole-project tests pass with both. Not checked: played by hand or on a phone, sounds by ear, exported builds.
+- **Both pushed on 2026-12-26**, translated in Build 33. The whole-project tests pass with both. Not checked: played by hand or on a phone, sounds by ear, exported builds.
 
-## To do: translate EVERYTHING (asked for by the user, 2026-12-25)
+## Build 33: everything translated (2026-12-26)
 
-**No English may be left in any of the 18 languages.** English, French, Japanese, Spanish, Portuguese and Italian are complete as far as known. In the other 12 (zh, zh-TW, hi, ar, bn, ru, ur, id, de, ko, tr, pl) one part is left:
+Asked for by the user on 2026-12-26. **No English may be left in any of the 18 languages**, and as far as known none is. Version 0.33 (code 33).
 
-1. ~~Challenge the McDonald's: all 100 questions and their answers.~~ Done, see above.
-2. **SOC Guide: 942 page and Advice texts.** Only titles, lists, buttons, film titles and the chapter Cleaning Store are translated in those 12. Suggested next: de, pl and id (same letters and line breaking as the finished ones). See "Build 26" for how to add a language. A few languages per chat.
-3. ~~The titles of the 24 films.~~ Done, see above.
-
-Then look for anything else in English: the PROBLEM lines of the shots.sh scripts list missing texts of the screens, but not pages that fall back to English, so compare those with the English files. Names that stay the same everywhere are listed in IMAGE-TEXT.md.
+- The nine Modern activities McRib to Apple Pies: 447 phrases in 17 languages. `drafts` in main.gd is empty. Wording: work/b33/modern/<code>.txt in the order of work/b33/keys.json, written into strings.dat by work/b33/build_modern.py. **Run it last of all the word scripts.**
+- SOC Guide: 942 page and Advice texts in the 12 languages that lacked them (de pl id tr ru ko zh zh-TW hi bn ar ur). Wording: work/b26/text/<code>1.txt (numbers 0 to 502) and <code>2.txt (503 to 984), same.txt for the shared =n lines, titles/<code>.txt for the 138 headlines. `python work/b26/build_pages.py [code ...]`, then the scripts named under "Build 26", then b28/remake/words.py, b29/pizza/words.py and b33/build_modern.py.
+- build_soc.py rewrites soc.dat of all languages. In fr, ja, es, pt and it only the order changes: `git checkout` those five afterwards.
+- zh-TW is made from zh: change zh1.txt, zh2.txt or titles/zh.txt, then run work/b33/zh_tw.py (characters by Windows, Taiwanese words from its own list; column and row are swapped).
+- ar and ur are written without direction signs; rtl() in build_pages.py adds them. wrapped() in main.gd starts every further line with a right-to-left mark, so a line beginning with HLZ does not turn round.
+- Drinks & Coffee: DECAF and the cup sizes S, M, L are drawn by the game, not part of the picture.
+- Checks: `sh work/b26/look.sh <codes>` measures every SOC page; `python work/b33/look.py [--shots] [--only mcrib,pies] [codes]` plays the nine activities (340 runs, about 2 minutes without pictures); `FINAL=--final sh work/b32/test.sh 110` is the strict test.
+- Written by Claude, **not checked by native readers**. Exports: work/build33.sh. The pictures of the README on GitHub are in docs/.
 
 ## To do: graphics quality setting, Original or Remastered (asked for by the user, 2026-12-26)
 

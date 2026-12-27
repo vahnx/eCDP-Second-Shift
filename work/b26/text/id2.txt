@@ -1,0 +1,429 @@
+503 Sejak pesanan tampil di KVS sampai ke HLZ: 35-50 dtk.
+504 Sejak pesanan tampil di KVS, setiap detik berarti.
+505 Makin tinggi penjualan, makin cepat perakitannya.
+506 Jangan tinggalkan posisimu.|Inisiator menangani KVS.
+507 Saat pesanan muncul, masukkan roti ke pemanggang atau pengukus dan siapkan kertas atau kotak.
+508 Ia menaruh roti panggang di kertas atau kotak, memberikannya ke perakit, lalu menghapus pesanan dari KVS.
+509 Inisiator terus merakit dan baru memanggang roti berikutnya setelah yang pertama sampai di HLZ.
+510 Satu orang merakit maksimal dua produk sekaligus.|Inisiator memanggang sambil mengawasi jalur.
+511 Perakit menyusun produk dan membuat burger yang panas dan segar.
+512 Ada dua orang. Satu memberi saus dan isian. Yang lain mengambil daging, menaruhnya, dan membungkus burger.
+513 Dimulai begitu pesanan tampil di KVS.
+514 KVS memberi tahu inisiator roti mana yang dipanggang atau dikukus.
+515 Pesanan khusus (grill order) juga tampil di KVS.
+516 Inisiator menempel stiker grill di kertas atau kotak untuk memberi tahu perakit.
+517 Perakit mengenali burger dari kertas dan rotinya.
+518 Ia memberi tahu tim penggorengan dan panggangan saat stok UHC berkurang.
+519 Siapkan tisu basah antibakteri.|Tanyakan aturan keamanan pangan ke manajer.
+520 Apakah kamu memantau waktu simpan produk?
+521 Makanan segar berasal dari bahan yang baik dan waktu simpan yang dipatuhi.
+522 Pakai penjepit dan spatula yang benar untuk mencegah kontaminasi dari sosis dan telur mentah.
+523 Jika langkahnya diikuti, pelanggan yang alergi pun bisa makan dengan tenang.
+524 Spatula Hutzler kuning hanya untuk kuning telur, bukan untuk merakit.
+525 Patuhi rotasi saat menyimpan bahan.
+526 Ikuti aturan “pertama masuk, pertama keluar”.\(Yang baru di belakang yang lama.)
+527 Periksa tanggalnya dan pakai dulu yang paling cepat kedaluwarsa.
+528 Jika salah menyusun, bahan lama kedaluwarsa tanpa terpakai: itu pemborosan.
+529 Periksa mutunya dan buang yang tidak memenuhi standar.|Tiap restoran punya aturan sendiri: tanya manajermu.
+530 Pastikan meja perakitan menyala.
+531 Nyalakan saat beralih ke menu reguler.
+532 Jangan biarkan bahan terlalu lama di meja. Buang setelah waktunya habis.
+533 Berapa masa simpan sekunder tiap bahan?
+534 -Selada iris\Keju lembaran
+535 -Bacon iris\Griddle cake (3 jam 8 mnt)
+536 -Saus tartar\Tiga hari:\Saus Caesar
+537 Artinya membawa saus ke suhu ruang. Ini penting untuk burger yang enak.
+538 Tanpa itu, burger jadi dingin.|Tempel stiker hari di setiap botol.
+539 Beri jarak antarbotol agar udara mengalir.|Simpan di tempatnya di bawah meja.
+540 Tempel stiker hari di dalam garis putus-putus.
+541 Tempel di bagian tanpa plastik.|Saus dipakai setelah 3 jam. Patuhi juga tanggal di botol.
+542 Pantau masa simpan sekunder produk.
+543 Untuk bahan dingin di meja, pantau waktunya dengan timer 8 atau 10 kanal.
+544 Bagaimana rotasi bahan di meja?
+545 Habiskan yang lama sebelum mengeluarkan yang baru.|Bawa yang baru dalam wadah bersih dan steril.
+546 Jangan campur bahan lama dan baru.
+547 Mengapa waktu simpan harus dipatuhi?
+548 Periksa stok di tabel UHC. Beri tahu petugas panggangan jika ada yang menipis.
+550 Berapa lama tiap produk disimpan di UHC?
+551 Waktu simpan\Sosis: 60 mnt\Telur: 20 mnt\Bacon Kanada: 30 mnt\Muffin: 20 mnt
+552 Waktu simpan\Nugget: 20 mnt\Ikan: 30 mnt\Ayam Premier: 30 mnt
+553 Jaga suhu daging, gorengan, dan telur minimal 60°C.
+554 -(perakitan)|Bahan segar|Rakitan yang benar
+555 Ini Egg McMuffin yang dirakit dengan benar.
+556 Siapkan kertasnya. Taruh alas muffin di atasnya.
+557 Alas di tengah, sisi potong ke atas. Tutup di belakangnya, sisi potong ke atas.
+558 Taruh selembar keju.
+559 Taruh keju di atas alas muffin.
+560 Taruh telur bulat dari UHC.
+561 Taruh telur di atas keju dengan penjepitnya.|Pakai dulu telur yang paling lama.
+562 Taruh selembar bacon Kanada dari UHC.
+563 Taruh bacon di atas telur dengan penjepitnya.|Pakai dulu yang paling lama.
+564 Terakhir, taruh tutupnya.
+565 Taruh dengan sisi potong ke bawah, di atas bacon.
+566 Bungkus produk dan geser ke HLZ.
+568 Masukkan tiga hot cake.
+569 Masukkan tiga hot cake yang sudah cair ke kotak.|Tumpuk lurus lalu tutup.
+570 Masukkan hot cake ke oven Q-ing.
+571 Satu pesanan: sejajar pintu. Dua pesanan boleh ditumpuk.
+572 Panaskan hot cake.
+573 Inilah burger yang sudah jadi.
+575 Mengapa meja harus bersih dan didisinfeksi?
+576 Lap area dengan tisu basah antibakteri.|Area yang bersih mencegah kontaminasi silang.
+577 Siapkan bahan dan kemasan yang cukup.
+578 Dengan begitu perakit tidak perlu berhenti untuk mengambil lagi.
+579 -(menu reguler)|Bahan segar|Rakitan yang benar
+580 Pakai penjepit dan spatula yang benar untuk mencegah kontaminasi dari patty 10:1 dan telur mentah.
+581 -Selada iris\Keju lembaran\Bawang kering\Bawang iris
+582 -Bacon iris\Saus teriyaki
+583 -Saus tartar\Saus Big Mac
+584 -Saus lemon manis\Saus Caesar\Isian Southern
+585 -Mustar\Saus tomat\Acar
+586 Waktu simpan\Patty 10:1: 15 mnt\Patty 4:1: 15 mnt\Teriyaki: 60 mnt\Nugget: 20 mnt
+587 Waktu simpan\Ikan: 30 mnt\Ayam Premier: 30 mnt\Udang: 30 mnt
+588 Panas|Terpanggang merata|Tidak gepeng
+589 Periksa setelan alat.|Siapkan kotak untuk roti yang dibuang.
+590 Pemanggang (tutup 3, alas B)\Waktu maksimal: 15 dtk\Pelat utama: 293 ± 3°C\Pelat tambahan: 204 ± 3°C
+591 Waktu kukus maksimal: 8 ± 1 dtk|Pengukus: 130-150°C
+592 Pilih roti, masukkan ke pemanggang, dan ambil kertas atau kotak.
+593 Jenis: biasa, quarter pounder, dan Big Mac.|Maksimal dua roti sekaligus.
+594 Roti biasa dan quarter pounder\Alas di slot depan, tutup di slot belakang.
+595 Roti Big Mac\Alas dan roti tengah di depan, tutup di belakang. Sisi potong ke pelat tengah. Roti tengah dipanggang satu sisi saja.
+597 Pesanan grill: tempel juga stiker grill.
+598 Tempel di kotak atau di tengah kertas.
+599 Setelah selesai, taruh roti di kertas atau kotak.
+600 Roti biasa\Tutup di tengah kertas, alas di sisi HLZ.
+601 Roti Big Mac\Sisi panggang ke atas: alas di dasar kotak, tutup di penutup kotak, roti tengah di atas tutup.
+602 Jika perakit masih mengerjakan pesanan sebelumnya, inisiator mulai merakit.
+603 Hapus pesanan saat perakit mengambil burgernya.
+604 Hanya satu orang di meja? Hapus setelah semua burger ada di HLZ.
+605 Pilih roti dan taruh 1-2 di baki kukus.
+606 Jenis: biasa dan quarter pounder|Alas di sisi gagang, tutup di sisi lain.|Sisi potong ke bawah.
+607 Masukkan baki ke pengukus dan tekan Start.|Ambil kertas atau kotak.|Saat berbunyi, tarik baki dan ambil rotinya.
+611 Gambar di kanan menunjukkan cara merakit produk.
+612 Taruh roti panggang di kertasnya.
+613 Sisi potong ke atas: tutup di tengah, alas di sisi HLZ.
+614 Beri satu takaran mustar di tengah tutup.
+615 Dari jarak 2,5 cm di atas tengah tutup, tarik tuas dengan mantap.
+616 Beri satu takaran saus tomat di tengah, di atas mustar.
+617 Beri satu takaran bawang rendam.
+618 Dengan alat bawang, taruh 3,5 g bawang rendam di atas saus tomat.
+619 Taruh satu acar di atas bawang.
+620 Jika kecil, taruh dua berdampingan tanpa bertumpuk.
+621 Untuk cheeseburger, taruh selembar keju di atas acar.
+622 Taruh keju di atas acar.
+623 Taruh satu patty 10:1 dari UHC.
+624 Taruh patty 10:1 di atas acar atau keju dengan penjepitnya.|Pakai dulu yang paling lama.
+625 Taruh alas, dan burger pun jadi.
+626 Rakit dengan rapi: burger harus tampak lezat.
+627 Bungkus burger dan geser ke HLZ.
+629 Ini Teriyaki McBurger yang dirakit dengan benar.
+630 Taruh roti quarter pounder panggang di kertas berbentuk kantong.
+631 Di sisi HLZ, sisi potong ke atas: tutup di depan, alas di belakang.
+632 Beri satu takaran saus lemon manis pada tutup.
+633 Pistol bergagang hitam, 2,5 cm di atas tengah tutup: satu takaran.
+634 Taruh selada.
+635 Taruh 14-16 g selada di atas saus lemon manis.
+636 Taruh patty yang sudah dilumuri saus teriyaki.
+637 Dengan penjepit, celupkan patty ke saus teriyaki. Seka satu sisinya di kawat, lalu taruh di atas selada.
+638 Pakai dulu patty yang paling lama.
+639 Taruh alas, dan burger pun jadi.
+641 Ini Big Mac yang dirakit dengan benar.
+642 Taruh roti Big Mac panggang di kotaknya.
+643 Di penutup kotak: tutup dengan sisi potong ke atas dan roti tengah dengan sisi panggang ke atas.|Alas di sisi HLZ, sisi potong ke atas.
+644 Beri satu takaran saus Big Mac pada roti tengah dan satu pada alas.
+645 Pistol bergagang merah, dari jarak 2,5 cm: satu takaran di tengah roti tengah dan satu di tengah alas.
+646 Taruh bawang di alas dan roti tengah.
+647 Dengan alat bawang, taruh 3,5 g di roti tengah dan 3,5 g di alas: total 7 g.
+648 Taruh selada di kedua roti.
+649 Taruh 8-10 g selada di roti tengah dan di alas: total 18 g.
+650 Taruh dua acar di roti tengah.
+651 Taruh di atas selada roti tengah tanpa bertumpuk.|Jika kecil, taruh tiga.
+652 Taruh selembar keju di alas.
+653 Taruh keju di atas selada pada alas.
+654 Taruh satu patty 10:1 dari UHC di tiap roti.
+655 Dengan penjepit, taruh satu patty 10:1 di alas dan satu di roti tengah.|Pakai dulu yang paling lama.
+656 Terakhir, taruh roti tengah berisi di atas alas berisi, lalu tutup di atasnya.
+657 Tutup kotak dan geser ke HLZ.
+660 Taruh roti biasa kukus di kertasnya.
+662 Beri satu takaran saus tartar pada tutup.
+663 Taruh satu potong ikan dari UHC.
+664 Taruh ikan di atas saus tartar dengan penjepitnya.|Pakai dulu yang paling lama.
+665 Taruh keju.
+666 Taruh setengah lembar keju di tengah, sisi panjangnya sejajar sisi panjang ikan.
+667 Taruh alas di atas tutup yang sudah dirakit.
+671 Taruh roti quarter pounder panggang di kotaknya.
+672 Letakkan dengan alas di sisi HLZ.
+673 Tutup dengan sisi panggang ke atas; di sampingnya alas dengan sisi potong ke atas.
+674 Beri satu takaran mustar pada tutup.
+675 Beri satu takaran saus tomat 15 ml.
+676 Geser tuas ke kiri dan tekan sampai penuh.
+677 Taruh 7 g bawang di atas saus tomat.
+678 Taruh 2 acar di atas bawang.
+679 Jangan sampai bertumpuk.
+680 Taruh selembar keju di alas dan selembar di tutup.
+681 Taruh satu patty 4:1 di atas keju pada tutup.
+683 Susun keju dengan arah berselang.
+684 Tutup sisi alas kotak ke atas burger.
+685 Balik kotaknya dan geser pelan ke HLZ.
+686 Taruh 2 acar di atas bawang tanpa bertumpuk.
+687 Taruh selembar keju di alas dan selembar di atas acar.
+688 Taruh 2 patty 4:1 di atas keju pada tutup.
+689 Angkat patty 4:1 yang atas dan selipkan selembar keju.
+690 Taruh patty 4:1 ke-2 di atas keju itu.
+691 Taruh sisi alas di atas sisi tutup.
+692 Tutup kotak dari sisi alas.
+700 Panas|Rasa segar|Renyah di luar|Lembut di dalam|Dibuat dengan benar
+701 Ayam dan pai: 182°C|Ikan: 166°C
+702 Periksa suhu sekali sehari.|Jika setelannya salah, ayam atau ikan kurang matang atau terlalu matang.
+703 Jadi waktu dan suhu sangat penting untuk keamanan pangan.
+704 Atur waktu agar suhu dalamnya tepat.
+705 Ayam: 3 mnt 30 dtk ± 5 dtk|Ikan dan udang: 3 mnt 35 dtk ± 5 dtk
+706 Periksa waktu sekali sehari.|Tanyakan ke manajer sebelum mengubah setelan.
+707 Pai apel: 5 mnt 55 dtk ± 7 dtk
+708 Jika setelan berubah, mungkin manajer mengubahnya saat pemeriksaan terakhir.
+709 Hati-hati agar tidak terbakar saat memakai penggorengan.|Hindari percikan minyak dan minyak di kulit.
+710 Goreng produk sejenis bersama: ikan dengan ikan, ayam dengan ayam.
+711 Goreng hanya produk yang ditentukan: baunya pindah ke minyak.
+712 Sering periksa tinggi minyak.
+713 Periksa sepanjang hari dan isi sampai garis bila perlu.
+714 Jaga selalu tinggi yang tepat. Lihat “Produk Goreng ⑥ Perawatan”.
+715 Jaga penyimpanan panas.
+716 Selalu nyalakan timer UHC saat memasukkan produk.
+717 Dengan begitu pelanggan menerima makanan segar dan panas.
+718 Saat UHC berbunyi dan menampilkan “00”, buang produknya. Jangan setel ulang timer.
+719 Hati-hati dengan tepung pelapis sebelum digoreng.
+720 Taruh keranjang di baki berkisi yang menampung remah.|Tepung mentah jadi tidak menyentuh produk matang.
+721 Baki ini juga mencegah tepung jatuh ke minyak dan merusaknya.
+722 Masukkan porsi ke keranjang.
+723 Taruh keranjang filet di baki berkisi. Dengan dua tangan, masukkan hingga 8 potong, sisi pendek ke bawah.
+724 Hingga 8 porsi untuk baki UHC 1/2 dan hingga 6 untuk baki 1/3.
+725 Kisi keranjang mencegah porsi mengapung.
+726 Masukkan keranjang ke minyak tanpa memercik dan nyalakan timer.
+727 Jangan goreng ikan di bak ayam.|Jangan goreng dua keranjang sekaligus di satu bak.
+728 Tunggu setidaknya 30 dtk sebelum memasukkan keranjang lain ke bak yang sama.
+729 Goyang pelan atau pakai penjepit agar semua terendam.|Buang yang tidak terendam sepenuhnya.
+731 Saat timer berbunyi, angkat keranjang dan tiriskan.
+732 Miringkan 5-10 dtk di atas bak dan goyang pelan 3-4 kali.|Jangan banting keranjangnya.
+733 Pindahkan porsi dari keranjang ke baki UHC berkisi.
+734 Baki UHC 1/2: hingga 14 porsi.|Baki UHC 1/3: hingga 7 porsi.
+735 Baringkan keranjang dan pindahkan porsi ke baki berkisi dengan penjepit.
+736 Jangan campur porsi lama dan baru.|Taruh keranjang kosong di atas bak agar minyak menetes ke bak, bukan ke lantai.
+739 Taruh baki di tempatnya di UHC dan nyalakan timer.|Waktu simpan: 30 mnt.|Suhu UHC: 93°C.
+740 Masukkan patty ayam ke keranjang.
+741 Taruh keranjang ayam di baki berkisi. Dengan dua tangan, masukkan hingga 6 potong.
+743 Baki UHC 1/2: hingga 12 potong.|Baki UHC 1/3: hingga 6 potong.
+744 Baringkan keranjang dan pindahkan patty ke baki berkisi dengan penjepit.
+746 Masukkan nugget ke keranjang.
+747 Tuang ke keranjang di atas baki berkisi (satu kantong = satu batch penuh).
+748 Tidak perlu merata, tetapi semuanya harus terendam minyak.
+749 Baki UHC 1/2: keranjang penuh, satu kantong. Baki 1/3: setengah keranjang, setengah kantong.
+750 Goyang keranjang agar posisi nugget pas. Bila perlu, rapikan dengan tangan.
+751 Saat timer berbunyi, angkat keranjang, goyang, lalu masukkan lagi.
+752 Goyangan mencegah nugget lengket dan membuatnya matang merata.
+753 Baki UHC 1/2: hingga 50 nugget.|Baki UHC 1/3: hingga 25 nugget.
+754 Pindahkan nugget ke baki berkisi dan goyang pelan agar merata.
+756 Taruh baki di tempatnya di UHC dan nyalakan timer.|Waktu simpan: 20 mnt.|Suhu UHC: 93°C.
+757 Masukkan porsi udang ke keranjang.
+758 Taruh keranjang ayam atau pai di baki berkisi.|Dengan dua tangan, masukkan hingga 8 porsi.
+760 Jangan goreng ayam di bak ikan.|Jangan goreng dua keranjang sekaligus di satu bak.
+761 Tunggu setidaknya 30 dtk sebelum memasukkan keranjang lain ke bak yang sama.|Buang yang tidak terendam sepenuhnya.
+763 Masukkan pai apel ke keranjang.
+764 Taruh keranjang pai di baki berkisi.|Dengan dua tangan, masukkan hingga 8 pai, atau 16 pada keranjang dua tingkat.
+765 Kisi keranjang mencegah pai mengapung.
+766 Jangan goreng dua keranjang sekaligus di satu bak.|Tunggu setidaknya 30 dtk sebelum memasukkan keranjang lain ke bak yang sama.
+767 Bila perlu, celupkan semua pai dengan penjepit.|Buang yang tidak terendam sepenuhnya.
+768 Atur waktu simpan dengan timer.
+769 Waktu simpan pai: 70 mnt, ditambah 20 mnt pendinginan: total 90 mnt.
+770 Pindahkan pai dari keranjang ke baki.
+771 Miringkan keranjang dan taruh pai satu per satu di baki bersih, sisi keemasan ke atas.
+772 Taruh keranjang kosong di atas bak agar minyak menetes ke bak, bukan ke lantai.
+773 Kemas dan masukkan ke etalase pai.
+774 Waktu simpan maksimal: 90 mnt.|Suhu etalase: 60 ± 5°C.
+775 Jendela kotak menghadap ke belakang. Jika tidak, pai terkena udara dan menjadi dingin.
+776 Pakai sarung tangan, celemek, dan pelindung wajah saat menangani minyak panas.|Jangan masukkan tangan atau menjatuhkan barang ke minyak.
+779 Tangani makanan belum jadi dengan benar.|Jaga stasiun tetap rapi.|Bersihkan baki UHC.
+780 Segera lap noda dengan lap kering atau tisu basah antibakteri.
+781 Area yang kotor menurunkan mutu makanan.
+782 Tanyakan aturan stok ke manajer.|Saat jam sibuk, jangan tinggalkan posisimu. Beri tahu tim jika stok perlu diisi.
+783 Bahan yang habis menghambat produksi.|Ayam dan ikan beku: maksimal dua jam di freezer stasiun.
+785 Tekuk lutut dan angkat dengan lengan.|Jangan mengangkat dengan punggung.
+786 Cepat|Pesanan tepat|Layanan ramah
+787 Stok|Promosi yang berjalan|Produk promosi|Mainan Happy Meal|Uang kembalian cukup
+788 Dari salam sampai pesanan diserahkan: di bawah 90 dtk.
+789 Tidak lebih dari 90 dtk setelah salam.
+790 Dari menyebut harga sampai menyerahkan pesanan: di bawah 60 dtk.
+791 Dari masuk antrean sampai menerima pesanan: di bawah 3 mnt 30 dtk.
+792 Total waktu di konter tidak boleh lebih dari 3 mnt 30 dtk.|Antrean harus terus bergerak.
+793 Petugas kasir tetap di konter, siap menyambut pelanggan berikutnya.
+794 Petugas pendukung merakit pesanan dengan cepat agar antrean bergerak.|Kedua tim harus bekerja sama.
+795 Sapa pelanggan dengan senyum dalam 10 dtk.
+796 Jika tahu namanya, sebutkan.|Tatap matanya.
+797 Temukan salammu sendiri (yang pantas) dan ubah sesekali.
+798 “Selamat siang, Bapak/Ibu XXX, apa kabar?”
+799 Bersikaplah ramah. “Mau pesan apa?” bukan salam.
+800 Jangan menawarkan apa pun saat memberi salam.
+801 Terima pesanan dalam waktu kurang dari 20-25 dtk.
+802 Terima pesanan dalam 25 dtk.
+803 -1. Jangan menyela pelanggan.
+804 Dengarkan sampai pesanan selesai.|Tunggu dengan sabar.
+805 -2. Pastikan pesanan benar.
+806 Jika ada yang terlewat, katakan: “Maaf, bisa diulangi?”|Masukkan pesanan ke POS.
+807 -3. Beri saran.
+808 Saran membantu pelanggan: yang terlupa, menu spesial, atau produk promosi.
+809 Beri saran dengan wajar. Jika ukuran minuman tidak disebut: “Ukuran sedang, ya?”
+810 Sarankan satu produk saja setiap kali.
+811 -4. Konfirmasi pesanan.
+812 Pastikan ukuran, rasa, dan produknya. Ini sangat penting agar pesanan tepat.
+813 Jika memesan kopi, tanyakan krimer atau gula.
+814 Dari menyebut harga sampai pembayaran selesai: di bawah 10-15 dtk.
+815 -1. Sebutkan totalnya.
+816 Berhenti sejenak untuk memastikan pesanan lengkap.|Lalu sebutkan totalnya.
+817 -2. Ulangi jumlah uang yang diterima.
+818 Masukkan jumlah uang ke POS.|Buka lipatan uang dan periksa.|Jepit uangnya agar tidak dicuri.
+819 Berikan kembalian sebelum menyimpan uang ke laci. Ini mencegah salah hitung dan salah paham.
+820 -3. Sebutkan jumlah kembalian.
+821 Sebutkan jumlahnya dan beri uang kertas sebelum koin.|Hitung dulu sendiri, lalu di depan pelanggan.
+822 Selalu beri struk, makan di tempat maupun dibawa pulang.
+823 -4. Ucapkan “terima kasih”.
+824 Bila perlu, geser nampan ke tempat kosong.|Taruh saus dan pelengkap di nampan atau konter.
+825 Uang besar (di atas 5.000 yen): minta manajer memeriksanya sesuai aturan restoran.
+826 Belajarlah dari rekan berpengalaman cara memasukkan kupon, kartu Mac, dan kartu hadiah.
+827 Perlakukan kupon toko lain seperti kupon McDonald's. Tanyakan ke manajer berlaku untuk apa.
+828 Dari burger terakhir masuk HLZ sampai disajikan: 12-16 dtk.
+829 Runner memeriksa pesanan di monitor.
+830 Siapkan nampan beralas yang bisa dibaca pelanggan.
+831 Lengkapi pesanan dan cocokkan dengan struk.
+832 Dibawa pulang: satu sedotan per minuman dan satu serbet per makanan.
+833 Siapkan pesanan sesuai petunjuk.|Minuman dulu, baru makanan.
+834 Urutan\●Saus, minuman dingin\●Shake, minuman panas\●Salad, burger\●Pai, kentang\●Dessert dingin
+835 Ambil es hanya dengan sekop.|Jangan sentuh es dengan tangan.
+836 Es teh: es sampai garis ke-2 dari bawah.
+837 Soda: es sampai garis ke-1 dari bawah.
+838 Pasang tutup di semua minuman dan taruh dengan aman.
+839 Gelas dan tutup tergantung minumannya. Tanya pelatihmu.|Bila perlu, tekan tombol di tutup untuk menandai minuman.
+840 Jangan sajikan minuman dingin yang gelasnya lembap: sudah terlalu lama.
+841 Gelas yang lembap dan lunak berarti sudah terlalu lama terisi.
+842 Kentang harus renyah, asin, cokelat keemasan, dan disajikan dalam 7 menit.
+843 Jangan pernah menyajikan produk yang lewat waktunya.
+844 Siapkan pesanan hanya jika semua produk siap bersamaan.
+845 Jangan biarkan pesanan belum lengkap di HLZ atau area goreng.|Tanya rekan berpengalaman letak saus dan pelengkap.
+846 Es krim selalu disajikan dengan kertas di cone.
+847 Tata produk di nampan seperti ini, atau pilih kantong yang ukurannya pas.
+848 Cocokkan dengan struk.|Siapkan saus dingin, garpu, dan sendok.|Periksa mutu produk.
+849 Jika memakai kantong, lipat atasnya seperti pada gambar sebelum diberikan.
+850 Lipat bagian atas dua kali.|Logo M menghadap pelanggan.
+851 Dibawa pulang: susun seperti pada gambar.
+852 Kentang berdiri tegak di dalam kantong.|Periksa tanggal, misalnya susu.|Petugas konter bertanggung jawab atas pesanan.
+853 Satu sundae: di kantong dengan sendok. Tiga atau lebih: di nampan.
+854 Pesanan batal atau salah: jangan pakai lagi produknya, walau belum dibuka.
+855 Susun rapi. Kentang di antara burger dan pai tetap panas dan tidak jatuh.
+856 Jangan taruh hash brown atau kentang bersama minuman dingin atau shake.
+857 Kartu penahan tidak boleh menyentuh kentang. Periksa rutin dan pakai yang bersih saja.
+858 Masukkan saus lebih dulu.|Saat promosi, jangan lupa hadiahnya.
+859 Serahkan pesanan dengan senyum.
+860 Tak ada pelanggan yang pergi tanpa senyum.|Senyummu sudah termasuk harga.
+861 Geser nampan dengan halus ke arah pelanggan.
+862 Logo M pada kantong menghadap pelanggan.
+863 Pegang minuman panas di tengah gelas, bukan di tutupnya.
+864 Pastikan pelanggan siap menerima gelasnya.
+865 Ucapkan terima kasih dengan tulus dan undang pelanggan datang lagi.
+866 Berterima kasihlah dan undang mereka kembali.|Tatap matanya dan tersenyum.
+867 -(dessert dingin)|Produk aman|Lembut, tidak meleleh|Menggugah selera|Jumlah yang pas
+868 Tangki mix: 1-4°C
+869 Suhu mix shake dan es krim harus 1 sampai 4°C.|Periksa suhunya di wadah mesin.
+870 Es krim soft|McFlurry\Berat: tanya manajer.
+871 Penting untuk memeriksa hasil keluaran mesin.|Timbang shake dan dessert secara rutin.
+872 Sundaes\Berat: tanya manajer.
+873 Gelas dingin 10 oz: 190 ± 5 g|Gelas dingin 14 oz: 304 ± 8 g
+874 Taruh gelas di dudukannya, di bawah nozel yang tepat, dan tekan tombol.
+875 Tarik tuas sampai penuh, kecuali mesinnya memakai tombol.
+876 Setelah ditarik, lepaskan tuasnya (kecuali model bertombol).
+877 Tuas akan menutup sendiri.|Jangan menutupnya sendiri, nanti shake meluap.
+878 Bersihkan sisa mix di nozel. Mesin berhenti sendiri saat McShake penuh.
+879 Seka nozel pelan dengan bibir gelas.|Bagian tengah mix harus putih.
+880 Pakai dua tangan.|Sajikan McShake dengan senyum dan sedotan.
+881 Membuat es krim yang bagus perlu latihan.|Minta rekan berpengalaman mengajarimu dan berlatihlah.
+882 Disinfeksi tangan dengan pembersih tangan McDonald's.
+883 Ambil satu cone dari dispenser.
+884 Pegang kertasnya, jangan sentuh cone dengan tangan.
+885 Pegang cone dengan ujung jari agar mudah diputar.
+886 Alirkan dulu mix yang meleleh di nozel ke dalam gelas.
+887 Isi es krim mengikuti tepi cone.
+888 Tuang melingkar, kira-kira selebar tepi cone.
+889 Putar mendatar sekitar tiga kali sambil menurunkan cone perlahan, lalu akhiri dengan ujung runcing.
+890 Turunkan cone dengan satu tangan dan naikkan tuas dengan tangan lain: terbentuklah spiral.
+891 Untuk dua cone atau lebih, pakai dudukan cone.
+892 Membuat sundae yang bagus perlu latihan.|Minta rekan berpengalaman mengajarimu dan berlatihlah.
+893 Turunkan tuas mesin sampai penuh.
+895 Pegang gelas dengan mantap, jangan bergerak.
+896 Isi hampir sampai atas, jangan berlebihan.|Patokan: 80-90% gelas (sekitar empat setengah putaran).
+897 Jika es krim terlalu banyak, topping tidak merata dan bagian atasnya gepeng oleh tutup.
+898 Saat mix sampai di atas, naikkan tuas sambil menurunkan gelas.
+899 Ratakan topping dengan alatnya sambil memutar gelas.|Pasang tutup.
+900 Tuang di dinding dalam sambil memegang gelas erat. Putar untuk mengisi sisi dan tengahnya.
+901 Turunkan gelas perlahan. Patokan: lima setengah putaran, 9/10 gelas.
+902 Taruh gelas di permukaan datar dan pasang tutup dari atas sampai klik.
+903 Taruh gelas di bawah dispenser taburan.
+904 Geser gagang ke satu sisi lalu ke sisi lain untuk menaburkan.
+905 Masukkan sendok ke poros mesin McFlurry sampai berbunyi klik.
+906 Jangan sentuh ujung sendok.
+907 Naikkan gelas sampai mix mengelilingi sendok.|Aduk 5-8 dtk.
+908 Pegang gelas dengan dua tangan dan injak pedal 5-8 dtk.|Gerakkan naik turun, kiri kanan.
+909 Hentikan mesin dan lepaskan sendoknya.|Satu tangan di gelas, satu di sendok.
+910 Biarkan sendok di gelas.|Sentuh gagangnya saja.|Sajikan dengan senyum.
+911 Mesin harus membekukan mix sebelum porsi pertama.
+912 Perlu 15 menit untuk siap.
+913 Bersihkan dan disinfeksi mesin dengan sikat dan langkah yang ditentukan.
+914 Ini sangat penting saat buka: kuasai langkahnya.
+915 Mix mengandung susu. Jaga suhu dalamnya 1-4°C di kulkas atau tangki.
+916 Jika ada wastafel di dekatnya, periksa cipratan air.|Jaga area mesin tetap kering.
+917 Area dessert dingin sangat terlihat oleh pelanggan.
+918 Jaga tetap bersih dan rapi.|Lap secara rutin dengan kain merah muda bersih.
+919 Lap konter, mesin McFlurry, pelindung cipratan, dan permukaan lain.
+920 Cuci dan sterilkan peralatan minimal setiap empat jam.
+921 Bersihkan lantai, lalu selalu cuci tangan.
+922 Segera bersihkan tumpahan agar tidak ada yang jatuh.
+924 Produk kertas dan topping: stok 24 jam.|Periksa mix saat jam sibuk dan saat tutup.
+925 Tanyakan aturan stok ke manajer.|FIFO: pertama masuk, pertama keluar. Selalu pakai yang paling lama.
+926 Angkat kardus bahan dengan hati-hati.
+927 Stok|Target Drive-Thru|Promosi yang berjalan|Produk promosi|Mainan Happy Meal
+928 Dari mobil berhenti di kasir sampai produk diserahkan.
+929 Dari mobil masuk antrean sampai pesanan diserahkan: di bawah 3 mnt 30 dtk.
+930 Waktu TE pelanggan tidak boleh lebih dari 3 mnt 30 dtk.|Sebagian besar penjualan berasal dari Drive-Thru.
+931 Antrean mobil harus terus bergerak.|Kesan yang baik akan menambah penjualan.
+932 Sapa pelanggan dengan suara ceria.|Bersikap ramah dan tulus.|Jangan buat mereka menunggu lebih dari 10 dtk.
+934 “Halo, terima kasih sudah datang hari ini.”
+939 Jika ada yang terlewat, katakan: “Maaf, bisa diulangi?”
+942 -5. Sebutkan harganya.
+943 Berhenti sejenak untuk memastikan pesanan lengkap.|Sebutkan total, arahkan mobil ke kasir, dan tekan tombol Store.
+944 Lihat di monitor minuman apa yang harus disiapkan.
+945 Minta runner menyiapkan minuman.|Taruh di meja penyiapan.
+951 Lebih dari tiga minuman: pakai baki kertas.
+952 Pasang gelas dengan pas di dudukannya.|Taruh minuman di meja penyiapan.
+953 -Di bawah 12-16 dtk|Dari burger terakhir masuk HLZ sampai disajikan: 12-16 dtk.
+954 Pesanan disiapkan dalam 12-16 dtk.
+955 Susun produk dengan rapi seperti pada gambar.
+956 Periksa waktu simpan dan tanggal.|Cocokkan pesanan dengan monitor Drive-Thru.
+957 Biarkan kantong yang belum lengkap terbuka agar bisa diperiksa.
+958 Pastikan pesanan grill benar-benar sesuai.
+959 Tentukan apakah pelanggan perlu parkir.
+960 Jika pesanan belum siap 15 dtk setelah mobil tiba, lebih baik minta parkir.
+961 Minta mobil parkir secepat mungkin.
+962 Kamu orang pertama yang dilihat pelanggan di jendela.
+963 Sikap, kejujuran, motivasi, percaya diri, dan penampilan rapi itu penting. Begitu juga senyum.
+964 Suara yang ramah menutupi rasa canggung memesan lewat pengeras suara.
+965 Dari mobil tiba di kasir sampai pembayaran: di bawah 10-15 dtk.
+970 Dari mobil tiba di jendela ambil sampai pesanan diserahkan: 10-15 dtk.
+971 Periksa urutan penyiapan di monitor Drive-Thru.
+972 Siapkan saus untuk pesanan dan masukkan ke kantong.
+973 Tekan tombol di tutup untuk menandai jenis minuman.
+974 Tiga minuman atau lebih: pakai baki kertas.
+975 Pegang minuman di tengah gelas, bukan di tutupnya.
+976 Sapa pelanggan dengan senyum dan serahkan pesanannya.
+977 Sebelum memberikan kantong, lipat atasnya seperti pada gambar.
+978 Serahkan makanan dulu, lalu minuman saat pelanggan siap.
+979 Setelah pesanan diserahkan, segarkan monitor.
+980 Rapikan stasiunmu dan isi stok yang kurang.
+981 Dengan begitu kamu cepat menemukan yang diperlukan.
+982 Pesanan yang dikembalikan, walau belum dibuka, tidak boleh dipakai atau dijual lagi.
+984 Serahkan pesanan.|Ucapkan terima kasih dan undang pelanggan kembali.|Tatap matanya dan tersenyum.

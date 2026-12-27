@@ -100,3 +100,8 @@ node_modules/
 /work/**/*.gif
 /work/**/*.bmp
 /work/**/*.mp4
+
+# Build 33: checks of the wording
+/work/b33/shots/
+/work/b33/*.out
+/work/b33/*.log

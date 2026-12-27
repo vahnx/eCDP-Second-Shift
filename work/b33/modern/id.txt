@@ -1,0 +1,456 @@
+## mcrib
+McRib
+Daging di lemari   %d
+Menetes...
+Sekarang taruh di roti
+Tanpa bawang
+Tanpa acar
+Ekstra bawang
+Ekstra acar
+Satu McRib, ya!
+Satu McRib tanpa bawang, ya!
+Satu McRib tanpa acar, ya!
+Satu McRib ekstra bawang, ya!
+Satu McRib ekstra acar, ya!
+Ambil daging beku. Taruh di tanda, sisi iga di bawah
+Ketuk tombol McRib
+Sudah matang! Ketuk tombol McRib
+Ambil spatula dan lewati keenamnya
+Geser nampan ke kanan
+Tuang isi nampan ke saus hangat
+Ambil garpu dan tekan daging ke dalam saus
+Dorong wadah ke atas, ke dalam lemari
+Taruh kedua belah roti di pemanggang
+Geser roti ke kanan
+Taruh roti di kotak, satu belah di tiap sisi
+Ambil bawang dan taburkan di belahan atas
+Taruh acar di atas bawang, berdampingan
+Angkat daging, biarkan menetes, lalu taruh di roti
+Itu bukan tombol McRib
+Bawang dulu, baru acar
+Bawangnya terlalu banyak
+Acar tidak boleh bertumpuk
+Biarkan menetes dulu di atas wadah
+Tambah sedikit bawang
+Masih ada daging di wadah. Mulai dari roti
+Wadah kosong. Masak enam lagi
+Saus di semua sisi
+Bawang dan dua acar
+Roti hangat yang dipanggang
+Panggang enam, sisi iga di bawah
+Lumuri dengan saus
+Susun di dalam kotak
+## hotcakes
+Hotcakes
+Halus   %d / 100
+Adonan   %d / %d
+Dibalik   %d / %d
+Diangkat   %d / %d
+Tuang tepung hotcake ke mangkuk
+Tahan keran. Lepas saat air mencapai garis merah
+Tuang semua air ke mangkuk
+Aduk sampai tidak ada gumpalan. Jangan dikocok
+Tuang adonan ke dispenser
+Ketuk timer untuk memulai
+Tahan dispenser di atas tanda sampai penuh
+Tunggu sampai gelembung menutupi permukaan
+Usap ke atas di bawah hotcake untuk membaliknya
+Tunggu sampai sisi lainnya keemasan
+Usap ke atas lagi untuk mengangkatnya
+Geser hotcakes ke kanan
+Taruh hotcakes di wadah
+Tambahkan sosis
+Usap ke bawah untuk menutup wadah
+Masukkan sirup, mentega, dan alat makan ke kantong
+Tarik mesin segel ke bawah
+Geser wadah ke konter
+Terlalu banyak air! Coba lagi
+Masih ada gumpalan
+Isi seluruh tanda
+Tunggu gelembungnya
+Sisi lainnya belum matang
+Terlalu gelap! Balik lebih cepat
+Terlalu gelap! Angkat lebih cepat
+Balik hotcakes
+Angkat hotcakes
+Panas dan keemasan
+Tiga di setiap pesanan
+Sirup dan mentega
+Tuang tiga putaran adonan
+Balik saat bergelembung
+Kemas, segel, sajikan
+Satu hotcakes, ya!
+Hotcakes & Sosis
+Hotcakes dengan sosis, ya!
+Hotcakes untuk Berdua
+Dua porsi hotcakes, ya!
+## happy
+Happy Meal
+Anak ini berumur 2: ambil mainan untuk di bawah 3 tahun
+Di bawah 3
+Dikemas   %d / %d
+Satu Happy Meal, ya!
+Satu Happy Meal dengan nugget, ya!
+Satu Happy Meal untuk anak saya yang dua tahun, ya!
+Hamburger
+4 Nugget
+Kentang
+Irisan Apel
+Yogurt
+Saus
+Susu
+Jus Apel
+Air
+Mainan umur 2
+1: Robot
+2: Dinosaurus
+3: Roket
+Taruh kotak datar di alas
+Dorong sisinya untuk membuka kotak
+Tekan terus sampai alasnya rata
+Masukkan semua pesanan ke kotak
+Usap ke atas untuk menyatukan pegangan
+Dorong kedua ujung samping untuk mengunci kotak
+Taruh minuman di samping kotak
+Geser paket ke konter
+Tahan sampai alasnya rata
+Ada yang kurang
+Kunci kedua sisi, kalau tidak terbuka lagi
+Mainan yang tepat
+Makanan panas, minuman dingin
+Tidak ada yang kurang
+Lipat kotak dulu
+Isi, lalu tutup
+Tambahkan minuman
+## rush
+Drive-Thru Ramai
+Latihan dulu. Salah tidak apa-apa!
+Mobil ini datang di luar giliran. Lihat gambarnya!
+Maaf, ini perlu sedikit waktu. Silakan parkir, kami antarkan!
+Pizzanya matang!
+Mengaduk...
+Sif
+Ketuk untuk lanjut
+Ketuk bumbu di pesanan
+Usap kiri dan kanan untuk mengocok kantong
+Pizzanya matang! Ketuk tombolnya
+Ketuk makanan untuk mobil ini
+Periksa pesanan, lalu geser kantong ke mobil
+Pizza perlu waktu. Ketuk P untuk memarkir mobil
+Sisanya siap. Ketuk mobil yang parkir di bawah
+Ketuk tombol jendela di bawah
+Bersiap untuk mobil berikutnya
+Ada yang kurang!
+Tidak perlu parkir. Ini cepat dibuat
+Tempat parkir penuh
+Tidak ada yang memesan itu
+Oven sedang dipakai
+Mobil ini menunggu terlalu lama!
+Pesan
+Bayar
+Jendela
+Parkir
+Mulai ramai!
+8 mobil dalam 5 menit
+Siapkan saat mereka bayar
+Cocokkan dengan gambar
+Sif selesai
+Waktu habis!
+Mobil dilayani
+Tepat waktu
+Waktu rata-rata
+Cepat di jendela
+Tidak ada yang terlupa
+Segar dan panas
+Cara Bekerja
+Buat yang dipesan
+Isi kantong dan periksa
+Geser ke mobil
+Perhatikan Waktu
+35 detik di jendela
+2 menit setelah pesanan
+Makanan lama? Parkirkan!
+Coca-Cola
+Ketuk tombol McFlurry di bawah
+Ketuk tombol Kentang Kocok di bawah
+Ketuk tombol pizza di bawah
+## nuggets
+Chicken McNuggets
+Goyang   %d / %d
+Tiriskan   %d
+McNuggets   %d / %d
+%d McNuggets
+Barbekyu
+Asam Manis
+Mustar Pedas
+Madu
+4 McNuggets, ya!
+6 McNuggets, ya!
+10 McNuggets, ya!
+20 McNuggets, ya!
+Ketukkan kantong beku ke meja. Ketuk 3 kali
+Tahan kantong di atas keranjang sampai kosong
+Goyang keranjang ke kiri dan kanan
+Tuang isi keranjang ke nampan kawat
+Dorong nampan ke atas, ke rak NUGG yang kosong
+Ketuk timer di atas nampan Anda
+Ketuk kotak dengan ukuran yang tepat
+Hitung McNuggets ke dalam kotak
+Jumlahnya tepat! Usap tutupnya ke bawah
+Kelebihan. Ketuk kotak untuk mengambil satu
+Ambil saus dari belakang meja
+Geser pesanan ke konter
+Itu penggorengan yang lain
+Tiriskan selama 5 detik
+Itu rak yang lain
+Kurang. Hitung lagi
+Kelebihan. Hitung lagi
+Masih ada di lemari
+Nampan kosong. Goreng lagi
+Panas dan renyah
+Jumlah yang tepat
+Saus yang tepat
+Goreng 3 menit 30 detik
+Tiriskan 5 detik
+Simpan paling lama 20 menit
+## drinks
+Minuman & Kopi
+%d krim, %d gula
+Sedikit es: berhenti di setengah jalan ke garis
+Tanpa es! Geser gelas ke kanan
+Kopi siap dalam   %s
+SEDUH
+KRIM
+GULA
+Dengan es
+Sedikit es
+Tanpa es
+COLA
+DIET
+TEH
+LAIN
+Satu Coke dan satu double double, ya!
+Dua minuman dingin, ya!
+Satu minuman dingin dan satu kopi, ya!
+Satu minuman dingin dan dua kopi, ya!
+Teko ini sudah lebih dari 30 menit. Buang ke bak cuci
+Taruh saringan baru di wadah kopi
+Sekarang bungkus kopinya
+Usap ke atas untuk memasukkan wadah kopi
+Ketuk SEDUH
+Ambil gelas dengan ukuran yang tepat
+Tahan sekop di atas gelas sampai es mencapai garis
+Bagus. Geser gelas ke kanan
+Ketuk minuman untuk menuang. Ketuk lagi sebelum busanya meluap
+Biarkan busanya turun...
+Sekarang penuhi sampai garis
+Pasang tutup bening
+Pasang tutup kopi
+Tekan tombol untuk minuman ini
+Taruh gelas di tatakan
+Tambahkan sedotan untuk tiap minuman dingin
+Ketuk KRIM
+Ketuk GULA
+Geser gelas ke kopi
+Kopinya hampir siap
+Tahan teko di atas gelas. Makin ke kiri makin deras
+Ambil pengaduk dan aduk ke kiri dan kanan
+Geser tatakan ke konter
+Kopi itu masih segar
+Saringan dulu
+Itu tanpa kafein
+Periksa ukuran di pesanan
+Es terlalu banyak
+Periksa es di pesanan
+Busanya meluap! Berhenti lebih cepat
+Itu tutup yang salah
+Itu tombol yang salah
+Itu kelebihan satu
+Teko ini sudah lebih dari 30 menit
+Kopi segar sudah siap!
+Kopi bisa diseduh sambil Anda membuat minuman dingin
+S
+L
+Diet Coke
+Root Beer
+Sprite
+Es Teh
+Fruitopia
+Kopi Hitam
+Kopi Reguler
+Double Double
+Triple Triple
+Dingin, dengan es yang tepat
+Minuman yang tepat di tiap gelas
+Kopi panas dan segar
+Minuman Dingin
+Es sampai garis
+Tekan tombol di tutup
+Biarkan busanya turun
+Krim dan Gula
+Double Double: masing-masing 2
+Triple Triple: masing-masing 3
+Reguler: masing-masing 1
+DECAF
+## donuts
+Li’L Donuts
+Dua Li’L Donuts, ya!
+Enam Li’L Donuts, ya!
+Tiga donat, tapi satu di kantong sendiri, ya!
+Boston Cream
+Karamel Maple
+Selai Stroberi
+Meises
+Glasir Ganda
+Apple Fritter
+Custard
+Karamel
+Cokelat
+Maple
+Glasir merah muda
+Gula
+Bulat
+Cincin
+Meises
+Vanila
+Yang ini diberi isian: ambil donat bulat
+Donat Meises berlubang: ambil donat cincin
+Taruh tiap donat di raknya sendiri
+Satu donat: ambil kantong kecil
+Lebih dari satu: ambil kantong besar
+Taruh tiap donat pesanan di kantong kecil
+Usap ke bawah untuk menutup kantong
+Isi Boston Cream dengan custard. Lepas di hijau
+Isi Karamel Maple dengan karamel. Lepas di hijau
+Isi dengan selai stroberi. Lepas di hijau
+Celupkan Boston Cream ke cokelat
+Celupkan Karamel Maple ke glasir maple
+Gulingkan Selai Stroberi di gula
+Celupkan donat Meises ke glasir merah muda
+Zigzagkan cokelat di atas Boston Cream
+Zigzagkan vanila di atas Karamel Maple
+Tekan donat ke meises
+Periksa daftarnya
+Terlalu banyak! Ambil donat baru
+Tambah sedikit isian
+Itu bukan raknya
+Kantong kecil untuk satu, besar untuk lebih
+Rasa yang tepat
+Atasnya segar dan rapi
+Isi, glasir, lalu hias
+Taruh di etalase
+Kemas yang dipesan
+## wraps
+Snack Wraps
+Satu selesai. Sekarang berikutnya
+%s   %d / %d g
+Wrap %d / %d
+Ranch
+Lada Pedas
+Mustar Madu
+BBQ Chipotle
+Selada
+Renyah
+Panggang
+1 Snack Wrap, ya!
+2 Snack Wraps, ya!
+Taruh tortilla di pengukus
+Usap tutupnya ke bawah
+Ketuk pengukus saat jarum di hijau
+Geser tortilla hangat ke kanan
+Ambil saus dan buat garis di tengah
+Tahan selada di atas tortilla. Lepas di hijau
+Sekarang kejunya. Lepas di hijau
+Taruh ayam di atasnya
+Usap bagian bawah tortilla ke atas
+Ketuk isian untuk mengeluarkan sedikit
+Usap sisi kiri ke atas isian
+Tarik kembali ke kiri agar rapat
+Gulung ke kanan, jangan terlalu cepat
+Usap kertas dari kiri ke atasnya
+Ketuk stiker untuk ayam ini
+Geser wrap ke kanan
+Masih dingin. Tunggu hijau
+Terlalu lama, jadi kering. Ambil yang baru
+Saus, selada, keju, lalu ayam
+Terlalu penuh! Keluarkan sedikit
+Terlalu cepat! Gulungannya terbuka
+Gulungannya terbuka. Gulung sampai habis
+Tortilla lembut dan hangat
+Saus dan ayam yang tepat
+Digulung rapat
+Selada: 16 gram
+Keju: 10 gram
+Terlalu penuh tak bisa ditutup
+## pies
+Pai Apel
+Mendingin   %s
+%d Pai Apel
+Dipanggang
+Digoreng
+Berikutnya
+Tim
+Ketuk untuk lanjut
+IKAN
+PAI
+Dua pai apel, ya!
+Dua pai apel goreng, ya! Seperti dulu.
+Tiga pai apel goreng, ya! Seperti dulu.
+Saya perlu 6 pai untuk tim saya pukul 2:30!
+Taruh pai beku di tiap sudut untuk menahan kertas
+Dorong loyang ke atas, ke dalam oven
+Ketuk tombol untuk 4 pai
+Belnya berbunyi! Ketuk pintu oven
+Tarik loyang keluar dan geser ke kanan
+Pai harus didinginkan. Ketuk kotaknya untuk melipat
+Biarkan pai mendingin...
+Geser tiap pai ke dalam kotak
+Sekarang 11:00 dan pai tahan 3 jam. Stiker yang mana?
+Geser kotak ke kanan
+Taruh pai baru di belakang, di sebelah kanan
+Pai ini lewat waktunya. Seret ke tempat sampah
+Ambil pai terlama dulu. Baca stikernya
+Seret pai untuk pesanan ini ke keranjang
+Ketuk kantong kertas untuk membukanya
+Awas, panas! Geser tiap pai ke dalam kantong
+Pilih loyang, 4 atau 8 pai, lalu masuk ke oven
+Ketuk oven saat berbunyi. Setelah loyang dingin, ketuk untuk mengisi kotak
+Ketuk pai untuk menyajikannya. Pai yang lewat waktu masuk tempat sampah
+Jamnya cepat! Daftar menunjukkan siapa yang datang. Panggang lebih awal
+Pelanggan menunggu. Ketuk pai terlama yang masih baik
+Oven berbunyi. Keluarkan painya
+Ini sudah dingin. Ketuk loyangnya
+Ada pai lewat waktu. Seret ke tempat sampah
+Panggang lagi. Lihat daftarnya
+Beri jarak di antara pai
+Tombolnya menunjukkan jumlah pai di loyang
+Dinginkan dulu
+Pai tahan 3 jam
+Pai baru di belakang yang lama
+Pai itu masih baik
+Pai itu lewat waktunya
+Yang lebih lama dulu
+Itu penggorengan untuk ikan
+Painya gosong!
+Pelanggan pergi tanpa pai
+Timnya harus menunggu
+Pai lama tertinggal di penghangat
+Terlalu banyak pai tersisa
+Oven penuh
+Masih dipanggang
+Tidak ada tempat di rak
+Penghangat penuh
+Belum ada yang menunggu
+Sebelum 1992 painya digoreng!
+Ketuk loyang pai dulu
+Panas, dengan kulit renyah
+Tidak pernah lewat waktu
+Tanpa antre
+Pai Panggang
+Beri jarak di loyang
+Dinginkan 10 menit
+Tahan 3 jam
+Panggang Lebih Awal
+4 pai perlu 9 menit
+8 pai perlu 12 menit
+Pai baik yang terlama dulu

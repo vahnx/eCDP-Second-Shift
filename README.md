@@ -2,6 +2,18 @@
 
 Original game built in. The new modern version also includes: McFlurry, Shaker Fries, Personal Pizza, McRib, Hotcakes, Happy Meal, Chicken McNuggets, Drinks & Coffee, Li’l Donuts, Snack Wraps, and Apple Pies!
 
+An unofficial fan project for Windows and Android, in 18 languages. The translations have not been checked by native readers.
+
+## Trailer
+
+[![Watch the trailer on YouTube](docs/trailer.jpg)](https://www.youtube.com/watch?v=qkg99yaAFco)
+
+## Screenshots
+
+| Original: grill | Original: Filet-O-Fish | Modern: Personal Pizza | Modern: Li'L Donuts |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/original-grill.png" width="200" alt="Seasoning patties on the grill"> | <img src="docs/original-filet-o-fish.png" width="200" alt="Putting together a Filet-O-Fish"> | <img src="docs/modern-pizza.png" width="200" alt="Putting pepperoni on a personal pizza"> | <img src="docs/modern-donuts.png" width="200" alt="Dipping a donut in sprinkles"> |
+
 ## Download
 
 - **Windows (64-bit):** [eCDP-Second-Shift-Windows-x64.exe](https://github.com/vahnx/eCDP-Second-Shift/releases/download/preview-2026-12-26/eCDP-Second-Shift-Windows-x64.exe). Double-click it to play. The file is unsigned, so Windows may show a warning.

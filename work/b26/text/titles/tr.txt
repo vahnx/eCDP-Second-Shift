@@ -1,0 +1,138 @@
+Müşteri beklentileri
+Fritöz
+Fritöz sıcaklığı
+Dikkat!
+Patates boyu ve ağırlığı
+Ellerinizi yıkadınız mı?
+Patates dağıtıcısı
+Elle sepet doldurma
+Dağıtıcı kullanırken...
+Sepet askısı kullanırken...
+Patates kızartma
+(Patates poşetleri)
+(Patates kutuları)
+Sakin saatler
+Yoğun saatler
+Notlar
+Hash brown kızartma
+Güvenlik
+Yanıkları önleme
+Yangını önleme
+Yağın altı düşmanı
+Yağ bakımı
+Temizlik
+Zemin temizliği
+Malzeme listesi
+Kontrol listesi
+Temizlik adımları
+Temizlik noktası
+PlayPlace temizliği
+Gıda güvenliği
+Bakteriler
+Üç temel ilke
+Gıda saklama sıcaklığı
+Isı bakterileri öldürür
+Soğuk onları yavaşlatır
+Dondurmak onları durdurur
+Beş hijyen kuralı
+El yıkama
+Doğru el yıkama
+Eller ne zaman yıkanır?
+Çapraz bulaşma
+Kimyasal bulaşma
+Yabancı maddeler
+İkincil raf ömrü nedir?
+Islak mendil hazırlama
+Sıcaklık ayarı
+Pişirme süresi ayarı
+Pişirme süreleri
+Stok kontrolü
+Spatula kullanımı
+Sıcak tutma
+Yumurta pişirici: ısı, süre
+Pişirme
+Muffin kızartıcı ayarı
+Önemli nokta
+Izgara sıcaklığı
+Ayarları değiştirme
+Izgara ayarları
+Hazırlık
+Izgara temizliği
+Malzeme stoku
+Yedek bıçaklar
+Izgara alanını temizleme
+10:1 köfte
+Parti hâlinde pişirme
+İki partide pişirme
+Ekip çalışması
+Hazırlama: 35-50 sn
+Her görevin rolü
+Montajcının görevi
+İletişim
+Bekletme süresi
+Özel maşa ve spatulalar
+Rotasyon
+Hazırlık tezgâhı
+İkincil raf ömrü
+İki saat
+Üç saat
+İki gün
+Üç gün
+Yedi gün
+Sosları ılıtma
+Raf ömrü
+UHC bekletme süresi
+Egg McMuffin
+McGriddle
+Adımlar
+İstasyon bakımı
+Ekmek kızartma
+Buharda ekmek
+Hamburger/Cheeseburger
+Teriyaki McBurger
+Big Mac
+Filet-O-Fish
+Quarter Pounder Cheese
+Double Cheeseburger
+Pastırmalı marullu burger
+Chicken Filet
+Filet-O-Shrimp
+Kalite
+% altında/ dk/ sn
+Sipariş ve kasa
+Sipariş alma
+Kasiyer
+Runner
+İçecek görevlisi
+Teslim görevlisi
+Sıcaklık
+Ağırlık (karışım ve bardak)
+Doğru bardağı seçin
+Aromayı seçin
+Kolu öne çekin
+Kolu bırakın
+Ağzı temizleyin
+Kapatıp servis edin
+Külah dondurma
+Elleri dezenfekte edin
+Külah hazırlama
+Külahı ağzın altına tutun
+Kolu sonuna kadar çekin
+Külahı doldurun
+Külahı döndürün
+Kolu kaldırıp servis edin
+Sundaes
+Bardağı ağzın altına tutun
+Bardağı doldurun
+Kolu kaldırın
+Sosu ekleyin
+İç kenardan doldurun
+Kapağı takın
+Parçacıkları ekleyin
+Kaşığı takın
+Bardağı yukarı itin
+Servis edin
+Açılış süresi
+Temizlik ve dezenfeksiyon
+Sıcaklığı koruyun
+Alan temizliği

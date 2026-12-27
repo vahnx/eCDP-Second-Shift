@@ -1,0 +1,456 @@
+## mcrib
+McRib
+Carni nell’armadio   %d
+Sgocciola...
+Ora mettila sul panino
+Senza cipolla
+Senza cetriolini
+Più cipolla
+Più cetriolini
+Un McRib, per favore!
+Un McRib senza cipolla, per favore!
+Un McRib senza cetriolini, per favore!
+Un McRib con più cipolla, per favore!
+Un McRib con più cetriolini, per favore!
+Prendi le carni surgelate. Mettile sui segni, costine in giù
+Tocca il pulsante McRib
+Sono pronte! Tocca il pulsante McRib
+Prendi la spatola e passala su tutte e sei
+Fai scorrere il vassoio a destra
+Rovescia il vassoio nella salsa calda
+Prendi la forchetta e spingi le carni sotto la salsa
+Spingi la vaschetta in su, nell’armadio
+Metti le due metà del panino nel tostapane
+Fai scorrere i panini a destra
+Metti il panino nella scatola, una metà per lato
+Prendi la cipolla e spargila sulla metà superiore
+Metti i cetriolini sulla cipolla, uno accanto all’altro
+Solleva una carne, falla sgocciolare, poi mettila sul panino
+Quello non è il pulsante McRib
+Prima la cipolla, poi i cetriolini
+È troppa cipolla
+I cetriolini non devono sovrapporsi
+Prima falla sgocciolare sopra la vaschetta
+Ancora un po’ di cipolla
+Ci sono altre carni nella vaschetta. Inizia dal panino
+La vaschetta è vuota. Cuocine altre sei
+Salsa dappertutto
+Cipolla e due cetriolini
+Un panino caldo e tostato
+Griglia sei carni, costine in giù
+Coprile di salsa
+Componilo nella scatola
+## hotcakes
+Hotcakes
+Liscio   %d / 100
+Pastella   %d / %d
+Girati   %d / %d
+Tolti   %d / %d
+Versa il preparato per hotcakes nella ciotola
+Tieni premuto il rubinetto. Rilascia quando l’acqua arriva alla linea rossa
+Versa tutta l’acqua nella ciotola
+Mescola finché non ci sono più grumi. Non montare
+Versa la pastella nel dosatore
+Tocca il timer per avviarlo
+Tieni fermo il dosatore su un segno finché è pieno
+Aspetta che le bolle coprano la superficie
+Scorri in su sotto un hotcake per girarlo
+Aspetta che l’altro lato sia dorato
+Scorri di nuovo in su per toglierlo
+Fai scorrere gli hotcakes a destra
+Metti gli hotcakes nella vaschetta
+Aggiungi la salsiccia
+Scorri in giù per chiudere il coperchio
+Metti sciroppo, burro e posate nel sacchetto
+Abbassa la sigillatrice
+Fai scorrere la vaschetta al banco
+Troppa acqua! Riprova
+Ci sono ancora grumi
+Riempi tutto il segno
+Aspetta le bolle
+L’altro lato non è ancora pronto
+Troppo scuro! Giralo prima
+Troppo scuro! Toglilo prima
+Gira hotcakes
+Togli hotcakes
+Caldi e dorati
+Tre per ogni ordine
+Sciroppo e burro
+Versa tre giri di pastella
+Girali quando fanno le bolle
+Confeziona, sigilla e servi
+Hotcakes, per favore!
+Hotcakes e salsiccia
+Hotcakes con salsiccia, per favore!
+Hotcakes per due
+Due porzioni di hotcakes, per favore!
+## happy
+Happy Meal
+Questo bimbo ha 2 anni: prendi il gioco per meno di 3
+Meno di 3
+Preso   %d / %d
+Un Happy Meal, per favore!
+Un Happy Meal con nuggets, per favore!
+Un Happy Meal per il mio bimbo di due anni, per favore!
+Hamburger
+4 nuggets
+Patatine
+Spicchi di mela
+Yogurt
+Salsa
+Latte
+Succo di mela
+Acqua
+Gioco per 2 anni
+1: Robot
+2: Dinosauro
+3: Razzo
+Metti una scatola piatta sul tappetino
+Spingi il lato in dentro per aprire la scatola
+Tieni premuto finché il fondo è piatto
+Metti tutto l’ordine nella scatola
+Scorri in su per unire i manici
+Spingi dentro le due linguette per bloccare la scatola
+Metti la bevanda accanto alla scatola
+Fai scorrere il menù al banco
+Tieni premuto finché il fondo è piatto
+Manca qualcosa
+Blocca entrambi i lati, o si riapre
+Il gioco giusto
+Cibo caldo, bevanda fredda
+Non manca nulla
+Prima piega la scatola
+Riempila, poi chiudila
+Aggiungi la bevanda
+## rush
+Ora di punta al Drive
+Prima una lezione. Gli errori non contano!
+Quest’auto è arrivata fuori turno. Guarda la sua immagine!
+Scusi, ci vuole ancora un po’. Parcheggi pure, glielo portiamo noi!
+La pizza è pronta!
+Frullo...
+Turno
+Tocca per continuare
+Tocca la bustina dell’ordine
+Scorri a sinistra e a destra per agitare il sacchetto
+La pizza è pronta! Tocca il suo pulsante
+Tocca il cibo per quest’auto
+Controlla l’ordine, poi fai scorrere il sacchetto all’auto
+La pizza richiede tempo. Tocca P per far parcheggiare l’auto
+Il resto è pronto. Tocca in basso l’auto parcheggiata
+Tocca in basso il pulsante dello sportello
+Preparati per la prossima auto
+Manca qualcosa!
+Non serve parcheggiare. Si fa in fretta
+I posti di attesa sono pieni
+Nessuno l’ha ordinato
+Il forno è occupato
+Quest’auto ha aspettato troppo!
+Ordine
+Cassa
+Sportello
+Posto
+Ecco l’ora di punta!
+8 auto in 5 minuti
+Portati avanti mentre pagano
+Confronta con l’immagine
+Fine turno
+Tempo scaduto!
+Auto servite
+In orario
+Tempo medio
+Veloce allo sportello
+Niente dimenticato
+Fresco e caldo
+Come si lavora
+Prepara ciò che ordinano
+Riempi il sacchetto e controlla
+Fallo scorrere all’auto
+Occhio all’orologio
+35 secondi allo sportello
+2 minuti dopo l’ordine
+Ci vuole tempo? Parcheggio!
+Coca-Cola
+Tocca in basso il pulsante McFlurry
+Tocca in basso il pulsante Patatine shaker
+Tocca in basso il pulsante della pizza
+## nuggets
+Chicken McNuggets
+Agita   %d / %d
+Sgocciola   %d
+McNuggets   %d / %d
+%d McNuggets
+Barbecue
+Agrodolce
+Senape piccante
+Miele
+4 McNuggets, per favore!
+6 McNuggets, per favore!
+10 McNuggets, per favore!
+20 McNuggets, per favore!
+Batti il sacchetto surgelato sul tavolo. Toccalo 3 volte
+Tieni il sacchetto sul cestello finché è vuoto
+Scuoti il cestello da un lato all’altro
+Rovescia il cestello sulla griglia
+Spingi la griglia in su, nel ripiano NUGG vuoto
+Tocca il timer sopra la tua griglia
+Tocca la scatola della misura giusta
+Conta i McNuggets nella scatola
+Il numero è giusto! Abbassa il coperchio
+Troppi. Tocca la scatola per toglierne uno
+Prendi la salsa in fondo al tavolo
+Fai scorrere l’ordine al banco
+Quella è l’altra friggitrice
+Fai sgocciolare per 5 secondi
+Quello è l’altro ripiano
+Troppo pochi. Conta di nuovo
+Troppi. Conta di nuovo
+Ce ne sono ancora nell’armadio
+La griglia è vuota. Cuocine altri
+Caldi e croccanti
+Il numero giusto
+La salsa giusta
+Friggi 3 minuti 30 secondi
+Sgocciola per 5 secondi
+Conserva fino a 20 minuti
+## drinks
+Bevande e caffè
+%d panna, %d zucchero
+Poco ghiaccio: fermati a metà strada dalla linea
+Senza ghiaccio! Fai scorrere il bicchiere a destra
+Caffè pronto tra   %s
+CAFFÈ
+PANNA
+ZUCCHERO
+Con ghiaccio
+Poco ghiaccio
+Senza ghiaccio
+COLA
+DIET
+TÈ
+ALTRO
+Una Coca e un double double, per favore!
+Due bevande fredde, per favore!
+Una bevanda fredda e un caffè, per favore!
+Una bevanda fredda e due caffè, per favore!
+Questa caraffa ha più di 30 minuti. Versala nel lavello
+Metti un filtro nuovo nel cestello
+Ora la busta di caffè
+Scorri in su per inserire il cestello
+Tocca CAFFÈ
+Prendi il bicchiere della misura giusta
+Tieni la paletta sul bicchiere finché il ghiaccio arriva alla linea
+Bene. Fai scorrere il bicchiere a destra
+Tocca la bevanda per versare. Tocca di nuovo prima che trabocchi
+Lascia scendere la schiuma...
+Ora riempi fino alla linea
+Metti il coperchio trasparente
+Metti il coperchio da caffè
+Premi il pulsante di questa bevanda
+Metti il bicchiere nel portabicchieri
+Aggiungi una cannuccia per ogni bevanda fredda
+Tocca PANNA
+Tocca ZUCCHERO
+Fai scorrere il bicchiere fino al caffè
+Il caffè è quasi pronto
+Tieni una caraffa sul bicchiere. Più a sinistra versa più veloce
+Prendi una paletta e mescola da un lato all’altro
+Fai scorrere il portabicchieri al banco
+Quel caffè è ancora fresco
+Prima va il filtro
+Quello è decaffeinato
+Controlla la misura nell’ordine
+Troppo ghiaccio
+Controlla il ghiaccio nell’ordine
+È traboccata! Fermati prima
+Quello è il coperchio sbagliato
+Quello è il pulsante sbagliato
+È uno di troppo
+Questa caraffa ha più di 30 minuti
+Il caffè fresco è pronto!
+Il caffè può uscire mentre prepari la bevanda fredda
+S
+L
+Coca Light
+Root Beer
+Sprite
+Tè freddo
+Fruitopia
+Caffè nero
+Caffè normale
+Double Double
+Triple Triple
+Fredda, con il ghiaccio giusto
+La bevanda giusta in ogni bicchiere
+Caffè fresco e caldo
+Bevande fredde
+Ghiaccio fino alla linea
+Premi il pulsante sul coperchio
+Lascia scendere la schiuma
+Panna e zucchero
+Double Double: 2 di ognuno
+Triple Triple: 3 di ognuno
+Normale: 1 di ognuno
+DECA
+## donuts
+Li’L Donuts
+Due Li’L Donuts, per favore!
+Sei Li’L Donuts, per favore!
+Tre donut, ma uno nel suo sacchetto, per favore!
+Boston Cream
+Acero e caramello
+Gelatina di fragola
+Zuccherini
+Doppia glassa
+Apple Fritter
+Crema
+Caramello
+Cioccolato
+Acero
+Glassa rosa
+Zucchero
+Tondi
+Anelli
+Zuccherini
+Vaniglia
+Questo va farcito: prendi un donut tondo
+Quello con zuccherini ha il buco: prendi un anello
+Metti ogni donut sul suo ripiano
+Un donut: prendi un sacchetto piccolo
+Più di uno: prendi un sacchetto grande
+Metti ogni donut dell’ordine in un sacchetto piccolo
+Scorri in giù per chiudere il sacchetto
+Farcisci il Boston Cream con la crema. Rilascia nel verde
+Farcisci l’Acero e caramello con il caramello. Rilascia nel verde
+Farciscilo con gelatina di fragola. Rilascia nel verde
+Intingi il Boston Cream nel cioccolato
+Intingi l’Acero e caramello nella glassa all’acero
+Passa quello alla fragola nello zucchero
+Intingi l’anello nella glassa rosa
+Fai uno zigzag di cioccolato sul Boston Cream
+Fai uno zigzag di vaniglia sull’Acero e caramello
+Premi l’anello negli zuccherini
+Controlla la lista
+Troppo! Prendi un donut nuovo
+Ancora un po’ di ripieno
+Quello non è il suo ripiano
+Sacchetto piccolo per uno, grande per più
+I gusti giusti
+Freschi e ben decorati
+Farcisci, glassa, poi decora
+Mettili in vetrina
+Imbusta ciò che è ordinato
+## wraps
+Snack Wraps
+Uno fatto. Ora il prossimo
+%s   %d / %d g
+Wrap %d / %d
+Ranch
+Pepe piccante
+Miele e senape
+BBQ chipotle
+Insalata
+Croccante
+Grigliato
+1 Snack Wrap, per favore!
+2 Snack Wraps, per favore!
+Metti una tortilla nella vaporiera
+Abbassa il coperchio
+Tocca la vaporiera quando l’ago è nel verde
+Fai scorrere la tortilla calda a destra
+Prendi la salsa e traccia una linea al centro
+Tieni l’insalata sulla tortilla. Rilascia nel verde
+Ora il formaggio. Rilascia nel verde
+Metti sopra il pollo
+Scorri in su il bordo inferiore della tortilla
+Tocca il ripieno per toglierne un po’
+Scorri il lato sinistro sul ripieno
+Tiralo indietro a sinistra per stringerlo
+Arrotola a destra, non troppo in fretta
+Scorri la carta da sinistra sopra il wrap
+Tocca l’adesivo di questo pollo
+Fai scorrere il wrap a destra
+È ancora fredda. Aspetta il verde
+Troppo tempo, si è seccata. Prendine un’altra
+Salsa, insalata, formaggio, poi pollo
+Troppo pieno! Togline un po’
+Troppo veloce! Si è aperto
+Si è aperto. Arrotolalo fino in fondo
+Una tortilla morbida e calda
+La salsa e il pollo giusti
+Ben arrotolato
+Insalata: 16 grammi
+Formaggio: 10 grammi
+Troppo pieno non si chiude
+## pies
+Tortine di mele
+Raffredda   %s
+%d tortine di mele
+Al forno
+Fritte
+In arrivo
+Squadra
+Tocca per andare avanti
+PESCE
+TORTINE
+Due tortine di mele, per favore!
+Due tortine di mele fritte, per favore! Come una volta.
+Tre tortine di mele fritte, per favore! Come una volta.
+Mi servono 6 tortine per la mia squadra alle 2:30!
+Metti una tortina surgelata in ogni angolo per fermare la carta
+Spingi la teglia in su, nel forno
+Tocca il pulsante per 4 tortine
+Il campanello! Tocca lo sportello del forno
+Estrai la teglia e falla scorrere a destra
+Le tortine devono raffreddarsi. Tocca gli astucci per piegarli
+Lascia raffreddare le tortine...
+Infila ogni tortina in un astuccio
+Sono le 11:00 e le tortine durano 3 ore. Quale adesivo?
+Fai scorrere gli astucci a destra
+Metti le tortine nuove dietro, a destra
+Questa tortina è scaduta. Trascinala nel cestino
+Prendi prima le più vecchie. Leggi gli adesivi
+Trascina le tortine di questo ordine nel cestello
+Tocca le bustine di carta per aprirle
+Attenzione, scotta! Infila ogni tortina in una bustina
+Scegli una teglia da 4 o 8 tortine e va subito in forno
+Tocca il forno quando suona. Quando la teglia è fredda, toccala per riempire gli astucci
+Tocca una tortina per servirla. Quelle scadute vanno nel cestino
+L’orologio corre! La lista mostra chi arriva. Inforna in anticipo
+Un cliente aspetta. Tocca la tortina buona più vecchia
+Il forno suona. Tira fuori le tortine
+Queste sono fredde. Tocca la teglia
+Una tortina è scaduta. Trascinala nel cestino
+Infornane altre. Guarda la lista
+Lascia spazio tra le tortine
+Il pulsante dice quante tortine ci sono sulla teglia
+Prima falle raffreddare
+Le tortine durano 3 ore
+Le tortine nuove vanno dietro le vecchie
+Quella tortina è ancora buona
+Quella tortina è scaduta
+Prima la più vecchia
+Quella è la friggitrice del pesce
+Le tortine sono bruciate!
+Un cliente è andato via senza tortina
+La squadra ha dovuto aspettare
+Sono rimaste tortine vecchie nello scaldavivande
+Sono avanzate troppe tortine
+Il forno è pieno
+Stanno ancora cuocendo
+Non c’è posto sulla griglia
+Lo scaldavivande è pieno
+Nessuno sta ancora aspettando
+Prima del 1992 le tortine erano fritte!
+Tocca prima una teglia di tortine
+Calda, con la crosta croccante
+Mai scaduta
+Nessuna fila
+Tortine al forno
+Lascia spazio sulla teglia
+Raffredda 10 minuti
+Buone per 3 ore
+Inforna in anticipo
+4 tortine: 9 minuti
+8 tortine: 12 minuti
+Prima la più vecchia ancora buona

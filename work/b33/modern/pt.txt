@@ -1,0 +1,456 @@
+## mcrib
+McRib
+Carnes no armário   %d
+Escorrendo...
+Agora ponha no pão
+Sem cebola
+Sem picles
+Mais cebola
+Mais picles
+Um McRib, por favor!
+Um McRib sem cebola, por favor!
+Um McRib sem picles, por favor!
+Um McRib com mais cebola, por favor!
+Um McRib com mais picles, por favor!
+Pegue as carnes congeladas. Ponha nas marcas, costelas para baixo
+Toque no botão McRib
+Estão prontas! Toque no botão McRib
+Pegue a espátula e passe pelas seis
+Deslize a bandeja para a direita
+Vire a bandeja no molho quente
+Pegue o garfo e afunde as carnes no molho
+Empurre a cuba para cima, no armário
+Ponha as duas metades do pão na torradeira
+Deslize os pães para a direita
+Ponha o pão na caixa, uma metade de cada lado
+Pegue cebola e espalhe na metade de cima
+Ponha os picles sobre a cebola, lado a lado
+Levante uma carne, deixe escorrer e ponha no pão
+Esse não é o botão McRib
+Primeiro a cebola, depois os picles
+É cebola demais
+Os picles não podem ficar sobrepostos
+Deixe escorrer antes sobre a cuba
+Mais um pouco de cebola
+Ainda há carnes na cuba. Comece pelo pão
+A cuba está vazia. Prepare mais seis
+Molho por toda parte
+Cebola e dois picles
+Um pão quente e tostado
+Grelhe seis, costelas para baixo
+Cubra com molho
+Monte na caixa
+## hotcakes
+Hotcakes
+Lisa   %d / 100
+Massa   %d / %d
+Virados   %d / %d
+Retirados   %d / %d
+Despeje a mistura para hotcakes na tigela
+Segure a torneira. Solte quando a água chegar à linha vermelha
+Despeje toda a água na tigela
+Mexa até não haver mais grumos. Não bata
+Despeje a massa no dosador
+Toque no timer para iniciar
+Segure o dosador parado sobre uma marca até enchê-la
+Espere as bolhas cobrirem a parte de cima
+Deslize para cima sob um hotcake para virá-lo
+Espere o outro lado ficar dourado
+Deslize para cima de novo para retirá-lo
+Deslize os hotcakes para a direita
+Ponha os hotcakes na embalagem
+Adicione a linguiça
+Deslize para baixo para fechar a tampa
+Ponha calda, manteiga e talheres no saco
+Puxe a seladora para baixo
+Deslize a embalagem até o balcão
+Água demais! Tente de novo
+Ainda há grumos
+Encha a marca toda
+Espere as bolhas
+O outro lado ainda não está pronto
+Escuro demais! Vire mais cedo
+Escuro demais! Retire mais cedo
+Virar hotcakes
+Retirar hotcakes
+Quentes e dourados
+Três em cada pedido
+Calda e manteiga
+Despeje três rodadas de massa
+Vire quando borbulharem
+Embale, sele e sirva
+Hotcakes, por favor!
+Hotcakes e linguiça
+Hotcakes com linguiça, por favor!
+Hotcakes para dois
+Duas porções de hotcakes, por favor!
+## happy
+McLanche Feliz
+Esta criança tem 2 anos: pegue o brinquedo para menores de 3
+Menos de 3
+Embalado   %d / %d
+Um McLanche Feliz, por favor!
+Um McLanche Feliz com nuggets, por favor!
+Um McLanche Feliz para minha criança de dois anos, por favor!
+Hambúrguer
+4 nuggets
+Fritas
+Fatias de maçã
+Iogurte
+Molho
+Leite
+Suco de maçã
+Água
+Brinquedo para 2 anos
+1: Robô
+2: Dinossauro
+3: Foguete
+Ponha uma caixa plana no tapete
+Empurre a lateral para abrir a caixa
+Segure até o fundo ficar plano
+Ponha tudo do pedido na caixa
+Deslize para cima para juntar as alças
+Empurre as duas abas laterais para travar a caixa
+Ponha a bebida ao lado da caixa
+Deslize o lanche até o balcão
+Segure até o fundo ficar plano
+Está faltando algo
+Trave os dois lados, senão ela abre de novo
+O brinquedo certo
+Comida quente, bebida gelada
+Nada faltando
+Primeiro monte a caixa
+Encha e depois feche
+Adicione a bebida
+## rush
+Correria no Drive-Thru
+Primeiro uma lição. Erros não contam!
+Este carro chegou fora de ordem. Olhe a imagem dele!
+Desculpe, falta um pouquinho. Estacione, por favor, nós levamos até você!
+A pizza está pronta!
+Batendo...
+Turno
+Toque para continuar
+Toque no sachê do pedido
+Deslize para os lados para sacudir o saco
+A pizza está pronta! Toque no botão dela
+Toque na comida deste carro
+Confira o pedido e deslize o saco até o carro
+A pizza demora. Toque em P para estacionar o carro
+O resto está pronto. Toque embaixo no carro estacionado
+Toque embaixo no botão da janela
+Prepare-se para o próximo carro
+Está faltando algo!
+Não precisa estacionar. É rápido de fazer
+As vagas de espera estão cheias
+Ninguém pediu isso
+O forno está ocupado
+Este carro esperou demais!
+Pedido
+Caixa
+Janela
+Vaga
+Lá vem a correria!
+8 carros em 5 minutos
+Adiante enquanto pagam
+Compare com a imagem
+Fim do turno
+O tempo acabou!
+Carros atendidos
+No prazo
+Tempo médio
+Rápido na janela
+Nada esquecido
+Fresco e quente
+Como trabalhar
+Prepare o que pedirem
+Encha o saco e confira
+Deslize até o carro
+Olho no relógio
+35 segundos na janela
+2 minutos após o pedido
+Demora? Estacione!
+Coca-Cola
+Toque embaixo no botão McFlurry
+Toque embaixo no botão Fritas shaker
+Toque embaixo no botão da pizza
+## nuggets
+Chicken McNuggets
+Sacudir   %d / %d
+Escorrendo   %d
+McNuggets   %d / %d
+%d McNuggets
+Barbecue
+Agridoce
+Mostarda
+Mel
+4 McNuggets, por favor!
+6 McNuggets, por favor!
+10 McNuggets, por favor!
+20 McNuggets, por favor!
+Bata o pacote congelado na mesa. Toque nele 3 vezes
+Segure o pacote sobre o cesto até esvaziar
+Sacuda o cesto de um lado para o outro
+Vire o cesto na grade
+Empurre a grade para cima, na prateleira NUGG vazia
+Toque no timer acima da sua grade
+Toque na caixa do tamanho certo
+Conte os McNuggets na caixa
+O número está certo! Deslize a tampa para baixo
+Passou. Toque na caixa para tirar um
+Pegue o molho no fundo da mesa
+Deslize o pedido até o balcão
+Essa é a outra fritadeira
+Deixe escorrer por 5 segundos
+Essa é a outra prateleira
+Faltam alguns. Conte de novo
+Passou. Conte de novo
+Ainda há alguns no armário
+A grade está vazia. Frite mais
+Quentes e crocantes
+O número certo
+O molho certo
+Frite 3 minutos 30 segundos
+Escorra por 5 segundos
+Guarde por até 20 minutos
+## drinks
+Bebidas e café
+%d creme, %d açúcar
+Pouco gelo: pare na metade do caminho até a linha
+Sem gelo! Deslize o copo para a direita
+Café pronto em   %s
+COAR
+CREME
+AÇÚCAR
+Com gelo
+Pouco gelo
+Sem gelo
+COLA
+DIET
+CHÁ
+OUTRA
+Uma Coca e um double double, por favor!
+Duas bebidas geladas, por favor!
+Uma bebida gelada e um café, por favor!
+Uma bebida gelada e dois cafés, por favor!
+Esta jarra tem mais de 30 minutos. Despeje na pia
+Ponha um filtro novo no porta-filtro
+Agora o pacote de café
+Deslize para cima para encaixar o porta-filtro
+Toque em COAR
+Pegue o copo do tamanho certo
+Segure a pá sobre o copo até o gelo chegar à linha
+Bom. Deslize o copo para a direita
+Toque na bebida para servir. Toque de novo antes de transbordar
+Deixe a espuma baixar...
+Agora complete até a linha
+Ponha a tampa transparente
+Ponha a tampa de café
+Aperte o botão desta bebida
+Ponha o copo no suporte
+Adicione um canudo para cada bebida gelada
+Toque em CREME
+Toque em AÇÚCAR
+Deslize o copo até o café
+O café está quase pronto
+Segure uma jarra sobre o copo. Mais à esquerda serve mais rápido
+Pegue um palito e mexa de um lado para o outro
+Deslize o suporte até o balcão
+Esse café ainda está fresco
+O filtro vai primeiro
+Esse é descafeinado
+Confira o tamanho no pedido
+Gelo demais
+Confira o gelo no pedido
+Transbordou! Pare mais cedo
+Essa é a tampa errada
+Esse é o botão errado
+É um a mais
+Esta jarra tem mais de 30 minutos
+O café fresco está pronto!
+O café pode passar enquanto você prepara a bebida gelada
+S
+L
+Coca Diet
+Root Beer
+Sprite
+Chá gelado
+Fruitopia
+Café preto
+Café regular
+Double Double
+Triple Triple
+Gelada, com o gelo certo
+A bebida certa em cada copo
+Café fresco e quente
+Bebidas geladas
+Gelo até a linha
+Aperte o botão da tampa
+Deixe a espuma baixar
+Creme e açúcar
+Double Double: 2 de cada
+Triple Triple: 3 de cada
+Regular: 1 de cada
+DESCAF.
+## donuts
+Li’L Donuts
+Dois Li’L Donuts, por favor!
+Seis Li’L Donuts, por favor!
+Três donuts, mas um em saco separado, por favor!
+Boston Cream
+Bordo e caramelo
+Geleia de morango
+Granulado
+Cobertura dupla
+Apple Fritter
+Creme
+Caramelo
+Chocolate
+Bordo
+Cobertura rosa
+Açúcar
+Redondos
+Argolas
+Granulado
+Baunilha
+Este leva recheio: pegue um donut redondo
+O de granulado tem furo: pegue uma argola
+Ponha cada donut na sua prateleira
+Um donut: pegue um saco pequeno
+Mais de um: pegue um saco grande
+Ponha cada donut do pedido em um saco pequeno
+Deslize para baixo para fechar o saco
+Recheie o Boston Cream com creme. Solte no verde
+Recheie o Bordo e caramelo com caramelo. Solte no verde
+Recheie com geleia de morango. Solte no verde
+Mergulhe o Boston Cream no chocolate
+Mergulhe o Bordo e caramelo na cobertura de bordo
+Passe o de geleia de morango no açúcar
+Mergulhe a argola na cobertura rosa
+Faça zigue-zague de chocolate no Boston Cream
+Faça zigue-zague de baunilha no Bordo e caramelo
+Aperte a argola no granulado
+Confira a lista
+Demais! Pegue um donut novo
+Mais um pouco de recheio
+Essa não é a prateleira dele
+Saco pequeno para um, grande para mais
+Os sabores certos
+Frescos e bem decorados
+Recheie, cubra e decore
+Ponha na vitrine
+Embale o que foi pedido
+## wraps
+Snack Wraps
+Um pronto. Agora o próximo
+%s   %d / %d g
+Wrap %d / %d
+Ranch
+Pimenta picante
+Mostarda e mel
+BBQ chipotle
+Alface
+Crocante
+Grelhado
+1 Snack Wrap, por favor!
+2 Snack Wraps, por favor!
+Ponha uma tortilha no vaporizador
+Deslize a tampa para baixo
+Toque no vaporizador quando a agulha estiver no verde
+Deslize a tortilha quente para a direita
+Pegue o molho e trace uma linha no meio
+Segure a alface sobre a tortilha. Solte no verde
+Agora o queijo. Solte no verde
+Ponha o frango por cima
+Deslize a parte de baixo da tortilha para cima
+Toque no recheio para tirar um pouco
+Deslize o lado esquerdo sobre o recheio
+Puxe de volta para a esquerda para apertar
+Enrole para a direita, sem pressa
+Deslize o papel da esquerda por cima
+Toque no adesivo deste frango
+Deslize o wrap para a direita
+Ainda está fria. Espere o verde
+Tempo demais, ela ressecou. Pegue outra
+Molho, alface, queijo e depois frango
+Cheio demais! Tire um pouco
+Rápido demais! Abriu
+Abriu. Enrole até o fim
+Uma tortilha macia e quente
+O molho e o frango certos
+Bem enrolado
+Alface: 16 gramas
+Queijo: 10 gramas
+Cheio demais não fecha
+## pies
+Tortinhas de maçã
+Esfriando   %s
+%d tortinhas de maçã
+Assadas
+Fritas
+A seguir
+Equipe
+Toque para seguir
+PEIXE
+TORTAS
+Duas tortinhas de maçã, por favor!
+Duas tortinhas de maçã fritas, por favor! Como antigamente.
+Três tortinhas de maçã fritas, por favor! Como antigamente.
+Preciso de 6 tortinhas para minha equipe às 2:30!
+Ponha uma tortinha congelada em cada canto para segurar o papel
+Empurre a assadeira para cima, no forno
+Toque no botão de 4 tortinhas
+Tocou! Toque na porta do forno
+Puxe a assadeira e deslize para a direita
+As tortinhas precisam esfriar. Toque nas caixinhas para montá-las
+Deixe as tortinhas esfriarem...
+Deslize cada tortinha para uma caixinha
+São 11:00 e as tortinhas duram 3 horas. Qual adesivo?
+Deslize as caixinhas para a direita
+Ponha as tortinhas novas atrás, à direita
+Esta tortinha passou da hora. Arraste para o lixo
+Pegue primeiro as mais antigas. Leia os adesivos
+Arraste as tortinhas deste pedido para o cesto
+Toque nos envelopes de papel para abri-los
+Cuidado, quente! Deslize cada tortinha para um envelope
+Escolha uma assadeira de 4 ou 8 tortinhas e ela vai ao forno
+Toque no forno quando ele apitar. Quando a assadeira esfriar, toque nela para encher as caixinhas
+Toque em uma tortinha para servir. As que passaram da hora vão para o lixo
+O relógio corre! A lista mostra quem vem. Asse com antecedência
+Um cliente espera. Toque na tortinha boa mais antiga
+O forno está apitando. Tire as tortinhas
+Estas já esfriaram. Toque na assadeira
+Uma tortinha passou da hora. Arraste para o lixo
+Asse mais. Olhe a lista
+Deixe espaço entre as tortinhas
+O botão diz quantas tortinhas há na assadeira
+Deixe esfriar primeiro
+As tortinhas duram 3 horas
+As tortinhas novas vão atrás das antigas
+Essa tortinha ainda está boa
+Essa tortinha passou da hora
+A mais antiga vai primeiro
+Essa é a fritadeira do peixe
+As tortinhas queimaram!
+Um cliente saiu sem tortinha
+A equipe teve que esperar
+Ficaram tortinhas velhas na estufa
+Sobraram tortinhas demais
+O forno está cheio
+Ainda estão assando
+Não há espaço na grade
+A estufa está cheia
+Ninguém está esperando ainda
+Antes de 1992 as tortinhas eram fritas!
+Toque primeiro em uma assadeira
+Quente, com casca crocante
+Nunca passada da hora
+Sem fila de espera
+Tortinhas assadas
+Deixe espaço na assadeira
+Esfrie por 10 minutos
+Boas por 3 horas
+Asse com antecedência
+4 tortinhas: 9 minutos
+8 tortinhas: 12 minutos
+Primeiro a boa mais antiga
