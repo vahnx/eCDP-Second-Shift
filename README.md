@@ -1,5 +1,7 @@
 # eCDP: Second Shift
 
+Original game built in. The new modern version also includes: McFlurry, Shaker Fries, Personal Pizza, McRib, Hotcakes, Happy Meal, Chicken McNuggets, Drinks & Coffee, Li’l Donuts, Snack Wraps, and Apple Pies!
+
 ## Download
 
 - **Windows (64-bit):** [eCDP-Second-Shift-Windows-x64.exe](https://github.com/vahnx/eCDP-Second-Shift/releases/download/preview-2026-12-26/eCDP-Second-Shift-Windows-x64.exe). Double-click it to play. The file is unsigned, so Windows may show a warning.
