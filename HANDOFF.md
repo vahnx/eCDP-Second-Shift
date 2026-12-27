@@ -507,7 +507,7 @@ Asked for by the user on 2026-12-26. **No English may be left in any of the 18 l
 - ar and ur are written without direction signs; rtl() in build_pages.py adds them. wrapped() in main.gd starts every further line with a right-to-left mark, so a line beginning with HLZ does not turn round.
 - Drinks & Coffee: DECAF and the cup sizes S, M, L are drawn by the game, not part of the picture.
 - Checks: `sh work/b26/look.sh <codes>` measures every SOC page; `python work/b33/look.py [--shots] [--only mcrib,pies] [codes]` plays the nine activities (340 runs, about 2 minutes without pictures); `FINAL=--final sh work/b32/test.sh 110` is the strict test.
-- Written by Claude, **not checked by native readers**. Exports: work/build33.sh. The pictures of the README on GitHub are in docs/.
+- Written by Claude, **not checked by native readers**. Exports: `FAST=<folder on C:> sh work/build33.sh`, about 5 minutes. It copies the asset cache along and works on the SSD; on D: (a hard drive), without the cache, it was still importing after 10 minutes. The exe passes the strict test; the APK was checked for version and signing key, not played on a device. The pictures of the README on GitHub are in docs/.
 
 ## To do: graphics quality setting, Original or Remastered (asked for by the user, 2026-12-26)
 
