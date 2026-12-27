@@ -105,3 +105,8 @@ node_modules/
 /work/b33/shots/
 /work/b33/*.out
 /work/b33/*.log
+
+# DS version: made by ds/tools/convert.py and the build
+/ds/nitro/
+/ds/out/
+/ds/shots/
