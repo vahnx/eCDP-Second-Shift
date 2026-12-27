@@ -103,6 +103,7 @@ var counters = preload("res://service.gd").new(self,"counter")
 var drives = preload("res://service.gd").new(self,"drive")
 # Modern, the remake: its own menu and activities, never reached from Original (see shift.gd)
 var modern = preload("res://modern.gd").new(self)
+var pickup = preload("res://pickup.gd").new(self)
 const remakes = ["flurry","shaker","pizza","mcrib","hotcakes","happy","rush","nuggets","drinks","donuts","wraps","pies"] # in the order of LIST in modern.gd
 const drafts = ["mcrib","hotcakes","happy","rush","nuggets","drinks","donuts","wraps","pies"] # Modern activities still being tweaked, in English only: their missing translations are listed, not failed on.
 # Empty this for a finished build, or test with --final, and missing text fails again.
@@ -1340,32 +1341,13 @@ func _draw():
 			deck.draw()
 		"modern":
 			modern.draw()
-		"pickup":
-			text_line("MODERN   /   PICKUP",52,24,gold)
-			text_line(filled("Order %d   /   5",round_no+1),100,21)
-			for i in 3:
-				text_line(items[ticket[i]],154+i*43,28)
-			text_line("In the bag",303,19,gold)
-			var names = PackedStringArray()
-			for id in packed:
-				names.append(strings.get(items[id],items[id]))
-			var packed_names = "  ·  ".join(names) if names.size() else "—"
-			filled_in[packed_names] = testing
-			text_line(packed_names,350,22)
-			for i in 6:
-				button(items[i],16+244*(i%2),390+90*(i/2),236,78)
-			button("Clear",166,695,162,56)
-			button("Serve",342,695,150,56,packed.size()==3)
+		"pickup","packed":
+			pickup.draw()
 		"history":
 			crew.draw_history()
 		"chart":
 			crew.draw_chart()
-		"packed":
-			part("fries",351,136,90,90,Vector2(211,124))
-			text_line("Pickup complete",312,32,gold)
-			text_line("%d / 5" % score,417,54)
-			button("Home",235,695,253,56,true)
-	if state in ["pickup","packed","langs"]:
+	if state=="langs":
 		button("Back",18,695,136,56)
 	if state in hints or kitchens.has(state):
 		box(8,back_top(),62,42,ink)
@@ -1441,7 +1423,7 @@ func test_languages():
 				if c is Array:
 					blocks.append(c[1])
 	blocks.append_array([counters.STEP,counters.READY,counters.PANEL,counters.MOTTO,counters.TIME,counters.EXACT,"You","Customer"])
-	for m in [modern]+remakes.map(func(k): return kitchens[k]):
+	for m in [modern,pickup]+remakes.map(func(k): return kitchens[k]):
 		words.append_array(m.words().filter(func(s): return strings.has(s) or not draft(s)))
 	blocks.append_array(crew.words()+check.words()+soc.words()+mgr.words()+quiz.words()+film.words())
 	for code in languages:
